@@ -38,7 +38,7 @@ O preço riscado nem sempre é o preço a que o produto se vendia nas semanas an
 
 ## O truque das versões anteriores
 
-Quando sai uma nova versão, a anterior baixa muitas vezes de preço. **Mas nem sempre, e às vezes a diferença é zero.** A 18 de novembro, na i-Run:
+Quando sai uma nova versão, a anterior baixa muitas vezes de preço. **Mas nem sempre, e às vezes a diferença é zero.** A 28 de novembro, na i-Run:
 
 - A [Nike Pegasus 41](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-41_fiche_141717.html) estava a ~112 €, contra ~140 € da [Pegasus 42](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-42_fiche_146443.html). Aqui a versão anterior compensa.
 - A [On Cloudmonster 2](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fon-running%2FCloudmonster-2_fiche_136633.html) estava a ~115 €, contra ~143 € da [Cloudmonster 3](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fon-running%2FCloudmonster-3_fiche_146463.html).
@@ -48,7 +48,7 @@ Compara sempre as duas versões antes de decidir.
 
 ## As melhores opções por perfil
 
-Preços indicativos na i-Run a 18 de novembro de 2026, versão de homem. Variam com o tamanho, a cor e as promoções, e devem mexer durante a semana da Black Friday. Confirma na loja antes de comprar.
+Preços indicativos na i-Run a 28 de novembro de 2026, versão de homem. Variam com o tamanho, a cor e as promoções, e devem mexer durante a semana da Black Friday. Confirma na loja antes de comprar.
 
 ### Sapatilhas de treino diário (estrada)
 
