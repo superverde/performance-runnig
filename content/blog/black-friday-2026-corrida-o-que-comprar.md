@@ -67,9 +67,9 @@ No estudo de Hoogkamer et al. (2018), um protótipo da Nike com placa de carbono
 
 ### Trail
 
-- **[HOKA Speedgoat 7](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html) — ~120 €.** Trilhos técnicos e distâncias longas. Aderência e amortecimento, com menos sensibilidade ao terreno.
-- **[Saucony Peregrine 16](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html) — ~112 €.** Trail polivalente, equilibrada e com boa sensação de terreno. Menos amortecimento para ultras.
-- **[Salomon Speedcross 6](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsalomon%2FSpeedcross-6_fiche_141202.html) — ~120 €.** Lama e terreno mole, graças aos tacos profundos. Menos boa em rocha e piso duro.
+- **[HOKA Speedgoat 7](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html) — ~110 €.** Trilhos técnicos e distâncias longas. Aderência e amortecimento, com menos sensibilidade ao terreno.
+- **[Saucony Peregrine 16](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html) — ~99 €.** Trail polivalente, equilibrada e com boa sensação de terreno. Menos amortecimento para ultras.
+- **[Salomon Speedcross 6](https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsalomon%2FSpeedcross-6_fiche_141202.html) — ~110 €.** Lama e terreno mole, graças aos tacos profundos. Menos boa em rocha e piso duro.
 
 ### Sensores, eletrónica e acessórios
 

@@ -9,6 +9,8 @@
  * i-run.pt (preço do modelo que abre por defeito; "desde" quando varia com
  * a cor ou a versão). Os produtos que a i-Run não vende foram substituídos
  * por equivalentes da i-Run, confirmados no feed de produtos da Kwanko.
+ * 2026-11-28 (Black Friday): os 53 preços i-Run voltaram a ser confirmados na
+ * ficha; mudaram Speedcross 6, Mafate 5, Speedgoat 7 e Peregrine 16.
  * Os preços mudam (promoções, stock): voltar a confirmar na i-Run antes de
  * mudar `preco`, nunca estimar.
  */
@@ -230,7 +232,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'Salomon Speedcross 6',
     categoria: 'Trail',
     rating: 5,
-    preco: '~120,00 €',
+    preco: '~110,00 €',
     precoVerificado: true,
     badge: 'Trail Best',
     badgeColor: '#f59e0b',
@@ -241,14 +243,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsalomon%2FSpeedcross-6_fiche_141202.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsalomon%2FSpeedcross-6_fiche_141202.html',
     loja: 'i-Run',
-    desconto: 20,
+    desconto: 26,
     pvp: 150,
   },
   {
     name: 'HOKA Mafate 5',
     categoria: 'Trail',
     rating: 5,
-    preco: '~130,00 €',
+    preco: '~140,00 €',
     precoVerificado: true,
     badge: 'Líder de Vendas Trail',
     badgeColor: '#00ff87',
@@ -261,7 +263,7 @@ export const sapatos: SapatoProduto[] = [
     loja: 'i-Run',
     bestseller: true,
     novidade: 'Líder Trail 2026',
-    desconto: 31,
+    desconto: 26,
     pvp: 190,
   },
   {
@@ -432,7 +434,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'HOKA Speedgoat 7',
     categoria: 'Trail',
     rating: 5,
-    preco: '~120,00 €',
+    preco: '~110,00 €',
     precoVerificado: true,
     badge: 'Novo 2026',
     badgeColor: '#f59e0b',
@@ -443,14 +445,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html',
     loja: 'i-Run',
-    desconto: 27,
+    desconto: 33,
     pvp: 165,
   },
   {
     name: 'Saucony Peregrine 16',
     categoria: 'Trail',
     rating: 4,
-    preco: '~112,00 €',
+    preco: '~99,00 €',
     precoVerificado: true,
     badge: 'Novo 2026',
     badgeColor: '#f59e0b',
@@ -461,7 +463,7 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html',
     loja: 'i-Run',
-    desconto: 30,
+    desconto: 38,
     pvp: 160,
   },
   {
