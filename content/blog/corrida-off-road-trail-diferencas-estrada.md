@@ -1,6 +1,6 @@
 ---
 title: "Corrida Off-Road: O Que Muda em Relação à Estrada"
-date: 'PENDENTE'
+date: '2026-11-29'
 category: "Trail Running"
 excerpt: "O que é corrida off-road e porque é diferente da estrada? Vê o que a ciência diz sobre terreno, subidas, descidas, forças e como adaptar o teu treino."
 keyword: "corrida off-road"

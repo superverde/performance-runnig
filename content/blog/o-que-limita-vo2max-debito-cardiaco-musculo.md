@@ -1,6 +1,6 @@
 ---
 title: "O Que Limita o VO2máx: Coração, Pulmões ou Músculos?"
-date: 'PENDENTE'
+date: '2026-11-29'
 category: "VO2max"
 excerpt: "O que impede o teu VO2máx de subir mais? Vê o que a fisiologia mostra sobre débito cardíaco, pulmões e músculos, e o que isso muda no teu treino."
 keyword: "VO2máx"

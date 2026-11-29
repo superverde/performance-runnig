@@ -1,6 +1,6 @@
 ---
 title: "O Ciclo da Passada: As Fases da Corrida e o Que Cada Uma Exige"
-date: 'PENDENTE'
+date: '2026-11-29'
 category: "Biomecânica"
 excerpt: "Apoio, balanço e fase de voo: conhece o ciclo da passada, o que acontece em cada fase e porque é que perceber a biomecânica da corrida te ajuda a treinar."
 keyword: "ciclo da passada"
