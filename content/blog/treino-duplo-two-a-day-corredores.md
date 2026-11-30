@@ -45,7 +45,7 @@ Para evitar esses erros, é importante seguir alguns protocolos básicos ao real
 
 O treino duplo é uma ferramenta poderosa para melhorar a performance e alcançar os objetivos de treino. No entanto, para evitar erros comuns, é importante seguir alguns protocolos básicos, incluindo definir os objetivos de treino, definir a intensidade e a duração das sessões de treino, permitir que o corpo se recupere e monitorar a evolução. Com a prática e a experiência, é possível utilizar o treino duplo de forma eficaz e alcançar resultados impressionantes.
 
-### Referências Científicas
+## Referências Científicas
 
 1. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x
 2. Seiler, K. S., & Kjerland, G. O. (2006). Quantifying training-by-testing: a review. International Journal of Sports Physiology and Performance, 1(2), 147-163. https://doi.org/10.1123/ijspp.1.2.147

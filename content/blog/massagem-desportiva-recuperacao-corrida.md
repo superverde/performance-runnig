@@ -37,7 +37,7 @@ A massagem desportiva pode ser prejudicada por vários erros comuns, incluindo:
 
 Em resumo, a massagem desportiva pode ser uma ferramenta útil para melhorar a recuperação pós-entreno e potencializar o desempenho desportivo. No entanto, é importante ter em mente que a massagem não é uma técnica mágica que pode resolver todos os problemas de recuperação e desempenho. É fundamental considerar a base científica da massagem desportiva, suas aplicações práticas e os erros comuns que podem prejudicar os resultados.
 
-#### Referências Científicas
+## Referências Científicas
 
 * Bishop, P. A., Jones, E., & Woods, A. K. (2008). Recovery from training: a brief review. Journal of Strength and Conditioning Research, 22(3), 1015-1024. https://doi.org/10.1519/JSC.0b013e31816eb518
 * Halson, S. L. (2014). Monitoring training load to understand fatigue in athletes. Sports Medicine, 44(Suppl 2), 139-147. https://doi.org/10.1007/s40279-014-0253-z

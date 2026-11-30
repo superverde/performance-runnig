@@ -5,7 +5,7 @@ category: "VO2max"
 excerpt: "O que impede o teu VO2máx de subir mais? Vê o que a fisiologia mostra sobre débito cardíaco, pulmões e músculos, e o que isso muda no teu treino."
 keyword: "VO2máx"
 keywords: ["limites do VO2máx", "débito cardíaco", "consumo máximo de oxigénio", "fatores limitantes"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "O que limita o VO2máx na maioria dos corredores?"
     a: "A literatura aponta o transporte de oxigénio, sobretudo o débito cardíaco máximo, como o fator limitante principal em pessoas saudáveis ao nível do mar. A capacidade dos músculos para extrair e utilizar o oxigénio também é importante, mas o fornecimento parece ser o gargalo dominante."

@@ -19,7 +19,7 @@ for(const f of files){const raw=fs.readFileSync(path.join(dir,f),'utf8');let d;t
  const dt=String(d.data.date instanceof Date?d.data.date.toISOString().slice(0,10):d.data.date||''); if(dt>today)R.dataFutura.push(`${s} ${dt}`);
  if(!d.data.faqs && !/##\s*Perguntas Frequentes/i.test(c))R.semFaq.push(s);
  const hs=[...c.matchAll(/^##\s+(.+)$/gm)].map(x=>x[1].trim().toLowerCase());const dup=hs.filter((h,i)=>hs.indexOf(h)!==i);if(dup.length)R.headingsDup.push(`${s}: ${[...new Set(dup)].join(' | ')}`);
- if(/\[(inserir|link|URL|nome)[^\]]*\]|TODO|lorem ipsum|XX\s?km|\{\{/i.test(c))R.placeholders.push(s);
+ if(/\[(inserir|link|URL|nome)[^\]]*\]|lorem ipsum|XX\s?km|\{\{/i.test(c)||/\bTODO\b/.test(c))R.placeholders.push(s);
 }
 for(const[t,v]of Object.entries(titles))if(v.length>1)R.tituloDup[t]=v;
 const internos=[...(R.__int||[])];delete R.__int;

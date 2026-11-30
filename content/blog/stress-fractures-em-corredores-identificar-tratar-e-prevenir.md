@@ -74,7 +74,7 @@ A fase de treino de força é a terceira fase do protocolo de retorno ao treino.
 
 Os SF são lesões comuns em corredores, causadas por micro-transtornos nas estruturas ósseas. A identificação, o tratamento e a prevenção dos SF são fundamentais para evitar lesões e promover a recuperação. Os corredores devem ser conscientes dos fatores de risco e seguir um protocolo de retorno ao treino adequado.
 
-### Referências
+## Referências Científicas
 
 1. Fredericson, M., & Yoon, K. (2006). Stress fractures: a review of the literature. Journal of Sports Sciences, 24(9), 931-943.
 2. Milgrom, C., et al. (1986). Stress fractures in long-distance runners. Journal of Bone and Joint Surgery, 68(4), 545-549.

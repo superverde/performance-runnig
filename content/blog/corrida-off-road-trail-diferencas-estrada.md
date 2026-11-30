@@ -5,7 +5,7 @@ category: "Trail Running"
 excerpt: "O que é corrida off-road e porque é diferente da estrada? Vê o que a ciência diz sobre terreno, subidas, descidas, forças e como adaptar o teu treino."
 keyword: "corrida off-road"
 keywords: ["trail running vs estrada", "corrida em montanha", "subidas e descidas", "treino de trail"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "O que é corrida off-road?"
     a: "É um termo abrangente para a corrida em superfícies naturais e não pavimentadas, que agrupa disciplinas como o trail running e a corrida de montanha. Uma declaração de posição publicada em 2020 propôs critérios comuns (distância, superfície, desnível e altitude) para descrever estas provas."

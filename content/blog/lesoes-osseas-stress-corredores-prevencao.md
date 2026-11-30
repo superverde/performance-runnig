@@ -5,12 +5,12 @@ category: "Lesões"
 excerpt: "As lesões ósseas de stress vão da reação do osso à fratura. Vê os fatores de risco, os sinais de alerta e como reduzir a probabilidade de teres uma."
 keyword: "lesões ósseas de stress"
 keywords: ["fratura de stress corredores", "lesão óssea", "tíbia e metatarsos", "prevenção de lesões"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "O que é uma lesão óssea de stress?"
     a: "É um dano por sobrecarga repetida no osso, que vai de uma reação de stress inicial (alterações sem fratura visível) a uma fratura completa. Acontece quando a carga sobre o osso excede a sua capacidade de reparação."
   - q: "Quais são os sinais de alerta?"
-    a: "Dor localizada num ponto do osso, que aparece durante a corrida, aumenta com o impacto e vai ficando mais precoce a cada treino, podendo surgir também em repouso ou à noite. Não deves treinar a ignorar este padrão: deves procurar avaliação médica."
+    a: "Dor localizada num ponto do osso, que aparece durante a corrida, aumenta com o impacto e surge cada vez mais cedo em cada treino, e que pode aparecer também em repouso ou à noite. Não deves treinar a ignorar este padrão: deves procurar avaliação médica."
   - q: "Que corredores têm mais risco?"
     a: "A revisão de referência identifica fatores como aumentos rápidos de carga, lesões ósseas anteriores, baixa densidade óssea, défice energético e alterações menstruais nas mulheres. Nenhum fator isolado define o risco: é a combinação que conta."
 ---
@@ -56,4 +56,4 @@ Este artigo tem fins informativos e não substitui a avaliação de um médico o
 ## Referências Científicas
 
 1. Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749-765. https://doi.org/10.2519/jospt.2014.5334
-2. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073-1098. https://doi.org/10.1136/bjsports-2023-106994
+2. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073-1097. https://doi.org/10.1136/bjsports-2023-106994

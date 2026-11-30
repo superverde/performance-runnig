@@ -32,7 +32,7 @@ Outro erro comum é não controlar a intensidade do treino em condições hipóx
 
 A tenda hipóxicas é uma ferramenta útil para simular altitude em casa, tornando-a mais acessível e prática para os treinadores. Ao aplicar o protocolo de redução da pressão parcial de oxigénio, os atletas podem forçar o corpo a adaptar-se e melhorar a entrega de oxigénio aos músculos. É importante controlar a intensidade do treino e subestimar a importância da adaptação ao treino em condições hipóxicas.
 
-### Referências Científicas
+## Referências Científicas
 
 1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276
 2. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x

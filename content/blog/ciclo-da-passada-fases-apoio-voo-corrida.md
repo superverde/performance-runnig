@@ -5,7 +5,7 @@ category: "Biomecânica"
 excerpt: "Apoio, balanço e fase de voo: conhece o ciclo da passada, o que acontece em cada fase e porque é que perceber a biomecânica da corrida te ajuda a treinar."
 keyword: "ciclo da passada"
 keywords: ["fases da corrida", "fase de voo", "biomecânica da corrida", "apoio e balanço"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "O que é o ciclo da passada?"
     a: "É a sequência de movimentos entre o contacto de um pé com o solo e o contacto seguinte do mesmo pé. Divide-se numa fase de apoio, em que o pé está no solo, e numa fase de balanço, em que a perna avança no ar."
@@ -23,7 +23,7 @@ O ciclo vai do primeiro contacto de um pé com o solo até ao contacto seguinte 
 
 ## A fase de apoio
 
-Durante o apoio, o corpo faz duas coisas em sequência. Primeiro **absorve** a carga: a anca, o joelho e o tornozelo flexionam, os músculos trabalham em alongamento e os tendões armazenam energia elástica. Depois **gera** propulsão: o corpo empurra o solo para a frente e para cima, com forte participação do tornozelo e da anca. Quanto mais rápida for a corrida, menor é a fração do ciclo passada em contacto com o solo, e mais exigente se torna cada milissegundo desse contacto.
+Durante o apoio, o corpo faz duas coisas em sequência. Primeiro **absorve** a carga: a anca, o joelho e o tornozelo flexionam, os músculos trabalham em alongamento e os tendões armazenam energia elástica. Depois **gera** propulsão: o pé empurra o solo para trás e para baixo e a força de reação do solo projeta o corpo para a frente e para cima, com forte participação do tornozelo e da anca. Quanto mais rápida for a corrida, menor é a fração do ciclo passada em contacto com o solo, e mais exigente se torna cada milissegundo desse contacto.
 
 ## A fase de balanço
 
@@ -40,7 +40,7 @@ A velocidade resulta do produto entre a frequência de passos e o comprimento de
 ## O que podes fazer com isto
 
 1. **Treina a absorção e a propulsão.** Força de barriga da perna, glúteos e quadríceps, e exercícios de saltos de baixo volume, sustentam as exigências do apoio. Vê [treino de força para corredores](/blog/treino-forca-corredores-economia-corrida).
-2. **Faz educativos com critério.** Servem para perceber partes do ciclo, mas têm melhor efeito em séries curtas do que em todo o treino.
+2. **Faz educativos com critério.** Servem para tomar consciência de partes do ciclo; usa-os em séries curtas e deliberadas, e não como foco permanente durante o treino contínuo.
 3. **Não procures a técnica perfeita.** Moore (2016) conclui, na sua revisão, que os corredores tendem a escolher por si próprios padrões próximos do mais económico; mudanças grandes e abruptas raramente compensam.
 4. **Respeita a progressão.** Alterações na passada ou na cadência devem ser graduais, para não deslocar a carga para uma estrutura que não está preparada.
 

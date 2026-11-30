@@ -8,7 +8,7 @@ keyword: "magnésio e cãibras"
 keywords: ["cãibras a correr", "magnésio desporto", "prevenir cãibras", "cãibras associadas ao exercício"]
 faqs:
   - q: "O magnésio previne as cãibras a correr?"
-    a: "Não há evidência que o demonstre em corredores. A revisão Cochrane sobre magnésio e cãibras não incluiu estudos com atletas e concluiu, com certeza moderada, que é pouco provável que o magnésio reduza de forma relevante as cãibras idiopáticas em adultos mais velhos."
+    a: "Não há evidência que o demonstre em corredores. A revisão Cochrane sobre magnésio e cãibras não encontrou ensaios em cãibras associadas ao exercício e concluiu, com evidência de certeza moderada a alta, que é pouco provável que o magnésio reduza de forma relevante as cãibras idiopáticas em adultos mais velhos."
   - q: "O que causa as cãibras durante uma corrida?"
     a: "A causa não está estabelecida. A hipótese clássica atribui-as à desidratação e à perda de eletrólitos, mas uma revisão de Schwellnus (2009) concluiu que a evidência a favor dessa hipótese é limitada e propôs como alternativa o controlo neuromuscular alterado, ligado à fadiga."
   - q: "Tomar magnésio tem riscos?"
@@ -19,17 +19,17 @@ A ideia de que o magnésio e cãibras estão ligados é muito comum entre corred
 
 ## O que diz a revisão Cochrane
 
-Garrison e colaboradores (2020) atualizaram uma revisão sistemática Cochrane sobre o magnésio na prevenção de cãibras musculares. Encontraram 11 ensaios controlados: cinco em adultos mais velhos com cãibras idiopáticas, cinco em mulheres grávidas e um em pessoas com cirrose hepática. Nenhum foi feito em corredores ou noutros atletas.
+Garrison e colaboradores (2020) atualizaram uma revisão sistemática Cochrane sobre o magnésio na prevenção de cãibras musculares. Encontraram 11 ensaios controlados: cinco em adultos mais velhos com cãibras idiopáticas, cinco em mulheres grávidas e um em pessoas com cirrose hepática. Nenhum foi feito em corredores ou noutros atletas: os autores referem explicitamente que não encontraram ensaios sobre cãibras associadas ao exercício.
 
-Nos adultos mais velhos, que são o grupo com mais estudos, a conclusão, com certeza moderada, foi que é pouco provável que o magnésio reduza de forma clinicamente relevante a frequência ou a gravidade das cãibras. Os efeitos adversos do magnésio oral foram sobretudo gastrointestinais, como diarreia.
+Nos adultos mais velhos, que são o grupo com mais estudos, a conclusão, com evidência de certeza moderada a alta consoante o desfecho, foi que é pouco provável que o magnésio ofereça uma prevenção clinicamente relevante das cãibras. Nas grávidas, a evidência foi de certeza muito baixa e não permitiu tirar conclusões. Os efeitos adversos do magnésio oral foram sobretudo gastrointestinais, como diarreia, e as desistências por efeitos adversos não diferiram das do placebo.
 
 Isto significa duas coisas: não há prova de que o magnésio previna as cãibras em geral e, mais importante para ti, não há estudos de qualidade que o tenham testado em corredores. Ausência de prova não é prova de ausência, mas também não justifica tomar suplementos "por precaução" como se o benefício estivesse demonstrado.
 
 ## Porque aparecem as cãibras durante o exercício
 
-Durante muito tempo explicou-se a cãibra por desidratação e perda de sal. Schwellnus (2009) reviu a evidência dessa hipótese e a do "controlo neuromuscular alterado". Segundo o autor, o suporte para a hipótese da desidratação e da depleção de eletrólitos vem sobretudo de observações clínicas anedóticas, de séries de casos que somam 18 doentes e de um pequeno estudo de caso-controlo com 10 participantes. Acrescenta que essas hipóteses não oferecem mecanismos fisiopatológicos plausíveis que expliquem bem a apresentação e o tratamento das cãibras.
+Durante muito tempo explicou-se a cãibra por desidratação e perda de sal. Schwellnus (2009) reviu a evidência dessa hipótese e a do "controlo neuromuscular alterado". Segundo o autor, o suporte para a hipótese da desidratação e da depleção de eletrólitos vem sobretudo de observações clínicas anedóticas, de séries de casos que somam 18 doentes e de um pequeno estudo de caso-controlo com 10 participantes, enquanto quatro estudos de coorte prospetivos não apoiaram essas hipóteses. Acrescenta que essas hipóteses não oferecem mecanismos fisiopatológicos plausíveis que expliquem bem a apresentação e o tratamento das cãibras.
 
-A hipótese alternativa associa a cãibra à fadiga muscular e a alterações no controlo do músculo pelo sistema nervoso. Um trabalho posterior que citou esta literatura resume que ambas as teorias são as mais discutidas, mas que faltam provas experimentais fortes para qualquer delas. A conclusão honesta é que a causa precisa ainda não é conhecida.
+A hipótese alternativa associa a cãibra à fadiga muscular e a alterações no controlo do músculo pelo sistema nervoso. Uma revisão posterior de Maughan e Shirreffs (2019) considera que os mecanismos continuam por esclarecer: algumas cãibras poderão relacionar-se com perturbações do equilíbrio de água e sal, outras com atividade reflexa medular anómala associada à fadiga. Como podem existir tipos diferentes de cãibra com causas diferentes, os autores consideram pouco provável que uma única estratégia de prevenção funcione para todas. A conclusão honesta é que a causa precisa ainda não é conhecida.
 
 ## O que isto significa para ti
 
@@ -45,7 +45,7 @@ Para uma visão geral do que tem e não tem suporte, vê [suplementos com evidê
 
 ## Limitações
 
-A revisão Cochrane incluiu populações diferentes das dos corredores, por isso os resultados não se transferem diretamente para o desporto. A revisão de Schwellnus é anterior a investigação mais recente e os seus argumentos são interpretativos. Ambas apontam para a mesma lacuna: faltam ensaios controlados em atletas.
+A revisão Cochrane incluiu populações diferentes das dos corredores, por isso os resultados não se transferem diretamente para o desporto. As revisões de Schwellnus e de Maughan e Shirreffs são narrativas e os seus argumentos são interpretativos. Todas apontam para a mesma lacuna: faltam ensaios controlados em atletas.
 
 ## Em resumo
 
@@ -55,3 +55,4 @@ O magnésio não tem evidência de prevenir cãibras em corredores, e a causa da
 
 1. Garrison, S. R., Korownyk, C. S., Kolber, M. R., Allan, G. M., Musini, V. M., Sekhon, R. K., & Dugré, N. (2020). Magnesium for skeletal muscle cramps. *Cochrane Database of Systematic Reviews*, 2020(9), CD009402. https://doi.org/10.1002/14651858.CD009402.pub3
 2. Schwellnus, M. P. (2009). Cause of exercise associated muscle cramps (EAMC) — altered neuromuscular control, dehydration or electrolyte depletion? *British Journal of Sports Medicine*, 43(6), 401-408. https://doi.org/10.1136/bjsm.2008.050401
+3. Maughan, R. J., & Shirreffs, S. M. (2019). Muscle cramping during exercise: causes, solutions, and questions remaining. *Sports Medicine*, 49(Suppl 2), 115-124. https://doi.org/10.1007/s40279-019-01162-1

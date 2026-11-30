@@ -38,7 +38,7 @@ Outro erro comum é a inclusão de treinos de intensidade excessivamente alta em
 
 Em resumo, a base aeróbica é fundamental para o treino de corrida, representando cerca de 80% do treino total. A inclusão de treinos de intensidade moderada é essencial para melhorar a capacidade aeróbica e a adaptação cardiovascular. É fundamental equilibrar a base aeróbica com o treino de intensidade alta para alcançar um alto nível de desempenho.
 
-### Referências Científicas
+## Referências Científicas
 
 1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276
 2. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x

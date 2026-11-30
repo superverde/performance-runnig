@@ -5,7 +5,7 @@ category: "Psicologia"
 excerpt: "Pensar no movimento enquanto corres pode torná-lo menos eficiente. Vê o que a ciência diz sobre foco atencional, associação e distração em esforços longos."
 keyword: "foco atencional"
 keywords: ["foco atencional corrida", "associação e dissociação", "atenção na corrida", "economia de corrida"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "É melhor correr concentrado no corpo ou distraído?"
     a: "Depende da intensidade e do objetivo. Em esforços moderados, distrair-te com o ambiente ou com música pode tornar o treino mais agradável. Em esforços intensos e em prova, a atenção tende a virar-se para sinais do corpo, o que é útil para gerir o ritmo. Não há uma regra única."
@@ -21,7 +21,7 @@ O foco atencional é aquilo em que pensas enquanto corres, e a investigação mo
 
 Na psicologia do desporto, distingue-se tradicionalmente entre foco **associativo** (atenção dirigida para sinais do corpo, como respiração, esforço e ritmo) e foco **dissociativo** (atenção afastada do esforço, por exemplo para a paisagem, para a música ou para pensamentos não relacionados com a corrida). Brick, MacIntyre e Campbell (2014) fazem uma revisão deste campo e defendem que a dicotomia é demasiado simplista, propondo novas formas de descrever e estudar o que os atletas fazem com a atenção durante o esforço de resistência.
 
-Na prática, a atenção alterna. Muitos corredores usam estratégias diferentes ao longo de uma prova: mais dissociação no início, mais atenção ao corpo quando o esforço aumenta.
+Na prática, a atenção alterna. A literatura revista por Brick e colaboradores (2014) descreve que, à medida que a intensidade sobe, a atenção tende a virar-se para os sinais do corpo, enquanto em esforços leves é mais fácil manter um foco dissociativo. De forma mais ampla, a revisão de McCormick, Meijen e Marcora (2015) mostra que fatores e intervenções psicológicas, como a fadiga mental, o estabelecimento de objetivos e a autoinstrução, influenciam o rendimento de resistência: aquilo que se passa na cabeça conta.
 
 ## Pensar no movimento pode custar eficiência
 

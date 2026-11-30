@@ -5,12 +5,12 @@ category: "Recuperação"
 excerpt: "Dormir bem é parte do treino. Vê as recomendações baseadas em evidência para melhorar a higiene do sono dos corredores, da rotina ao quarto e às sestas."
 keyword: "higiene do sono"
 keywords: ["dormir melhor corredores", "qualidade do sono", "sono e rendimento", "sestas e recuperação"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "Quantas horas de sono precisa um corredor?"
-    a: "O consenso de especialistas para atletas aponta, em geral, para sete a nove horas por noite, tal como para a população adulta, com variações individuais. Muitos atletas dormem menos do que isto e podem beneficiar de aumentar o tempo na cama."
+    a: "A referência para adultos são sete a nove horas por noite, e há revisões que sugerem que os atletas podem precisar de mais. O consenso de especialistas de 2021 sublinha, porém, que a necessidade é individual. Muitos atletas dormem menos de sete horas e podem beneficiar de aumentar o tempo na cama."
   - q: "Vale a pena fazer uma sesta?"
-    a: "Uma sesta curta e no início da tarde pode ajudar a compensar uma noite má sem prejudicar o sono da noite seguinte. Sestas longas ou tardias podem dificultar o adormecer. Testa o efeito em ti."
+    a: "Se dormiste mal, uma sesta pode ajudar, mas a revisão de higiene do sono para atletas aconselha mantê-la até uma hora e não a fazer depois das 15h, para não dificultar o adormecer à noite. Se dormes bem à noite, não precisas dela. Testa o efeito em ti."
   - q: "Dormir mais melhora mesmo o rendimento?"
     a: "Há evidência de que prolongar o sono pode melhorar o desempenho. Num estudo com jogadores universitários de basquetebol, estender o sono melhorou a velocidade e a precisão de lançamento. É um estudo pequeno e noutra modalidade, mas vai no mesmo sentido do consenso."
 ---
@@ -19,7 +19,7 @@ A higiene do sono é o conjunto de hábitos e condições que favorecem uma boa 
 
 ## Porque importa
 
-O sono é o período em que o corpo mais repara e consolida o treino. O consenso de especialistas sobre sono e atletas publicado por Walsh e colaboradores (2021) resume o conhecimento disponível e propõe recomendações: os atletas devem procurar, em regra, sete a nove horas de sono por noite, atender ao horário regular e tratar problemas de sono como um fator de rendimento e de saúde. Os autores notam que os atletas, incluindo os de resistência, têm frequentemente sono insuficiente ou de má qualidade.
+O sono é o período em que o corpo mais repara e consolida o treino. O consenso de especialistas sobre sono e atletas publicado por Walsh e colaboradores (2021) resume o conhecimento disponível e propõe recomendações práticas, como educar os atletas sobre o sono e fazer rastreio de problemas de sono. Os autores notam que os atletas de elite dormem frequentemente menos de sete horas por noite e com má qualidade, e defendem que uma regra igual para todos, como «sete a nove horas por noite», dificilmente é a ideal: a necessidade de sono deve ser avaliada de forma individual. As sete a nove horas recomendadas para adultos continuam a ser um bom ponto de partida, e a revisão de Vitale e colaboradores (2019) sugere que, com cargas de treino elevadas, alguns atletas podem precisar de mais.
 
 Mah e colaboradores (2011) acompanharam jogadores universitários de basquetebol que alargaram o tempo na cama durante várias semanas e observaram melhorias na velocidade, na precisão de lançamento e no humor. É um estudo de pequena dimensão e noutra modalidade, mas ilustra o potencial do sono como alavanca de rendimento. Se queres ver mais sobre o tema, lê [extensão do sono e performance](/blog/extensao-sono-performance-evidencia).
 
@@ -27,18 +27,18 @@ Mah e colaboradores (2011) acompanharam jogadores universitários de basquetebol
 
 Vitale e colaboradores (2019) fizeram uma revisão com recomendações de higiene do sono para atletas. As ideias principais, que podes adaptar à tua rotina, incluem:
 
-1. **Horário regular.** Deitar e levantar à mesma hora, incluindo ao fim de semana, ajuda o relógio biológico.
+1. **Horário regular.** Levantar à mesma hora todos os dias, incluindo ao fim de semana, e manter uma rotina estável antes de deitar ajuda o relógio biológico.
 2. **Quarto escuro, silencioso e fresco.** A temperatura mais baixa e a ausência de luz favorecem o adormecer.
-3. **Reduzir a luz dos ecrãs antes de deitar.** A luz intensa à noite pode atrasar o início do sono; evita telemóvel e televisão na última meia hora, se puderes.
-4. **Moderar a cafeína a partir da tarde.** O efeito da cafeína pode durar várias horas. Se bebes café ou usas cafeína em treino ou prova, planeia a hora. Vê [cafeína: dose e timing](/blog/cafeina-dose-timing-corrida).
+3. **Reduzir a luz dos ecrãs antes de deitar.** A luz intensa à noite pode atrasar o início do sono. A revisão aconselha evitar ecrãs nas duas horas antes de deitar; se isso não for realista, reduz o mais que puderes. De manhã, procura luz natural logo depois de acordar.
+4. **Evitar a cafeína depois do almoço.** O efeito da cafeína pode durar várias horas. Se usas cafeína em treino ou prova ao fim do dia, conta com a possibilidade de dormires pior. Vê [cafeína: dose e timing](/blog/cafeina-dose-timing-corrida).
 5. **Cuidado com o álcool.** Pode ajudar a adormecer, mas fragmenta o sono. Lê [álcool e recuperação](/blog/alcool-recuperacao-desportiva-impacto).
 6. **Atenção às refeições e à hidratação ao fim do dia.** Uma refeição muito pesada ou a necessidade de ir à casa de banho à noite podem interromper o sono.
-7. **Sestas com critério.** Uma sesta curta no início da tarde pode compensar uma noite má sem comprometer a noite seguinte.
+7. **Sestas com critério.** Se precisares de uma sesta, mantém-na até uma hora e não a faças depois das 15h, para não comprometer a noite seguinte.
 8. **Treinos muito tardios.** Em algumas pessoas, treinos intensos muito perto da hora de deitar dificultam o adormecer. Observa o teu caso.
 
 ## Em dias de prova e de treino-chave
 
-Antes de uma prova, a ansiedade pode piorar o sono na noite anterior. Em geral, o que mais conta é o sono ao longo dos dias anteriores, e não apenas a noite da véspera. Por isso, investe nos dias anteriores e não entres em pânico se dormires pior na véspera. Em viagens com mudança de fuso, planeia a adaptação com antecedência.
+Antes de uma prova, o stress e a ansiedade podem piorar o sono na noite anterior. Por isso, a revisão de Vitale e colaboradores defende que o sono deve ser prioridade ao longo de todo o período de treino, e não apenas na véspera, e descreve a estratégia de prolongar o sono nos dias anteriores quando se prevê perder sono (por exemplo, numa viagem longa). Investe nos dias anteriores e não entres em pânico se dormires pior na véspera. Em viagens com mudança de fuso, planeia a adaptação com antecedência.
 
 ## Quando procurar ajuda
 
@@ -50,7 +50,7 @@ Muitas recomendações de higiene do sono baseiam-se em estudos pequenos, em pop
 
 ## Em resumo
 
-Dormir bem é uma das formas mais baratas de melhorar a recuperação. Procura sete a nove horas, mantém horários regulares, cuida do quarto e da cafeína, e usa as sestas a teu favor. Se mesmo assim dormires mal durante semanas, fala com um profissional de saúde.
+Dormir bem é uma das formas mais baratas de melhorar a recuperação. Usa as sete a nove horas como ponto de partida e ajusta à tua necessidade, mantém horários regulares, cuida do quarto e da cafeína, e usa as sestas a teu favor. Se mesmo assim dormires mal durante semanas, fala com um profissional de saúde.
 
 ## Referências Científicas
 

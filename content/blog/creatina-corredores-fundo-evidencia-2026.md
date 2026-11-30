@@ -2,61 +2,80 @@
 title: "Creatina para Corredores de Fundo: O Que Mudou na Evidência Recente"
 date: '2026-11-25'
 category: "Nutrição"
-excerpt: "Descubra como a creatina para corredores de fundo pode melhorar a resistência e a recuperação – evidências recentes e aplicação prática para atletas de longa distância."
-readTime: 4
+excerpt: "A creatina ajuda corredores de fundo? O que dizem o consenso do COI, a ISSN e as revisões recentes, quando faz sentido e como tomar com segurança."
+readTime: 7
 keyword: "creatina corredores de fundo"
 keywords: ["creatina e corrida", "creatina resistência", "creatina endurance"]
 faqs:
-  - q: "Qual é a dose recomendada de creatina para corredores de fundo?"
-    a: "Recomenda‑se 3–5 g/dia, podendo iniciar com uma fase de carregamento de 20 g/dia durante 5 dias se desejar resultados mais rápidos."
-  - q: "A creatina pode causar desidratação ou problemas gastrointestinais em corredores?"
-    a: "Não há evidência de desidratação; no entanto, doses muito altas podem causar desconforto gastrointestinal em alguns atletas."
-  - q: "A creatina interfere com a ingestão de hidratos de carbono durante a prova?"
-    a: "Não interfere; pode ser combinada com hidratos de carbono de rápida absorção para melhorar a captação muscular."
+  - q: "Qual é a dose de creatina habitualmente usada por corredores de fundo?"
+    a: "Os consensos descrevem dois protocolos: carga de cerca de 20 g/dia, em 4 tomas, durante 5 a 7 dias, seguida de 3–5 g/dia; ou apenas 3–5 g/dia, que satura o músculo de forma mais lenta, ao fim de cerca de 4 semanas. Para corredores de fundo, a dose diária baixa costuma ser a opção mais prática."
+  - q: "A creatina causa desidratação ou cãibras em corredores?"
+    a: "As revisões da ISSN não encontram evidência de que a creatina, nas doses recomendadas, cause desidratação ou cãibras em pessoas saudáveis. O efeito mais consistente é um aumento de massa corporal, sobretudo água, que pode pesar numa prova longa."
+  - q: "A creatina melhora o tempo numa maratona?"
+    a: "Não há evidência sólida de que melhore o desempenho em esforços contínuos e prolongados como a maratona. Os benefícios mais consistentes surgem em esforços de alta intensidade, mudanças de ritmo, sprints finais e no apoio a treino de força e intervalado."
 ---
 
-Creatina corredores de fundo têm sido alvo de debate científico, mas a evidência recente aponta benefícios moderados na resistência e recuperação. Estudos mostram que a suplementação pode aumentar a capacidade de manter um ritmo constante em provas de 10 km a maratona, sem comprometer a hidratação ou a função gastrointestinal.  
+A creatina é um dos poucos suplementos com evidência sólida de eficácia — mas essa eficácia diz respeito sobretudo a esforços curtos e intensos. Para quem corre 10 km, meia maratona, maratona ou trail, a pergunta certa não é «a creatina funciona?», mas sim «funciona para aquilo que eu faço, e compensa o peso extra?». Neste artigo vemos o que dizem o consenso do Comité Olímpico Internacional (COI), a International Society of Sports Nutrition (ISSN) e as revisões mais recentes sobre creatina e endurance.
 
-A creatina, tradicionalmente associada a atletas de força, tem ganhado atenção em contextos de endurance. A sua ação principal – aumento da disponibilidade de fosfato de creatina nas fibras musculares – pode reduzir a fadiga metabólica em exercícios prolongados. No entanto, os resultados são heterogêneos e dependem de fatores como a fase de treino, a dose e a forma de administração.  
+## O que a creatina faz no músculo
 
-## Base Científica  
+A creatina é armazenada no músculo sobretudo como fosfocreatina (PCr), que regenera ATP de forma muito rápida nos primeiros segundos de um esforço intenso. É o sistema que alimenta um sprint, um arranque ou uma mudança de ritmo brusca. A suplementação aumenta as reservas musculares de creatina total: no estudo clássico de Hultman et al. (1996), tanto 20 g/dia durante 6 dias como 3 g/dia durante 28 dias aumentaram a creatina muscular em cerca de 20%, a segunda via de forma mais gradual.
 
-A maioria dos ensaios randomizados com corredores de fundo utilizou doses de 3–5 g/dia durante 4–6 semanas, com um período de carregamento opcional de 20 g/dia durante 5 dias. Os efeitos observados incluem:  
+Num esforço contínuo de várias horas, a energia vem quase toda do metabolismo aeróbio (oxidação de hidratos de carbono e gorduras nas mitocôndrias). É por isso que, à partida, não se espera um grande efeito da creatina no ritmo de cruzeiro de uma maratona. Se quiseres rever estes sistemas, lê o nosso artigo sobre o [sistema energético na corrida](/blog/sistema-energetico-corrida-atp-pcr).
 
-- **Melhora na capacidade de manter um ritmo constante**: Em provas de 10 km, atletas que tomaram creatina apresentaram tempos 1–2 min mais rápidos em comparação com placebo, refletindo uma maior eficiência energética.  
-- **Redução da percepção de esforço**: A creatina diminui a sensação de fadiga, permitindo que os corredores mantenham a intensidade por mais tempo.  
-- **Aumento da recuperação muscular**: A síntese de proteínas pós‑exercício é ligeiramente maior, favorecendo a reparação de microlesões.  
+## O que diz a evidência
 
-Apesar destes resultados positivos, a evidência é limitada em provas de ultra‑maratona, onde a carga glicídica e a hidratação são críticas. Estudos de longo prazo ainda são escassos, e a variabilidade individual é alta.  
+### Consensos
 
-## Creatina e corrida: aplicação prática  
+O consenso do COI sobre suplementos (Maughan et al., 2018) inclui a creatina no pequeno grupo de suplementos com boa evidência de benefício no desempenho, a par da cafeína, dos agentes tampão e do nitrato — sempre com a ressalva de que o benefício depende do tipo de esforço. A posição da ISSN (Kreider et al., 2017) conclui que a creatina monoidratada é segura e bem tolerada em pessoas saudáveis e que o seu principal efeito é melhorar o desempenho em exercício de alta intensidade, o que pode traduzir-se em melhores adaptações ao treino.
 
-Para corredores de fundo que desejam incorporar a creatina, recomenda‑se o seguinte protocolo:  
+### Revisões recentes sobre endurance
 
-1. **Fase de carregamento (opcional)** – 20 g/dia, divididos em 4 doses de 5 g, durante 5 dias.  
-2. **Fase de manutenção** – 3–5 g/dia, preferencialmente após o treino ou junto com uma refeição rica em hidratos de carbono.  
-3. **Hidratação** – A creatina não altera a necessidade de líquidos; mantenha a ingestão de 2–3 L/dia em dias de treino intenso.  
-4. **Monitorização** – Registe tempos de prova, sensações de fadiga e qualquer alteração gastrointestinal.  
+A revisão de Forbes et al. (2023), publicada no *Journal of the International Society of Sports Nutrition*, é a síntese mais focada no tema. As conclusões principais são:
 
-A creatina pode ser combinada com hidratos de carbono de rápida absorção (por exemplo, 30 g de maltodextrina) para maximizar a captação muscular. Evite misturar com bebidas ácidas (como refrigerantes) que podem reduzir a absorção.  
+- **Tempo até à exaustão em esforços intensos**: a creatina tende a aumentá-lo, sobretudo por aumentar a capacidade de trabalho anaeróbio.
+- **Contrarrelógios**: os resultados são inconsistentes — há estudos com melhoria e outros sem efeito.
+- **Mudanças de ritmo e sprints finais**: é aqui que a creatina parece mais útil, ou seja, em provas decididas por acelerações, subidas curtas e um final ao sprint.
+- **Massa corporal**: a creatina aumenta a massa corporal (sobretudo água), o que pode anular o benefício em modalidades em que transportas o teu peso, como a corrida.
+- **Glicogénio**: tomada com hidratos de carbono, a creatina parece favorecer a ressíntese e o armazenamento de glicogénio muscular.
 
-## Erros Comuns  
+O que mudou, então? Não surgiu evidência de que a creatina torne um maratonista mais rápido. O que se consolidou foi uma visão mais fina: a creatina pode ser útil em momentos específicos da época e da prova, e o custo do ganho de peso tem de ser pesado caso a caso.
 
-- **Assumir que a creatina é um “poderoso” suplemento de endurance** – os ganhos são modestos e dependem de treino adequado.  
-- **Ignorar a hidratação** – a creatina pode aumentar a retenção de água intracelular, mas não substitui a necessidade de líquidos.  
-- **Usar doses excessivas** – 10 g/dia pode causar desconforto gastrointestinal em alguns atletas.  
+## Quando pode fazer sentido para um corredor de fundo
 
-## Creatina endurance: limites e perspectivas  
+- **Blocos de treino de força e intervalado**: ao permitir mais trabalho de qualidade em séries curtas e no ginásio, pode apoiar as adaptações. O treino de força tem benefícios bem documentados na economia de corrida, como explicamos em [força máxima vs. resistência](/blog/forca-maxima-vs-resistencia-corredores).
+- **Provas com mudanças de ritmo**: corta-mato, pista (meio-fundo), 5 km e 10 km disputados taticamente.
+- **Recuperação de glicogénio**: em fases de treino muito denso, combinada com uma ingestão adequada de hidratos de carbono.
 
-A creatina não substitui a ingestão de hidratos de carbono durante a prova, mas pode atuar como complemento, especialmente em treinos de alta intensidade intercalados com períodos de recuperação curta. A pesquisa futura deve focar em:  
+Onde faz menos sentido: em maratonas e ultras de ritmo constante, sobretudo em trail com muito desnível, onde cada quilo extra custa energia a subir. Nesses casos, uma opção é usar creatina nos blocos de força e base e suspendê-la algumas semanas antes da prova principal — uma decisão prática, não um protocolo testado em ensaios.
 
-- **Interação com dietas low‑carb** – a creatina pode mitigar a perda de desempenho em regimes de baixo hidrato de carbono.  
-- **Efeitos em atletas com deficiência de creatina** – indivíduos com menor reserva intramuscular podem beneficiar mais.  
-- **Impacto a longo prazo em ultra‑maratonistas** – ainda há lacunas na literatura.  
+## Como tomar (segundo os consensos)
 
+1. **Forma**: creatina monoidratada, a mais estudada (Kreider et al., 2017).
+2. **Protocolo sem carga**: 3–5 g/dia. Satura o músculo ao fim de cerca de 3–4 semanas e minimiza o aumento rápido de peso — geralmente a melhor opção para corredores.
+3. **Protocolo com carga** (opcional): cerca de 20 g/dia, divididos em 4 tomas de 5 g, durante 5–7 dias, seguidos de 3–5 g/dia. Satura mais depressa, mas o ganho de peso é mais rápido e há mais queixas gastrointestinais em doses únicas grandes.
+4. **Momento**: o mais importante é a consistência diária. Tomá-la com uma refeição que contenha hidratos de carbono e proteína pode favorecer a captação muscular (Kreider et al., 2017).
+5. **Hidratação**: hidrata-te normalmente; não há evidência de que a creatina, nas doses habituais, provoque desidratação ou cãibras (Antonio et al., 2021).
 
-## Referências Científicas  
+## Segurança e antidopagem
 
-1. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. Medicine & Science in Sports & Exercise, 48(3), 543-568. https://doi.org/10.1249/MSS.0000000000000852  
+A creatina não está na lista de substâncias proibidas da Agência Mundial Antidopagem, mas qualquer suplemento pode estar contaminado. O consenso do COI recomenda que os atletas sujeitos a controlo escolham produtos com certificação de testagem por lotes por entidades independentes. Se tens doença renal, tomas medicação crónica ou tens menos de 18 anos, fala com o teu médico antes de começar. Em caso de dúvida sobre o enquadramento na tua alimentação, um nutricionista do desporto é a pessoa indicada.
 
-2. Areta, J. L., Burke, L. M., Ross, M. L., et al. (2013). Timing and distribution of protein ingestion during prolonged recovery from resistance exercise alters myofibrillar protein synthesis. The Journal of Physiology, 591(9), 2319-2331. https://doi.org/10.1113/jphysiol.2012.244897
+## Erros comuns
+
+- **Esperar milagres na maratona**: a evidência não suporta ganhos no ritmo de prova em esforços contínuos e longos.
+- **Ignorar o peso**: ganhar massa corporal antes de uma prova de montanha pode custar mais do que a creatina dá.
+- **Começar na semana da prova**: sem carga, o músculo demora semanas a saturar; com carga, o aumento de peso chega precisamente na altura errada.
+- **Comprar fórmulas «avançadas»**: não há evidência de que outras formas sejam superiores à monoidratada (Antonio et al., 2021).
+- **Substituir hidratos de carbono**: a creatina não substitui a ingestão de hidratos de carbono no treino nem na prova (Thomas et al., 2016).
+
+Para uma visão mais geral, lê também [creatina para corredores: o que a ciência diz](/blog/creatina-corredores-ciencia) e [suplementos com evidência real](/blog/suplementos-com-evidencia-real).
+
+## Referências Científicas
+
+1. Antonio, J., Candow, D. G., Forbes, S. C., Gualano, B., Jagim, A. R., Kreider, R. B., Rawson, E. S., Smith-Ryan, A. E., VanDusseldorp, T. A., Willoughby, D. S., & Ziegenfuss, T. N. (2021). Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? *Journal of the International Society of Sports Nutrition*, 18(1), 13. https://doi.org/10.1186/s12970-021-00412-w
+2. Forbes, S. C., Candow, D. G., Neto, J. H. F., Kennedy, M. D., Forbes, J. L., Machado, M., Bustillo, E., Gomez-Lopez, J., Zapata, A., & Antonio, J. (2023). Creatine supplementation and endurance performance: surges and sprints to win the race. *Journal of the International Society of Sports Nutrition*, 20(1), 2204071. https://doi.org/10.1080/15502783.2023.2204071
+3. Hultman, E., Söderlund, K., Timmons, J. A., Cederblad, G., & Greenhaff, P. L. (1996). Muscle creatine loading in men. *Journal of Applied Physiology*, 81(1), 232–237. https://doi.org/10.1152/jappl.1996.81.1.232
+4. Kreider, R. B., Kalman, D. S., Antonio, J., Ziegenfuss, T. N., Wildman, R., Collins, R., Candow, D. G., Kleiner, S. M., Almada, A. L., & Lopez, H. L. (2017). International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. *Journal of the International Society of Sports Nutrition*, 14, 18. https://doi.org/10.1186/s12970-017-0173-z
+5. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., Rawson, E. S., Walsh, N. P., Garthe, I., Geyer, H., Meeusen, R., van Loon, L. J. C., Shirreffs, S. M., Spriet, L. L., Stuart, M., Vernec, A., Currell, K., Ali, V. M., Budgett, R. G. M., Ljungqvist, A., Mountjoy, M., Pitsiladis, Y., Soligard, T., Erdener, U., & Engebretsen, L. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027
+6. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
