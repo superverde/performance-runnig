@@ -1,6 +1,6 @@
 ---
 title: "Lesões Ósseas de Stress nos Corredores: Fatores de Risco e Prevenção"
-date: 'PENDENTE'
+date: '2026-11-30'
 category: "Lesões"
 excerpt: "As lesões ósseas de stress vão da reação do osso à fratura. Vê os fatores de risco, os sinais de alerta e como reduzir a probabilidade de teres uma."
 keyword: "lesões ósseas de stress"

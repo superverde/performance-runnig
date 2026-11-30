@@ -1,6 +1,6 @@
 ---
 title: "Higiene do Sono para Corredores: O Que a Evidência Recomenda"
-date: 'PENDENTE'
+date: '2026-11-30'
 category: "Recuperação"
 excerpt: "Dormir bem é parte do treino. Vê as recomendações baseadas em evidência para melhorar a higiene do sono dos corredores, da rotina ao quarto e às sestas."
 keyword: "higiene do sono"

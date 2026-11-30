@@ -1,6 +1,6 @@
 ---
 title: "Dor Muscular Tardia nos Corredores: O Que Realmente Ajuda"
-date: 'PENDENTE'
+date: '2026-11-30'
 category: "Recuperação"
 excerpt: "A dor muscular tardia aparece 24 a 72 horas depois de treinos novos ou exigentes. Vê o que a ciência diz sobre massagem, frio, compressão e outras estratégias."
 keyword: "dor muscular tardia"
