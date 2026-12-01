@@ -1,6 +1,6 @@
 ---
 title: "Custo Energético da Corrida Depois de uma Ultramaratona: Sobe ou Desce?"
-date: 'PENDENTE'
+date: '2026-12-01'
 category: "Trail Running"
 excerpt: "Depois de uma ultra, correr custa mais energia? Dois estudos mostram resultados opostos sobre o custo energético da corrida, consoante o terreno e a prova."
 keyword: "custo energético da corrida"

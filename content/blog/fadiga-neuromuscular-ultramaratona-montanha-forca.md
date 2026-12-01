@@ -1,6 +1,6 @@
 ---
 title: "Fadiga Neuromuscular nas Ultramaratonas de Montanha: O Que Acontece à Força"
-date: 'PENDENTE'
+date: '2026-12-01'
 category: "Trail Running"
 excerpt: "Quanta força perdem as pernas numa ultramaratona de montanha? Vê o que dois estudos mostram sobre a fadiga neuromuscular e o tempo de recuperação."
 keyword: "fadiga neuromuscular"

@@ -1,6 +1,6 @@
 ---
 title: "Lesões Mais Comuns nos Corredores: O Que Mostra a Evidência"
-date: 'PENDENTE'
+date: '2026-12-01'
 category: "Lesões"
 excerpt: "Joelho, canela, tendão de Aquiles ou planta do pé? Vê quais são as lesões mais comuns nos corredores e porque os números variam tanto entre estudos."
 keyword: "lesões mais comuns nos corredores"
