@@ -1,6 +1,6 @@
 ---
 title: "Treino Intervalado: As Nove Variáveis Que Podes Ajustar"
-date: 'PENDENTE'
+date: '2026-12-02'
 category: "Treino"
 excerpt: "Intensidade, duração, pausas, repetições e séries. Vê as nove variáveis do treino intervalado de alta intensidade e como pensar em cada uma antes de treinares."
 keyword: "treino intervalado"

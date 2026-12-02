@@ -1,6 +1,6 @@
 ---
 title: "Homens e Mulheres nas Ultramaratonas: O Que Revela uma Comparação Mais Justa"
-date: 'PENDENTE'
+date: '2026-12-02'
 category: "Trail Running"
 excerpt: "A diferença entre homens e mulheres nas ultramaratonas diminui? Vê o que mostra um estudo de provas com participação comparável de ambos os sexos."
 keyword: "homens e mulheres nas ultramaratonas"
