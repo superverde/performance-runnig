@@ -1,6 +1,6 @@
 ---
 title: "Estratégias Psicológicas na Corrida: O Que Funciona Segundo a Evidência"
-date: 'PENDENTE'
+date: '2026-12-03'
 category: "Psicologia"
 excerpt: "Visualização, diálogo interno ou objetivos? Vê que estratégias psicológicas têm apoio na investigação para melhorar o desempenho em provas de resistência."
 keyword: "estratégias psicológicas"
