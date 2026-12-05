@@ -8,7 +8,7 @@ import { IrunFaixa } from '@/components/IrunFaixa'
 // foi o que aconteceu: /blog ficou parado em 35 artigos (21 jun) enquanto a
 // homepage (que ja tem `dynamic = 'force-dynamic'`) continuava a mostrar a
 // contagem real (93+). Ver memoria "Arquivo /blog Desatualizado".
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
   title: 'Arquivo de Artigos',

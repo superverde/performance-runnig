@@ -23,7 +23,7 @@ import { CATEGORY_HASHTAGS } from '@/lib/hashtags'
  * reativar os crons, senao cada artigo entra duas vezes.
  */
 
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 const SITE_URL = 'https://www.performancerunning.pt'
 const MAX_ITEMS = 25

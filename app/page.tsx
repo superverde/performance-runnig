@@ -1,4 +1,4 @@
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 import Link from 'next/link'
 import Image from 'next/image'
@@ -8,7 +8,7 @@ import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { ArrowRight, ArrowUpRight, Zap, Play } from 'lucide-react'
 import { IrunDestaques } from '@/components/IrunDestaques'
 import { BlackFridayDestaque } from '@/components/BlackFridayDestaque'
-import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
+import { Tx, TopicText, TodayLabel } from '@/components/Tx'
 import type { Metadata } from 'next'
 
 // O canonical da homepage vive aqui (e nao no root layout) para nao ser
@@ -39,10 +39,6 @@ const topicImages = [
 const categoryNames = ['Treino', 'Fisiologia', 'Nutrição', 'Biomecânica', 'Recuperação', 'Psicologia', 'Trail Running', 'Lesões']
 
 export default async function HomePage() {
-  const locale = getLocaleFromCookie()
-  const messages = await getMessages(locale)
-  const t = (section: string, key: string) => (messages as Record<string, Record<string, string>>)?.[section]?.[key] ?? key
-
   const articles = await getLatestArticles(7)
   const allArticles = getAllArticles()
   const totalArticles = allArticles.length
@@ -58,19 +54,7 @@ export default async function HomePage() {
     count: allArticles.filter((a) => a.category === name).length,
   }))
 
-  const dateLocale = locale === 'zh' ? 'zh-CN' : locale === 'pt' ? 'pt-PT' : locale === 'es' ? 'es-ES' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : 'en-GB'
-  const todayLabel = new Date().toLocaleDateString(dateLocale, { weekday: 'long', day: 'numeric', month: 'long' })
-
-  const topicLocales: Record<string, { topics: string[]; tags: string[] }> = {
-    pt: { topics: ['5 km','10 km','Meia Maratona','Maratona','Trail Running','Ultra Trail','Corrida Montanha','Meio Fundo'], tags: ['Velocidade','Resistência','21 km','42 km','Montanha','> 60 km','Vertical','Pista'] },
-    en: { topics: ['5 km','10 km','Half Marathon','Marathon','Trail Running','Ultra Trail','Mountain Running','Middle Distance'], tags: ['Speed','Endurance','21 km','42 km','Mountain','> 60 km','Vertical','Track'] },
-    es: { topics: ['5 km','10 km','Media Maratón','Maratón','Trail Running','Ultra Trail','Carrera Montaña','Medio Fondo'], tags: ['Velocidad','Resistencia','21 km','42 km','Montaña','> 60 km','Vertical','Pista'] },
-    fr: { topics: ['5 km','10 km','Semi-Marathon','Marathon','Trail Running','Ultra Trail','Course Montagne','Demi-Fond'], tags: ['Vitesse','Endurance','21 km','42 km','Montagne','> 60 km','Vertical','Piste'] },
-    de: { topics: ['5 km','10 km','Halbmarathon','Marathon','Trail Running','Ultra Trail','Berglauf','Mittelstrecke'], tags: ['Geschwindigkeit','Ausdauer','21 km','42 km','Berg','> 60 km','Vertikal','Bahn'] },
-    zh: { topics: ['5公里','10公里','半程马拉松','马拉松','越野跑','超级越野','山地跑','中长跑'], tags: ['速度','耐力','21公里','42公里','山地','> 60公里','垂直','田径'] },
-  }
-  const tl = topicLocales[locale] ?? topicLocales['en']
-  const topics = tl.topics.map((name, i) => ({ name, tag: tl.tags[i], num: String(i + 1).padStart(2, '0'), img: topicImages[i] }))
+  const topics = topicImages.map((img, i) => ({ i, num: String(i + 1).padStart(2, '0'), img }))
 
   return (
     <>
@@ -102,37 +86,37 @@ export default async function HomePage() {
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-brand-green/20 bg-brand-green/8 mb-10 animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-green animate-pulse-dot" />
             <span className="text-brand-green text-[10px] font-mono font-bold tracking-[0.2em] uppercase">
-              {t('hp', 'badge_updated').replace('{n}', String(totalArticles))}
+              <Tx s="hp" k="badge_updated" n={totalArticles} />
             </span>
           </div>
 
           <h1 className="font-display text-white mb-8 animate-fade-up delay-100" style={{ opacity: 0 }}>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none">{t('hp', 'headline1')}</span>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none" style={{ WebkitTextStroke: '1px #00C896', color: 'transparent' }}>{t('hp', 'headline2')}</span>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none text-brand-green">{t('hp', 'headline3')}</span>
+            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none"><Tx s="hp" k="headline1" /></span>
+            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none" style={{ WebkitTextStroke: '1px #00C896', color: 'transparent' }}><Tx s="hp" k="headline2" /></span>
+            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none text-brand-green"><Tx s="hp" k="headline3" /></span>
           </h1>
 
           <p className="text-white/50 text-base sm:text-lg leading-relaxed max-w-lg mb-10 animate-fade-up delay-200" style={{ opacity: 0 }}>
-            {t('hp', 'subtitle')}
+            <Tx s="hp" k="subtitle" />
           </p>
 
           <div className="flex flex-wrap items-center gap-4 animate-fade-up delay-300" style={{ opacity: 0 }}>
             <Link href="/blog" className="group inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black text-sm font-black rounded-full hover:bg-white transition-all hover:gap-3">
-              {t('hp', 'cta_today')} <ArrowRight size={15} />
+              <Tx s="hp" k="cta_today" /> <ArrowRight size={15} />
             </Link>
             <Link href="/modalidades" className="inline-flex items-center gap-2 px-7 py-3.5 border border-white/15 text-white/60 text-sm font-semibold rounded-full hover:border-white/30 hover:text-white transition-all">
-              {t('hp', 'cta_methodologies')}
+              <Tx s="hp" k="cta_methodologies" />
             </Link>
           </div>
 
           <div className="mt-20 pt-8 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-8 animate-fade-up delay-400" style={{ opacity: 0 }}>
             {[
-              { value: `${totalArticles}`, label: t('hp', 'stat_articles') },
-              { value: '3/dia', label: t('hp', 'stat_publish') },
-              { value: '9', label: t('hp', 'stat_categories') },
-              { value: '100%', label: t('hp', 'stat_free') },
+              { value: `${totalArticles}`, label: <Tx s="hp" k="stat_articles" /> },
+              { value: '3/dia', label: <Tx s="hp" k="stat_publish" /> },
+              { value: '9', label: <Tx s="hp" k="stat_categories" /> },
+              { value: '100%', label: <Tx s="hp" k="stat_free" /> },
             ].map((s) => (
-              <div key={s.label}>
+              <div key={s.value}>
                 <div className="font-display text-brand-green leading-none mb-1" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}>{s.value}</div>
                 <div className="text-[10px] text-white/35 uppercase tracking-[0.15em] font-mono">{s.label}</div>
               </div>
@@ -152,9 +136,9 @@ export default async function HomePage() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-brand-green/5 rounded-full blur-[140px] pointer-events-none" />
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10" data-reveal>
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'video_label')}</p>
-            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}>{t('hp', 'video_title')}</h2>
-            <p className="text-white/55 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed">{t('hp', 'video_desc')}</p>
+            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3"><Tx s="hp" k="video_label" /></p>
+            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}><Tx s="hp" k="video_title" /></h2>
+            <p className="text-white/55 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed"><Tx s="hp" k="video_desc" /></p>
           </div>
           <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl" data-reveal style={{ aspectRatio: '16 / 9' }}>
             <video
@@ -193,8 +177,8 @@ export default async function HomePage() {
                   <Zap size={10} className="text-brand-green" />
                 </div>
                 <div>
-                  <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}>{t('hp', 'today_section')}</h2>
-                  <p className="text-white/55 text-[11px] font-mono mt-0.5 capitalize">{todayLabel}</p>
+                  <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}><Tx s="hp" k="today_section" /></h2>
+                  <p className="text-white/55 text-[11px] font-mono mt-0.5 capitalize"><TodayLabel /></p>
                 </div>
               </div>
             </div>
@@ -209,7 +193,7 @@ export default async function HomePage() {
                   <h3 className="text-sm font-black text-white group-hover:text-brand-green transition-colors leading-snug line-clamp-2">{article.title}</h3>
                   <p className="text-[12px] text-white/65 leading-relaxed line-clamp-2 flex-1">{article.excerpt}</p>
                   <div className="flex items-center gap-1 text-[10px] font-bold text-white/45 group-hover:text-brand-green transition-colors uppercase tracking-widest mt-1">
-                    {t('hp', 'read_article')} <ArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
+                    <Tx s="hp" k="read_article" /> <ArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
                   </div>
                 </Link>
               ))}
@@ -232,8 +216,8 @@ export default async function HomePage() {
                 <Play size={14} className="text-brand-green ml-0.5" fill="currentColor" />
               </div>
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">{t('hp', 'video_articles_label')}</p>
-                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}>{t('hp', 'video_articles_section')}</h2>
+                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1"><Tx s="hp" k="video_articles_label" /></p>
+                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}><Tx s="hp" k="video_articles_section" /></h2>
               </div>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -255,11 +239,11 @@ export default async function HomePage() {
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex items-end justify-between mb-12" data-reveal>
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'recent_label')}</p>
-                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>{t('hp', 'recent_section')}</h2>
+                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3"><Tx s="hp" k="recent_label" /></p>
+                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}><Tx s="hp" k="recent_section" /></h2>
               </div>
               <Link href="/blog" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/35 hover:text-brand-green transition-colors uppercase tracking-widest">
-                {t('hp', 'see_archive')} <ArrowUpRight size={12} />
+                <Tx s="hp" k="see_archive" /> <ArrowUpRight size={12} />
               </Link>
             </div>
 
@@ -284,7 +268,7 @@ export default async function HomePage() {
 
             <div className="mt-10 text-center" data-reveal>
               <Link href="/blog" className="inline-flex items-center gap-2 px-8 py-3.5 border border-white/10 text-white/55 text-sm font-bold rounded-full hover:border-brand-green/40 hover:text-white transition-all">
-                {t('hp', 'see_all').replace('{n}', String(totalArticles))} <ArrowRight size={14} />
+                <Tx s="hp" k="see_all" n={totalArticles} /> <ArrowRight size={14} />
               </Link>
             </div>
           </div>
@@ -300,8 +284,8 @@ export default async function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-br from-black/96 via-black/90 to-black/95" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10" data-reveal>
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'categories_label')}</p>
-            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}>{t('hp', 'categories_section')}</h2>
+            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3"><Tx s="hp" k="categories_label" /></p>
+            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}><Tx s="hp" k="categories_section" /></h2>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
             {categories.map((c, i) => (
@@ -320,21 +304,21 @@ export default async function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between mb-12" data-reveal>
             <div>
-              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'methods_label')}</p>
+              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3"><Tx s="hp" k="methods_label" /></p>
               <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
-                {t('hp', 'methods_section')}<br />
-                <span className="text-white/25">{t('hp', 'methods_sub')}</span>
+                <Tx s="hp" k="methods_section" /><br />
+                <span className="text-white/25"><Tx s="hp" k="methods_sub" /></span>
               </h2>
             </div>
             <Link href="/metodologias" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/35 hover:text-brand-green transition-colors uppercase tracking-widest">
-              {t('hp', 'see_all_methods')} <ArrowUpRight size={12} />
+              <Tx s="hp" k="see_all_methods" /> <ArrowUpRight size={12} />
             </Link>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {topics.map((m, i) => (
-              <Link key={m.name} href="/metodologias" data-reveal data-delay={String(Math.min(i * 50, 400))}
+              <Link key={m.i} href="/metodologias" data-reveal data-delay={String(Math.min(i * 50, 400))}
                 className="group relative rounded-2xl overflow-hidden border border-white/5 hover:border-white/15 transition-all card-hover" style={{ aspectRatio: '3/4' }}>
-                <Image src={m.img} alt={`Metodologia de treino: ${m.name}`} fill sizes="(max-width: 640px) 50vw, 25vw" className="photo-card-img object-cover" />
+                <Image src={m.img} alt="Metodologia de treino" fill sizes="(max-width: 640px) 50vw, 25vw" className="photo-card-img object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10" />
                 <div className="absolute inset-0 bg-brand-green/0 group-hover:bg-brand-green/8 transition-colors duration-500" />
                 <div className="absolute inset-0 p-4 flex flex-col justify-between">
@@ -343,8 +327,8 @@ export default async function HomePage() {
                     <ArrowUpRight size={14} className="text-white/0 group-hover:text-brand-green transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </div>
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-widest text-brand-green/70 group-hover:text-brand-green transition-colors">{m.tag}</span>
-                    <h3 className="text-sm font-black text-white leading-tight mt-1">{m.name}</h3>
+                    <span className="text-[9px] font-bold uppercase tracking-widest text-brand-green/70 group-hover:text-brand-green transition-colors"><TopicText i={m.i} field="tag" /></span>
+                    <h3 className="text-sm font-black text-white leading-tight mt-1"><TopicText i={m.i} field="name" /></h3>
                   </div>
                 </div>
               </Link>
@@ -365,18 +349,18 @@ export default async function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-br from-black/95 via-black/88 to-black/85" />
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[200px] bg-brand-green/8 rounded-full blur-[80px] pointer-events-none" />
             <div className="relative text-center">
-              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-6">{t('hp', 'cta_label')}</p>
+              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-6"><Tx s="hp" k="cta_label" /></p>
               <h2 className="font-display text-white leading-none mb-6" style={{ fontSize: 'clamp(3rem, 8vw, 7rem)' }}>
-                {totalArticles} {t('hp', 'stat_articles').toUpperCase()}.<br />
-                <span className="text-brand-green">{t('hp', 'cta_section_free')}</span>
+                {totalArticles} <Tx s="hp" k="stat_articles" upper />.<br />
+                <span className="text-brand-green"><Tx s="hp" k="cta_section_free" /></span>
               </h2>
-              <p className="text-white/40 max-w-md mx-auto mb-10 text-sm leading-relaxed">{t('hp', 'cta_desc')}</p>
+              <p className="text-white/40 max-w-md mx-auto mb-10 text-sm leading-relaxed"><Tx s="hp" k="cta_desc" /></p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link href="/blog" className="inline-flex items-center gap-2 px-9 py-4 bg-brand-green text-black text-sm font-black rounded-full hover:bg-white transition-all hover:gap-3">
-                  {t('hp', 'cta_access')} <ArrowRight size={15} />
+                  <Tx s="hp" k="cta_access" /> <ArrowRight size={15} />
                 </Link>
                 <Link href="/consulta" className="inline-flex items-center gap-2 px-9 py-4 border border-white/15 text-white text-sm font-black rounded-full hover:border-brand-green hover:text-brand-green transition-all">
-                  {t('hp', 'cta_consult')} <ArrowRight size={15} />
+                  <Tx s="hp" k="cta_consult" /> <ArrowRight size={15} />
                 </Link>
               </div>
             </div>

@@ -14,7 +14,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import { ScrollReveal } from '@/components/ScrollReveal'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import { LocaleProvider } from '@/components/LocaleProvider'
-import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
+import { DEFAULT_LOCALE, getMessages } from '@/lib/locale'
 
 const inter = Inter({ variable: '--font-geist-sans', subsets: ['latin'] })
 const jetbrainsMono = JetBrains_Mono({ variable: '--font-geist-mono', subsets: ['latin'] })
@@ -142,7 +142,11 @@ function blackFridayHref(): string | null {
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const locale = getLocaleFromCookie()
+  // Site estático: o HTML é sempre gerado em português. O LocaleProvider
+  // deteta o idioma do visitante no browser (cookie ou navigator.language) e
+  // carrega /messages/<locale>.json. Assim a página é cacheável e não gasta
+  // CPU por visita.
+  const locale = DEFAULT_LOCALE
   const messages = await getMessages(locale)
 
   return (

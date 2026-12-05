@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"lib/locale.ts -> ../messages/pt.json":{"id":5529,"files":["static/chunks/529.0b07dc7053cbfba0.js"]}}';

@@ -9,7 +9,7 @@ import { IrunFaixa } from '@/components/IrunFaixa'
 import { IrunMontra } from '@/components/IrunMontra'
 
 // Regenera a cada 6 horas — garante que a ordenação por clicks e a rotação de produtos ficam atualizadas
-export const revalidate = 21600
+export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
   title: 'Equipamento de Corrida — Reviews e Recomendações',
