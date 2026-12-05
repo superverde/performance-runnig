@@ -1,0 +1,134 @@
+name: Tarefas agendadas (redes sociais, Pinterest, relatório, newsletter)
+
+# Substitui os "crons" do vercel.json (dez/2026): no plano gratuito da Vercel
+# estas tarefas gastavam a quota de CPU e a conta chegou a ser pausada.
+# Aqui correm de graça (repositório público) com scripts/run-route.ts, que
+# executa exatamente as mesmas rotas app/api/cron/* em Node.
+#
+# Os horários são os mesmos que estavam no vercel.json (UTC). O agendador do
+# GitHub pode atrasar alguns minutos; por isso cada horário pode também ser
+# disparado de fora com `workflow_dispatch` (ex. pelo Cron Trigger da
+# Cloudflare, à hora exata), indicando a rota no input `rota`.
+
+on:
+  schedule:
+    - cron: '0 7 * * *'      # relatório diário
+    - cron: '12 4 * * *'     # rede de segurança dos 3 artigos (~04:12 Lisboa no inverno)
+    - cron: '12 3 * * *'     # rede de segurança dos 3 artigos (~04:12 Lisboa no verão)
+    - cron: '5 7 * * 0'      # newsletter semanal (domingo)
+    - cron: '0 12 * * *'     # dica do meio-dia
+    - cron: '0 8 * * *'      # Pinterest manhã
+    - cron: '0 13 * * *'     # Pinterest tarde
+    - cron: '0 18 * * *'     # Pinterest noite + Instagram noite
+    - cron: '0 5 * * 1,4'    # renovar token do Threads
+    - cron: '30 8 * * *'     # X manhã
+    - cron: '45 8 * * *'     # Facebook manhã
+    - cron: '0 9 * * *'      # Instagram manhã
+    - cron: '15 9 * * *'     # Threads manhã
+    - cron: '30 17 * * *'    # Facebook noite
+    - cron: '45 17 * * *'    # X noite
+  workflow_dispatch:
+    inputs:
+      rota:
+        description: 'Rota a correr (ex. /api/cron/daily-social?platform=facebook). Pode ter várias separadas por espaço.'
+        required: true
+        type: string
+
+# Duas execuções da mesma rota nunca correm em paralelo (evita publicações duplicadas).
+concurrency:
+  group: tarefa-${{ github.event.schedule || inputs.rota }}
+  cancel-in-progress: false
+
+jobs:
+  correr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Escolher a(s) rota(s) para este horário
+        id: rotas
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          MANUAL: ${{ inputs.rota }}
+        run: |
+          if [ -n "$MANUAL" ]; then ROTAS="$MANUAL"
+          else
+            # Lisboa: +0100 no verão, +0000 no inverno. Só um dos dois disparos
+            # da rede de segurança corre em cada estação (igual ao vercel.json).
+            OFFSET=$(TZ=Europe/Lisbon date +%z)
+            case "$SCHEDULE" in
+              '0 7 * * *')    ROTAS='/api/cron/daily-report' ;;
+              '12 4 * * *')   [ "$OFFSET" = "+0000" ] && ROTAS='/api/cron/ensure-articles' ;;
+              '12 3 * * *')   [ "$OFFSET" = "+0100" ] && ROTAS='/api/cron/ensure-articles' ;;
+              '5 7 * * 0')    ROTAS='/api/cron/weekly-newsletter' ;;
+              '0 12 * * *')   ROTAS='/api/cron/midday-tip' ;;
+              '0 8 * * *')    ROTAS='/api/cron/pinterest-manha' ;;
+              '0 13 * * *')   ROTAS='/api/cron/pinterest-tarde' ;;
+              '0 18 * * *')   ROTAS='/api/cron/pinterest-noite /api/cron/evening-social?platform=instagram' ;;
+              '0 5 * * 1,4')  ROTAS='/api/cron/threads-refresh' ;;
+              '30 8 * * *')   ROTAS='/api/cron/daily-social?platform=x' ;;
+              '45 8 * * *')   ROTAS='/api/cron/daily-social?platform=facebook' ;;
+              '0 9 * * *')    ROTAS='/api/cron/daily-social?platform=instagram' ;;
+              '15 9 * * *')   ROTAS='/api/cron/daily-social?platform=threads' ;;
+              '30 17 * * *')  ROTAS='/api/cron/evening-social?platform=facebook' ;;
+              '45 17 * * *')  ROTAS='/api/cron/evening-social?platform=x' ;;
+            esac
+          fi
+          echo "rotas=${ROTAS:-}" >> "$GITHUB_OUTPUT"
+          echo "Rotas: ${ROTAS:-(nenhuma neste horário)}"
+
+      - uses: actions/checkout@v4
+        if: steps.rotas.outputs.rotas != ''
+
+      - uses: actions/setup-node@v4
+        if: steps.rotas.outputs.rotas != ''
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependências
+        if: steps.rotas.outputs.rotas != ''
+        run: npm ci --no-audit --no-fund
+
+      - name: Correr
+        if: steps.rotas.outputs.rotas != ''
+        env:
+          ROTAS: ${{ steps.rotas.outputs.rotas }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_ACCOUNT_ID: ${{ secrets.META_IG_ACCOUNT_ID }}
+          THREADS_APP_ID: ${{ secrets.THREADS_APP_ID }}
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+          VERCEL_ANALYTICS_TOKEN: ${{ secrets.VERCEL_ANALYTICS_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TEAM_ID: ${{ secrets.VERCEL_TEAM_ID }}
+        run: |
+          set -u
+          FALHOU=0
+          for ROTA in $ROTAS; do
+            echo "::group::$ROTA"
+            npx tsx scripts/run-route.ts "$ROTA" || FALHOU=1
+            echo "::endgroup::"
+          done
+          exit $FALHOU
