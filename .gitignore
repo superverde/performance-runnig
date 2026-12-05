@@ -5,3 +5,4 @@ node_modules
 # Build estático (Cloudflare Pages)
 /out
 /.static-stash
+/.next
