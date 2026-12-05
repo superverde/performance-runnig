@@ -1,6 +1,6 @@
 ---
 title: "Corrida e Artrose: Os Joelhos Aguentam?"
-date: 'PENDENTE'
+date: '2026-12-05'
 category: "Recuperação"
 excerpt: "A corrida recreativa não aparece associada a mais artrose do joelho ou da anca. Vê o que mostram duas meta-análises e o que isto não permite concluir."
 keyword: "corrida e artrose"

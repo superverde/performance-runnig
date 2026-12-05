@@ -1,6 +1,6 @@
 ---
 title: "Música a Correr: O Que Mostra a Ciência"
-date: 'PENDENTE'
+date: '2026-12-05'
 category: "Psicologia"
 excerpt: "Correr com música ajuda? Uma meta-análise com 139 estudos encontrou efeitos no prazer, no esforço percebido e no rendimento. Vê o tamanho real de cada um."
 keyword: "correr com música"

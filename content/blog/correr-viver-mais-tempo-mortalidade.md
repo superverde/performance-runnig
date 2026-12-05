@@ -1,6 +1,6 @@
 ---
 title: "Correr Ajuda a Viver Mais Tempo? O Que Sabemos"
-date: 'PENDENTE'
+date: '2026-12-05'
 category: "Fisiologia"
 excerpt: "Uma meta-análise com mais de 232 mil pessoas associou a corrida a menor mortalidade. Percebe os números, a questão da dose e os limites destes estudos."
 keyword: "correr e longevidade"
