@@ -71,5 +71,38 @@ if (existsSync(blogDir)) {
     if (deaccent(slug) !== slug) lines.push(`/blog/${encodeURI(slug)} /blog/${deaccent(slug)} 301`)
   }
 }
-writeFileSync(path.join(ROOT, 'out', '_redirects'), lines.join('\n') + (lines.length ? '\n' : ''))
-console.log(`[build-static] out/ pronto (${lines.length} redirecionamentos de acentos)`)
+
+// /api/grupos-posts depende só do conteúdo (artigos de hoje, campanha): em vez
+// de uma função em runtime, gera-se o JSON no build e serve-se como ficheiro.
+const gp = spawnSync('npx', ['tsx', 'scripts/run-route.ts', '/api/grupos-posts', '--out', 'out/api/grupos-posts.json'], {
+  cwd: ROOT,
+  stdio: 'inherit',
+  env: process.env,
+})
+if (gp.status !== 0) {
+  console.error('[build-static] falhou a gerar /api/grupos-posts')
+  process.exit(1)
+}
+lines.push('/api/grupos-posts /api/grupos-posts.json 200')
+
+writeFileSync(path.join(ROOT, 'out', '_redirects'), lines.join('\n') + '\n')
+
+// Cabeçalhos de cache: ficheiros com hash são imutáveis; HTML revalida sempre
+// (a Cloudflare serve 304 em milissegundos, sem gastar CPU).
+writeFileSync(
+  path.join(ROOT, 'out', '_headers'),
+  [
+    '/_next/static/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '/pool-images/*',
+    '  Cache-Control: public, max-age=604800',
+    '/messages/*',
+    '  Cache-Control: public, max-age=3600',
+    '/videos/*',
+    '  Cache-Control: public, max-age=604800',
+    '/api/grupos-posts.json',
+    '  Cache-Control: public, max-age=300',
+    '',
+  ].join('\n'),
+)
+console.log(`[build-static] out/ pronto (${lines.length - 1} redirecionamentos de acentos + /api/grupos-posts)`)

@@ -163,8 +163,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <main>{children}</main>
           <Footer />
         </LocaleProvider>
-        <Analytics />
-        <SpeedInsights />
+        {/* Analytics da Vercel só quando o site corre na Vercel (no export estático da Cloudflare o script não existe). */}
+        {!process.env.STATIC_EXPORT && <Analytics />}
+        {!process.env.STATIC_EXPORT && <SpeedInsights />}
+        {process.env.NEXT_PUBLIC_CF_BEACON_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: process.env.NEXT_PUBLIC_CF_BEACON_TOKEN })}
+          />
+        )}
         {process.env.NEXT_PUBLIC_GA_ID && (
           <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
         )}

@@ -1,0 +1,73 @@
+name: Publicar site na Cloudflare Pages
+
+# O site é gerado como ficheiros estáticos (scripts/build-static.mjs) e enviado
+# para a Cloudflare Pages, que é gratuita e permite uso comercial.
+#
+# Quando corre:
+#  - em cada push para main (inclui os commits automáticos de artigos novos,
+#    mas os commits automáticos de artigos NÃO o disparam (pushes feitos com
+#    GITHUB_TOKEN não lançam outros workflows) — por isso o workflow
+#    daily-articles.yml chama este no fim, com `ref: main`);
+#  - de 6 em 6 horas (roda os produtos de /equipamento e atualiza "hoje");
+#  - manualmente.
+#
+# Segredos necessários (Settings → Secrets → Actions):
+#   CLOUDFLARE_API_TOKEN  (permissão "Cloudflare Pages: Edit")
+#   CLOUDFLARE_ACCOUNT_ID
+on:
+  push:
+    branches: [main, migracao-gratis]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_call:
+    inputs:
+      ref:
+        description: 'Ramo a publicar (o workflow dos artigos passa main, já com o commit novo)'
+        type: string
+        default: ''
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Gerar o site estático
+        env:
+          NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
+          NEXT_PUBLIC_CF_BEACON_TOKEN: ${{ vars.NEXT_PUBLIC_CF_BEACON_TOKEN }}
+        run: node scripts/build-static.mjs
+
+      - name: Criar o projeto na Cloudflare (só na primeira vez; depois falha em silêncio)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler pages project create performancerunning --production-branch=main || true
+
+      - name: Publicar (ramo main = produção, outros = pré-visualização)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          BRANCH: ${{ inputs.ref || github.ref_name }}
+        run: |
+          npx wrangler pages deploy out \
+            --project-name=performancerunning \
+            --branch="${BRANCH}" \
+            --commit-dirty=true

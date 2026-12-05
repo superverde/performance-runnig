@@ -35,6 +35,9 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    outputs:
+      # '0' = não houve artigos novos → não vale a pena voltar a publicar o site.
+      changed: ${{ steps.check.outputs.changed }}
     permissions:
       contents: write   # necessário para fazer commit e push
 
@@ -121,8 +124,18 @@ jobs:
           TODAY=$(date +%Y-%m-%d)
           git commit -m "feat(artigos): 3 novos artigos para $TODAY [skip ci]"
           git push origin main
-          echo "✅ Push feito — Vercel irá fazer deploy automaticamente"
+          echo "✅ Push feito — o job seguinte publica o site na Cloudflare Pages"
 
       - name: Sem artigos novos
         if: steps.check.outputs.changed == '0'
         run: echo "ℹ️  Nenhum artigo novo gerado (todos os tópicos já publicados?)"
+
+  # Pushes feitos com o GITHUB_TOKEN não disparam outros workflows, por isso o
+  # site é publicado aqui, logo depois do commit dos artigos.
+  deploy:
+    needs: generate
+    if: needs.generate.outputs.changed != '' && needs.generate.outputs.changed != '0'
+    uses: ./.github/workflows/deploy-cloudflare.yml
+    with:
+      ref: main
+    secrets: inherit

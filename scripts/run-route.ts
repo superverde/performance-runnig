@@ -19,10 +19,13 @@
  *     passar pela internet nem pelo alojamento. Tudo o resto (Meta, Groq,
  *     Upstash, Pinterest…) segue normalmente.
  *
+ * Opção `--out <ficheiro>`: grava só o corpo da resposta nesse ficheiro (usado
+ * no build estático para gerar JSON de rotas como /api/grupos-posts).
+ *
  * Termina com código 1 se a rota devolver HTTP >= 400, para o GitHub marcar
  * a execução como falhada e enviar email.
  */
-import { existsSync, readdirSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { NextRequest } from 'next/server'
@@ -101,6 +104,8 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 
 async function main() {
   const args = process.argv.slice(2)
+  const outIdx = args.indexOf('--out')
+  const outFile = outIdx >= 0 ? args.splice(outIdx, 2)[1] : null
   let method = 'GET'
   if (args[0] && /^(GET|POST)$/i.test(args[0])) method = args.shift()!.toUpperCase()
   const target = args[0]
@@ -118,6 +123,12 @@ async function main() {
   })
   const text = await res.text()
   console.log(`[run-route] HTTP ${res.status}`)
+  if (outFile && res.status < 400) {
+    mkdirSync(path.dirname(path.resolve(outFile)), { recursive: true })
+    writeFileSync(outFile, text)
+    console.log(`[run-route] corpo gravado em ${outFile}`)
+    return
+  }
   console.log(text.length > 4000 ? `${text.slice(0, 4000)}…` : text)
   if (res.status >= 400) process.exit(1)
 }
