@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     template: '%s | Performance Running',
   },
   description:
-    'A maior base de conhecimento científico sobre corrida em português. Fisiologia, treino, nutrição, biomecânica, trail running e prevenção de lesões — 3 novos artigos científicos todos os dias, totalmente gratuito.',
+    'A maior base de conhecimento científico sobre corrida em português. Fisiologia, treino, nutrição, biomecânica, trail running e prevenção de lesões — 2 novos artigos todos os dias, totalmente gratuito.',
   keywords: [
     'corrida', 'treino de corrida', 'trail running', 'atletismo', 'maratona portuguesa',
     'meia maratona', 'treino maratona', 'performance running', 'fisiologia do exercício',

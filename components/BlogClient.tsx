@@ -99,7 +99,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                 <p className="text-white/40 text-sm leading-relaxed max-w-lg mb-8">
                   {filtered.length > 0
                     ? `${filtered.length} artigo${filtered.length !== 1 ? 's' : ''} publicado${filtered.length !== 1 ? 's' : ''} hoje. Novos artigos todos os dias.`
-                    : 'Ainda não foram publicados artigos hoje. Volta mais tarde — publicamos 3 artigos por dia.'}
+                    : 'Ainda não foram publicados artigos hoje. Volta mais tarde — publicamos 2 artigos por dia.'}
                 </p>
               </>
             ) : (
@@ -118,7 +118,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                   )}
                 </h1>
                 <p className="text-white/40 text-sm leading-relaxed max-w-lg mb-8">
-                  {heroDescription || 'Fisiologia, treino, nutrição, biomecânica, recuperação e psicologia desportiva. 3 novos artigos publicados todos os dias.'}
+                  {heroDescription || 'Fisiologia, treino, nutrição, biomecânica, recuperação e psicologia desportiva. 2 novos artigos publicados todos os dias.'}
                 </p>
               </>
             )}

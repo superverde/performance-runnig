@@ -23,7 +23,7 @@ const pillars = [
   {
     icon: <RefreshCw className="w-5 h-5 text-brand-green" />,
     title: 'Atualização Diária',
-    desc: '3 novos artigos publicados todos os dias. Tópicos rotativos que cobrem todas as áreas da corrida — do 5km ao ultra trail, da biomecânica à psicologia desportiva.',
+    desc: '2 novos artigos publicados todos os dias. Tópicos rotativos que cobrem todas as áreas da corrida — do 5km ao ultra trail, da biomecânica à psicologia desportiva.',
   },
   {
     icon: <Globe className="w-5 h-5 text-brand-green" />,

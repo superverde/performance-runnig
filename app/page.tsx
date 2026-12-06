@@ -128,7 +128,7 @@ export default async function HomePage() {
           <div className="mt-20 pt-8 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-8 animate-fade-up delay-400" style={{ opacity: 0 }}>
             {[
               { value: `${totalArticles}`, label: t('hp', 'stat_articles') },
-              { value: '3/dia', label: t('hp', 'stat_publish') },
+              { value: '2/dia', label: t('hp', 'stat_publish') },
               { value: '9', label: t('hp', 'stat_categories') },
               { value: '100%', label: t('hp', 'stat_free') },
             ].map((s) => (
