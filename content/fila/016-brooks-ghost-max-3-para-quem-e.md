@@ -1,0 +1,67 @@
+---
+title: 'Brooks Ghost Max 3: Para Quem É e Para Que Serve'
+date: PENDENTE
+category: Equipamento
+excerpt: A Brooks Ghost Max 3 tem 6 mm de drop, espuma DNA Loft v3 e geometria rocker. Vê para quem serve segundo a i-Run e o que confirmar antes de comprar.
+seoTitle: 'Brooks Ghost Max 3: Para Quem É e Para Que Serve'
+keyword: Brooks Ghost Max 3
+keywords: [Ghost Max 3 review, sapatilhas conforto Brooks, Ghost Max 3 drop, Ghost Max 3 vale a pena]
+readTime: 4
+faqs:
+- {q: 'Para que serve a Brooks Ghost Max 3?', a: 'A i-Run indica-a para corredores de todos os níveis em saídas regulares, com bom desempenho em longas distâncias e foco no conforto, mais do que na performance.'}
+- {q: 'Qual é o drop e o peso da Ghost Max 3?', a: 'A i-Run indica 6 mm de drop e 294 g, medidos no tamanho 42. O peso varia com o tamanho.'}
+- {q: 'É uma sapatilha de competição?', a: Não. A própria página diz que a sapatilha privilegia o conforto e recomenda a gama Hyperion a quem quer progredir e competir.}
+---
+
+A Ghost Max é a versão de amortecimento reforçado da Ghost, da Brooks. Reunimos o que a i-Run diz sobre a terceira versão, sem exageros e sem preços.
+
+**Nota:** a i-Run é parceira do Performance Running. Se comprares através dos nossos links, podemos receber uma comissão, sem custo extra para ti. Não falamos de preços neste artigo porque mudam com frequência. Os pesos indicados são os que a i-Run mediu no tamanho 42, e variam com o tamanho.
+
+## Ficha técnica segundo a i-Run
+
+- **Drop:** 6 mm.
+- **Peso:** 294 g.
+- **Amortecimento:** entressola com uma camada importante de espuma e tecnologia DNA Loft v3, descrita como a espuma mais suave da marca até hoje, com injeção de nitrogénio.
+- **Geometria:** rocker, com a tecnologia Glide Roll, para transições suaves do calcanhar aos dedos.
+- **Parte superior:** mesh com perfurações, para ventilação.
+- **Sola exterior:** borracha.
+- **Largura:** D (média), com palmilha removível.
+- **Novidades face à Ghost Max 2:** mais absorção de choques, melhores transições e um design renovado.
+
+## Para quem serve
+
+Segundo a i-Run, serve corredores de **todos os níveis** em saídas regulares, uma a duas vezes por semana. Funciona bem em longas distâncias, e a marca diz que a sapatilha foi feita para dar mais conforto do que performance. As categorias de peso do corredor vão de menos de 65 kg a mais de 85 kg.
+
+## Para quem pode não ser a melhor escolha
+
+Estas notas são minhas, não do fabricante nem da loja:
+
+1. **Se procuras uma sapatilha de competição.** A página recomenda a gama Hyperion a quem quer progredir e competir.
+2. **Se preferes uma sapatilha leve.** São 294 g no tamanho 42. Compara com o resto do teu rotativo, no artigo sobre [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
+3. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
+
+## Antes de comprar
+
+- Confirma o **tamanho e o ajuste**: o conforto no teu pé conta mais do que qualquer ficha técnica. Experimenta com as meias que usas para correr.
+- Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
+- Se corres várias vezes por semana, vê [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
+- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+
+## Como testar se te serve
+
+Uma ficha técnica não diz como a sapatilha assenta no teu pé. Na loja ou nos primeiros quilómetros, repara nestes pontos:
+
+- **Calcanhar:** não deve subir e descer a cada passada.
+- **Antepé:** os dedos precisam de espaço para se mexerem, sobretudo ao fim de uma corrida longa, quando o pé incha.
+- **Meio do pé:** a sapatilha deve segurar sem apertar nem causar pontos de pressão.
+- **Primeiras saídas:** começa por corridas curtas e sobe a distância aos poucos, para o corpo se adaptar à diferença de drop e de amortecimento face às sapatilhas que usavas.
+
+Se algo incomoda logo nos primeiros quilómetros, não esperes que passe com o uso. Fala com a loja e experimenta outro tamanho ou outro modelo.
+
+## Em resumo
+
+A Brooks Ghost Max 3 é uma sapatilha de conforto, com 6 mm de drop, 294 g no tamanho 42, espuma DNA Loft v3 e geometria rocker, segundo a i-Run. A loja indica-a para saídas regulares e longas distâncias, com mais foco no conforto do que na performance. Antes de decidires, confirma o ajuste ao teu pé.
+
+## Fontes
+
+1. i-Run. Brooks Ghost Max 3 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/corrida/brooks/Ghost-Max-3_fiche_145046.html
