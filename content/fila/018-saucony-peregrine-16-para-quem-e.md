@@ -62,6 +62,19 @@ Se algo incomoda logo nos primeiros quilómetros, não esperes que passe com o u
 
 A Saucony Peregrine 16 é uma sapatilha de trail com 4 mm de drop, 275 g no tamanho 42 e sola Vibram Megagrip, segundo a i-Run. A loja indica-a de iniciantes a experientes, em treinos e competições até 50 km. Antes de decidires, confirma o ajuste ao teu pé.
 
+## O que diz a investigação
+
+Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
+
+Noutro ensaio com corredores recreativos, o drop da sapatilha, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo pareceram mais arriscadas para corredores regulares e preferíveis para corredores ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
+
+Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
+
 ## Fontes
 
 1. i-Run. Saucony Peregrine 16 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/trail-running/saucony/Peregrine-16_fiche_145819.html
+
+## Referências Científicas
+
+1. Malisoux L, Chambon N, Urhausen A, Theisen D. Influence of the heel-to-toe drop of standard cushioned running shoes on injury risk in leisure-time runners: a randomized controlled trial with 6-month follow-up. Am J Sports Med. 2016;44(11):2933-2940. doi:10.1177/0363546516654690
+2. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. Br J Sports Med. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054

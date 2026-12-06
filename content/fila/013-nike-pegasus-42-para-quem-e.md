@@ -61,6 +61,19 @@ Se algo incomoda logo nos primeiros quilómetros, não esperes que passe com o u
 
 A Nike Pegasus 42 é uma sapatilha de treino diário, com 10 mm de drop e 284 g no tamanho 42, segundo a i-Run. A loja indica-a de iniciantes a experientes, para distâncias curtas e longas. Antes de decidires, confirma o ajuste ao teu pé e se o drop alto te convém.
 
+## O que diz a investigação
+
+Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
+
+Num estudo observacional com 264 corredores recreativos, durante 22 semanas, quem usava mais de um par de sapatilhas em simultâneo teve menor risco de lesão (HR 0,614; IC 95% 0,389-0,969) (Malisoux et al., 2015). Por ser observacional, não prova que a rotação seja a causa.
+
+Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
+
 ## Fontes
 
 1. i-Run. Nike Pegasus 42 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/corrida/nike/Pegasus-42_fiche_146443.html
+
+## Referências Científicas
+
+1. Malisoux L, Ramesh J, Mann R, Seil R, Urhausen A, Theisen D. Can parallel use of different running shoes decrease running-related injury risk? Scand J Med Sci Sports. 2015;25(1):110-115. doi:10.1111/sms.12154
+2. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. Br J Sports Med. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054

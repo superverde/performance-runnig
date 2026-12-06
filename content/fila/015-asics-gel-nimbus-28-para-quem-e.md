@@ -62,6 +62,19 @@ Se algo incomoda logo nos primeiros quilómetros, não esperes que passe com o u
 
 A ASICS Gel-Nimbus 28 é uma sapatilha de conforto, com 8 mm de drop, 266 g no tamanho 42, espuma FlyteFoam Blast+ e PureGEL no calcanhar, segundo a i-Run. A loja indica-a para treinos diários e corridas longas. Antes de decidires, confirma o ajuste ao teu pé.
 
+## O que diz a investigação
+
+Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
+
+Num ensaio aleatorizado e duplo-cego com 848 corredores recreativos, quem recebeu a versão mais rígida do mesmo modelo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
+
+Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
+
 ## Fontes
 
 1. i-Run. ASICS Gel-Nimbus 28 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/corrida/asics/Gel-Nimbus-28_fiche_145675.html
+
+## Referências Científicas
+
+1. Malisoux L, Delattre N, Urhausen A, Theisen D. Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. Am J Sports Med. 2020;48(2):473-480. doi:10.1177/0363546519892578
+2. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. Br J Sports Med. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054

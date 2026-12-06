@@ -63,6 +63,22 @@ Se algo incomoda logo nos primeiros quilómetros, não esperes que passe com o u
 
 A On Cloudmonster 3 é uma sapatilha de amortecimento máximo, com 6 mm de drop, 286 g no tamanho 42 e placa Speedboard, segundo a i-Run. A loja indica-a para treinos, intervalos e recuperação, mas não para competição. Antes de decidires, experimenta-a e confirma o ajuste ao teu pé.
 
+## O que diz a investigação
+
+Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
+
+Num ensaio aleatorizado e duplo-cego com 848 corredores recreativos, quem recebeu a versão mais rígida do mesmo modelo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
+
+Noutro ensaio com corredores recreativos, o drop da sapatilha, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo pareceram mais arriscadas para corredores regulares e preferíveis para corredores ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
+
+Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
+
 ## Fontes
 
 1. i-Run. On Cloudmonster 3 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/corrida/on-running/Cloudmonster-3_fiche_146463.html
+
+## Referências Científicas
+
+1. Malisoux L, Chambon N, Urhausen A, Theisen D. Influence of the heel-to-toe drop of standard cushioned running shoes on injury risk in leisure-time runners: a randomized controlled trial with 6-month follow-up. Am J Sports Med. 2016;44(11):2933-2940. doi:10.1177/0363546516654690
+2. Malisoux L, Delattre N, Urhausen A, Theisen D. Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. Am J Sports Med. 2020;48(2):473-480. doi:10.1177/0363546519892578
+3. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. Br J Sports Med. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054
