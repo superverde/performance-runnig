@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { getAllArticles } from '@/lib/articles'
+import { getAllArticles, getTodayArticles } from '@/lib/articles'
 import { getPinterestAccessToken } from '@/lib/pinterest'
 
 const SITE_URL = 'https://www.performancerunning.pt'
@@ -28,6 +28,12 @@ function buildDescription(article: { title: string; excerpt: string; category: s
 }
 
 function selectArticle(slotIndex: number) {
+  // Prioridade: os artigos publicados hoje (um por horário: manhã, tarde, noite).
+  // Só se hoje não houver artigo para este horário é que se recorre à rotação
+  // pelo arquivo (comportamento anterior).
+  const today = getTodayArticles()
+  if (today[slotIndex]) return today[slotIndex]
+
   const articles = getAllArticles()
   if (articles.length === 0) return null
   const now = new Date()
