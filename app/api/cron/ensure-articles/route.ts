@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import fs from 'fs'
 import path from 'path'
+import { hojeLisboa } from '@/lib/data-lisboa'
 
 /**
  * Rede de segurança para a publicação diária de artigos — e, na prática, o
@@ -42,8 +43,9 @@ import path from 'path'
  * mantendo a verificação sempre por volta das 04:12 hora de Portugal, ano todo.
  *
  * É seguro correr isto mesmo que o workflow original já tenha corrido: o
- * próprio script (scripts/generate-articles.mjs) verifica quantos artigos já
- * têm a data de hoje e sai sem fazer nada se já houver 3 — nunca duplica.
+ * script de publicação (scripts/publicar-da-fila.mjs) conta os artigos de
+ * hoje por tipo e só publica o que faltar para a quota (1 científico + 1
+ * comercial) — nunca duplica.
  */
 
 const ARTICLES_DIR = path.join(process.cwd(), 'content', 'blog')
@@ -126,13 +128,13 @@ export async function GET(req: NextRequest) {
 
   if (!isCorrectSeasonInvocation(req, now)) {
     return NextResponse.json({
-      date: now.toISOString().slice(0, 10),
+      date: hojeLisboa(now),
       action: 'nenhuma — este é o cron da outra estação do ano (verão/inverno), a ignorar',
       cronRecebido: req.headers.get('x-vercel-cron-schedule'),
     })
   }
 
-  const today = now.toISOString().slice(0, 10)
+  const today = hojeLisboa(now)
   const count = countTodayArticles(today)
 
   if (count >= ARTICLES_PER_DAY) {

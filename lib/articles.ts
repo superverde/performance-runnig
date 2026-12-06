@@ -7,6 +7,7 @@ import { trackedLink } from '@/lib/tracking'
 import { nomePorLinkIrun } from '@/lib/irun'
 import { format } from 'date-fns'
 import { pt } from 'date-fns/locale'
+import { hojeLisboa } from '@/lib/data-lisboa'
 
 const ARTICLES_DIR = path.join(process.cwd(), 'content', 'blog')
 
@@ -168,9 +169,9 @@ export async function getLatestArticles(n: number): Promise<ArticleMeta[]> {
   return getAllArticles().slice(0, n)
 }
 
-/** Get articles published today (ISO date match) */
+/** Artigos publicados hoje (data de Lisboa — ver lib/data-lisboa.ts) */
 export function getTodayArticles(): ArticleMeta[] {
-  const today = new Date().toISOString().slice(0, 10) // "2026-06-20"
+  const today = hojeLisboa() // "2026-06-20"
   return getAllArticles().filter((a) => a.rawDate === today)
 }
 

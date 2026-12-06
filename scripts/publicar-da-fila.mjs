@@ -3,12 +3,13 @@
  *
  * Porquê: o gerador automático (modelo gratuito na Groq) inventava produtos,
  * números e referências. O Pedro decidiu ter uma reserva de artigos escritos
- * e verificados com antecedência, publicados à cadência de 1 científico + 1 comercial por dia. Este
- * script corre ANTES do gerador na tarefa diária (.github/workflows/
- * daily-articles.yml): tira da fila os artigos que faltam para chegar aos 3 do
- * dia, põe-lhes a data de hoje e move-os para content/blog/. O gerador corre a
- * seguir e só escreve alguma coisa se a fila não tiver chegado (rede de
- * segurança para nunca falhar um dia).
+ * e verificados com antecedência, publicados à cadência de 1 científico + 1
+ * comercial por dia. Este script é o único passo de publicação da tarefa
+ * diária (.github/workflows/daily-articles.yml): tira da fila os artigos que
+ * faltam para cumprir a quota do dia, põe-lhes a data de hoje e move-os para
+ * content/blog/. O gerador com IA (generate-articles.mjs) está desligado
+ * desde 2026-12-06: se a fila estiver vazia, nesse dia não sai nada e o
+ * workflow deixa um aviso.
  *
  * Formato da fila:
  *   content/fila/NNN-<slug>.md   (NNN = ordem de publicação, ex.: 001, 002…)
@@ -33,8 +34,12 @@ const POR_DIA = QUOTA.cientifico + QUOTA.comercial
 const AVISO_RESERVA = 7
 const tipoDe = (categoria) => (categoria === 'Equipamento' ? 'comercial' : 'cientifico')
 
-// Mesma data que o gerador usa (UTC), para os dois contarem o mesmo "hoje".
-const hoje = new Date().toISOString().slice(0, 10)
+// Data de Lisboa — a mesma regra que o site usa para "PUBLICADOS HOJE"
+// (lib/data-lisboa.ts). A publicação corre de madrugada em Portugal, quando
+// a data de Lisboa e a UTC coincidem, mas assim nunca podem divergir.
+const hoje = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Europe/Lisbon', year: 'numeric', month: '2-digit', day: '2-digit',
+}).format(new Date())
 
 function categoriaDe(txt) {
   const m = txt.match(/^category:\s*['"]?([^'"\n]+?)['"]?\s*$/m)

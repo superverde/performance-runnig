@@ -4,6 +4,7 @@ import { useState, useMemo, type ReactNode } from 'react'
 import { Search, X } from 'lucide-react'
 import { ArticleCard } from '@/components/ArticleCard'
 import type { ArticleMeta } from '@/lib/articles'
+import { hojeLisboa } from '@/lib/data-lisboa'
 
 const ARTICLES_PER_PAGE = 12
 
@@ -12,9 +13,9 @@ const ALL_CATEGORIES = [
   'Recuperação', 'VO2max', 'Trail Running', 'Psicologia', 'Lesões',
 ]
 
-/** ISO date string for today: "2026-06-21" */
+/** Data de hoje em Lisboa: "2026-06-21" (igual à do servidor e da fila) */
 function todayISO() {
-  return new Date().toISOString().slice(0, 10)
+  return hojeLisboa()
 }
 
 /** Format ISO date to Portuguese: "21 de junho de 2026" */

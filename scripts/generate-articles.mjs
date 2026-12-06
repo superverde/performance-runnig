@@ -1,6 +1,11 @@
 /**
- * generate-articles.mjs
- * Gera e publica os 3 artigos diários do blog Performance Running:
+ * generate-articles.mjs — DESLIGADO desde 2026-12-06 (decisão do Pedro).
+ * A Groq inventava dados; os artigos vêm só da fila verificada (content/fila/,
+ * publicados por scripts/publicar-da-fila.mjs a 1 científico + 1 comercial
+ * por dia). O texto abaixo descreve o comportamento antigo (3 artigos/dia) e
+ * fica só como histórico. Para correr à mesma: GERADOR_GROQ_AUTORIZADO=1.
+ *
+ * [Histórico] Gera e publica os 3 artigos diários do blog Performance Running:
  * 2 artigos TÉCNICOS + 1 artigo COMERCIAL de equipamento.
  * Corre via GitHub Actions todos os dias, de forma totalmente independente
  * do computador do utilizador ou de qualquer sessão do Claude.
@@ -1749,6 +1754,11 @@ async function main() {
   if (totalDone === 0) {
     process.exit(1)
   }
+}
+
+if (process.env.GERADOR_GROQ_AUTORIZADO !== '1') {
+  console.log('⛔ Gerador Groq desligado desde 2026-12-06 — os artigos saem só da fila verificada (scripts/publicar-da-fila.mjs).')
+  process.exit(0)
 }
 
 main().catch(err => {
