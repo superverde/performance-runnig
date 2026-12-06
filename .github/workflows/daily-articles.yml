@@ -97,11 +97,19 @@ jobs:
         if: steps.gate.outputs.proceed == 'true'
         run: node scripts/publicar-da-fila.mjs
 
-      - name: Gerar 3 artigos do dia
+      # 2026-12-06 — gerador com IA (Groq) DESLIGADO por decisão do Pedro: a
+      # Groq inventa dados e nada pode ser publicado sem verificação. Os
+      # artigos vêm só da fila (content/fila/), escritos e verificados à mão
+      # a partir dos estudos originais. O script generate-articles.mjs fica
+      # no repositório mas já não corre aqui.
+      - name: Avisar se a reserva da fila está a acabar
         if: steps.gate.outputs.proceed == 'true'
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node scripts/generate-articles.mjs
+        run: |
+          RESTANTES=$(ls content/fila/*.md 2>/dev/null | grep -v LEIA-ME | wc -l)
+          echo "Artigos na reserva (fila): $RESTANTES"
+          if [ "$RESTANTES" -lt 6 ]; then
+            echo "::warning::Reserva com apenas $RESTANTES artigo(s) na fila — faltam artigos verificados para os próximos dias."
+          fi
 
       - name: Verificar se há artigos novos
         id: check
