@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { TwitterApi } from 'twitter-api-v2'
-import { getAllArticles } from '@/lib/articles'
+import { getAllArticles, getTodayArticles } from '@/lib/articles'
 import { pickSocialImage } from '@/lib/images'
 import { hashtagsFor } from '@/lib/hashtags'
 import { redis } from '@/lib/redis'
@@ -293,11 +293,25 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ message: 'Sem artigos no arquivo' })
   }
 
-  // Usa offset +1 em relação ao cron da manhã para nunca repetir o mesmo artigo no mesmo dia
+  // Prioridade: um artigo de HOJE que ainda não saiu na página do Facebook
+  // (apanha o caso em que os artigos só ficaram publicados depois do cron da
+  // manhã). Se todos os de hoje já saíram, usa o arquivo com offset +1 em
+  // relação ao cron da manhã para nunca repetir o mesmo artigo no mesmo dia.
   const dayOfYear = Math.floor(
     (Date.now() - new Date(new Date().getFullYear(), 0, 0).getTime()) / 86_400_000
   )
-  const article = allArticles[(dayOfYear + 1) % allArticles.length]
+  let article = allArticles[(dayOfYear + 1) % allArticles.length]
+  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageId = process.env.META_PAGE_ID
+  if (pageToken && pageId) {
+    for (const hoje of getTodayArticles()) {
+      const jaSaiu = await jaPublicadoRecentemente(pageId, pageToken, hoje.title)
+      if (!jaSaiu) {
+        article = hoje
+        break
+      }
+    }
+  }
   // 2026-11-23: publicações usam fotos reais do Pedro (ver lib/images.ts)
   const image = pickSocialImage(article.slug)
   const link = `${SITE_URL}/blog/${article.slug}`
