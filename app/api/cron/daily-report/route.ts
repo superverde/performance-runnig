@@ -122,6 +122,51 @@ async function getClickStats(yesterday: string): Promise<ClickStats> {
 }
 
 // ── Email HTML ────────────────────────────────────────────────────────────────
+// ── Publicações nas redes (social-log) ───────────────────────────────────────
+// Resume o que cada rede publicou ontem e mostra o erro real das falhas, para
+// não ser preciso ir aos logs (a Vercel só guarda 1 hora) nem à chave interna.
+interface SocialLine { platform: string; success: boolean; error: string | null; title: string }
+
+async function getSocialStats(date: string): Promise<SocialLine[]> {
+  try {
+    const raw = await redis.lrange(`social-log:${date}`, 0, -1)
+    const out: SocialLine[] = []
+    for (const item of raw) {
+      try {
+        const p = typeof item === 'string' ? JSON.parse(item) : (item as unknown as { platform?: string; success?: boolean; error?: string | null; article?: { title?: string } })
+        out.push({ platform: String(p.platform), success: !!p.success, error: p.error ?? null, title: p.article?.title ?? '' })
+      } catch { /* entrada corrompida */ }
+    }
+    return out
+  } catch {
+    return []
+  }
+}
+
+function socialSectionHtml(lines: SocialLine[]): string {
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  const platforms = ['Facebook', 'Instagram', 'Threads', 'X']
+  const rows = platforms.map(pf => {
+    const mine = lines.filter(l => l.platform.toLowerCase() === pf.toLowerCase())
+    const ok = mine.filter(l => l.success).length
+    const bad = mine.filter(l => !l.success)
+    const erro = bad.length ? esc(bad[bad.length - 1].error ?? 'erro desconhecido').slice(0, 220) : ''
+    const estado = mine.length === 0
+      ? '<span style="color:#ffb300;">sem registo</span>'
+      : `<span style="color:${bad.length ? '#ff5252' : '#00ff87'};">${ok} ok${bad.length ? ` · ${bad.length} falha(s)` : ''}</span>`
+    return `
+      <tr>
+        <td style="padding:10px 12px;font-size:13px;color:#ccc;border-bottom:1px solid #1a1a1a;">${pf}</td>
+        <td style="padding:10px 12px;font-size:13px;font-weight:700;text-align:right;border-bottom:1px solid #1a1a1a;">${estado}</td>
+      </tr>${erro ? `<tr><td colspan="2" style="padding:0 12px 10px;font-size:11px;color:#ff8a80;border-bottom:1px solid #1a1a1a;">${erro}</td></tr>` : ''}`
+  }).join('')
+  return `
+    <div style="margin-bottom:32px;">
+      <p style="margin:0 0 12px;font-size:12px;font-weight:900;color:#00ff87;text-transform:uppercase;letter-spacing:0.15em;">Publicações nas redes</p>
+      <table style="width:100%;border-collapse:collapse;">${rows}</table>
+    </div>`
+}
+
 function buildEmailHtml(params: {
   date: string
   analytics: AnalyticsStats | null
@@ -129,8 +174,9 @@ function buildEmailHtml(params: {
   subscribers: number
   threadsDaysLeft: number | null
   threadsError: string | null
+  social: SocialLine[]
 }): string {
-  const { date, analytics, clicks, subscribers, threadsDaysLeft, threadsError } = params
+  const { date, analytics, clicks, subscribers, threadsDaysLeft, threadsError, social } = params
 
   const fmtDate = new Date(date + 'T00:00:00Z').toLocaleDateString('pt-PT', {
     weekday: 'long', year: 'numeric', month: 'long', day: 'numeric',
@@ -248,6 +294,9 @@ function buildEmailHtml(params: {
     <!-- Avisos -->
     ${threadsWarning}
 
+    <!-- Redes -->
+    ${socialSectionHtml(social)}
+
     <!-- GA4 -->
     ${gaSection}
 
@@ -301,11 +350,12 @@ export async function GET(req: NextRequest) {
   // Data de ontem
   const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10)
 
-  const [analytics, clicks, subscribers, threadsToken] = await Promise.all([
+  const [analytics, clicks, subscribers, threadsToken, social] = await Promise.all([
     getVercelAnalyticsStats(yesterday),
     getClickStats(yesterday),
     redis.scard('newsletter:subscribers'),
     getStoredThreadsToken(),
+    getSocialStats(yesterday),
   ])
 
   const threadsDaysLeft = threadsToken?.expiresAt
@@ -319,6 +369,7 @@ export async function GET(req: NextRequest) {
     subscribers: subscribers as number,
     threadsDaysLeft,
     threadsError: threadsToken?.lastError ?? null,
+    social,
   })
   const sent = await sendReport(yesterday, html)
 
