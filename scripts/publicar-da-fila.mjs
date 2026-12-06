@@ -3,7 +3,7 @@
  *
  * Porquê: o gerador automático (modelo gratuito na Groq) inventava produtos,
  * números e referências. O Pedro decidiu ter uma reserva de artigos escritos
- * e verificados com antecedência, publicados à cadência de 3 por dia. Este
+ * e verificados com antecedência, publicados à cadência de 1 científico + 1 comercial por dia. Este
  * script corre ANTES do gerador na tarefa diária (.github/workflows/
  * daily-articles.yml): tira da fila os artigos que faltam para chegar aos 3 do
  * dia, põe-lhes a data de hoje e move-os para content/blog/. O gerador corre a
@@ -26,19 +26,29 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.join(__dirname, '..')
 const BLOG_DIR = path.join(ROOT, 'content', 'blog')
 const FILA_DIR = path.join(ROOT, 'content', 'fila')
-const POR_DIA = 3
-const AVISO_RESERVA = 20
+// 2026-12-06 (decisão do Pedro): 1 artigo científico + 1 comercial por dia.
+// «Comercial» = categoria Equipamento (artigos com produtos da i-Run).
+const QUOTA = { cientifico: 1, comercial: 1 }
+const POR_DIA = QUOTA.cientifico + QUOTA.comercial
+const AVISO_RESERVA = 7
+const tipoDe = (categoria) => (categoria === 'Equipamento' ? 'comercial' : 'cientifico')
 
 // Mesma data que o gerador usa (UTC), para os dois contarem o mesmo "hoje".
 const hoje = new Date().toISOString().slice(0, 10)
 
+function categoriaDe(txt) {
+  const m = txt.match(/^category:\s*['"]?([^'"\n]+?)['"]?\s*$/m)
+  return m ? m[1].trim() : ''
+}
+
+// Conta os artigos de hoje por tipo (científico / comercial).
 function artigosDeHoje() {
-  let n = 0
+  const n = { cientifico: 0, comercial: 0 }
   for (const f of fs.readdirSync(BLOG_DIR)) {
     if (!f.endsWith('.md')) continue
     const txt = fs.readFileSync(path.join(BLOG_DIR, f), 'utf8')
     const m = txt.match(/^date:\s*['"]?(\d{4}-\d{2}-\d{2})/m)
-    if (m && m[1] === hoje) n++
+    if (m && m[1] === hoje) n[tipoDe(categoriaDe(txt))]++
   }
   return n
 }
@@ -67,12 +77,15 @@ function main() {
   }
   const fila = fs.readdirSync(FILA_DIR).filter(f => /^\d+-.+\.md$/.test(f)).sort()
   const jaHoje = artigosDeHoje()
-  const faltam = Math.max(0, POR_DIA - jaHoje)
-  console.log(`📅 ${hoje} — já publicados hoje: ${jaHoje}/${POR_DIA}; na fila: ${fila.length}`)
+  const faltam = {
+    cientifico: Math.max(0, QUOTA.cientifico - jaHoje.cientifico),
+    comercial: Math.max(0, QUOTA.comercial - jaHoje.comercial),
+  }
+  console.log(`📅 ${hoje} — já publicados hoje: ${jaHoje.cientifico} científico(s) e ${jaHoje.comercial} comercial(is) (quota ${QUOTA.cientifico}+${QUOTA.comercial}); na fila: ${fila.length}`)
 
   let publicados = 0
   for (const f of fila) {
-    if (publicados >= faltam) break
+    if (faltam.cientifico === 0 && faltam.comercial === 0) break
     const slug = f.replace(/^\d+-/, '').replace(/\.md$/, '')
     const destino = path.join(BLOG_DIR, `${slug}.md`)
     const origem = path.join(FILA_DIR, f)
@@ -81,6 +94,8 @@ function main() {
       continue
     }
     const txt = fs.readFileSync(origem, 'utf8')
+    const tipo = tipoDe(categoriaDe(txt))
+    if (faltam[tipo] === 0) continue // quota deste tipo já cumprida hoje
     const erros = problemas(txt)
     if (erros.length) {
       console.log(`::warning::"${f}" não publicado: ${erros.join('; ')}`)
@@ -89,13 +104,16 @@ function main() {
     fs.writeFileSync(destino, txt.replace(/^date:\s*['"]?PENDENTE['"]?\s*$/m, `date: '${hoje}'`), 'utf8')
     fs.unlinkSync(origem)
     publicados++
-    console.log(`✅ Publicado da fila: ${slug}`)
+    faltam[tipo]--
+    console.log(`✅ Publicado da fila (${tipo}): ${slug}`)
   }
 
   const restam = fila.length - publicados
   console.log(`📦 Publicados da fila nesta execução: ${publicados}. Restam na fila: ${restam} (~${Math.floor(restam / POR_DIA)} dias).`)
+  if (faltam.cientifico > 0) console.log(`::warning::Não havia artigo científico na fila para hoje.`)
+  if (faltam.comercial > 0) console.log(`::warning::Não havia artigo comercial (categoria Equipamento) na fila para hoje.`)
   if (restam < AVISO_RESERVA) {
-    console.log(`::warning::Reserva de artigos baixa: só ${restam} na fila (~${Math.floor(restam / POR_DIA)} dias). Quando esvaziar, o gerador automático volta a escrever os artigos do dia.`)
+    console.log(`::warning::Reserva de artigos baixa: só ${restam} na fila (~${Math.floor(restam / POR_DIA)} dias).`)
   }
 }
 

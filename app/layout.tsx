@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     siteName: 'Performance Running',
     title: 'Performance Running — Treino de Corrida, Trail e Atletismo',
     description:
-      'A maior base de conhecimento científico sobre corrida em português. Fisiologia, treino, nutrição e biomecânica — 3 artigos novos todos os dias.',
+      'A maior base de conhecimento científico sobre corrida em português. Fisiologia, treino, nutrição e biomecânica — artigos novos todos os dias.',
     images: [
       {
         // Antes apontava para uma foto do Unsplash (photo-1571008887538) em
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Performance Running',
-    description: 'Ciência aplicada à corrida. Trail, maratona, atletismo. 3 artigos por dia.',
+    description: 'Ciência aplicada à corrida. Trail, maratona, atletismo. Artigos novos todos os dias.',
     images: ['/og.png'],
   },
   robots: {

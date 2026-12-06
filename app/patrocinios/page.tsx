@@ -125,7 +125,7 @@ export default function PatrociniosPage() {
               <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-3">O Projeto</p>
               <h2 className="text-3xl font-black tracking-tight mb-4">A maior base de conhecimento científico de corrida em Portugal.</h2>
               <p className="text-white/45 text-sm leading-relaxed mb-4">
-                Publicamos 3 artigos científicos por dia sobre fisiologia do exercício, periodização, nutrição, biomecânica e trail running.
+                Publicamos novos artigos todos os dias sobre fisiologia do exercício, periodização, nutrição, biomecânica e trail running.
                 Todo o conteúdo é gratuito, sem paywall, em português europeu.
               </p>
               <p className="text-white/45 text-sm leading-relaxed">

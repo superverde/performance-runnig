@@ -49,7 +49,7 @@ import path from 'path'
 const ARTICLES_DIR = path.join(process.cwd(), 'content', 'blog')
 const GITHUB_OWNER = 'superverde'
 const GITHUB_REPO = 'performance-runnig'
-const ARTICLES_PER_DAY = 3
+const ARTICLES_PER_DAY = 2 // 1 científico + 1 comercial (2026-12-06)
 
 function isAuthorized(req: NextRequest): boolean {
   const auth = req.headers.get('authorization')
