@@ -8,7 +8,7 @@ interface Props {
 }
 
 const benefits = [
-  { icon: Zap, text: '3 artigos científicos por semana, em resumo' },
+  { icon: Zap, text: 'Artigos científicos todas as semanas, em resumo' },
   { icon: TrendingUp, text: 'Estudos e novidades antes de saírem no site' },
   { icon: ShieldCheck, text: 'Zero spam — cancela com um clique' },
 ]

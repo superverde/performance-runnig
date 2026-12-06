@@ -79,7 +79,7 @@ Quem corre a próxima maratona? Digam qual 👇
 
 📬 A maioria dos corredores treina às cegas — não por preguiça, mas porque a informação está toda espalhada e contraditória.
 
-Todas as semanas resumimos o que interessa: fisiologia, periodização, prevenção de lesões — sem achismo, sem jargão académico a mais. 3 artigos científicos por semana, grátis.
+Todas as semanas resumimos o que interessa: fisiologia, periodização, prevenção de lesões — sem achismo, sem jargão académico a mais. artigos científicos todas as semanas, grátis.
 
 👉 Assina a newsletter: www.performancerunning.pt (cancelas quando quiseres)
 

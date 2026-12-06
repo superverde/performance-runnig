@@ -189,7 +189,7 @@ export default function ModalidadesPage() {
             <span className="text-brand-green">CONHECIMENTO</span>
           </h2>
           <p className="text-white/40 text-sm leading-relaxed max-w-xl mx-auto mb-8">
-            2 novos artigos publicados todos os dias — fisiologia, treino, nutrição,
+            Novos artigos publicados todos os dias — fisiologia, treino, nutrição,
             biomecânica e psicologia desportiva aplicados à corrida.
           </p>
           <Link
