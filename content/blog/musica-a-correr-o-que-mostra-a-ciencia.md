@@ -26,7 +26,7 @@ Terry e colaboradores (2020) juntaram numa meta-análise 139 estudos, com 598 ta
 - **Prazer e estado afetivo:** o maior efeito (g = 0,48). Com música, as pessoas sentiram-se melhor durante a atividade.
 - **Desempenho físico:** efeito positivo pequeno a moderado (g = 0,31).
 - **Esforço percebido:** redução pequena (g = 0,22).
-- **Consumo de oxigénio:** melhoria pequena (g = 0,15).
+- **Consumo de oxigénio:** efeito favorável pequeno (g = 0,15), com um intervalo de confiança largo.
 - **Frequência cardíaca:** sem efeito significativo (g = 0,07).
 
 Dito de outra forma: o ganho mais claro está em como te sentes. No rendimento há ajuda, mas modesta, e nenhum destes números substitui treino.

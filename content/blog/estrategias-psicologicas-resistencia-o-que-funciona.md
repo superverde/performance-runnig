@@ -5,7 +5,7 @@ category: "Psicologia"
 excerpt: "Visualização, diálogo interno ou objetivos? Vê que estratégias psicológicas têm apoio na investigação para melhorar o desempenho em provas de resistência."
 keyword: "estratégias psicológicas"
 keywords: ["psicologia da corrida", "diálogo interno", "visualização", "definição de objetivos", "esforço percebido"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "Que estratégia psicológica tem mais apoio científico para provas de resistência?"
     a: "Uma revisão sistemática de McCormick e colaboradores (2015) encontrou apoio consistente para o uso de imagética (visualização), diálogo interno e definição de objetivos para melhorar o desempenho em esforços de resistência."

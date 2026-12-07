@@ -6,7 +6,7 @@ excerpt: "A ASICS Novablast 6 é uma sapatilha de estrada para treino diário, c
 seoTitle: "ASICS Novablast 6: Para Quem É e Para Que Serve"
 keyword: "ASICS Novablast 6"
 keywords: ["Novablast 6 review", "sapatilhas treino diário", "Novablast 6 drop", "Novablast 6 vale a pena"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Para que serve a ASICS Novablast 6?"
     a: "Segundo a i-Run, é uma sapatilha de estrada versátil, adequada a iniciantes e corredores regulares, para treinos de resistência e sessões mais rápidas, de corridas leves até à maratona."
@@ -30,7 +30,7 @@ Segundo a página oficial da ASICS:
 
 - **Espuma:** a entressola combina a espuma FF Blast Max, descrita como energética, com um «trampolim» de FF Turbo² (a ASICS chama-lhe FF Turbo Squared) na zona do antepé, para aterragens mais suaves e mais impulso.
 - **Drop:** 8 mm.
-- **Peso:** 253 g (varia com o tamanho).
+- **Peso:** 253 g no modelo de homem (varia com o tamanho e a versão).
 - **Amortecimento:** alto.
 - **Tipo de apoio:** neutro.
 - **Piso:** borracha ASICSGRIP na zona do antepé, para mais tração.
@@ -64,5 +64,5 @@ A ASICS Novablast 6 é uma sapatilha neutra de estrada para treino diário, com 
 ## Fontes
 
 1. i-Run. ASICS Novablast: sapatilhas com máxima impulsão. https://www.i-run.pt/asics/asics-novablast/
-2. ASICS. NOVABLAST 6 (página do produto, drop, peso, tecnologia). https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-401.html
+2. ASICS. NOVABLAST 6 (página do produto, drop, peso, tecnologia). https://www.asics.com/us/en-us/novablast-6/p/ANA_1011C243-100.html
 3. RunRepeat. ASICS Novablast 6: testes de laboratório. https://runrepeat.com/uk/asics-novablast-6

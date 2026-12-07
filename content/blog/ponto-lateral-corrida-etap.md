@@ -6,7 +6,7 @@ excerpt: "Cerca de 70% dos corredores já sentiram a dor de lado em treino ou pr
 seoTitle: "Ponto Lateral a Correr: Causas e Como Evitar"
 keyword: "ponto lateral a correr"
 keywords: ["dor de lado a correr", "ETAP corrida", "dor abdominal durante o exercício", "como evitar o ponto"]
-readTime: 4
+readTime: 5
 faqs:
   - q: "Porque me dói o lado quando corro?"
     a: "Ninguém sabe ao certo. A revisão de Morton e Callister (2015) considera que a hipótese que melhor explica as características é a irritação do peritoneu parietal, mas os próprios autores a descrevem como especulativa."
@@ -22,11 +22,11 @@ Estás a meio de uma rodagem, a respirar bem, e de repente uma pontada no lado o
 
 A revisão de Morton e Callister (2015), a mais completa que encontrámos sobre o tema, reúne os estudos de prevalência. Cerca de 70% dos corredores relataram ter sentido esta dor no último ano. Numa única prova, estima-se que cerca de 1 em cada 5 participantes a sinta, com valores entre 17% e 27% consoante o estudo.
 
-Um estudo anterior dos mesmos autores, com praticantes de vários desportos, concluiu que o ponto foi cerca de 10 vezes mais frequente na corrida do que no ciclismo. Treinar com mais frequência associou-se a sentir o ponto menos vezes, mas não o elimina.
+Um estudo anterior dos mesmos autores, com 965 praticantes de seis desportos, concluiu que o ponto foi cerca de 10 vezes mais frequente na corrida do que no ciclismo. Segundo a revisão, as pessoas em melhor forma relatam o ponto menos vezes, embora com intensidade semelhante: o treino pode ajudar, mas não o elimina.
 
 ## Como é e a quem acontece
 
-- **Localização:** em cerca de 80% dos casos a dor é bem localizada, mais habitual na zona média do abdómen, ao longo da margem das costelas.
+- **Localização:** em cerca de 80% dos casos a dor é bem localizada, mais habitual na zona média a superior do abdómen, ao longo da margem das costelas.
 - **Lado:** o lado direito pode ser até duas vezes mais afetado, embora em jovens o esquerdo possa ser mais frequente.
 - **Ombro:** em parte dos casos, na ordem dos 14% a 23% consoante o estudo, a dor estende-se à ponta do ombro.
 - **Sensação:** quando é intensa, é aguda, tipo facada. Quando é leve, parece uma cãibra ou um puxão.

@@ -2,10 +2,10 @@
 title: "Treino Intervalado: As Nove Variáveis Que Podes Ajustar"
 date: '2026-12-02'
 category: "Treino"
-excerpt: "Intensidade, duração, pausas, repetições e séries. Vê as nove variáveis do treino intervalado de alta intensidade e como pensar em cada uma antes de treinares."
+excerpt: "Intensidade, duração, pausas, repetições e séries. Vê as nove variáveis do treino intervalado de alta intensidade e como pensar em cada uma."
 keyword: "treino intervalado"
 keywords: ["HIIT corrida", "variáveis do treino intervalado", "tempo perto do VO2máx", "intervalos de alta intensidade"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "Quais são as nove variáveis do treino intervalado de alta intensidade?"
     a: "Segundo Buchheit e Laursen (2013): a intensidade e a duração do intervalo de esforço, a intensidade e a duração do intervalo de recuperação, a modalidade de exercício, o número de repetições, o número de séries, e a duração e a intensidade da recuperação entre séries."
@@ -43,13 +43,13 @@ Uma estratégia comum é acumular tempo perto do consumo máximo de oxigénio (V
 
 ## O que diz a evidência sobre a intensidade
 
-Midgley e colaboradores (2006) analisaram qual é a intensidade ideal para melhorar o VO2máx em corredores de fundo. A conclusão é prudente: faltam estudos de treino bem controlados. Os autores argumentam que o estímulo para a adaptação aumenta com a intensidade até ao VO2máx e que, por isso, treinar perto do VO2máx pode ser a intensidade mais eficaz. Para corredores bem treinados, que já esgotaram os ganhos de intensidades submáximas, provavelmente são necessárias percentagens elevadas do VO2máx para continuar a evoluir. Notam também que intensidades mais baixas podem induzir adaptações semelhantes, porque o estímulo pode ser mantido durante mais tempo.
+Midgley e colaboradores (2006) analisaram qual é a intensidade ideal para melhorar o VO2máx em corredores de fundo. A conclusão é prudente: faltam estudos de treino bem controlados. Os autores argumentam que o estímulo para a adaptação aumenta com a intensidade até ao VO2máx e que, por isso, treinar perto do VO2máx pode ser a intensidade mais eficaz. Para corredores bem treinados, que já esgotaram os ganhos de intensidades submáximas, provavelmente são necessárias percentagens elevadas do VO2máx para continuar a evoluir. Notam também que intensidades mais baixas podem induzir adaptações semelhantes, porque o estímulo pode ser mantido durante mais tempo, mas que isso provavelmente só se aplica a corredores moderadamente treinados.
 
 Laursen (2010) compara alta intensidade e alto volume em atletas de provas intensas. Refere que um período curto de seis a oito sessões intervaladas, ao longo de duas a quatro semanas, pode melhorar em 2 a 4% o desempenho em esforços intensos em atletas bem treinados, e que o treino de alto volume também induz adaptações metabólicas importantes. O autor admite que continua por esclarecer como combinar os dois da melhor forma. Para saber mais, lê [volume vs intensidade](/blog/volume-vs-intensidade-corrida) e [treino polarizado vs limiar](/blog/treino-polarizado-vs-limiar-evidencia).
 
 ## Como usar isto no teu treino
 
-Os estudos não dão uma receita única, mas permitem algumas ideias práticas, que são sugestões minhas e não resultados dos estudos:
+Os estudos não dão uma receita única, mas permitem algumas ideias práticas, que são sugestões de treino e não resultados diretos dos estudos:
 
 - **Define primeiro o objetivo da sessão.** Queres trabalhar perto do VO2máx, a tolerância ao lactato, a velocidade ou a economia?
 - **Muda uma variável de cada vez.** Assim percebes o efeito de cada alteração.
@@ -58,7 +58,7 @@ Os estudos não dão uma receita única, mas permitem algumas ideias práticas, 
 
 ## Limitações
 
-As revisões citadas discutem fisiologia e resultados agudos e de curto prazo. O estudo de Laursen refere-se a atletas bem treinados em provas intensas (de cerca de um a oito minutos), e as conclusões não se transferem automaticamente para maratonas. Midgley e colaboradores sublinham que faltam estudos controlados que identifiquem a intensidade ideal. Toma estas informações como ponto de partida.
+As revisões citadas discutem fisiologia e resultados agudos e de curto prazo. A revisão de Laursen refere-se a atletas bem treinados em provas intensas e curtas, como o remo olímpico, a natação, a canoagem e as provas de pista de atletismo e ciclismo, e as conclusões não se transferem automaticamente para maratonas. Midgley e colaboradores sublinham que faltam estudos controlados que identifiquem a intensidade ideal. Toma estas informações como ponto de partida.
 
 ## Em resumo
 

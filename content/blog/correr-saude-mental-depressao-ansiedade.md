@@ -6,7 +6,7 @@ excerpt: "Uma revisão de 97 revisões concluiu que a atividade física melhora 
 seoTitle: "Correr e Saúde Mental: Depressão e Ansiedade"
 keyword: "correr e saúde mental"
 keywords: ["correr e depressão", "correr e ansiedade", "exercício e saúde mental", "benefícios psicológicos da corrida"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "Correr trata a depressão?"
     a: "A atividade física reduziu os sintomas de depressão em adultos numa revisão de revisões (Singh e colaboradores, 2023), mas isso não substitui o acompanhamento de um profissional de saúde. Se achas que estás deprimido, fala com o teu médico."
@@ -32,11 +32,11 @@ O sinal negativo quer dizer que os sintomas diminuíram. São efeitos médios, d
 
 ## O que a revisão diz sobre intensidade e duração
 
-Intensidades mais altas associaram-se a maiores melhorias nos sintomas. E as intervenções mais longas tiveram efeitos menores do que as de duração curta a média. Os autores avaliaram vários tipos de atividade física, incluindo exercício aeróbio como caminhar e correr. A corrida, sozinha, não foi o objeto desta análise.
+Intensidades mais altas associaram-se a maiores melhorias nos sintomas. E as intervenções mais longas tiveram efeitos menores do que as de duração curta a média. Os autores compararam vários tipos de atividade física (exercício aeróbio, treino de força, treino misto e atividades de corpo e mente, como o yoga) e todos foram eficazes. Na depressão, o maior efeito mediano foi o do treino de força. A corrida, sozinha, não foi o objeto desta análise.
 
 ## E a corrida em particular?
 
-Oswald e colaboradores (2020) fizeram uma revisão de âmbito (*scoping review*) sobre corrida e saúde mental. Este tipo de revisão serve para mapear o que existe na literatura, não para calcular o efeito médio de um tratamento. Os autores notaram que não existia um panorama deste tema nas três décadas anteriores e identificaram uma literatura extensa, o que mostra que há muito para estudar. Não nos dá, porém, um número para dizer quanto a corrida melhora a depressão.
+Oswald e colaboradores (2020) fizeram uma revisão de âmbito (*scoping review*) sobre corrida e saúde mental. Este tipo de revisão serve para mapear o que existe na literatura, não para calcular o efeito médio de um tratamento. Os autores notaram que não existia um panorama deste tema nas três décadas anteriores e incluíram 116 estudos. Concluíram que sessões de corrida de durações e intensidades variadas, e programas de corrida, podem melhorar o humor e a saúde mental. Nos estudos transversais encontraram associações diversas, incluindo algumas negativas, como a dependência do exercício. Apontaram também limitações: falta de grupos de controlo e pouca diversidade nos participantes. Esta revisão não nos dá, porém, um número para dizer quanto a corrida melhora a depressão.
 
 Ou seja, para a corrida em concreto temos boas indicações, mas as provas mais sólidas são para a atividade física em geral. Se gostas de correr, é uma forma plausível de a praticares. Isso não quer dizer que seja melhor do que nadar, andar de bicicleta ou treinar força.
 

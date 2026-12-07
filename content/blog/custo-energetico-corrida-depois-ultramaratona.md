@@ -5,7 +5,7 @@ category: "Trail Running"
 excerpt: "Depois de uma ultra, correr custa mais energia? Dois estudos mostram resultados opostos sobre o custo energético da corrida, consoante o terreno e a prova."
 keyword: "custo energético da corrida"
 keywords: ["economia de corrida em ultramaratona", "mecânica da corrida e fadiga", "rigidez da perna", "ultra trail e eficiência"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "O custo energético da corrida aumenta sempre depois de uma ultramaratona?"
     a: "Não. Numa ultramaratona de montanha de 43 km a subir, o custo energético aumentou 8,7% no fim da prova. Numa ultra de 330 km, o custo energético da subida diminuiu depois da prova. Os contextos, os métodos e os terrenos eram diferentes."

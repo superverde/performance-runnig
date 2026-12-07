@@ -5,7 +5,7 @@ category: "Recuperação"
 excerpt: "O exercício moderado associa-se a menos infeções respiratórias, mas cargas muito altas pedem cuidado. Vê o que diz a ciência e como gerir o treino no inverno."
 keyword: "corrida e imunidade"
 keywords: ["infeções respiratórias corredores", "treinar no inverno", "sistema imunitário e exercício", "constipação e treino"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Correr reforça o sistema imunitário?"
     a: "A revisão de Nieman e Wentz (2019) refere uma relação inversa entre o treino moderado e o risco de doença. Não significa que quem corre fique imune a constipações."

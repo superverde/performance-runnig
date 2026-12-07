@@ -5,10 +5,10 @@ category: "Trail Running"
 excerpt: "A diferença entre homens e mulheres nas ultramaratonas diminui? Vê o que mostra um estudo de provas com participação comparável de ambos os sexos."
 keyword: "homens e mulheres nas ultramaratonas"
 keywords: ["diferenças de desempenho entre sexos", "mulheres em ultra trail", "ultramaratona 100 milhas", "participação feminina"]
-readTime: 5
+readTime: 3
 faqs:
   - q: "Os homens são sempre mais rápidos do que as mulheres em ultramaratonas?"
-    a: "Em provas de 100 m à maratona, os homens superam as mulheres em cerca de 7 a 14%, segundo os autores do estudo. Numa prova de 100 milhas com participação comparável de ambos os sexos, a diferença no tempo médio foi de 3,2% e não foi estatisticamente significativa. Numa prova de 50 milhas, os 10 primeiros homens foram cerca de 85 minutos mais rápidos do que as 10 primeiras mulheres."
+    a: "Não necessariamente. Em duas provas com participação comparável de ambos os sexos, a diferença no tempo global foi de 1,2% nas 50 milhas e de 3,2% nas 100 milhas, sem significado estatístico. Ainda assim, nas 50 milhas os 10 primeiros homens foram cerca de 85 minutos mais rápidos do que as 10 primeiras mulheres."
   - q: "Uma diferença sem significado estatístico quer dizer que não existe?"
     a: "Não. Quer dizer que, com aquele número de participantes, não se pôde afirmar com segurança que a diferença não se deveu ao acaso. Em amostras pequenas, uma diferença real pode não atingir significado estatístico."
   - q: "Estes resultados servem para planear o meu treino?"
@@ -21,24 +21,25 @@ Quando se fala de homens e mulheres nas ultramaratonas, quase sempre se ouve a m
 
 Nas corridas de ultra-resistência, o número de mulheres inscritas costuma ser bastante inferior ao de homens. Isto distorce a comparação dos melhores resultados. Se um grupo tem muito mais participantes do que o outro, é mais provável que os extremos (os mais rápidos) estejam nesse grupo, só pelo efeito do tamanho da amostra, independentemente de qualquer diferença biológica ou comportamental.
 
-Para testar isto, Tiller e Illidi (2024) procuraram provas em que homens e mulheres participassem em números comparáveis. Os autores recordam, na introdução do estudo, que nas provas de 100 m à maratona os homens superam as mulheres em cerca de 7 a 14%.
+Para testar isto, Tiller e Illidi (2024) procuraram provas em que homens e mulheres participassem em números comparáveis.
 
 ## O que foi estudado
 
-O estudo analisou duas ultramaratonas, uma de 50 milhas, com 116 corredores à partida, e outra de 100 milhas, com 146 corredores à partida. No conjunto, cerca de 52% dos participantes eram mulheres.
+O estudo analisou duas ultramaratonas, uma de 50 milhas, com 116 corredores à partida, e outra de 100 milhas, com 146 corredores à partida. No conjunto, cerca de 52% dos participantes eram mulheres. Terminaram 96 corredores nas 50 milhas (46% mulheres) e 91 nas 100 milhas (45% mulheres).
 
 ## O que foi encontrado
 
 - **Prova de 100 milhas.** O tempo médio de chegada foi de aproximadamente 31,6 horas e não houve diferença significativa entre sexos (3,2% de diferença no tempo médio). Também não houve diferença significativa entre os 10 primeiros homens e as 10 primeiras mulheres (4,4%).
-- **Prova de 50 milhas.** Os 10 primeiros homens terminaram cerca de 85 minutos antes das 10 primeiras mulheres, uma diferença de 13,8%, com significado estatístico por pouca margem (p = 0,045).
+- **Prova de 50 milhas.** No conjunto dos participantes, também não houve diferença significativa entre sexos (1,2%). Mas os 10 primeiros homens terminaram cerca de 85 minutos antes das 10 primeiras mulheres, uma diferença de 13,8%, com significado estatístico por pouca margem (p = 0,045).
+- **Idade e sexo** não permitiram prever o tempo final em nenhuma das provas.
 
-Os autores concluem que a diferença de desempenho entre os sexos se reduz de forma marcante quando homens e mulheres competem em número comparável.
+Os autores concluem que, quando homens e mulheres competem em número comparável, a diferença global de desempenho nas ultramaratonas se reduz para cerca de 1 a 3%, embora os melhores homens mantenham uma vantagem clara na distância mais curta.
 
 ## Como ler estes números
 
 **1. "Sem significado estatístico" não é "sem diferença".** Com cerca de 146 corredores, uma diferença real de 3 ou 4% pode não atingir o limiar estatístico. O que se pode dizer é que os dados são compatíveis com uma diferença pequena nesta prova.
 
-**2. Os dois resultados não apontam para o mesmo lado.** Na prova de 50 milhas, o grupo da frente mostrou uma diferença de 13,8%, próxima da descrita em distâncias curtas. Isto lembra que a tendência observada na de 100 milhas não é uma regra que se aplique a todas as provas.
+**2. A frente da corrida conta outra história.** Na prova de 50 milhas, a diferença global foi mínima, mas o grupo da frente mostrou uma diferença de 13,8%. Isto lembra que olhar para todos os participantes e olhar só para os mais rápidos pode levar a conclusões diferentes.
 
 **3. O estudo descreve desempenho, não causas.** Não explica se as diferenças se devem a fisiologia, a ritmo, a experiência, a nutrição, a motivação ou a outros fatores.
 
@@ -52,8 +53,8 @@ Em qualquer dos casos, o que decide o teu desempenho é o teu treino, a tua recu
 
 ## Em resumo
 
-Comparar homens e mulheres só faz sentido com participações semelhantes, e nessas condições a diferença numa prova de 100 milhas foi pequena e sem significado estatístico, enquanto na de 50 milhas se aproximou da descrita noutras distâncias. É uma pista interessante, não uma conclusão definitiva, e não diz nada sobre o que é possível para cada pessoa.
+Comparar homens e mulheres só faz sentido com participações semelhantes, e nessas condições a diferença global foi pequena e sem significado estatístico nas duas provas, enquanto entre os 10 primeiros das 50 milhas os homens mantiveram uma vantagem clara. É uma pista interessante, não uma conclusão definitiva, e não diz nada sobre o que é possível para cada pessoa.
 
 ## Referências Científicas
 
-1. Tiller, N. B., & Illidi, C. R. (2024). Sex differences in ultramarathon performance in races with comparable numbers of males and females. *Applied Physiology, Nutrition, and Metabolism*, 49(8), 1129-1136. https://doi.org/10.1139/apnm-2024-0051
+1. Tiller, N. B., & Illidi, C. R. (2024). Sex differences in ultramarathon performance in races with comparable numbers of males and females. *Applied Physiology, Nutrition, and Metabolism*, 49(8). PMID: 38684111.

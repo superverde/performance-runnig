@@ -2,10 +2,10 @@
 title: "Recuperação no Treino: O Que Dizem o Consenso de Especialistas e as Revisões"
 date: '2026-12-02'
 category: "Recuperação"
-excerpt: "A recuperação no treino é onde se consolidam as adaptações. Vê o que dizem o consenso de 2018 e as revisões sobre equilíbrio, monitorização e individualização."
+excerpt: "A recuperação no treino consolida as adaptações. Vê o que dizem o consenso de 2018 e as revisões sobre equilíbrio, monitorização e individualização."
 keyword: "recuperação no treino"
 keywords: ["equilíbrio entre stress e recuperação", "monitorizar a fadiga", "recuperar entre treinos", "sub-recuperação"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "Existe um marcador único que diga se estou recuperado?"
     a: "Não. A revisão de Halson (2014) refere que poucos marcadores têm forte evidência científica e que ainda não há um marcador único e definitivo. Uma combinação simples de indicadores, acompanhada ao longo do tempo, é mais útil do que um valor isolado."
@@ -55,7 +55,7 @@ Mais detalhe em [monitorizar o treino sem complicar](/blog/monitorizar-treino-se
 
 ## Individualizar
 
-Bishop e colaboradores sublinham que é preciso atenção à resposta individual aos tratamentos de recuperação, e Halson destaca que a individualização não pode ser exagerada. Dois corredores com o mesmo plano podem precisar de tempos diferentes para recuperar, por idade, historial de treino, sono, stress e outras exigências.
+Bishop e colaboradores sublinham que é preciso atenção à resposta individual aos tratamentos de recuperação, e Halson destaca que nunca é demais sublinhar a importância da individualização. Dois corredores com o mesmo plano podem precisar de tempos diferentes para recuperar, por idade, historial de treino, sono, stress e outras exigências.
 
 ## O que fazer na prática
 

@@ -10,7 +10,7 @@ faqs:
   - q: "Correr gasta os joelhos?"
     a: "As revisões disponíveis não mostram que a corrida recreativa esteja associada a mais artrose. A qualidade da evidência é limitada e não permite garantias individuais."
   - q: "E os atletas de competição?"
-    a: "Alentorn-Geli e colaboradores (2017) encontraram uma prevalência de artrose da anca e do joelho de 13,3% em corredores competitivos de elite ou internacionais, contra 3,5% em corredores recreativos e 10,2% em controlos não corredores."
+    a: "Alentorn-Geli e colaboradores (2017) encontraram uma prevalência de artrose da anca e do joelho de 13,3% em corredores competitivos de elite ou internacionais, contra 3,5% em corredores recreativos e 10,2% em controlos não corredores. Ainda assim, as razões de probabilidades face aos controlos não foram estatisticamente significativas."
   - q: "Posso correr se já tenho artrose?"
     a: "Os estudos citados não respondem a essa pergunta. A decisão deve ser tomada com o teu médico ou fisioterapeuta."
 ---
@@ -29,9 +29,11 @@ A prevalência encontrada foi:
 
 Para o amador, é uma notícia tranquilizadora. Para o nível competitivo mais alto, a prevalência foi maior. Repara que «competitivo», aqui, não é quem faz a corrida de São Silvestre: é alto nível.
 
+Há um pormenor importante: quando os autores calcularam as razões de probabilidades em relação aos controlos, nem o valor dos recreativos (0,86) nem o dos competitivos (1,34) foram estatisticamente significativos, porque os intervalos de confiança incluíam o 1. As diferenças de prevalência apontam numa direção, mas não chegam para afirmar com segurança que um grupo tem mais ou menos risco. Os próprios autores sublinham que não é possível tirar conclusões de causa e que fatores como lesões anteriores podem confundir os resultados.
+
 ## Segunda meta-análise: só o joelho
 
-Timmins e colaboradores (2017) estudaram a relação entre correr e desenvolver artrose do joelho. Concluíram, com evidência de qualidade moderada a baixa, que não encontraram associação com o diagnóstico. A meta-análise dos estudos sobre cirurgia por artrose sugeriu até um menor risco nos corredores (razão de probabilidades 0,46).
+Timmins e colaboradores (2017) estudaram a relação entre correr e desenvolver artrose do joelho, a partir de 15 estudos. Os resultados sobre o diagnóstico de artrose foram contraditórios: a evidência, de qualidade moderada a baixa, apontava tanto para ausência de associação como para uma associação positiva. Já a meta-análise dos estudos sobre cirurgia por artrose do joelho sugeriu um menor risco nos corredores (razão de probabilidades 0,46). Os autores concluíram que não era possível determinar o papel da corrida na artrose do joelho e pediram estudos prospetivos bem desenhados.
 
 ## O que não podemos concluir
 

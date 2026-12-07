@@ -6,7 +6,7 @@ excerpt: "Num estudo com 55 137 adultos seguidos 15 anos, correr menos de 51 min
 seoTitle: "Correr 5 a 10 Minutos por Dia: O Que Diz o Estudo"
 keyword: "correr poucos minutos por dia"
 keywords: ["quanto correr por semana para a saúde", "correr 10 minutos por dia", "mortalidade e corrida", "estudo Cooper Clinic"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Correr 10 minutos por dia faz diferença?"
     a: "No estudo de Lee e colaboradores (2014), correr menos de 51 minutos por semana associou-se a menor risco de morte em comparação com não correr. É uma associação observada, não uma prova de causa."
@@ -38,7 +38,7 @@ Em termos práticos, falamos de uns 5 a 10 minutos por dia, a um ritmo lento. Fo
 
 ## Quem corre de forma persistente ganha mais
 
-Os autores também olharam para a mudança de hábitos ao longo do tempo. Os corredores persistentes, que continuaram a correr entre avaliações, tiveram o maior benefício. Ou seja, mais do que a dose de um dia, conta manter o hábito. Se precisas de ajuda nisso, vê [como criar o hábito de correr](/blog/como-criar-habito-de-correr).
+Os autores também olharam para a mudança de hábitos ao longo do tempo. Os corredores persistentes, que continuaram a correr entre avaliações, tiveram o maior benefício: em comparação com quem nunca correu, um risco 29% menor de morte por todas as causas e 50% menor de morte cardiovascular. Ou seja, mais do que a dose de um dia, conta manter o hábito. Se precisas de ajuda nisso, vê [como criar o hábito de correr](/blog/como-criar-habito-de-correr).
 
 ## Como encaixa com outros dados
 

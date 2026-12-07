@@ -5,7 +5,7 @@ category: "Trail Running"
 excerpt: "Quanta força perdem as pernas numa ultramaratona de montanha? Vê o que dois estudos mostram sobre a fadiga neuromuscular e o tempo de recuperação."
 keyword: "fadiga neuromuscular"
 keywords: ["ultramaratona de montanha", "perda de força ultra trail", "fadiga central e periférica", "recuperação após ultra"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "O que é a fadiga neuromuscular?"
     a: "É a diminuição da força ou da potência máxima de um músculo ou grupo de músculos, quer a tarefa possa ou não continuar a ser executada. Pode ter origem no sistema nervoso (menor ativação voluntária) e no próprio músculo."
@@ -30,7 +30,7 @@ Nas ultramaratonas os dois mecanismos podem estar presentes ao mesmo tempo.
 
 Millet e colaboradores (2011) estudaram uma ultramaratona de montanha de 166 km com 9500 metros de desnível positivo e negativo. Avaliaram a função neuromuscular e marcadores de lesão muscular e de inflamação em corredores experientes, antes e logo após a prova (22 corredores), e ainda 2, 5, 9 e 16 dias depois (11 corredores).
 
-Os resultados mostraram alterações marcadas. A proteína C reativa, um marcador de inflamação, subiu de valores inferiores a 2,0 mg/L para uma média de 37,7 mg/L nas análises feitas após a prova. Os autores concluíram que as alterações da função neuromuscular foram multifatoriais e incluíram falha do acoplamento excitação-contração, algo que não tinha sido descrito antes depois de corrida prolongada. A boa notícia é que, cerca de duas semanas depois, a capacidade de força máxima tinha voltado aos valores de base.
+Os resultados mostraram alterações marcadas. A contração voluntária máxima desceu cerca de 35% nos extensores do joelho e 39% nos flexores plantares, com uma parte importante dessa perda atribuída à menor ativação voluntária, sobretudo nos extensores do joelho. A proteína C reativa, um marcador de inflamação, subiu de valores inferiores a 2,0 mg/L para uma média de 37,7 mg/L nas análises feitas após a prova. Os autores concluíram que as alterações da função neuromuscular foram multifatoriais e incluíram falha do acoplamento excitação-contração, algo que não tinha sido descrito antes depois de corrida prolongada. A boa notícia é que, cerca de duas semanas depois, a capacidade de força máxima tinha voltado aos valores de base.
 
 ## A prova de 330 km
 

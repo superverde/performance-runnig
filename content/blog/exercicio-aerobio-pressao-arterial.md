@@ -6,7 +6,7 @@ excerpt: "Uma meta-análise de 93 ensaios mostra que o treino de endurance baixa
 seoTitle: "Exercício Aeróbio e Pressão Arterial: Meta-análise"
 keyword: "exercício e pressão arterial"
 keywords: ["correr baixa a tensão", "hipertensão e exercício", "treino de endurance", "saúde cardiovascular"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Correr baixa a tensão arterial?"
     a: "Na meta-análise de Cornelissen e Smart (2013), o treino de endurance reduziu a pressão sistólica em 3,5 mmHg e a diastólica em 2,5 mmHg, em média. A redução foi maior em quem tinha hipertensão."
