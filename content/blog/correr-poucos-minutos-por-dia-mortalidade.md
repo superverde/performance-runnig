@@ -1,6 +1,6 @@
 ---
 title: "Correr 5 a 10 Minutos por Dia Chega? O Que Mostra o Estudo de Dallas"
-date: 'PENDENTE'
+date: '2026-12-07'
 category: "Fisiologia"
 excerpt: "Num estudo com 55 137 adultos seguidos 15 anos, correr menos de 51 minutos por semana já se associou a menor mortalidade. Vê os números e os limites."
 seoTitle: "Correr 5 a 10 Minutos por Dia: O Que Diz o Estudo"

@@ -1,6 +1,6 @@
 ---
 title: "ASICS Novablast 6: Para Quem É e Para Que Serve"
-date: 'PENDENTE'
+date: '2026-12-07'
 category: "Equipamento"
 excerpt: "A ASICS Novablast 6 é uma sapatilha de estrada para treino diário, com 8 mm de drop e espuma FF Blast Max. Vê para quem serve e o que confirmar."
 seoTitle: "ASICS Novablast 6: Para Quem É e Para Que Serve"
