@@ -1,6 +1,6 @@
 ---
 title: 'Nike Pegasus 42: Para Quem É e Para Que Serve'
-date: PENDENTE
+date: '2026-12-08'
 category: Equipamento
 excerpt: A Nike Pegasus 42 tem 10 mm de drop e unidade Air Zoom, e a i-Run indica-a para treino diário. Vê para quem serve e o que confirmar antes de comprar.
 seoTitle: 'Nike Pegasus 42: Para Quem É e Para Que Serve'

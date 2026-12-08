@@ -1,6 +1,6 @@
 ---
 title: "Treino de Força e Prevenção de Lesões: O Que Mostra a Meta-análise"
-date: 'PENDENTE'
+date: '2026-12-08'
 category: "Lesões"
 excerpt: "Numa meta-análise de 25 ensaios, o treino de força reduziu as lesões desportivas a menos de um terço e o alongamento não teve efeito. Vê os números."
 seoTitle: "Treino de Força e Prevenção de Lesões: Meta-análise"
