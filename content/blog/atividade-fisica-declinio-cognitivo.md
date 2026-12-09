@@ -1,6 +1,6 @@
 ---
 title: "Atividade Física e Declínio Cognitivo: O Que Dizem as Meta-análises"
-date: 'PENDENTE'
+date: '2026-12-09'
 category: "Fisiologia"
 excerpt: "Duas meta-análises ligam níveis mais altos de atividade física a menor risco de declínio cognitivo. Vê os números, os limites e o que isto não prova."
 seoTitle: "Atividade Física e Declínio Cognitivo: Meta-análises"

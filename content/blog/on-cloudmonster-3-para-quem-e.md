@@ -1,6 +1,6 @@
 ---
 title: 'On Cloudmonster 3: Para Quem É e Para Que Serve'
-date: PENDENTE
+date: '2026-12-09'
 category: Equipamento
 excerpt: A On Cloudmonster 3 tem amortecimento máximo, 6 mm de drop e placa Speedboard. Vê para quem serve segundo a i-Run e o que confirmar antes de comprar.
 seoTitle: 'On Cloudmonster 3: Para Quem É e Para Que Serve'
