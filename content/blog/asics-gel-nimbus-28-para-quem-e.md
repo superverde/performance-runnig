@@ -1,6 +1,6 @@
 ---
 title: 'ASICS Gel-Nimbus 28: Para Quem É e Para Que Serve'
-date: PENDENTE
+date: '2026-12-10'
 category: Equipamento
 excerpt: A ASICS Gel-Nimbus 28 tem 8 mm de drop, FlyteFoam Blast+ e PureGEL no calcanhar. Vê para quem serve segundo a i-Run e o que confirmar antes de comprar.
 seoTitle: 'ASICS Gel-Nimbus 28: Para Quem É e Para Que Serve'

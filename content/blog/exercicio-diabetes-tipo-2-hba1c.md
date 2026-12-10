@@ -1,6 +1,6 @@
 ---
 title: "Exercício e Diabetes Tipo 2: Quanto Baixa a HbA1c, Segundo a Meta-análise"
-date: 'PENDENTE'
+date: '2026-12-10'
 category: "Fisiologia"
 excerpt: "Uma meta-análise de 47 ensaios com 8538 pessoas com diabetes tipo 2 mostrou que o exercício estruturado baixa a HbA1c. Vê quanto e com que treino."
 seoTitle: "Exercício e Diabetes Tipo 2: Quanto Baixa a HbA1c"
