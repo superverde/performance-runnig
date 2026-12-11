@@ -5,46 +5,90 @@ category: "Equipamento"
 excerpt: "O Stryd mede a potência de corrida em watts. Vê se vale a pena, como treinar por potência e em que casos é melhor do que o ritmo ou a FC."
 keyword: "stryd"
 keywords: ["medidor de potência corrida", "potência na corrida", "stryd vale a pena"]
-readTime: 4
+readTime: 6
+faqs:
+  - q: "O Stryd mede a potência real que produzo a correr?"
+    a: "Não exatamente. Os estudos mostram que o Stryd subestima a potência absoluta face a plataformas de força, mas os seus valores acompanham bem o consumo de oxigénio. Serve sobretudo para comparares os teus próprios esforços ao longo do tempo."
+  - q: "Preciso de um Stryd se o meu relógio Garmin já mostra potência?"
+    a: "Não é obrigatório. Muitos relógios Garmin recentes calculam a potência de corrida a partir dos sensores do pulso. Num estudo com cinco tecnologias, o Stryd foi a mais repetível e a que melhor acompanhou o consumo de oxigénio, por isso faz mais sentido se queres treinar a sério por potência."
+  - q: "Para quem vale mais a pena treinar por potência?"
+    a: "Para quem treina em percursos com subidas e descidas, com vento ou em trail, onde o ritmo engana, e para quem quer controlar esforços curtos onde a frequência cardíaca reage com atraso. Para correr fácil em plano, o ritmo e a sensação de esforço chegam."
 ---
 
-# Medidores de Potência de Corrida (Stryd): Vale a Pena?
+A potência de corrida, medida em watts, promete aquilo que o ritmo e a frequência cardíaca nem sempre dão: uma medida imediata do esforço que tem em conta subidas, descidas e vento. O Stryd é o medidor mais estudado. Mas vale a pena comprá-lo? Depende do que queres medir, de onde corres e de quanto confias nos números. Aqui tens o que a ciência diz e o que verificar antes de gastares dinheiro.
 
-## Introdução
+## O que é a potência de corrida
 
-Os medidores de potência de corrida são equipamentos que permitem aos corredores monitorar a sua potência em tempo real, o que pode ser uma ferramenta valiosa para melhorar a eficiência e a eficácia do seu treino. O Stryd é um dos principais fabricantes de medidores de potência de corrida, e muitos corredores questionam se vale a pena investir num desses equipamentos. Neste artigo, vamos explorar os critérios que importam ao escolher um medidor de potência de corrida, as melhores opções disponíveis em 2026 e oferecer um veredicto sobre qual medidor de potência é o mais adequado para diferentes perfis de corredores.
+No ciclismo, a potência mede-se diretamente no pedal ou no cubo. Na corrida não existe um ponto onde a força possa ser medida dessa forma. Os medidores de corrida **estimam** a potência a partir de acelerómetros (e, em alguns casos, de sensores de vento), do teu peso e de modelos matemáticos. Cada marca usa o seu modelo, por isso **os watts de um aparelho não são comparáveis com os de outro**.
 
-## Como Escolher: Critérios Que Importam
+Isto não tira valor à métrica, mas muda a forma de a usar: a potência de corrida é útil para comparares os teus esforços entre si, com o mesmo aparelho, e não como valor absoluto.
 
-Ao escolher um medidor de potência de corrida, há vários critérios a considerar. Em primeiro lugar, é fundamental que o equipamento seja preciso e confiável. Isso significa que o medidor deve ser capaz de detectar a potência do corredor com precisão, mesmo em condições de corrida intensa. Além disso, é importante que o equipamento seja fácil de usar e configure, para que os corredores possam focar no seu treino em vez de se preocupar com o equipamento.
+## O que diz a investigação
 
-Outro critério importante é a compatibilidade do equipamento com diferentes tipos de sapatilhas e equipamentos de corrida. Muitos corredores usam diferentes sapatilhas para diferentes tipos de corrida, e é importante que o medidor de potência seja capaz de se adaptar a essas mudanças. Além disso, é fundamental que o equipamento seja portátil e fácil de transportar, para que os corredores possam levá-lo consigo para diferentes treinos.
+### Validade
 
-Finalmente, é importante considerar o custo do equipamento e se ele se encaixa no orçamento do corredor. Em última análise, o medidor de potência de corrida deve ser uma ferramenta que melhore a eficiência e a eficácia do treino, e não um gasto desnecessário.
+Imbach e colegas (2020) compararam o Stryd com um analisador metabólico, plataformas de força e captura de movimento em seis corredores recreativos, a velocidades entre 8 e 19 km/h. A potência do Stryd acompanhou de perto o consumo de oxigénio, mas **subestimou a potência absoluta**, e a diferença aumentou com a velocidade. O tempo de contacto com o solo e a rigidez da perna foram medidos de forma válida. A amostra era muito pequena, o que limita as conclusões.
 
-👉 **Vê também o nosso artigo sobre as melhores sapatilhas maximalistas para corrida com amortecimento alto: [Melhores Sapatilhas Maximalistas para Corrida com Amortecimento Alto](/blog/melhores-sapatilhas-maximalistas-amortecimento-alto)**
+### Repetibilidade
 
-## As Melhores Opções em 2026
+Cerezuela-Espejo e colegas (2021) testaram cinco tecnologias: o Stryd (com a app e com o relógio), o RunScribe, a potência da Garmin e a da Polar. O Stryd foi o mais repetível e o que melhor se relacionou com o consumo de oxigénio, e os autores consideraram-no a ferramenta mais recomendável das que testaram. As outras mantinham alguma relação com o consumo de oxigénio, mas a baixa repetibilidade levantou dúvidas sobre a sua utilidade.
 
-Existem várias opções de medidores de potência de corrida disponíveis no mercado em 2026. Aqui estão algumas das melhores opções:
+### O panorama geral
 
-* **Stryd Powermeter**: O Stryd Powermeter é um dos principais medidores de potência de corrida disponíveis no mercado. Ele é preciso e confiável, e é fácil de usar e configurar. O Stryd Powermeter é compatível com diferentes tipos de sapatilhas e equipamentos de corrida, e é portátil e fácil de transportar. O preço do Stryd Powermeter varia entre 150€ e 200€.
-* **Garmin HRM-Power**: O Garmin HRM-Power é outro medidor de potência de corrida popular. Ele é preciso e confiável, e é fácil de usar e configurar. O Garmin HRM-Power é compatível com diferentes tipos de sapatilhas e equipamentos de corrida, e é portátil e fácil de transportar. O preço do Garmin HRM-Power varia entre 150€ e 200€.
-* **Polar H10**: O Polar H10 é um medidor de potência de corrida que oferece uma grande precisão e confiabilidade. Ele é fácil de usar e configurar, e é compatível com diferentes tipos de sapatilhas e equipamentos de corrida. O Polar H10 é portátil e fácil de transportar, e o preço varia entre 150€ e 200€.
-* **Suunto 9 Baro**: O Suunto 9 Baro é um relógio de corrida que inclui um medidor de potência de corrida. Ele é preciso e confiável, e é fácil de usar e configurar. O Suunto 9 Baro é compatível com diferentes tipos de sapatilhas e equipamentos de corrida, e é portátil e fácil de transportar. O preço do Suunto 9 Baro varia entre 300€ e 400€.
+Uma revisão de âmbito de Jaén-Carrillo e colegas (2020) concluiu que os medidores de potência de corrida ainda precisam de mais investigação antes de se chegar a uma conclusão definitiva sobre a sua validade e fiabilidade, embora aponte o Stryd como o dispositivo mais fiável e preciso entre os estudados.
 
-👉 **Vê também o nosso artigo sobre a cadência de corrida e biomecânica para prevenir lesões: [Cadência de Corrida e Biomecânica para Prevenir Lesões](/blog/cadencia-corrida-biomecanica-prevencao-lesoes)**
+## Potência, ritmo ou frequência cardíaca?
 
-## Veredicto: Qual Comprar
+- **Ritmo:** é ótimo em plano e sem vento. Em subidas, descidas, terreno técnico e vento forte, engana: o mesmo ritmo pode exigir esforços muito diferentes.
+- **Frequência cardíaca:** reflete a resposta interna do corpo, mas reage com atraso nos esforços curtos e sobe com o calor, a desidratação e a fadiga.
+- **Potência:** reage logo à mudança de esforço e, segundo a Garmin, consegue ter em conta subidas, descidas e vento, ao contrário do ritmo. É uma estimativa externa: não te diz como o corpo está a responder.
 
-Em resumo, o medidor de potência de corrida é uma ferramenta valiosa para melhorar a eficiência e a eficácia do treino. Ao escolher um medidor de potência de corrida, é fundamental considerar a precisão e confiabilidade do equipamento, a compatibilidade com diferentes tipos de sapatilhas e equipamentos de corrida, e o custo do equipamento.
+Na prática, os três complementam-se. Muitos treinadores usam a potência para controlar o esforço em tempo real, a frequência cardíaca para ver a resposta interna e a sensação de esforço como verificação final. Lê também o guia de [zonas de treino por potência](/blog/treinar-por-potencia-corrida-zonas).
 
-Para iniciantes, o Stryd Powermeter é uma boa opção, pois é fácil de usar e configurar e é compatível com diferentes tipos de sapatilhas e equipamentos de corrida. Para corredores mais experientes, o Garmin HRM-Power é uma boa opção, pois oferece uma grande precisão e confiabilidade. Para quem tem um orçamento limitado, o Polar H10 é uma boa opção, pois é preciso e confiável e é fácil de usar e configurar.
+## Opções reais
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+| Opção | Como funciona | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Stryd 5.0** (sapatilha) | Pod de cerca de 8 g preso aos atacadores, com Bluetooth e ANT+; segundo a ficha técnica do the5krunner, tem uma porta que recolhe dados de vento, calor e humidade | O medidor com mais estudos de validade e repetibilidade; funciona com relógios Garmin, Apple, Polar, Coros e Suunto | Custo extra; tens de o mudar de sapatilha; os watts não são comparáveis com os de outras marcas |
+| **Potência no relógio Garmin** | Calculada pelos sensores do relógio ou por um acessório de dinâmica de corrida compatível (Forerunner 165, 255, 955, 965 e outros, segundo os manuais da Garmin) | Não precisas de comprar nada se o teu relógio já a tiver | Num estudo, foi menos repetível do que o Stryd |
 
-## Referências
+Não indicamos preços porque mudam com frequência. Confirma sempre a compatibilidade com o teu relógio na página do fabricante.
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
-3. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+## Vale a pena comprar um Stryd?
+
+**Faz sentido se:**
+- treinas muito em percursos com desnível, com vento ou em trail;
+- queres controlar esforços curtos e intervalos com mais precisão do que a frequência cardíaca permite;
+- vais usar a métrica de forma consistente, com zonas definidas a partir de um teste.
+
+**Provavelmente não precisas se:**
+- corres sobretudo em plano e já controlas bem o esforço com ritmo e frequência cardíaca;
+- és principiante: primeiro, consistência e volume. Aprende a correr fácil pela sensação de esforço e pela frequência cardíaca (vê [como calcular as zonas de frequência cardíaca](/blog/como-calcular-zonas-de-treino-frequencia-cardiaca));
+- o teu relógio já calcula potência e só a queres ver de vez em quando.
+
+## Como começar a treinar por potência
+
+1. **Define uma referência.** Estabelece uma potência de referência (por exemplo, a potência crítica ou de limiar) a partir de um teste ou de treinos recentes, seguindo as indicações da plataforma que usas. Sem esta referência, as zonas não fazem sentido.
+2. **Usa sempre o mesmo aparelho.** Os valores de marcas diferentes não se comparam.
+3. **Mantém o peso atualizado** na app: a Garmin, por exemplo, indica que a massa do utilizador entra no cálculo.
+4. **Cruza com a frequência cardíaca e a sensação de esforço** nas primeiras semanas, para perceberes como os números se relacionam com o que sentes.
+5. **Usa-a sobretudo onde o ritmo falha:** subidas, descidas, vento e trail.
+
+Se queres perceber melhor a potência calculada nos relógios Garmin, lê [potência de corrida na Garmin](/blog/potencia-running-power-garmin).
+
+## Veredicto
+
+O Stryd é a melhor opção estudada para medir potência de corrida, com boa repetibilidade e boa relação com o consumo de oxigénio, mas não mede a potência absoluta com exatidão. Vale a pena para corredores que treinam com regularidade em percursos variados e querem controlar o esforço com precisão. Para a maioria dos amadores que correm em plano, o ritmo, a frequência cardíaca e a sensação de esforço continuam a chegar.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. the5krunner. Stryd 5.0: especificações. https://the5krunner.com/specs/stryd/5-0/
+2. Garmin. Forerunner 965, manual do utilizador: Running Power. https://www8.garmin.com/manuals-apac/webhelp/forerunner965/EN-SG/GUID-D3B7FB69-9227-460D-AA04-F311669B1208-9350.html
+
+## Referências Científicas
+
+1. Imbach F, Candau R, Chailan R, Perrey S (2020). Validity of the Stryd power meter in measuring running parameters at submaximal speeds. *Sports*, 8(7), 103. https://doi.org/10.3390/sports8070103
+2. Cerezuela-Espejo V, Hernández-Belmonte A, Courel-Ibáñez J, Conesa-Ros E, Mora-Rodríguez R, Pallarés JG (2021). Are we ready to measure running power? Repeatability and concurrent validity of five commercial technologies. *European Journal of Sport Science*, 21(3), 341-350. https://doi.org/10.1080/17461391.2020.1748117
+3. Jaén-Carrillo D, Roche-Seruendo LE, Cartón-Llorente A, Ramírez-Campillo R, García-Pinillos F (2020). Mechanical power in endurance running: a scoping review on sensors for power output estimation during running. *Sensors*, 20(22), 6482. https://doi.org/10.3390/s20226482

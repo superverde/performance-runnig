@@ -25,18 +25,18 @@ A Nimbus é a sapatilha de conforto de referência da ASICS. Esta é a versão 2
 - **Entressola:** espuma macia e reativa, com geometria de rocker, para passadas fluidas.
 - **Tecnologias:** FlyteFoam Blast+ na entressola, PureGEL no calcanhar e sola Hybrid Asicsgrip.
 - **Parte superior:** malha técnica respirável, língueta fina, presilha traseira e colarinho leve.
-- **Sola exterior:** borracha durável, com boa tração em estrada e trilhos, em piso seco ou molhado.
+- **Sola exterior:** Hybrid Asicsgrip (borrachas ASICSGRIP e AHARPLUS), com boa tração em estrada e caminhos, em piso seco ou molhado.
 - **Palmilha:** removível.
 
 ## Para quem serve
 
-Segundo a i-Run, serve corredores de **todos os níveis** que procuram conforto, sobretudo em treinos diários e corridas longas. A página indica uso intensivo, mais de duas vezes por semana, e cobre todas as faixas de peso do corredor. Para corridas mais versáteis e de ritmo variável, a própria loja sugere outro modelo, a Novablast.
+Segundo a i-Run, serve corredores de **todos os níveis** que procuram conforto, sobretudo em treinos diários e corridas longas. A página indica uso intensivo, mais de duas vezes por semana, e cobre todas as faixas de peso do corredor, de menos de 65 kg a mais de 85 kg. Para corridas mais versáteis e de ritmo variável, a própria loja sugere outro modelo, a Novablast 5.
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não do fabricante nem da loja:
+Estas notas são nossas, não do fabricante nem da loja:
 
-1. **Se queres uma sapatilha mais leve e versátil para ritmos variados.** A loja sugere a Novablast para isso. Vê a página da i-Run.
+1. **Se queres uma sapatilha mais leve e versátil para ritmos variados.** A loja sugere a Novablast 5 para isso. Vê também o nosso artigo sobre a [Novablast 6](/blog/asics-novablast-6-para-quem-e).
 2. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
 3. **Se competes e procuras uma placa de carbono.** Lê [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
 
@@ -66,15 +66,15 @@ A ASICS Gel-Nimbus 28 é uma sapatilha de conforto, com 8 mm de drop, 266 g no t
 
 Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
 
-Num ensaio aleatorizado e duplo-cego com 848 corredores recreativos, quem recebeu a versão mais rígida do mesmo modelo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
+Num ensaio aleatorizado e controlado com 848 corredores recreativos, quem recebeu a versão mais rígida de um protótipo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
 
 Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
 
 ## Fontes
 
-1. i-Run. ASICS Gel-Nimbus 28 (página do produto, características técnicas). https://www.i-run.pt/homem/calcados/corrida/asics/Gel-Nimbus-28_fiche_145675.html
+1. i-Run. ASICS Gel-Nimbus 28 (página do produto, características técnicas). https://www.i-run.com/man/shoes/running/asics/Gel-Nimbus-28_fiche_145675.html
 
 ## Referências Científicas
 
-1. Malisoux L, Delattre N, Urhausen A, Theisen D. Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. Am J Sports Med. 2020;48(2):473-480. doi:10.1177/0363546519892578
-2. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. Br J Sports Med. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054
+1. Malisoux L, Delattre N, Urhausen A, Theisen D. Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *Am J Sports Med*. 2020;48(2):473-480. doi:10.1177/0363546519892578
+2. Nigg BM, Baltich J, Hoerzer S, Enders H. Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *Br J Sports Med*. 2015;49(20):1290-1294. doi:10.1136/bjsports-2015-095054

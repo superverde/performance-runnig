@@ -1,131 +1,128 @@
 ---
 title: "Melhor Relógio GPS para Corredores em 2026: Garmin Forerunner 265 vs 955"
-excerpt: "Forerunner 265 ou 955? Comparamos GPS, autonomia, mapas e dados de treino dos dois Garmin para escolheres o relógio certo, sem marketing."
+excerpt: "Forerunner 265 ou 955? Comparamos ecrã, GPS, autonomia, mapas e dados de treino dos dois Garmin para escolheres o relógio certo, sem marketing."
 seoTitle: "Forerunner 265 vs 955: Qual o Melhor Relógio GPS em 2026"
 keyword: "forerunner 265 vs 955"
 keywords: ["garmin forerunner 265", "garmin forerunner 955", "melhor relógio gps corrida"]
 date: "2026-06-23"
 category: "Treino"
-readTime: 7
+readTime: 5
+faqs:
+  - q: "Qual é a principal diferença entre o Forerunner 265 e o 955?"
+    a: "O 265 tem ecrã AMOLED e é mais leve; o 955 tem ecrã MIP transflexivo, muito mais autonomia em GPS e mapas pré-carregados, com ClimbPro. Para estrada, o 265 chega; para trail longo e ultras, o 955 faz mais sentido."
+  - q: "O sensor ótico de pulso é fiável para treinar por zonas de frequência cardíaca?"
+    a: "A precisão dos sensores óticos varia com o tipo de exercício e com a pessoa. Num estudo publicado em 2017, a cinta peitoral com elétrodos foi a que mais se aproximou do eletrocardiograma. Para intervalos curtos e testes, usa uma cinta peitoral."
+  - q: "Ainda faz sentido comprar o 265 ou o 955 em 2026?"
+    a: "Podem fazer sentido se os encontrares a bom preço, porque têm as métricas essenciais de treino. Ambos já têm sucessores (Forerunner 570 e Forerunner 965), por isso confirma o que muda antes de decidires."
 ---
 
-Um relógio GPS não te faz correr mais rápido. O que faz é dar-te dados para tomares melhores decisões de treino. A questão é: que dados precisas, e quanto estás disposto a pagar por eles?
+Um relógio GPS não te faz correr mais rápido. Dá-te dados para tomares melhores decisões de treino. A pergunta certa é: que dados precisas, e em que terreno corres?
 
-Neste artigo analisamos os dois melhores relógios Garmin para corredores sérios em 2026 — o Forerunner 265 e o Forerunner 955 — com base em precisão real, autonomia, e o que cada um oferece concretamente ao teu treino.
-
----
-
-## Porque é que o relógio importa (mais do que pensas)
-
-A frequência cardíaca é a métrica mais importante no treino de resistência. O problema: os sensores óticos de pulso têm um erro médio de ±5–10% em esforços intensos. Numa zona 4 a 175bpm, isso significa um erro de até 17 bpm — suficiente para treinar na zona errada sem perceber.
-
-Os relógios Garmin da linha Forerunner têm o sensor Elevate v4 de pulso (mais preciso que a geração anterior) e são compatíveis com cintas peitorais como a **Polar H10** para precisão máxima.
-
----
-
-## Garmin Forerunner 265 — O Melhor Custo/Benefício
-
-O **Forerunner 265** é o relógio certo para a maioria dos corredores sérios. Tem tudo o que precisas sem o preço do flagship.
-
-### O que tem de importante
-
-**GPS Dual-Frequency (L1+L5):** a diferença entre GPS normal e dual-frequency não é marketing. Em ambientes urbanos densos (ruas altas, túneis) ou floresta fechada, o L1+L5 mantém precisão de ~2–3m onde o GPS simples pode errar 15–20m. Para dados de pace em tempo real, isto importa.
-
-**AMOLED:** visibilidade a pleno sol sem ter de cobrir o ecrã com a mão. Os ecrãs MIP são mais legíveis em sol directo; o AMOLED é melhor em todas as outras condições. Em treinos de manhã cedo ou corridas noturnas, a diferença é enorme.
-
-**HRV Status:** o Garmin mede a variabilidade da frequência cardíaca todas as noites durante o sono. O HRV Status diz-te se o teu sistema nervoso autónomo está recuperado ou em stress — uma das métricas de recuperação mais fiáveis que existe, agora acessível sem equipamento de laboratório.
-
-**Garmin Coach:** planos de treino adaptativos para 5km, 10km, meia maratona e maratona. Ajustam-se automaticamente ao teu progresso e ao tempo disponível.
-
-### Números reais
-- Autonomia GPS: 13 horas (modo smartwatch: 15 dias)
-- Peso: 47g
-- GPS: L1+L5 dual-frequency
-- Ecrã: AMOLED 1.3"
-- Preço: ~€450
-
-Para quem: corredores de estrada e trail suave que treinam 4–6x por semana e querem dados avançados sem gastar €700+.
-
-👉 [Ver preço actual do Garmin Forerunner 265](/equipamento)
+Neste artigo comparamos dois Garmin muito usados por corredores: o **Forerunner 265** e o **Forerunner 955**. Ambos já têm sucessores (o Forerunner 570 sucede ao 265 e o Forerunner 965 ao 955, segundo as fichas do the5krunner), mas continuam à venda em muitas lojas e cobrem bem as necessidades da maioria dos corredores. As especificações abaixo vêm das fichas técnicas que consultámos; não testámos os relógios e não indicamos preços, porque mudam com frequência.
 
 ---
 
-## Garmin Forerunner 955 — Para Quem Leva o Trail a Sério
+## O que têm em comum
 
-O **Forerunner 955** é um relógio diferente. Não é simplesmente "melhor" que o 265 — é para um perfil diferente de corredor.
+Os dois relógios partilham as funcionalidades de treino que mais interessam:
 
-### O que justifica o preço extra
+- **GPS multibanda** (dupla frequência), com o modo SatIQ, que ajusta automaticamente o modo de satélite.
+- **Sensor ótico Garmin Elevate de 4.ª geração.**
+- **HRV Status** (variabilidade da frequência cardíaca durante a noite) e **Training Readiness** (prontidão para treinar).
+- **Potência de corrida** calculada no relógio.
+- **Garmin Coach**, com planos de treino de corrida.
+- **Música** armazenada no relógio.
 
-**Mapas topográficos offline:** podes ver o teu trajecto sobre um mapa real, com curvas de nível, sem telemóvel, sem sinal. Em trail, num dia de nevoeiro ou numa prova com waypoints, isto não é luxo — é segurança.
-
-**Autonomia de 20h em GPS (até 48h em modo Expedição):** um ultra de 24h com apenas uma recarga (no posto de apoio) é possível. Com o Forerunner 265, não.
-
-**Métricas de trail avançadas:** cadência vertical, oscilação, tempo de contacto com o solo, Ground Contact Balance — métricas que o 265 não tem e que são relevantes para otimizar a técnica em terreno técnico.
-
-**ClimbPro:** analisa o perfil de elevação do percurso e diz-te em tempo real que esforço deves fazer em cada subida para não entrares em colapso antes do fim.
-
-### Números reais
-- Autonomia GPS: 20 horas (smartwatch: 20 dias)
-- Peso: 52g
-- GPS: L1+L5 dual-frequency
-- Ecrã: MIP (legível em sol directo)
-- Preço: ~€550
-
-Para quem: corredores de trail e ultra que precisam de mapas offline, autonomia superior a 15h em GPS e métricas específicas de terreno.
-
-👉 [Comparar Forerunner 265 vs 955 na nossa página de equipamento](/equipamento)
+Se a tua dúvida é só «qual mede melhor o treino», a resposta é: medem praticamente o mesmo. As diferenças estão no ecrã, na autonomia e na navegação.
 
 ---
 
-## Comparação Directa
+## Garmin Forerunner 265: o relógio de estrada
+
+### Ficha técnica (the5krunner)
+
+- **Ecrã:** AMOLED de 1,3" (416 × 416), com modo sempre ligado opcional.
+- **Peso:** 47 g (o 265S, mais pequeno, pesa 39 g).
+- **Autonomia:** até 13 dias em modo smartwatch; até 20 horas só com GPS; até 14 horas com todos os sistemas e multibanda.
+- **Música:** 8 GB.
+- **Navegação:** percursos, regresso ao início e TracBack. A ficha não inclui mapas.
+
+### Para quem é
+
+Para quem corre sobretudo em **estrada** e caminhos, treina várias vezes por semana e quer um ecrã nítido e leve no pulso. A autonomia chega para treinos e provas até à maratona sem preocupações, e o 265S é uma boa alternativa para pulsos pequenos (vê o guia de [relógios para pulso pequeno](/blog/relogios-corrida-pulso-pequeno)).
+
+---
+
+## Garmin Forerunner 955: o relógio de trail e ultra
+
+### Ficha técnica (the5krunner)
+
+- **Ecrã:** MIP transflexivo de 1,3" (260 × 260), visível ao sol, tátil e com cinco botões.
+- **Peso:** 52 g (53 g na versão Solar).
+- **Autonomia:** até 15 dias em modo smartwatch; até 42 horas só com GPS; até 20 horas com todos os sistemas e multibanda (a versão Solar acrescenta autonomia com exposição solar).
+- **Música:** 32 GB.
+- **Navegação:** mapas de estrada e de trilhos pré-carregados e cartografia descarregável, com **ClimbPro**, que mostra as subidas do percurso e o que falta de cada uma.
+
+### Para quem é
+
+Para quem faz **trail**, provas de montanha e **ultras**. A autonomia muito maior em GPS e os mapas no pulso são as duas razões que justificam escolher o 955. Em trail, um mapa no relógio ajuda a orientar-te num cruzamento duvidoso, mas não substitui o material obrigatório nem o conhecimento do percurso (vê [como seguir um GPX no relógio](/blog/seguir-gpx-no-relogio-guia)).
+
+---
+
+## Comparação direta
 
 | | Forerunner 265 | Forerunner 955 |
 |---|---|---|
-| Preço | ~€450 | ~€550 |
-| Ecrã | AMOLED | MIP |
-| GPS | L1+L5 | L1+L5 |
-| Autonomia GPS | 13h | 20h |
-| Mapas offline | ❌ | ✅ |
-| Métricas trail | Básicas | Completas |
-| Música integrada | ❌ | ✅ |
-| Peso | 47g | 52g |
+| Ecrã | AMOLED 1,3" | MIP transflexivo 1,3", tátil |
+| Peso | 47 g (265S: 39 g) | 52 g (Solar: 53 g) |
+| GPS multibanda | Sim | Sim |
+| Autonomia só GPS | Até 20 h | Até 42 h |
+| Autonomia multibanda | Até 14 h | Até 20 h |
+| Modo smartwatch | Até 13 dias | Até 15 dias |
+| Mapas | Não indicados na ficha | Estrada e trilhos pré-carregados |
+| ClimbPro | Não indicado na ficha | Sim |
+| Música | 8 GB | 32 GB |
+| HRV Status e Training Readiness | Sim | Sim |
+
+Os valores de autonomia são os máximos declarados. Na prática, dependem do modo de satélite, do brilho do ecrã, da música, da temperatura e dos sensores ligados.
 
 ---
 
-## A questão da precisão de GPS: o que os testes mostram
+## A frequência cardíaca no pulso chega?
 
-Num teste independente da *DC Rainmaker* com 50+ relógios GPS, o Forerunner 265 e o 955 ficaram consistentemente no grupo dos 5 mais precisos do mercado. Em percursos com árvores e edifícios, o erro médio foi de 1.8–2.4% no total de distância — comparado com 4–7% em relógios de entrada de gama.
+Os sensores óticos medem o fluxo de sangue através da pele, e a precisão varia com o tipo de exercício, o ajuste da bracelete, a pele e o movimento do pulso. Num estudo de Gillinov e colegas (2017), com vários relógios e pulseiras comparados com um eletrocardiograma, a **cinta peitoral com elétrodos** foi a que mais se aproximou do eletrocardiograma. Os sensores de pulso foram razoáveis na passadeira, mas a precisão variou muito entre aparelhos e atividades. Os autores recomendam uma cinta peitoral quando precisas de uma medição exata.
 
-Para treino por pace, esta diferença importa. Se o teu pace real é 5:00/km mas o relógio diz 5:10/km, estás a treinar mais rápido do que pensas — com impacto acumulado no risco de lesão.
+Na prática:
+
+- **Corridas fáceis e contínuas:** o sensor de pulso costuma ser suficiente para acompanhares tendências.
+- **Intervalos curtos, séries e testes:** usa uma cinta peitoral. Um estudo de Gilgen-Ammann e colegas (2019) mostrou que a Polar H10 manteve uma qualidade de sinal muito alta dos intervalos RR mesmo em esforço intenso. Vê o guia de [bandas peitorais de frequência cardíaca](/blog/melhores-bandas-peitorais-frequencia-cardiaca).
+- **Ajuste:** aperta a bracelete um pouco acima do osso do pulso durante a corrida.
+
+Se ainda não definiste as tuas zonas, começa por [calcular as zonas de frequência cardíaca](/blog/como-calcular-zonas-de-treino-frequencia-cardiaca).
 
 ---
 
-## O sensor de FC do pulso chega?
+## E o HRV Status?
 
-Para treinos fáceis e moderados: sim, o sensor Elevate v4 do Garmin é preciso o suficiente.
-
-Para intervalados e testes de limiar: não. A resposta do sensor ótico de pulso é lenta o suficiente para falsear os dados em esforços curtos e intensos. Para esse tipo de treino, usa uma cinta peitoral como a **Polar H10** em paralelo com o Garmin.
-
-[Ver opções de sensores de FC na nossa página de equipamento →](/equipamento)
+A variabilidade da frequência cardíaca medida durante a noite é uma ferramenta útil para acompanhar a recuperação ao longo de semanas, sobretudo quando olhas para a tendência e não para um valor isolado. Não é um diagnóstico: cruza-a sempre com o sono, a sensação de fadiga e o treino recente. Lê mais em [HRV ao acordar: treinar ou descansar](/blog/hrv-ao-acordar-treinar-ou-descansar).
 
 ---
 
 ## Conclusão
 
-Se fazes estrada e trail suave e queres o melhor relógio possível até €500: **Forerunner 265**.
+- **Corres em estrada, até à maratona, e queres um ecrã nítido e leve:** Forerunner 265.
+- **Fazes trail longo, ultras ou provas de montanha e queres mapas e autonomia:** Forerunner 955.
 
-Se fazes ultra trail, provas acima de 12h ou precisas de mapas offline: **Forerunner 955**.
+Antes de comprar, compara com os sucessores (Forerunner 570 e 965) e com outros modelos da Garmin no nosso guia [que Forerunner escolher](/blog/garmin-forerunner-qual-modelo-escolher). Se o trail é o teu terreno principal, lê também [Garmin vs. Coros vs. Suunto para trail](/blog/garmin-vs-coros-vs-suunto-relogio-trail-2026).
 
-A diferença de €100 é real, mas as funcionalidades extra do 955 só fazem sentido para um perfil específico. Para a maioria dos corredores, o 265 é o relógio mais inteligente do mercado neste momento.
+[Vê a nossa página de equipamento →](/equipamento)
 
-[Ver preços actualizados e reviews completas →](/equipamento)
+## Fontes
 
-## Referências
+1. the5krunner. Garmin Forerunner 265: especificações. https://the5krunner.com/specs/garmin/forerunner-265/
+2. the5krunner. Garmin Forerunner 955: especificações. https://the5krunner.com/specs/garmin/forerunner-955/
 
-Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2019). RR interval signal quality of a heart rate monitor and an ECG Holter at rest and during exercise. *European Journal of Applied Physiology*, 119(7), 1525–1532.
+## Referências Científicas
 
-Gorny, A. W., et al. (2017). Wrist-based heart rate monitors: Are they accurate? *Circulation*, 136(Suppl 1), A17576.
-
-Navalta, J. W., et al. (2020). Accuracy of heart rate derived from a wrist-worn accelerometer and optical sensor during yoga, resistance exercise and aerobic exercise. *Journal of Sports Science & Medicine*, 19(2), 352–360.
-
-Staudenmayer, J., et al. (2009). An artificial neural network to estimate physical activity energy expenditure and identify physical activity type from an accelerometer. *Journal of Applied Physiology*, 107(4), 1300–1307.
+1. Gillinov S, Etiwy M, Wang R, et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697-1703. https://doi.org/10.1249/MSS.0000000000001284
+2. Gilgen-Ammann R, Schweizer T, Wyss T (2019). RR interval signal quality of a heart rate monitor and an ECG Holter at rest and during exercise. *European Journal of Applied Physiology*, 119(7), 1525-1532. https://doi.org/10.1007/s00421-019-04142-5
