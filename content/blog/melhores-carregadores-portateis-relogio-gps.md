@@ -6,7 +6,7 @@ excerpt: "Como escolher um carregador portátil para o relógio GPS em ultras e 
 seoTitle: "Carregador Portátil para Relógio GPS: Os Melhores"
 keyword: "carregador portátil relógio gps"
 keywords: ["power bank relógio", "carregar garmin em prova", "bateria externa"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "De quanta capacidade preciso para carregar um relógio GPS?"
     a: "Muito pouca. A bateria de um relógio de corrida é de algumas centenas de miliamperes-hora, por isso um powerbank de 5000 mAh chega para várias cargas completas. O fator decisivo é o peso que estás disposto a levar, não a capacidade."
@@ -51,7 +51,9 @@ O mais frequente, de longe, é **esquecer o cabo proprietário**. A seguir vem *
 
 Para quase toda a gente, o powerbank certo para um relógio GPS é o mais pequeno e mais leve que encontrares, com uma porta compatível com o cabo que já tens. Só sobe de capacidade se o mesmo powerbank tiver de alimentar telemóvel e frontal numa prova longa ou numa travessia de vários dias. E, independentemente do modelo, deixa um cabo de relógio permanentemente dentro do saco de prova — é a parte do sistema que falha mais vezes.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+Se a dúvida é escolher o powerbank para um ultra com frontal e telemóvel, vê também [power banks para ultra trail](/blog/melhores-power-banks-portateis-ultra-trail) e [relógios com bateria longa para ultra](/blog/relogios-corrida-bateria-longa-duracao-ultra).
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes
 

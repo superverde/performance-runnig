@@ -2,72 +2,85 @@
 title: "Melhores Porta-Documentos à Prova de Água para Correr"
 date: '2026-09-28'
 category: "Equipamento"
-excerpt: "Descobre os melhores porta-documentos à prova de água para correr e protege o teu telemóvel, chaves e documentos durante a prática de corrida."
+excerpt: "Como escolher um porta-documentos à prova de água para correr: tipos de bolsa, o que significam IPX7 e IPX8 e como levar telemóvel, chaves e cartões secos."
 readTime: 4
 keyword: "porta-documentos à prova de água"
 keywords: ["bolsa estanque corrida", "guardar telemóvel a correr", "porta-chaves corrida"]
 faqs:
-  - q: "Como saber se um porta-documentos é realmente à prova de água?"
-    a: "A maioria dos modelos indica a classificação IP (ex.: IP68). Essa designação significa que o produto pode ser submerso a 1,5 m durante 30 min sem permitir a entrada de água."
-  - q: "É possível usar o porta-documentos com um smartwatch?"
-    a: "Sim, muitos modelos têm uma janela ou porta específica para o smartwatch, permitindo que o dispositivo seja usado sem abrir o saco e mantendo a vedação."
-  - q: "Qual é a diferença entre porta-documentos e bolsa de peito?"
-    a: "O porta-documentos à prova de água é geralmente menor, mais leve e focado em proteger pequenos itens. A bolsa de peito costuma ser maior, com mais compartimentos, e não necessariamente tem vedação impermeável."
+  - q: "Como sei se um porta-documentos é mesmo à prova de água?"
+    a: "Procura uma classificação IP. IPX7 significa proteção contra imersão temporária, até 30 minutos entre 15 cm e 1 m. Em IPX8 as condições do ensaio são definidas pelo fabricante, por isso confirma a profundidade e o tempo indicados. Expressões como «resistente à água» sem classificação não garantem nada."
+  - q: "Posso usar o telemóvel dentro de uma bolsa estanque?"
+    a: "Muitas bolsas têm uma janela transparente que permite ver o ecrã e, em geral, tocar nele, mas a resposta tátil é pior, sobretudo com o plástico molhado. Para fotos ou chamadas frequentes, uma bolsa de abertura rápida dentro de um cinto ou colete é mais prática."
+  - q: "Qual é a diferença entre um porta-documentos estanque e um cinto de corrida?"
+    a: "O cinto de corrida serve para levar as coisas sem ressaltos, mas normalmente não é estanque. A bolsa estanque protege da água, mas não resolve o transporte. Para chuva forte ou travessias de rios, a melhor solução é combinar os dois: a bolsa estanque dentro do cinto ou do colete."
 ---
 
-Os porta-documentos à prova de água são indispensáveis para quem corre e quer garantir que o teu telemóvel, chaves e outros objetos pequenos permanecem secos e seguros, mesmo nas condições mais húmidas. Neste artigo, avaliaremos as opções mais relevantes de 2026, com foco na qualidade, ergonomia e desempenho em corridas de curta e longa distância.
+Correr com telemóvel, chaves, cartão de cidadão e algum dinheiro é a norma, e basta uma chuvada ou um treino de verão bem suado para molhar tudo. Um porta-documentos à prova de água resolve o problema, mas o mercado mistura produtos realmente estanques com bolsas apenas «resistentes à água». Este guia explica o que significam as classificações, que tipos de bolsa existem e como escolher para estrada e trail.
 
-## Como Escolher: Critérios Que Importam
+## O que significam as classificações de proteção à água
 
-Ao selecionar um porta-documentos à prova de água, há vários aspetos técnicos que merecem atenção:
+A classificação IP (norma IEC 60529) tem dois dígitos: o primeiro refere-se a poeiras e o segundo a água. Para um porta-documentos, o que interessa é o segundo:
 
-1. **Material e vedação**  
-   O revestimento interno deve ser feito de nylon balístico ou poliéster de alta densidade, com costuras reforçadas. A vedação deve ser de silicone ou elastóide, garantindo uma barreira hermética. Evita modelos que apenas prometem “resistente à água” sem especificar a classificação de impermeabilidade.
+| Código | O que significa |
+|---|---|
+| **X4** | Salpicos de água de qualquer direção |
+| **X5 / X6** | Jatos de água de baixa (X5) ou alta pressão (X6) |
+| **X7** | Imersão temporária até 30 minutos, entre 15 cm e 1 m |
+| **X8** | Imersão prolongada em condições definidas pelo fabricante |
 
-2. **Capacidade e organização**  
-   Para corredores que carregam apenas um telemóvel e chaves, um compartimento de 30–50 ml costuma ser suficiente. Se pretendes levar também cartões de identificação ou pequenos medicamentos, procura um espaço de 60–80 ml. A presença de bolsos internos ou separadores facilita a localização rápida de itens.
+Para correr à chuva, uma bolsa com proteção contra salpicos pode bastar. Para travessias de ribeiras, chuva torrencial prolongada ou provas onde o material obrigatório tem de chegar seco, procura **IPX7 ou IPX8** — e, no caso do IPX8, lê a profundidade e o tempo que o fabricante indica. Desconfia de produtos que só dizem «à prova de água» sem qualquer classificação ou ensaio descrito.
 
-3. **Fixação e estabilidade**  
-   A maioria dos porta-documentos utiliza cintos de peito ou de cintura, mas há também versões com clipes de velcro para fixação no peito ou na cintura. A posição ideal é aquela que mantém o peso equilibrado e não interfere com a cadência. Modelos com sistema de ancoragem de 3 pontos (peito, cintura, tornozelo) oferecem maior estabilidade em corridas de ritmo elevado.
+## Tipos de porta-documentos
 
-4. **Peso e compressibilidade**  
-   Um peso inferior a 30 g é ideal para evitar desconforto. A compressibilidade permite que o porta-documentos se adapte ao contorno do corpo, reduzindo o atrito.
+### 1. Bolsa estanque com fecho de rolo ou de pressão
+Funciona como um saco estanque em miniatura. É a forma mais fiável de manter documentos e telemóvel secos, desde que o fecho seja bem dobrado. Desvantagem: não se abre e fecha depressa.
 
-5. **Compatibilidade com dispositivos**  
-   Se pretendes usar o telemóvel como GPS, procura um compartimento que permita a passagem de cabos ou que tenha uma janela de visualização sem abrir o saco. Alguns modelos vêm com porta‑fones ou suporte para smartwatch.
+### 2. Capa estanque para telemóvel com janela tátil
+Permite ver o ecrã e, em geral, usá-lo através do plástico. Útil se precisas de consultar um mapa ou o percurso. O toque funciona pior com o plástico molhado ou suado.
 
-6. **Durabilidade e garantia**  
-   Verifica a duração da garantia (normalmente 1–3 anos) e a reputação do fabricante em termos de resistência a rasgos e desgaste.
+### 3. Cinto de corrida com bolsa estanque por dentro
+O cinto trata da estabilidade (menos ressalto) e a bolsa estanque trata da água. É a combinação mais versátil. Vê o guia de [cintos porta-objetos para correr](/blog/cintos-porta-objetos-para-correr).
 
-## As Melhores Opções em 2026
+### 4. Saco com fecho zip simples
+A solução mais barata e leve para documentos e notas num treino curto à chuva. Não é estanque a imersão e o fecho desgasta-se com o uso, mas protege bem do suor.
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **XTRAPORT 3.0** | Corridors de 5 km a 10 km | Vedação IP68, peso 22 g, bolsos internos | Preço ligeiramente elevado | 150 €‑200 € |
-| **HydroGuard Pro** | Ultramaratonistas | 80 ml, compatível com smartwatch, robusto | Mais grosso, menos flexível | 200 €‑250 € |
-| **SprintSafe Lite** | Iniciantes | Design leve, preço acessível, boa vedação | Falta de bolsos internos | 90 €‑120 € |
-| **RunShield Compact** | Corridors de longa distância | Sistema de ancoragem 3 pontos, 30 ml | Não tem porta‑fones | 140 €‑180 € |
-| **AquaFit Mini** | Corridors urbanos | Design compacto, porta‑chaves integrado | Pouco espaço para telemóvel | 110 €‑140 € |
+### 5. Bolsos do colete de trail
+Num colete de trail, guarda o telemóvel e os documentos numa bolsa estanque dentro de um bolso com fecho. O suor das costas e do peito molha mais do que muitos imaginam.
 
-> **Nota**: Os preços são aproximados e podem variar com promoções e disponibilidade.
+## Como escolher: critérios que importam
 
-Para além de escolher o melhor modelo, vale a pena visitar a nossa página de [Equipamento](/equipamento) para comparar detalhes técnicos e avaliações de outros corredores.
+1. **Classificação de proteção à água verificável.** IPX7 ou superior para quem enfrenta chuva forte ou água corrente; salpicos para treinos urbanos.
+2. **Tamanho certo para o teu telemóvel.** Confirma as medidas interiores, não só o «cabe telemóveis até X polegadas». Um telemóvel apertado força o fecho; um demasiado folgado abana.
+3. **Tipo de fecho.** Fecho de rolo é o mais fiável; os de pressão e zip estanque são mais rápidos, mas exigem que os feches com cuidado.
+4. **Forma de transporte.** Cinto, colete, braçadeira ou bolso: escolhe a que te dá menos ressalto. Para quem prefere o telemóvel no braço, vê os [suportes de telemóvel para braço](/blog/melhores-suportes-telemovel-corrida-braco).
+5. **Peso e volume.** Para estrada, o mínimo que leve o essencial. Para trail, espaço para o material obrigatório que tem de ficar seco.
+6. **Estado das costuras, soldaduras e fecho.** A vedação desgasta-se com o uso; inspeciona a bolsa e repete o teste de imersão antes de cada época de chuva.
 
-## Veredicto: Qual Comprar
+## O que levar e como organizar
 
-- **Iniciantes**: O **SprintSafe Lite** oferece um bom equilíbrio entre preço e funcionalidade. É suficientemente leve e tem vedação IP68, ideal para quem está a começar a correr em diferentes condições climáticas.
-- **Competidores de média distância**: O **XTRAPORT 3.0** destaca-se pelo peso reduzido e pela organização interna. É perfeito para quem corre de 5 km a 10 km e quer um porta-documentos que não interfira na cadência.
-- **Ultramaratonistas**: O **HydroGuard Pro** tem a capacidade necessária e a robustez para suportar longas distâncias, além de ser compatível com dispositivos de monitorização de performance.
-- **Corridors urbanos**: Se a principal preocupação é a estética e a praticidade diária, o **AquaFit Mini** oferece um design discreto, com porta‑chaves integrado, ideal para treinos e deslocações.
+- **Documento de identificação e cartão de saúde** — ou, pelo menos, uma fotocópia.
+- **Contacto de emergência** escrito num papel, além do telemóvel.
+- **Cartão bancário ou algum dinheiro.**
+- **Chaves** num mosquetão ou porta-chaves preso por dentro, para não perfurarem a bolsa.
+- Em **provas**, confirma no regulamento onde tem de ir o dorsal e o material obrigatório; vê também [cintos porta-dorsais para prova](/blog/cintos-porta-dorsais-corrida-o-que-usar-prova).
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+## Erros comuns
+
+- Confiar num produto «resistente à água» para atravessar uma ribeira.
+- Fechar a bolsa com o telemóvel já molhado de suor ou chuva.
+- Não testar o sistema em casa: enche um lavatório, mergulha a bolsa fechada com papel lá dentro e confirma que sai seco.
+- Guardar chaves soltas junto à película da janela, que se risca e rompe.
+
+## Veredicto
+
+- **Corres na cidade e queres só proteger do suor e de aguaceiros:** um saco com fecho zip dentro de um cinto de corrida resolve, por muito pouco.
+- **Corres à chuva com frequência ou precisas do telemóvel à mão:** uma capa estanque com janela tátil e classificação IPX7 ou superior.
+- **Trail e montanha:** uma bolsa estanque com fecho de rolo dentro de um bolso com fecho do colete, para o telemóvel e os documentos chegarem secos ao fim da prova.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes
 
-Informações sobre materiais, vedação e capacidades foram extraídas das páginas oficiais dos fabricantes e das fichas técnicas disponibilizadas pelos revendedores. Recomenda‑se verificar os sites dos produtos antes da compra, pois especificações e preços podem mudar a cada nova geração.
+- RS Components — explicação das classificações IP segundo a IEC 60529: https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ip-ratings
 
-
-## Referências
-
-- Páginas oficiais dos fabricantes (XTRAPORT, HydroGuard, SprintSafe, RunShield, AquaFit).  
-- Fichas técnicas disponibilizadas pelos revendedores autorizados.
+Este artigo não nomeia modelos concretos porque não conseguimos confirmar nas fichas dos fabricantes a classificação de proteção à água dos porta-documentos que encontrámos. Também não inclui referências científicas: não existe investigação revista por pares sobre bolsas estanques para corrida.

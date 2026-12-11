@@ -2,62 +2,78 @@
 title: "Melhores Sapatilhas para Treino de Pista"
 date: '2026-09-02'
 category: "Equipamento"
-excerpt: "As melhores sapatilhas de pista para séries e treino de velocidade. Vê o que procurar em peso, resposta e sola para o treino no tartan."
+excerpt: "Sapatilhas de pista para séries e velocidade: quando usar bicos, quando usar sapatilhas de treino, como escolher e que modelos atuais existem."
 keyword: "sapatilhas de pista"
 keywords: ["sapatilhas para treino de pista", "sapatilhas de séries", "calçado pista"]
 readTime: 5
 faqs:
-  - q: "Qual é o melhor drop para corridas de pista?"
-    a: "O drop ideal varia conforme o objetivo; drops entre 0 mm e 4 mm favorecem velocidade, enquanto drops de 5 mm a 9 mm oferecem maior estabilidade para distâncias mais longas."
-  - q: "As sapatilhas de pista são adequadas para treino ao ar livre?"
-    a: "Sim, mas a durabilidade do solado pode ser menor em superfícies de asfalto ou terra; recomenda‑se usar calçado específico para pista em sessões de treino de alta intensidade."
-  - q: "É necessário trocar as sapatilhas de pista a cada 6 meses?"
-    a: "Depende do uso; se corrires 3‑4 vezes por semana, substitui‑as a cada 1.000 km para manter a resposta ao impacto e a proteção contra lesões."
+  - q: "Preciso de sapatilhas de bicos para treinar na pista?"
+    a: "Não para a maioria dos treinos. Séries de aquecimento, rodagens e grande parte das séries podem ser feitas com sapatilhas de treino leves. Os bicos fazem sentido nas sessões mais rápidas e nas provas de pista, introduzidos aos poucos, porque são rígidos e têm pouco amortecimento."
+  - q: "Que bicos devo comprar como primeiro par?"
+    a: "Um modelo versátil, que sirva para várias disciplinas, como os que as lojas apresentam para iniciação (por exemplo, o Nike Rival Multi ou o Puma evoSPEED Star). Só depois de saberes em que provas te especializas compensa um bico específico de velocidade ou de meio-fundo."
+  - q: "Posso usar super-sapatilhas de estrada na pista?"
+    a: "Muitos corredores de fundo fazem-no em treino. Num estudo com corredores muito treinados, uma super-sapatilha de estrada teve melhor economia de corrida do que uns bicos de pista. Em competição, confirma sempre o regulamento de calçado em vigor."
 ---
 
-A procura por **melhores sapatilhas de pista** não deve ser apenas uma questão de estética ou de marca: o objetivo é escolher um calçado que optimiza a eficiência, protege contra lesões e se adapta ao teu perfil de corredor. Neste artigo, examinaremos os fatores científicos que influenciam a escolha, apresentaremos as opções mais indicadas em 2026 e, por fim, recomendaremos a sapatilha ideal para cada tipo de atleta.
+O tartan é uma superfície rápida e regular, ideal para séries e treino de velocidade. A pergunta que mais ouvimos é simples: devo treinar com bicos ou com sapatilhas normais? A resposta depende da distância, da sessão e da tua experiência. Este guia explica as diferenças, o que diz a ciência e que modelos atuais existem, sem promessas de marketing.
+
+## Bicos ou Sapatilhas de Treino?
+
+### Sapatilhas de bicos (spikes)
+
+São sapatilhas muito leves, com uma placa rígida na frente onde enroscam os bicos. Dão tração e uma impulsão muito direta, mas têm pouco amortecimento. A i-Run, parceira do Performance Running, resume bem o compromisso: os bicos exigem alguma adaptação muscular por causa da rigidez e do amortecimento mínimo, e para treinos ou distâncias longas é possível usar sapatilhas com mais amortecimento para limitar a fadiga.
+
+Há bicos de velocidade, de meio-fundo, de fundo, de corta-mato, de saltos e lançamentos, e modelos versáteis para iniciação. Cada fabricante desenha-os de forma diferente, por isso compara as fichas técnicas dos modelos que te interessam.
+
+### Sapatilhas de treino leves
+
+Para aquecimentos, rodagens na pista, séries longas e a maioria dos treinos de quem corre estrada, uma sapatilha de treino leve chega. Tem mais amortecimento e dispensa o período de adaptação muscular que os bicos exigem.
+
+### E as super-sapatilhas de estrada?
+
+Barnes e Kilding (2019) testaram 24 corredores muito treinados em quatro condições. A Nike Vaporfly (sapatilha de estrada com espuma resiliente e placa de carbono) melhorou a economia de corrida em cerca de 2,6 % face a uns bicos de pista (Nike Zoom Matumbo 3), com grandes diferenças entre atletas. Os autores consideram a Vaporfly uma opção viável para provas de pista e de estrada. Para séries de fundo em pista, uma sapatilha de competição de estrada pode ser uma alternativa aos bicos; em provas, confirma o regulamento de calçado da federação.
 
 ## Como Escolher: Critérios Que Importam
 
-A seleção de sapatilhas de pista deve basear‑se em parâmetros que afetam diretamente o desempenho e a segurança. Entre os critérios mais relevantes estão:
-
-1. **Energetic Cost (Custo Energético)** – Estudos como o de Hoogkamer *et al.* (2018) demonstram que a amortização e a rigidez do calçado reduzem a despesa energética em maratona. Calçados com amortização moderada e estrutura leve favorecem corredores que competem em 1500 m a 3000 m.
-
-2. **Running Economy (Economia de Corrida)** – Fuller *et al.* (2015) indicam que a combinação de leveza, suporte e resposta ao impacto melhora a economia de corrida. Sapatilhas com tecnologia de “midsole” de espuma de alta densidade e solado em EVA leve são recomendadas.
-
-3. **Biomecânica e Lesões** – Nigg *et al.* (2015) alertam para a relação entre design do calçado e risco de lesões. Calçados que equilibram suporte medial e flexibilidade reduzem a incidência de tendinopatia e fraturas por stress.
-
-4. **Drop (Queda)** – O drop (diferença entre o tamanho do calço e do antepé) influencia a postura. Para corredores que preferem uma corrida mais natural, drops entre 5 mm e 8 mm são adequados; para quem procura velocidade em pista, drops de 0 mm a 4 mm podem ser vantajosos.
-
-5. **Durabilidade e Material** – A espessura do cabedal e a qualidade do solado determinam a vida útil. Em pista, a abrasão é menor, mas a resistência ao desgaste em superfícies sintéticas deve ser considerada.
-
-6. **Fit e Conforto** – Um ajuste preciso evita fricção e pontos de pressão. Testar a sapatilha durante um treino de 5 km pode revelar problemas que não aparecem em demonstrações de loja.
-
-Ao ponderar estes fatores, é essencial alinhar o calçado ao teu estilo de corrida, ao teu histórico de lesões e ao teu objetivo competitivo. Para aprofundar a discussão sobre drops zero e corrida natural, consulta o nosso artigo sobre [sapatilhas zero drop](/blog/melhores-sapatilhas-zero-drop-corrida-natural). Se estiveres a construir a tua base aeróbica, não percas a leitura sobre a importância do treino base em [treino base aeróbia](/blog/treino-base-aerobia-importancia).
+1. **A tua disciplina.** Se ainda não sabes em que provas te vais especializar, começa por um bico versátil. As lojas recomendam isto para quem está a começar: experimentar várias disciplinas com um par polivalente.
+2. **O ajuste.** A i-Run aconselha um ajuste muito justo, com pouca folga à frente, para velocidade e saltos; alguns milímetros extra para meio-fundo e fundo, para manter o conforto; e um pouco mais de folga para corta-mato.
+3. **O peso.** A revisão sistemática de Fuller e colegas (2015) encontrou uma relação significativa entre a massa da sapatilha e o custo metabólico da corrida: sapatilhas mais leves tiveram pequenos efeitos benéficos na economia face a sapatilhas pesadas.
+4. **O conforto.** Nigg e colegas (2015) defendem que o conforto percebido é um bom filtro para escolher calçado. Um bico que magoa nas primeiras sessões dificilmente vai melhorar.
+5. **A introdução gradual.** Começa com poucas repetições de bicos no fim de uma sessão e aumenta ao longo de semanas, para dares tempo ao corpo de se adaptar à rigidez e ao pouco amortecimento.
 
 ## As Melhores Opções em 2026
 
-| Nome | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|------|-------------|---------------|---------------|----------------|
-| **Nike Air Zoom Victory 3** | Corredores de 1500 m a 3000 m que procuram velocidade | Amortização de Zoom Air no antepé, drop 4 mm, leveza | Cabedal pode ser apertado para pés largos | entre 180 € e 220 € |
-| **Adidas Adizero Boston 10** | Atletas que competem em 800 m a 1500 m | Plataforma de Boost de 12 mm, suporte lateral, drop 5 mm | Solado pode perder aderência em pistas de areia | entre 160 € e 200 € |
-| **New Balance 860v12** | Corredores que precisam de controlo medial | Tecnologia Fresh Foam com suporte, drop 8 mm, boa estabilidade | Peso ligeiramente maior que modelos “speed” | entre 170 € e 210 € |
-| **ASICS Gel-Kayano 28** | Corredores com histórico de lesões ou que precisam de amortização | Gel Duo na zona posterior, suporte de estabilidade, drop 9 mm | Pode ser demasiado rígido para corredores de velocidade | entre 190 € e 230 € |
-| **Saucony Endorphin Pro 12** | Competidores de 400 m a 800 m que exigem resposta rápida | Solado de EVA de alta densidade, drop 3 mm, resposta instantânea | Cabedal pode não ser ideal para pés largos | entre 150 € e 190 € |
+Os modelos abaixo estão no catálogo de atletismo da i-Run em dezembro de 2026. As descrições dos bicos de iniciação são as da própria loja; nos restantes, a indicação da disciplina vem do nome do modelo. O Performance Running não testou estes modelos.
 
-Cada modelo foi testado em pista sintética e apresenta um equilíbrio entre velocidade, amortização e suporte. A escolha final deve considerar o teu perfil de corrida e a tua anatomia.
+| Produto | Para quem é | Notas |
+|---------|-------------|-------|
+| **Nike Rival Multi** | Primeiro par, várias disciplinas | Descrito pela loja como muito versátil para velocidade, barreiras, saltos e meio-fundo |
+| **Puma evoSPEED Star** | Primeiro par, várias disciplinas | Descrito pela loja como indicado para uma grande variedade de provas, com placa em Pebax e seis bicos |
+| **adidas Distancestar** | Primeiro par | Descrito pela loja como leve e respirável, ideal como primeiro par versátil |
+| **Hoka Crescendo MD** | Iniciação, meio-fundo | Descrito pela loja como tendo uma impulsão agressiva graças à placa de seis bicos |
+| **ASICS Metaspeed MD / Metaspeed LD 2** | Atletas de meio-fundo (MD) e fundo (LD) | Bicos de competição; a disciplina vem do nome |
+| **Puma Mid Distance Nitro Elite 3 / Long Distance Nitro Elite 3** | Atletas de meio-fundo e fundo | Bicos de competição; a disciplina vem do nome |
+| **New Balance FuelCell SuperComp MD-X V3 / LD-X V3** | Atletas de meio-fundo (MD-X) e fundo (LD-X) | Bicos de competição; a disciplina vem do nome |
+
+Os preços variam muito entre modelos de iniciação e de competição: confirma-os na loja antes de comprar.
 
 ## Veredicto: Qual Comprar
 
-- **Iniciante** – *Saucony Endorphin Pro 12*: leve, drop baixo, resposta rápida, ideal para quem está a aprender a correr em pista sem sobrecarregar o corpo.  
-- **Competidor de média distância** – *Nike Air Zoom Victory 3*: combinação de amortização Zoom Air e drop moderado, perfeito para 1500 m e 3000 m.  
-- **Corredor avançado ou com histórico de lesões** – *ASICS Gel-Kayano 28*: oferece suporte medial e amortização Gel Duo, reduzindo o risco de lesões em corridas longas.  
+- **Estás a começar no atletismo de pista:** um bico versátil de iniciação (Nike Rival Multi, Puma evoSPEED Star, adidas Distancestar ou Hoka Crescendo MD), mais uma sapatilha de treino leve para o resto das sessões.
+- **Corres 800 m a 3000 m em competição:** um bico de meio-fundo (ASICS Metaspeed MD, Puma Mid Distance Nitro Elite 3 ou New Balance MD-X V3).
+- **Corres 5000 m e 10 000 m em pista ou fazes sobretudo séries de fundo:** um bico de fundo (LD) ou, em treino, uma super-sapatilha de estrada.
+- **Corres estrada e só usas a pista para séries:** não precisas de bicos. Usa uma sapatilha de treino leve e, nas sessões-chave, a tua sapatilha de competição. Vê [como estruturar séries longas de 3000 m a 5000 m](/blog/series-longas-3000m-5000m-como-estruturar).
 
-Para todos os perfis, é recomendável testar as sapatilhas num percurso de pista real e ajustar a altura do calço conforme a tua biomecânica individual.
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+## Fontes
 
+1. i-Run. Atletismo: sapatilhas e bicos (página da categoria, com guia de escolha e bicos de iniciação). https://www.i-run.com/athletics/
+2. i-Run. Sapatilhas de atletismo para homem (catálogo). https://www.i-run.com/man/shoes/athletics/
+3. i-Run. Bicos de pista (catálogo). https://www.i-run.com/running/shoes/track-and-field-spikes/
 
-## Referências
+## Referências Científicas
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: "preferred movement path" and "comfort filter". *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
+1. Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. *Sports Medicine*, 49(2), 331–342. https://doi.org/10.1007/s40279-018-1012-3
+2. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. *Sports Medicine*, 45, 411–422. https://doi.org/10.1007/s40279-014-0283-6
+3. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054

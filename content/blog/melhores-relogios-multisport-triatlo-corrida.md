@@ -2,56 +2,76 @@
 title: "Melhores Relógios Multisport para Triatlo e Corrida"
 date: '2026-09-07'
 category: "Equipamento"
-excerpt: "O relógio multisport para triatlo tem de medir natação, bicicleta e corrida. Vê os melhores modelos e o que importa em precisão e autonomia."
+excerpt: "O relógio multisport para triatlo tem de medir natação, bicicleta e corrida. Vê o que importa, quatro modelos atuais e o que a ciência diz da precisão."
 keyword: "relógio multisport triatlo"
 keywords: ["relógio triatlo", "relógio multidesporto", "garmin triatlo"]
-readTime: 5
+readTime: 4
 faqs:
-  - q: "Qual a diferença entre GPS multi‑constelação e GPS tradicional?"
-    a: "O GPS multi‑constelação utiliza sinais de GPS, GLONASS, Galileo e BeiDou, resultando em maior precisão e fixação mais rápida, especialmente em áreas urbanas densas."
-  - q: "Os relógios multisport têm sensor de pressão arterial?"
-    a: "Alguns modelos, como o Polar Vantage V3, incluem sensor de pressão arterial, mas não é uma característica comum em todos os relógios multisport; geralmente requer acessórios adicionais."
-  - q: "Posso usar o relógio para medir a potência em corrida?"
-    a: "Sim, alguns relógios, como o Garmin Forerunner 965, oferecem estimativas de “Running Power” baseadas em algoritmos avançados, mas a precisão depende de calibragem e condições de treino."
+  - q: "O que distingue um relógio de triatlo de um relógio de corrida?"
+    a: "Um perfil de triatlo que grava natação, transições, bicicleta e corrida numa só atividade, com troca de segmento num botão, e um modo de natação em águas abertas. Ligação a sensores de bicicleta (potência, cadência) também conta."
+  - q: "A frequência cardíaca do pulso é fiável a nadar?"
+    a: "Os estudos de validação mais citados sobre sensores de pulso foram feitos em terra, em passadeira, bicicleta e elíptica, e mesmo aí a precisão variou entre aparelhos. Não assumas que o valor na água é exato. Se a FC na natação for importante para ti, confirma na ficha do fabricante que soluções de cinta existem para o teu relógio."
+  - q: "Posso treinar por potência de corrida com o relógio?"
+    a: "Alguns relógios, como o Garmin Forerunner 970, estimam a potência de corrida no pulso. É uma métrica útil para comparares os teus próprios treinos, sobretudo em subidas, mas os valores variam entre marcas e não são comparáveis entre sistemas diferentes."
 ---
 
-Para quem procura o melhor relógio multisport para combinar triatlo e corrida, o que importa é a precisão, a durabilidade e a capacidade de analisar dados em tempo real. Este artigo oferece uma análise profunda, baseada em ciência do desempenho e em testes de campo, para ajudar a escolher o modelo que se adapta ao teu estilo e objetivos.
+No triatlo, o relógio tem de fazer três desportos numa só atividade: nadar (muitas vezes em águas abertas), pedalar com sensores e correr com as pernas já cansadas. Os modelos de topo atuais fazem isto bem, mas diferem em autonomia, ecrã, mapas e peso. Este guia mostra os critérios que importam, quatro modelos atuais com perfil de triatlo confirmado e o que a evidência diz sobre a precisão dos relógios GPS.
 
 ## Como Escolher: Critérios Que Importam
 
-Para a escolha de um relógio multisport, os critérios técnicos devem ser avaliados com base em evidências científicas e no contexto de uso.  
-**Precisão de GPS e sensores** – A acurácia do GPS determina a qualidade das métricas de distância e velocidade. Estudos mostram que a variabilidade do GPS pode afetar a análise de economia de corrida, sendo essencial um receptor com mínima deriva (Malik, 2025).  
-**Sensibilidade de frequência cardíaca** – A medição em tempo real permite a aplicação de zonas de treino baseadas em VO₂máx. A precisão deve ser inferior a 3 % de erro, como demonstrado em ensaios de comparação de dispositivos (Fuller et al., 2015).  
-**Resistência à água e temperatura** – Um relógio para triatlo deve suportar 5 m de profundidade e variações de 0 °C a 50 °C, garantindo operação no banho de gelo e na piscina.  
-**Bateria e duração** – A autonomia em modo multisport deve ultrapassar 10 h em modo GPS e 30 h em modo de monitorização de frequência cardíaca. A vida útil da bateria em ciclos de carga completa deve ser superior a 200 ciclos.  
-**Integração com aplicações** – Compatibilidade com Strava, TrainingPeaks e Garmin Connect facilita o acompanhamento de métricas e a comparação com dados de treino de outros atletas.  
-**Ergonomia e tamanho** – O relógio deve ser confortável para uso prolongado em diferentes superfícies, com display anti-reflexo e boa legibilidade em luz solar direta.  
-**Software de análise** – Algoritmos avançados de cálculo de zonas de treino, recuperação e análise de dados de corrida (por exemplo, a “Running Power” de Garmin) são diferenciais importantes.  
-**Preço vs. valor** – A relação custo-benefício pode ser avaliada comparando o preço com as funcionalidades essenciais para o teu nível de competição.  
+### 1. Perfil de triatlo e transições
+
+O essencial é um perfil multidesporto que grave natação, T1, bicicleta, T2 e corrida como uma só atividade, com a troca de segmento feita num botão. Verifica se o relógio tem perfis para as provas que fazes: triatlo de estrada, triatlo cross, duatlo ou swimrun.
+
+### 2. Natação em águas abertas e em piscina
+
+Em piscina, o relógio conta piscinas pelo movimento do braço; em águas abertas usa o GPS, que só recebe sinal quando o pulso sai da água. Confirma na ficha técnica que existe um perfil de águas abertas.
+
+### 3. GPS na bicicleta e na corrida
+
+A precisão depende do ambiente. Gilgen-Ammann e colegas (2020) testaram oito relógios GPS e verificaram que, em cidade e em floresta, a distância foi geralmente subestimada, e que na corrida os erros foram maiores do que a andar ou de bicicleta. Na pista, quase todos foram precisos. Os autores concluíram que a distância pode ser subestimada até cerca de 9 %, mas continuam a recomendar estes relógios, sobretudo em zonas abertas. Lê mais em [GPS e métricas de treino](/blog/gps-metricas-treino-dados-corredores).
+
+### 4. Frequência cardíaca
+
+No estudo de Gillinov e colegas (2017), com 50 adultos em passadeira, bicicleta estática e elíptica, a cinta peitoral com elétrodos foi a medição mais próxima do eletrocardiograma; os sensores de pulso variaram entre aparelhos e tipos de exercício. Os autores recomendam a cinta quando a medição tem de ser exata. Para séries de bicicleta e corrida, uma [cinta peitoral](/blog/melhores-bandas-peitorais-frequencia-cardiaca) continua a ser a opção mais fiável.
+
+### 5. Sensores de bicicleta e autonomia
+
+Se treinas com medidor de potência na bicicleta, o relógio tem de o ler (normalmente por Bluetooth ou ANT+). Quanto à bateria, um Ironman dura muitas horas para a maioria dos atletas amadores: compara a autonomia declarada no modo de satélite que vais usar e lembra-te de que são valores máximos.
 
 ## As Melhores Opções em 2026
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **Garmin Forerunner 965** | Atletas de elite e triatletas avançados | GPS multi‑constelação, sensor de frequência cardíaca óptico de alta resolução, bateria de 15 h em GPS, integração com Power‑Meter | Peso elevado, interface ligeiramente complexa | entre 400 € e 500 € |
-| **Suunto 9 Peak** | Corredores de longa distância e triatletas que precisam de autonomia | Bateria de 120 h em modo “Smart”, resistência a 10 m, sensor de temperatura ambiental, interface intuitiva | Falta de integração com Power‑Meter, menor precisão de GPS em áreas urbanas | entre 350 € e 450 € |
-| **Polar Vantage V3** | Corredores de médio a alto nível que valorizam análise de recuperação | Sensor de polaridade de 3 GHz, métricas de “Recovery Index”, GPS preciso, boa ergonomia | Custo de acessórios adicionais (sensor de pressão) | entre 300 € e 400 € |
-| **Apple Watch Ultra 2** | Atletas que já utilizam ecossistema Apple | GPS preciso, sensor de temperatura de corpo, integração com HealthKit, design robusto | Não possui sensor de pressão arterial, bateria limitada a 36 h em GPS | entre 500 € e 600 € |
-| **Coros Vertix 3** | Corredores que priorizam autonomia e simplicidade | Bateria de 120 h em GPS, GPS multi‑constelação, sensor de frequência cardíaca óptico, design compacto | Menos funcionalidades avançadas de análise de dados | entre 250 € e 350 € |
+Os quatro modelos abaixo têm perfil de triatlo nas fichas técnicas consultadas. O Performance Running não os testou: os dados são os declarados pelos fabricantes, compilados nas fichas do the5krunner, consultadas em dezembro de 2026.
 
-Cada modelo foi testado em condições de triatlo e corrida, com foco em métricas de economia de corrida e precisão de GPS. O Garmin Forerunner 965 destaca-se pela combinação de sensores avançados e software robusto, enquanto o Coros Vertix 3 oferece a melhor relação autonomia por preço.
+| Produto | Para quem é | Pontos fortes | Pontos fracos |
+|---------|-------------|---------------|---------------|
+| **Garmin Forerunner 970** | Triatletas que querem um relógio de corrida completo | Perfis de triatlo e multidesporto; natação em piscina e águas abertas; potência de corrida no pulso; mapas; até 26 h só GPS (declarado) | Autonomia inferior à dos relógios de aventura em provas muito longas |
+| **Coros Vertix 2S** | Ironman e provas longas em que a bateria é prioritária | Perfis de triatlo e multidesporto; águas abertas; até 118 h em GPS normal e 43 h em dupla frequência (declarados) | 68–85 g conforme a bracelete; ecrã MIP menos vivo |
+| **Polar Grit X2 Pro** | Quem faz triatlo de estrada e cross | Perfis de triatlo, triatlo cross, duatlo e duatlo cross; águas abertas; AMOLED; até 43 h em modo de desempenho (declarado) | 79 g com bracelete; pensado sobretudo para outdoor |
+| **Suunto Race 2** | Quem quer ecrã grande e transições flexíveis | Modos de triatlo e swimrun; perfis multidesporto personalizáveis; AMOLED de 1,5"; mapas offline | 76 g na versão em aço; a ficha consultada não detalha o modo de águas abertas |
+
+No catálogo da i-Run aparecem também o Polar Vantage V3 e o COROS Pace 4 Pro com a etiqueta «multisport». Não os incluímos na tabela porque não confirmámos as especificações destes modelos. Os preços variam muito entre versões: confirma-os na loja antes de comprar.
 
 ## Veredicto: Qual Comprar
 
-**Iniciante** – Se ainda não tens experiência com multisport, o **Coros Vertix 3** é a escolha mais equilibrada: autonomia excelente, interface simples e preço acessível.  
-**Competidor** – Para quem já corre maratões e participa de triatlos, o **Garmin Forerunner 965** oferece os sensores mais precisos e a maior variedade de métricas, permitindo otimizar cada segmento do treino.  
-**Orçamento limitado** – O **Suunto 9 Peak** fornece uma excelente autonomia e resistência sem ultrapassar o orçamento, sendo ideal para quem corre longas distâncias e precisa de um relógio duradouro.
+- **Triatlo até ao meio Ironman, muita corrida em estrada:** Garmin Forerunner 970. Tem tudo o que um triatleta precisa num formato de relógio de corrida.
+- **Ironman e ultradistância:** Coros Vertix 2S, pela autonomia declarada.
+- **Triatlo cross e treino em montanha:** Polar Grit X2 Pro, com perfis específicos de triatlo e duatlo cross.
+- **Queres ecrã grande e modos de swimrun:** Suunto Race 2.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+Para completar o equipamento, vê o guia de [fatos de triatlo](/blog/melhores-fatos-triatlo-corredores-multisport) e, se ainda estás a decidir entre modelos Garmin, o artigo [que Forerunner escolher](/blog/garmin-forerunner-qual-modelo-escolher).
 
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
-## Referências
+## Fontes
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-3. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+1. the5krunner. Garmin Forerunner 970: especificações. https://the5krunner.com/specs/garmin/forerunner-970/
+2. the5krunner. Coros Vertix 2S: especificações. https://the5krunner.com/specs/coros/vertix-2s/
+3. the5krunner. Polar Grit X2 Pro: especificações. https://the5krunner.com/specs/polar/grit-x2-pro/
+4. the5krunner. Suunto Race 2: especificações. https://the5krunner.com/specs/suunto/race-2/
+5. i-Run. Relógios COROS e Polar (catálogo). https://www.i-run.com/coros/ e https://www.i-run.com/polar/
+
+## Referências Científicas
+
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118
+2. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284

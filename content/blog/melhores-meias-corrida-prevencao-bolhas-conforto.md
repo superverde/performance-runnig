@@ -2,49 +2,85 @@
 title: "Melhores Meias de Corrida: Prevenção de Bolhas e Conforto"
 date: '2026-07-19'
 category: "Equipamento"
-excerpt: "As melhores meias de corrida para evitar bolhas: vê que tecidos, espessura e costuras escolher para estrada e trail e os modelos de referência."
+excerpt: "As melhores meias de corrida para evitar bolhas: o que diz a evidência sobre fibras, almofadamento e meias duplas e que modelos atuais escolher."
 keyword: "meias de corrida"
 keywords: ["meias para evitar bolhas", "meias técnicas corrida", "meias running"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "Meias de algodão são más para correr?"
+    a: "Para quem tem tendência para bolhas, sim. O algodão absorve muito mais humidade do que as fibras sintéticas e, num estudo com corredores de fundo, as meias de algodão provocaram o dobro das bolhas de meias acrílicas almofadadas de construção idêntica. Prefere meias técnicas sintéticas ou de mistura com lã."
+  - q: "As meias duplas evitam bolhas?"
+    a: "A evidência é contraditória. A revisão de 2024 publicada no Journal of Athletic Training classifica os resultados dos estudos com sistemas de duas meias como inconclusivos. Podem funcionar para algumas pessoas, mas não são uma solução garantida."
+  - q: "Que tamanho de meia devo escolher?"
+    a: "O que assenta sem folga nem pregas. Não há estudos que confirmem o papel do ajuste, mas as pregas nas meias concentram a pressão num ponto e devem ser evitadas. Uma meia demasiado grande enruga; uma demasiado pequena puxa os dedos."
 ---
 
-## Melhores Meias de Corrida: Prevenção de Bolhas e Conforto
+As bolhas são a lesão mais banal da corrida e uma das que mais estragam provas. As meias são a tua primeira linha de defesa, mas convém saber o que a evidência diz de facto — e o que é só marketing. Este guia resume a investigação mais recente, explica os critérios de escolha e apresenta modelos atuais, com composição e características confirmadas nas fichas dos produtos.
 
-### Introdução
+## Como se formam as bolhas
 
-As meias de corrida são uma peça fundamental no equipamento de corrida, pois proporcionam conforto, suporte e proteção ao pé durante a corrida. No entanto, escolher as melhores meias de corrida pode ser um desafio, especialmente para os corredores iniciantes. As meias de corrida devem ser adequadas para o tipo de corrida, o nível de habilidade do corredor e a condição do pé. Neste artigo, vamos explorar os critérios técnicos que importam ao escolher as melhores meias de corrida e apresentar algumas das melhores opções disponíveis no mercado em 2026.
+A revisão crítica de Rushton e Richie (2024) clarifica um ponto importante: as bolhas **não resultam da meia ou da sapatilha a «raspar» a superfície da pele**, mas da **deformação por cisalhamento repetida por baixo da pele**. A fricção e a pressão contam porque são elas que produzem esse cisalhamento. Knapik e colegas (1995) já tinham descrito que a probabilidade de bolha depende da força de fricção e do número de ciclos — ou seja, de quanto e durante quanto tempo corres.
 
-### Como Escolher: Critérios Que Importam
+A humidade agrava o problema: pele húmida tem maior coeficiente de fricção. As meias podem reduzir o risco ao baixar a humidade à superfície do pé, mas o suor dos pés pode ultrapassar a capacidade de qualquer fibra de o afastar.
 
-Ao escolher as melhores meias de corrida, é importante considerar os seguintes critérios técnicos:
+## O que a evidência diz sobre meias
 
-- **Materiais e tecnologia**: As meias de corrida devem ser feitas de materiais leves e resistentes que permitam a circulação de ar e a absorção de impactos. A tecnologia utilizada na fabricação das meias pode incluir materiais como mesh, elásticos e amortecedores.
-- **Elevação e suporte**: A elevação da meia de corrida pode ajudar a reduzir a fadiga do pé e a prevenir lesões. O suporte também é importante, pois ajuda a manter o pé numa posição natural durante a corrida.
-- **Secagem e transpiração**: As meias de corrida devem ser capazes de secar rapidamente e permitir a transpiração, evitando a formação de bolhas e outros problemas de saúde.
-- **Adaptação e ajuste**: As meias de corrida devem ser fáceis de ajustar e adaptar ao pé do corredor, garantindo um ajuste confortável e seguro.
+- **Algodão vs. acrílico:** num estudo com 35 corredores de fundo e meias almofadadas de construção idêntica, o grupo com meias de **algodão teve o dobro das bolhas** do grupo com meias **acrílicas**. Num estudo seguinte, com menos almofadamento, não houve diferença.
+- **Almofadamento:** o único apoio sólido na literatura vai para **meias acrílicas densas e almofadadas**.
+- **Meias duplas:** resultados contraditórios entre estudos — evidência inconclusiva.
+- **Lã:** num estudo com militares, uma meia de mistura de lã absorveu 2,9 vezes mais humidade do que uma de polipropileno, mas o estudo não registou bolhas, por isso não sabemos se isso faz diferença.
+- **Pregas:** devem ser evitadas, porque concentram a pressão num ponto.
+- **Ajuste e atacadores:** muito citados, mas nenhum estudo confirmou ainda o seu papel na prevenção.
 
-### As Melhores Opções em 2026
+Fora das meias, a mesma revisão não encontrou apoio para antitranspirantes nem para pó de talco, e não há estudos com lubrificantes na prevenção de bolhas nos pés. Vê o artigo sobre [anti-fricção e vaselina](/blog/anti-friccao-vaselina-produtos-prevenir-bolhas-assaduras).
 
-Aqui estão algumas das melhores opções de meias de corrida em 2026:
+## Como escolher: critérios que importam
 
-- **Meias de corrida Asics Gel-Kayano**: As meias de corrida Asics Gel-Kayano são concebidas para corredores com pé médio a grande. São feitas de materiais leves e resistentes, com uma tecnologia de amortecimento avançada que ajuda a reduzir a fadiga do pé. (Faixa de preço: entre 150€ e 200€)
-- **Meias de corrida Brooks Ghost**: As meias de corrida Brooks Ghost são concebidas para corredores com pé médio a grande. São feitas de materiais leves e resistentes, com uma tecnologia de suporte avançada que ajuda a manter o pé numa posição natural durante a corrida. (Faixa de preço: entre 120€ e 180€)
-- **Meias de corrida Nike Air Zoom Pegasus**: As meias de corrida Nike Air Zoom Pegasus são concebidas para corredores com pé médio a grande. São feitas de materiais leves e resistentes, com uma tecnologia de amortecimento avançada que ajuda a reduzir a fadiga do pé. (Faixa de preço: entre 100€ e 160€)
-- **Meias de corrida New Balance Fresh Foam**: As meias de corrida New Balance Fresh Foam são concebidas para corredores com pé médio a grande. São feitas de materiais leves e resistentes, com uma tecnologia de amortecimento avançada que ajuda a reduzir a fadiga do pé. (Faixa de preço: entre 80€ e 140€)
-- **Meias de corrida Saucony Guide**: As meias de corrida Saucony Guide são concebidas para corredores com pé médio a grande. São feitas de materiais leves e resistentes, com uma tecnologia de suporte avançada que ajuda a manter o pé numa posição natural durante a corrida. (Faixa de preço: entre 120€ e 180€)
+1. **Fibra sintética ou mistura com lã, nunca algodão.** Poliamida (nylon), poliéster e acrílico secam melhor do que o algodão.
+2. **Almofadamento onde fazes bolhas.** Se tens bolhas recorrentes na planta ou no calcanhar, experimenta uma meia mais densa nessas zonas.
+3. **Tamanho certo, sem pregas.** Experimenta com as sapatilhas com que corres.
+4. **Costuras planas ou sem costura nos dedos.** Menos pontos de pressão.
+5. **Lingueta no calcanhar** nos modelos curtos, para a meia não escorregar para dentro da sapatilha.
+6. **Meias de dedos** para quem tem bolhas entre os dedos: separam os dedos e evitam o contacto pele com pele.
+7. **Testa em treinos longos** antes de levar um modelo novo para uma prova.
 
-### Veredicto: Qual Comprar
+## As melhores opções
 
-Ao escolher as melhores meias de corrida, é importante considerar o tipo de corrida, o nível de habilidade do corredor e a condição do pé. Aqui estão algumas recomendações por perfil:
+| Produto | Para quem é | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Kiprun Run900 Mid-Calf Thick** (Decathlon) | Quem quer uma meia densa e económica para treinos longos | 95% poliamida e 5% elastano; zonas mais espessas em felpa; costuras planas nos dedos; meia esquerda e direita marcadas | Cano médio pode ser quente no verão |
+| **Injinji Run Lightweight No-Show** | Bolhas entre os dedos | Meia de cinco dedos; 67% nylon, 28% poliéster CoolMax, 5% Lycra; calcanhar e dedos reforçados; lingueta no calcanhar | Sem almofadamento; demora a calçar e nem todos se habituam |
+| **Balega Hidden Comfort** | Quem gosta de almofadamento na planta | Almofadamento macio sob a planta; fecho dos dedos sem costura; lingueta alongada no calcanhar | Composição exata não indicada na ficha que consultámos |
+| **Darn Tough Run 1/4 UltraLightweight** | Quem prefere lã para conforto térmico | 50% lã merino, 46% nylon, 4% Lycra; meia fina; calcanhar e dedos reforçados | Fina: pouco almofadamento para quem procura amortecimento |
 
-- **Iniciantes**: As meias de corrida New Balance Fresh Foam são uma boa opção para iniciantes, pois são leves e confortáveis, e oferecem uma boa amortecimento.
-- **Competidores**: As meias de corrida Asics Gel-Kayano são uma boa opção para competidores, pois oferecem uma boa suporte e amortecimento avançada.
-- **Orçamento limitado**: As meias de corrida Nike Air Zoom Pegasus são uma boa opção para aqueles com orçamento limitado, pois são leves e confortáveis, e oferecem uma boa amortecimento.
+Composição e características confirmadas nas fichas dos produtos indicadas em Fontes. Nenhum destes modelos foi testado em ensaios científicos; a escolha baseia-se nos critérios acima. Confirma o preço atual na loja antes de comprar.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+## Outras medidas que ajudam
+
+- **Sapatilhas com espaço suficiente no antepé** e o mesmo tipo de meia com que as experimentaste.
+- **Pés secos**: em provas longas, muda de meias se as condições o permitirem.
+- **Zonas problemáticas conhecidas**: a fita de papel nas zonas onde costumas ter bolhas reduziu-as num dos ensaios, mas noutro aumentou-as — testa antes.
+- **Ultras e trail**: o tempo em prova multiplica o risco; vê o guia de [bolhas nos pés em ultra trail](/blog/bolhas-pes-prevencao-ultratrail).
+- **Se a bolha aparecer**: Knapik e colegas (1995) referem que drenar a bolha mantendo o «teto» de pele e usar pensos hidrocoloides pode reduzir o desconforto. Se houver sinais de infeção, procura um profissional de saúde.
+
+## Veredicto
+
+- **Bolhas na planta ou no calcanhar:** uma meia densa e almofadada como a **Kiprun Run900 Thick** ou a **Balega Hidden Comfort**.
+- **Bolhas entre os dedos:** as **Injinji** de cinco dedos.
+- **Conforto térmico e pés que arrefecem:** a **Darn Tough** em merino.
+- **Em qualquer caso:** nada de algodão, tamanho certo e testes em treino.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+- Decathlon Reino Unido — Kiprun Run900 Mid-Calf Thick Running Socks (composição, costuras, zonas espessas): https://www.decathlon.co.uk/p/kiprun-run900-mid-calf-thick-running-socks-black/353030/c382m8901362
+- REI — Injinji Run Lightweight No-Show Socks (composição, cinco dedos, reforços): https://rei.com/product/849178/injinji-run-lightweight-no-show-socks
+- Fleet Feet — Balega Hidden Comfort (almofadamento, costura dos dedos, lingueta): https://www.fleetfeet.com/products/balega-hidden-comfort
+- Running Warehouse — Darn Tough Men's Run 1/4 UltraLightweight Socks (composição): https://www.runningwarehouse.com/Darn_Tough_Mens_Run_1_4_UltraLightweight_Socks/descpage-DTMR14.html
+- PubMed Central — texto integral de Rushton e Richie (2024): https://pmc.ncbi.nlm.nih.gov/articles/PMC10783476/
 
 ## Referências Científicas
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
-3. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-094929
+1. Rushton, R., & Richie, D. (2024). Friction blisters of the feet: a critical assessment of current prevention strategies. *Journal of Athletic Training*, 59(1), 8–21. https://doi.org/10.4085/1062-6050-0341.22
+2. Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147. https://doi.org/10.2165/00007256-199520030-00002

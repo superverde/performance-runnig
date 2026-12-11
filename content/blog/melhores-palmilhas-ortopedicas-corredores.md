@@ -7,57 +7,82 @@ keyword: "palmilhas para corredores"
 keywords: ["palmilhas de corrida", "palmilhas ortopédicas corrida", "escolher palmilhas"]
 readTime: 5
 faqs:
-  - q: "Pergunta 1 completa, terminada em ponto de interrogação?"
-    a: "*Quais são os principais benefícios de usar palmilhas de alta performance?* Resposta direta e objetiva, 1-3 frases. Resposta: Aumentam a estabilidade, reduzem o impacto nos joelhos e tornozelos e melhoram a economia de energia, resultando em menor fadiga e menor risco de lesões."
-  - q: "Pergunta 2 completa, terminada em ponto de interrogação?"
-    a: "*Como saber se a minha pisada necessita de palmilha de controlo de movimento?* Resposta direta e objetiva, 1-3 frases. Resposta: Se observas excesso de pronação ao correr, dores nas articulações ou histórico de lesões, um teste de pisada em laboratório ou uma avaliação de vídeo pode confirmar a necessidade de controlo."
-  - q: "Pergunta 3 completa, terminada em ponto de interrogação?"
-    a: "*As palmilhas são compatíveis com todos os tipos de calçado?* Resposta direta e objetiva, 1-3 frases. Resposta: A maioria das palmilhas tem cortes universais, mas é importante verificar o tamanho e a forma do calçado; algumas são especificamente desenhadas para trail, road ou ultra‑maratona."
+  - q: "As palmilhas previnem lesões na corrida?"
+    a: "Depende do tipo. Uma meta-análise de 2017 concluiu que as ortóteses plantares reduziram o risco de lesões em geral e de fraturas de stress, mas não de lesões dos tecidos moles. As palmilhas de amortecimento não mostraram efeito em nenhum tipo de lesão."
+  - q: "Preciso de palmilhas se faço pronação?"
+    a: "Não necessariamente. Uma revisão de 2015 não encontrou evidência conclusiva de que a pronação ou as características do impacto prevejam lesões na corrida. Se não tens dor nem lesões recorrentes, não há razão para corrigires a pronação só porque ela existe."
+  - q: "Palmilhas pré-formadas ou feitas por medida?"
+    a: "Para conforto ou uma ligeira mudança de sensação, as pré-formadas são um bom ponto de partida e são mais baratas. Se tens dor persistente ou uma lesão diagnosticada, a decisão deve ser tomada com um podologista ou fisioterapeuta, que avalia se uma ortótese por medida faz sentido."
 ---
 
-Para quem procura melhorar a sua corrida, escolher a palmilha correcta pode ser a diferença entre uma passada confortável e uma passada que gera dor. Este artigo apresenta‑o guia completo de escolha, analisa os critérios técnicos mais relevantes e apresenta as melhores opções disponíveis em 2026, tudo com base em evidências científicas e testes de alta performance.
+As palmilhas são dos produtos mais vendidos e menos compreendidos da corrida. Prometem corrigir a pisada, prevenir lesões e devolver energia — mas a evidência é bem mais modesta e mais específica. Este guia resume o que a ciência mostra, explica quando faz sentido usar palmilhas e apresenta modelos atuais com características confirmadas nos fabricantes e lojas.
 
-## Como Escolher: Critérios Que Importam
+## O que a ciência diz
 
-Para selecionar uma palmilha de alta performance, é crucial avaliar três dimensões interligadas: biomecânica, materialidade e adaptabilidade ao perfil de corredor.
+### Prevenção de lesões
+A meta-análise de Bonanno e colegas (2017) é a síntese mais útil sobre o tema. Separou dois tipos de produto:
 
-### 1. Biomecânica – Controlo de Movimento
-A palmilha deve alinhar‑se com o padrão de pisada do corredor. Estudos (Nigg et al., 2015) demonstram que a correção de pronação excessiva reduz o risco de lesões, enquanto a falta de suporte pode aumentar o impacto. A avaliação de pronação pode ser feita através de análise de vídeo ou de sensores de pressão plantar. Palmilhas com perfil de controlo de movimento (ex.: Superfeet Green) são indicadas para corredores com pronação moderada a severa; palmilhas neutras (ex.: SofFit Run) servem melhor a quem tem pisada neutra.
+- **Ortóteses plantares** (palmilhas com estrutura para alterar o apoio do pé): reduziram o risco de **lesões em geral** (risco relativo 0,72) e de **fraturas de stress** (0,59), mas **não** tiveram efeito significativo nas lesões dos tecidos moles.
+- **Palmilhas de amortecimento**: **sem efeito** em nenhum tipo de lesão.
 
-### 2. Materialidade – Elasticidade e Durabilidade
-A composição do núcleo (poliuretano, EVA, gel) determina a capacidade de amortização e a capacidade de retorno de energia. Palmilhas com núcleo de EVA de alta densidade oferecem amortização consistente, mas podem perder forma mais rapidamente. Contrariamente, materiais de poliuretano de alta elasticidade mantêm a forma e fornecem um retorno de energia mais eficiente, como demonstrado em estudos de economia de corrida (Fuller et al., 2015). A camada de superfície deve ser anti‑deslizante e respirável para reduzir o atrito e a transpiração.
+Os autores sublinham que a qualidade dos ensaios variou muito e que são precisos estudos melhores.
 
-### 3. Adaptabilidade – Tamanho, Forma e Personalização
-A palmilha deve se ajustar ao contorno do seu calçado. Modelos com cortes específicos para diferentes tipos de calçado (ultra, trail, road) garantem melhor aderência. A possibilidade de customização (por exemplo, palmilhas de molde de 3D) permite a correção de desvios anatómicos únicos, reduzindo o risco de pontos de pressão. Além disso, a compatibilidade com palmilhas de alta performance já existentes (ex.: palmilhas de marcas de ténis) evita sobreposição de camadas que pode causar desconforto.
+### Pronação e impacto
+Nigg e colegas (2015), numa revisão sobre calçado e lesões, não encontraram evidência conclusiva de que as **características do impacto** ou a **pronação** prevejam lesões na corrida — as duas ideias que durante décadas orientaram a venda de sapatilhas e palmilhas «corretivas». Propuseram em alternativa dois conceitos: o **«filtro de conforto»** (os corredores tendem a escolher intuitivamente o que é confortável) e o **«padrão de movimento preferido»** (o corpo tende a manter o seu padrão de movimento). A ideia prática: escolher o que é confortável e mantém o teu movimento natural pode ser a melhor estratégia. Vê também [pronação e lesões: o mito desfeito](/blog/pronacao-lesoes-mito-desfeito).
 
-### 4. Impacto no Desempenho
-Além da correção biomecânica, a palmilha deve melhorar a economia de corrida. A comparação de custos energéticos em diferentes palmilhas (Hoogkamer et al., 2018) mostra que palmilhas com maior retorno de energia podem reduzir o gasto metabólico em até 2 %. Por isso, corredores de longa distância e competidores de elite devem priorizar palmilhas que oferecem tanto suporte quanto retorno de energia.
+### O que isto significa para ti
+- Se **não tens dor nem lesões**, não precisas de palmilhas para «corrigir» a pisada.
+- Se queres **mais conforto**, uma palmilha pré-formada pode ajudar; a escolha deve ser guiada pelo conforto.
+- Se tens **lesões recorrentes ou dor persistente** (por exemplo, fraturas de stress ou dor plantar), uma avaliação por podologista ou fisioterapeuta é o caminho, não uma compra às cegas. Para a dor na planta do pé, vê [fascite plantar: o que diz a ciência](/blog/fascite-plantar-corredores-ciencia).
+- Palmilhas de amortecimento para **prevenir** lesões não têm suporte na evidência.
 
-## As Melhores Opções em 2026
+## Como escolher: critérios que importam
 
-| Produto | Para quem | Pontos Fortes | Pontos Fracos | Faixa de Preço |
-|---------|-----------|---------------|---------------|----------------|
-| **Superfeet Green** | Corredores com pronação moderada a severa | Perfil de controlo robusto, material de poliuretano de alta elasticidade | Pode ser pesado para corredores leves | 150 € – 200 € |
-| **SofFit Run** | Corredores neutros que procuram leveza | Núcleo de EVA ultra‑leve, boa respirabilidade | Menor suporte de controlo | 120 € – 170 € |
-| **VibeFit** | Corredores que desejam retorno de energia | Núcleo de gel de alta densidade, design de amortização otimizado | Pouca personalização de tamanho | 140 € – 190 € |
-| **Sole Performance** | Corredores de trail que precisam de aderência | Camada de superfície anti‑deslizante, material resistente a abrasão | Pode causar atrito em calçado com sola fina | 130 € – 180 € |
-| **RunSole** | Corredores de ultra‑maratona que precisam de durabilidade | Núcleo de poliuretano de longa duração, suporte de médio nível | Peso moderado | 160 € – 210 € |
+### 1. Conforto acima de tudo
+Coerente com o «filtro de conforto»: experimenta dentro das tuas sapatilhas, de preferência a correr uns minutos. Se uma palmilha te incomoda, não insistas.
 
-> **Dica de compra**: Consulta a nossa página de [Equipamento](/equipamento) para comparar estas palmilhas com outros acessórios de corrida e garantir a combinação perfeita para o seu calçado.
+### 2. Altura do arco
+As marcas vendem perfis baixos, médios e altos. Escolhe o que é confortável, não o que um teste de pisada rápido te diz que «devias» usar.
 
-## Veredicto: Qual Comprar
+### 3. Volume e espaço na sapatilha
+Palmilhas espessas tiram espaço ao pé. Funcionam melhor em sapatilhas com palmilha removível e algum volume; numa sapatilha justa podem apertar os dedos e criar bolhas.
 
-- **Iniciante**: A **SofFit Run** oferece leveza e conforto sem exigir um ajuste biomecânico complexo. Ideal para quem está a começar a correr e quer evitar sobrecarga.
-- **Competidor de Elite**: A **Superfeet Green** ou a **RunSole** proporcionam controlo de movimento avançado e retorno de energia, reduzindo o risco de lesões e melhorando a economia de corrida em provas de longa distância.
-- **Orçamento Limitado**: A **SofFit Run** ou a **VibeFit** oferecem boa relação custo‑benefício, com amortização eficaz e durabilidade adequada para treinos regulares.
+### 4. Rigidez
+Palmilhas com estrutura rígida alteram mais o apoio; as mais flexíveis interferem menos. Para corredores sem queixas, as flexíveis são uma escolha mais prudente.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+### 5. Adaptação gradual
+Qualquer palmilha nova muda a forma como o pé recebe carga. Começa com treinos curtos e aumenta ao longo de uma a duas semanas.
 
+## As melhores opções
 
-## Referências
+| Produto | Para quem é | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Superfeet Run Support High Arch** | Corredores com arco alto que procuram apoio e amortecimento | Duas camadas de espuma; estabilizador em fibra de carbono; calcanhar profundo; corta-se à medida | Espessura máxima: precisa de sapatilhas com volume; só perfil de arco alto |
+| **Superfeet All-Purpose Support High Arch** (antiga «Green») | Quem quer uma palmilha estruturada e firme | Cápsula estabilizadora em polipropileno; espuma de alta densidade; calcanhar profundo; indicada também para corrida e caminhada | Firme e volumosa; feita para calçado com espaço |
+| **Currex RunPro** | Quem quer uma palmilha leve e flexível | Três perfis de arco (baixo, médio, alto); cerca de 4 mm; calcanhar desacoplado; corta-se à medida; a marca apresenta-a como palmilha de desempenho, não de correção médica | Menos estrutura para quem procura apoio firme |
+| **Ortótese por medida** (podologista) | Lesões recorrentes ou dor persistente, após avaliação | Desenhada para o teu pé e o teu problema; as ortóteses plantares são o tipo de palmilha com alguma evidência de redução de lesões | Mais cara; exige avaliação clínica |
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
+Características confirmadas nas páginas indicadas em Fontes. As alegações de conforto e desempenho são dos fabricantes, não de estudos independentes. Confirma o preço atual na loja antes de comprar.
 
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
+## Veredicto
 
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+- **Sem dor nem lesões:** não precisas de palmilhas. Se quiseres mais conforto, experimenta uma pré-formada flexível como a **Currex RunPro**.
+- **Arco alto e vontade de mais apoio:** **Superfeet Run Support High Arch** ou **All-Purpose Support High Arch**, em sapatilhas com volume.
+- **Fraturas de stress, dor plantar ou lesões que voltam:** avaliação por podologista ou fisioterapeuta e, se indicado, **ortótese por medida**.
+
+E antes das palmilhas, confirma o básico: sapatilhas confortáveis do tamanho certo (vê [como escolher sapatilhas se fazes pronação](/blog/sapatilhas-corrida-pronacao-como-escolher)) e uma progressão de carga sensata.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+- Superfeet — Run Support High Arch (perfil, espumas, estabilizador, calcanhar, uso): https://www.superfeet.com/en-us/run-support-high-arch/
+- Superfeet — página da gama com a All-Purpose Support High Arch: https://www.superfeet.com/en-eu/green
+- REI — Superfeet All-Purpose Support High Arch (Green) (materiais, estabilizador, calcanhar, uso): https://www.rei.com/product/724375/superfeet-all-purpose-support-high-arch-green-insoles
+- CURREX — RunPro (perfis, espessura, construção, uso): https://currex.com/products/runpro
+- PEDro — registo bibliográfico de Bonanno et al. (2017): https://search.pedro.org.au/search-results/record-detail/48280
+
+## Referências Científicas
+
+1. Bonanno, D. R., Landorf, K. B., Munteanu, S. E., Murley, G. S., & Menz, H. B. (2017). Effectiveness of foot orthoses and shock-absorbing insoles for the prevention of injury: a systematic review and meta-analysis. *British Journal of Sports Medicine*, 51(2), 86–96. https://doi.org/10.1136/bjsports-2016-096671
+2. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: «preferred movement path» and «comfort filter». *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054

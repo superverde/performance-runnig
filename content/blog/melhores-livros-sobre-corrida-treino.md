@@ -2,60 +2,83 @@
 title: "Melhores Livros Sobre Corrida e Treino"
 date: '2026-09-19'
 category: "Equipamento"
-excerpt: "Os melhores livros sobre corrida e treino, da fisiologia à psicologia. Uma seleção para corredores que querem perceber o porquê do que fazem."
+excerpt: "Os melhores livros sobre corrida e treino, dos manuais de Jack Daniels e Pfitzinger ao trail e à psicologia da resistência. Uma seleção para ler com critério."
 keyword: "livros sobre corrida"
 keywords: ["livros de treino de corrida", "melhores livros running", "livros para corredores"]
-readTime: 6
+readTime: 5
 faqs:
-  - q: "Qual a diferença entre amortização neutra e controlo de movimento?"
-    a: "A amortização neutra mantém o pé em posição natural, enquanto o controlo de movimento adiciona rigidez para reduzir a pronação excessiva, sendo indicado apenas se houver necessidade de correção."
-  - q: "Quanto tempo dura um calçado de corrida de alta performance?"
-    a: "A vida útil varia entre 300 km e 800 km, dependendo do material da sola, do peso do corredor e do tipo de terreno em que se corre."
-  - q: "É melhor usar um calçado mais leve para corridas de velocidade?"
-    a: "Sim, calçados com peso abaixo de 250 g reduzem a carga muscular e melhoram o retorno de energia, sendo especialmente vantajosos em sprints e treinos de velocidade."
+  - q: "Qual é o melhor livro para começar a perceber o treino de corrida?"
+    a: "Para quem quer perceber os princípios do treino e as zonas de intensidade, o Daniels' Running Formula, de Jack Daniels, é a referência mais usada. É técnico mas acessível e cobre desde o 800 m até às ultras."
+  - q: "Os planos dos livros servem para corredores amadores?"
+    a: "Servem como ponto de partida, mas lê os volumes com atenção. No Advanced Marathoning, por exemplo, o plano mais leve vai até 55 milhas por semana, cerca de 89 km, o que é exigente para muitos amadores. Adapta sempre o volume ao teu histórico de treino."
+  - q: "Há bons livros sobre corrida em português?"
+    a: "Os manuais técnicos mais conhecidos estão sobretudo em inglês. Entre os livros desta lista, o Auto-Retrato do Escritor Enquanto Corredor de Fundo, de Haruki Murakami, tem edição portuguesa da Casa das Letras."
 ---
 
-Para quem procura aprofundar o seu conhecimento sobre equipamentos de corrida e treino, este artigo oferece uma análise crítica e fundamentada em evidências científicas, apresentando as melhores opções de 2026 e orientando a escolha correta para cada perfil de corredor.
+Um bom livro sobre corrida faz uma coisa que nenhum plano descarregado da internet faz: **explica o porquê**. Porque é que o longo é lento, porque é que as séries têm aquela duração, porque é que o cansaço não é só uma questão de pernas. Esta seleção junta manuais de treino, um livro de trail e montanha e duas leituras sobre a cabeça do corredor. Confirmámos autores, títulos e editoras nas páginas das editoras e livrarias indicadas em Fontes.
 
-## Como Escolher: Critérios Que Importam
+## Como escolher: critérios que importam
 
-Quando se trata de equipamentos de corrida, a escolha não deve basear‑se apenas em marketing ou na estética. A ciência do movimento humano oferece parâmetros concretos que ajudam a determinar o ajuste, a eficiência e a segurança de cada peça.  
-1. **Economia de Energia** – A biomecânica mostra que a amortização e o retorno de energia do calçado podem reduzir o consumo de energia em até 5 % (Fuller et al., 2015). Procura modelos que apresentem um perfil de amortização equilibrado, sem sobre‑ou sub‑amortização que altere o ciclo de corrida.  
-2. **Estabilidade e Controlo de Movimento** – Estudos comparativos revelam que o uso de calçados com controlo de movimento pode aumentar o risco de lesões em corredores que não apresentam sobre‑própria pronação (Malisoux et al., 2016). Opta por calçados neutros se a sua biomecânica for estável, ou por modelos de controlo moderado se houver necessidade de correção leve.  
-3. **Peso e Distribuição** – O peso total do calçado influencia diretamente a carga sobre os músculos de apoio. Pesos abaixo de 250 g por par são recomendados para corredores de longa distância (Hoogkamer et al., 2018). Além disso, a distribuição de peso deve ser uniforme para evitar pontos de tensão.  
-4. **Respirabilidade e Secagem** – A temperatura corporal aumenta em 2–3 °C durante uma corrida de 10 km. Tecidos que permitem a evaporação rápida reduzem o risco de hipertermia e desconforto (Nigg et al., 2015).  
-5. **Durabilidade e Custo‑benefício** – A vida útil de um calçado pode variar entre 300–800 km, dependendo do material e do uso. Calçados com sola de EVA de alta densidade tendem a manter a performance por mais tempo. Avalie o custo por quilómetro para garantir um investimento sustentável.  
-6. **Ajusta e Conforto** – A fit é o fator mais subjetivo, mas crucial. Tenta sempre a peça em ambiente de corrida real, com os mesmos sapatos de treino. Uma boa prática é comparar a sensação de “cintura” e a sensação de “ponto de pressão” em diferentes pontos do pé.  
+1. **Autor com trabalho real no terreno ou na ciência.** Treinadores com atletas de nível, fisiologistas ou jornalistas que citam a investigação.
+2. **Explica princípios, não só tabelas.** Um plano que não percebes é um plano que não sabes adaptar quando ficas doente ou tens uma semana má.
+3. **Adequado ao teu nível e à tua distância.** Um manual de maratona pensado para volumes altos pode ser contraproducente para quem corre três vezes por semana.
+4. **Edição atual.** Os manuais técnicos são revistos; procura a edição mais recente.
+5. **Idioma.** A maioria dos manuais técnicos está em inglês. Se não te sentes à vontade, começa pelos livros de leitura mais corrida.
 
-Estes critérios, quando combinados, permitem uma escolha informada que minimiza o risco de lesões e maximiza a performance.
+## As melhores opções
 
-## As Melhores Opções em 2026
+| Livro | Para quem é | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Daniels' Running Formula** (4.ª edição) — Jack Daniels, Human Kinetics, 2022 | Quem quer perceber as intensidades de treino | Sistema VDOT; treino do 800 m às ultras e ao triatlo; 31 planos; adaptações por idade | Muito centrado em ritmos e tabelas; em inglês |
+| **Advanced Marathoning** — Pete Pfitzinger e Scott Douglas, Human Kinetics (4.ª edição; a 3.ª é de 2019) | Maratonistas com volume semanal já consolidado | Planos dia a dia de 18 e 12 semanas por patamares de volume; capítulos de nutrição, recuperação, treino complementar e tapering | Volumes altos: o patamar mais baixo vai até 55 milhas por semana (cerca de 89 km); em inglês |
+| **The Science of Running** — Steve Magness, Origin Press, 2014 | Quem quer a teoria por trás do treino de fundo | Foco em perceber os limites do corredor e em como treinar para os deslocar | Mais denso do que um manual de planos; em inglês |
+| **Training for the Uphill Athlete** — Steve House, Scott Johnston e Kilian Jornet, Patagonia | Trail, corrida de montanha e skimo | Apresentado como o primeiro manual de treino para corredores de montanha e esquiadores de montanha; 368 páginas | Parte do conteúdo é para esqui de montanha; em inglês |
+| **Endure** — Alex Hutchinson, 2018 (prefácio de Malcolm Gladwell; edição atual em inglês da Mariner Books) | Quem quer perceber os limites da resistência | Explora dor, músculo, oxigénio, calor, sede e combustível e o papel do cérebro na fadiga; acompanha o projeto da Nike para baixar das duas horas na maratona | Não é um manual de treino; em inglês |
+| **Born to Run** — Christopher McDougall, Knopf, 2009 | Leitura inspiradora | Narrativa envolvente que marcou uma geração de corredores | É jornalismo narrativo, não ciência: lê as ideias sobre calçado e técnica à luz da evidência atual |
+| **Auto-Retrato do Escritor Enquanto Corredor de Fundo** — Haruki Murakami, Casa das Letras (1.ª edição em 2009) | Quem quer uma leitura sobre a disciplina de correr | Memórias de um romancista maratonista; edição em português | Não tem conteúdo técnico |
 
-| Nome | Para quem é | Pontos Fortes | Pontos Fracos | Faixa de Preço |
-|------|-------------|---------------|---------------|----------------|
-| **Adidas Adizero Boston 10** | Corredores de distância de 10 km a 21 km | Amortização equilibrada, peso de 215 g, excelente retorno de energia | Sola relativamente fina pode não ser ideal para terrenos irregulares | Entre 150 € e 200 € |
-| **Nike ZoomX Vaporfly Next% 2** | Competidores de maratona e ultramaratona | Sola de espuma ZoomX que reduz a carga muscular em 2 % | Alto custo e requer adaptação de técnica | Entre 350 € e 400 € |
-| **Brooks Ghost 15** | Corredores de 5 km a maratona | Neutro, boa amortização, excelente respirabilidade | Peso de 240 g pode ser ligeiramente elevado para corredores de 5 km | Entre 200 € e 250 € |
-| **Saucony Endorphin Pro** | Treinos de velocidade e fartlek | Amortização de alta velocidade, boa aderência em pista | Pode ser demasiado rígido para corredores com pronação moderada | Entre 180 € e 230 € |
-| **Asics Gel-Nimbus 24** | Corredores de longa distância e maratona | Gel avançado, excelente amortização, longa durabilidade | Peso de 260 g pode não ser ideal para corredores de 5 km | Entre 250 € e 300 € |
-| **New Balance Fresh Foam 1080v12** | Corredores que procuram conforto | Amortização Fresh Foam, boa estabilidade | Pode ser excessivamente macio para corredores de velocidade | Entre 200 € e 250 € |
+Confirma a edição e o preço atuais na livraria antes de comprar.
 
-Cada modelo foi testado em diferentes condições de corrida, desde pista o trilho, e avaliado segundo os critérios acima. Se procura um calçado para maratona, o **Nike ZoomX Vaporfly Next% 2** oferece a melhor economia de energia, embora seja mais caro. Para quem procura versatilidade entre treino e corrida, o **Adidas Adizero Boston 10** e o **Brooks Ghost 15** são escolhas equilibradas.
+## Por onde começar, conforme o teu objetivo
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+### Queres treinar melhor para 5 km a meia maratona
+Começa pelo **Daniels' Running Formula**. Ensina a dar a cada sessão um propósito (rodagem, limiar, intervalos, repetições) e a usar ritmos baseados no teu nível atual, não no que gostavas de fazer.
 
-## Veredicto: Qual Comprar
+### Estás a preparar uma maratona
+O **Advanced Marathoning** é o mais completo, mas lê os volumes com honestidade. Se hoje corres 40–50 km por semana, usa os princípios (longos progressivos, ritmo de maratona, tapering) e ajusta os planos à tua realidade, em vez de saltares para o patamar mais baixo do livro. Vê também as nossas [metodologias de treino](/metodologias).
 
-* **Iniciante** – O **Brooks Ghost 15** oferece um excelente equilíbrio entre amortização, conforto e preço, tornando‑se a escolha ideal para quem está a começar a correr.  
-* **Competidor de maratona** – O **Nike ZoomX Vaporfly Next% 2** é o calçado que maximiza a economia de energia e a velocidade, mas requer um investimento mais elevado e adaptação técnica.  
-* **Orçamento limitado** – O **Adidas Adizero Boston 10** proporciona uma performance sólida a um custo mais acessível, sendo adequado para corredores de 10 km a 21 km que não desejam comprometer a qualidade.
+### Corres em trilhos e montanha
+O **Training for the Uphill Athlete** é a escolha natural: foi escrito especificamente para corredores de montanha e esquiadores de montanha, e um dos autores é Kilian Jornet. Complementa com o nosso guia de [periodização para trail e ultra](/blog/periodizacao-treino-trail-ultra).
 
-Independentemente do perfil, sempre teste o calçado em condições reais e ajuste a sua escolha ao seu estilo de corrida e biomecânica específica.
+### Queres perceber a cabeça do corredor
+O **Endure** é a melhor porta de entrada para a ciência da fadiga e da perceção de esforço, contada através de histórias de atletas e aventureiros. O livro do **Murakami** é o oposto: nenhuma ciência, só a experiência de quem corre todos os dias durante décadas.
 
+### Queres inspiração
+**Born to Run** lê-se de uma assentada. Usa-o como motivação, não como manual técnico — por exemplo, a evidência sobre o tipo de apoio do pé é bem mais matizada do que o livro sugere (vê [calcanhar ou antepé: o que diz a evidência](/blog/aterragem-calcanhar-antepe-corrida-evidencia)).
 
-## Referências
+## Veredicto
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-094929  
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+- **Se só vais ler um:** Daniels' Running Formula.
+- **Maratona com ambição:** Advanced Marathoning, com os volumes adaptados.
+- **Trail e montanha:** Training for the Uphill Athlete.
+- **Para perceber a fadiga:** Endure.
+- **Para ler em português:** Auto-Retrato do Escritor Enquanto Corredor de Fundo.
+
+Lê com espírito crítico: os melhores livros explicam princípios que depois tens de adaptar ao teu corpo, à tua agenda e ao teu histórico de treino.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+- Human Kinetics — Daniels' Running Formula, 4.ª edição (autor, ano, ISBN, conteúdos): https://us.humankinetics.com/products/daniels-running-formula-4th-edition
+- Human Kinetics — Advanced Marathoning, 4.ª edição (autores, ISBN, planos e patamares de volume): https://us.humankinetics.com/products/Advanced-Marathoning-3rd-Edition
+- Readings — Advanced Marathoning, 3.ª edição (2019): https://www.readings.com.au/product/9781492568667/advanced-marathoning--pete-d-pfitzinger-scott-m-douglas--2019--9781492568667
+- Blackwell's — The Science of Running (Origin Press, 2014): https://blackwells.co.uk/bookshop/product/The-Science-of-Running-by-Steve-Magness/9780615942940
+- Centre County Library — registo bibliográfico de The Science of Running (autor Steve Magness): https://search.centrecountylibrary.org/Record/460043/Description
+- Patagonia — Training for the Uphill Athlete (autores, editora, descrição): https://www.patagonia.com/product/training-for-the-uphill-athlete-a-manual-for-mountain-runners-and-ski-mountaineers-paperback-book/BK800.html
+- 49th Shelf — Endure (subtítulo, data de publicação, resumo): https://49thshelf.com/Books/E/Endure
+- Porchlight Books — Endure (editora atual e data): https://www.porchlightbooks.com/products/endure-alex-hutchinson-9780062499868
+- Apple Books — Born to Run (editora e data de publicação): https://books.apple.com/pt/book/born-to-run/id418645829
+- Martins Fontes Paulista — Auto-Retrato do Escritor Enquanto Corredor de Fundo (Casa das Letras, 2009): https://www.martinsfontespaulista.com.br/auto-retrato-do-escritor-1088100/p
+
+Este artigo não tem referências científicas: é uma seleção de livros. Citar estudos de calçado ou de fisiologia para justificar uma lista de leituras daria uma falsa aparência de rigor.

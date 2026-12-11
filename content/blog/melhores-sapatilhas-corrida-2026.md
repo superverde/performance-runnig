@@ -1,141 +1,102 @@
 ---
 title: "Melhores Sapatilhas de Corrida 2026: Guia por Objetivo"
-excerpt: "As melhores sapatilhas de corrida de 2026 por objetivo: estrada, competição ou trail. Vê a escolha certa conforme o teu ritmo e o teu pé."
+excerpt: "As melhores sapatilhas de corrida de 2026 por objetivo: treino diário, competição ou trail. O que diz a ciência e que modelos atuais experimentar."
 keyword: "melhores sapatilhas de corrida 2026"
 keywords: ["sapatilhas running 2026", "ténis de corrida", "sapatilhas por objetivo"]
 date: "2026-06-23"
 category: "Treino"
-readTime: 8
+readTime: 5
+faqs:
+  - q: "Qual é a melhor sapatilha de corrida de 2026?"
+    a: "Não existe uma melhor para todos. A evidência aponta para escolher pelo conforto e pelo objetivo: uma sapatilha de treino diário para o volume, uma de competição para provas e uma de trail se corres em trilhos. Experimenta sempre antes de comprar."
+  - q: "As sapatilhas de carbono valem a pena para um corredor amador?"
+    a: "Em laboratório, as super-sapatilhas reduziram o custo energético da corrida em vários por cento, e há dados positivos em corredores recreativos. A resposta individual varia muito. Reserva-as para provas e algumas sessões específicas e treina o volume com outro par."
+  - q: "Vale a pena ter mais do que um par de sapatilhas?"
+    a: "Sim. Num estudo com 264 corredores seguidos durante 22 semanas, quem usava mais do que um par em paralelo teve um risco de lesão cerca de 39 % menor. É uma associação, não prova de causa, mas é um hábito simples e sensato."
 ---
 
-A sapatilha errada não te vai matar. Mas pode custar-te uma lesão, tirar-te 30 segundos por quilómetro ou simplesmente fazer com que cada treino seja mais difícil do que precisa de ser. Este guia não é uma lista de opiniões — é uma análise baseada em biomecânica, dados de durabilidade e objetivos concretos.
+Escolher sapatilhas pela marca, pela cor ou porque um amigo usa é o erro mais comum. A escolha certa depende de três perguntas: **para que treinos**, **em que terreno** e **com que objetivo**. Este guia organiza as opções por objetivo, explica o que a ciência diz e indica modelos atuais para experimentares. Não testámos os modelos: a lista baseia-se no catálogo da i-Run, parceira do Performance Running, consultado em dezembro de 2026.
 
-## O erro que a maioria dos corredores comete
+## O Que a Ciência Diz Antes de Escolheres
 
-Comprar sapatilhas pela marca, pelo aspeto ou porque "o meu amigo usa". A escolha certa depende de três variáveis: **distância de treino**, **tipo de terreno** e **objetivo** (conforto, velocidade ou durabilidade).
+### O conforto é o melhor filtro
 
-Vamos por partes.
+Nigg e colegas (2015) concluíram que nem o impacto nem a pronação provaram ser bons preditores de lesão. Propõem que o corredor escolha a sapatilha que sente como confortável, porque tende a respeitar o seu movimento natural. É o critério mais apoiado pela evidência e o mais fácil de aplicar: experimenta e corre uns minutos na loja.
 
----
+### Amortecimento: ajuda, mas não é tudo
 
-## Estrada: Longa Distância e Recuperação
+Num ensaio com 848 corredores (Malisoux et al., 2020), as sapatilhas mais duras associaram-se a maior risco de lesão do que as macias, sobretudo nos corredores mais leves. Por outro lado, Kulmala e colegas (2018) verificaram que uma sapatilha maximalista aumentou o pico de impacto face a uma sapatilha convencional, porque a perna ficou mais rígida. Mais espuma não é sempre melhor.
 
-### HOKA Clifton 9 — O Melhor para Volume Alto
+### Super-sapatilhas: ganho real, resposta individual
 
-Se treinas mais de 60 km por semana ou tens histórico de lesões no joelho, tíbia ou plantar, a **HOKA Clifton 9** é a sapatilha mais inteligente do mercado neste momento.
+Hoogkamer e colegas (2018) mostraram, em 18 corredores de alto nível, que um protótipo com espuma muito resiliente e placa de carbono reduziu o custo energético em cerca de 4 % face a duas sapatilhas de competição clássicas. Barnes e Kilding (2019) encontraram melhorias de 2,6 % a 4,2 % em corredores muito treinados, com grandes diferenças individuais.
 
-A stack height de 39mm (calcanhar) absorve impacto de forma que nenhuma sapatilha convencional consegue replicar. Num estudo publicado no *Journal of Sport and Health Science* (2023), sapatilhas com stack alta reduziram a carga de impacto vertical em 18% comparado com sapatilhas de stack média.
+### Rotação de pares
 
-**Números reais:**
-- Peso: 252g (tamanho 42)
-- Stack: 39mm calcanhar / 33mm ante-pé (drop de 6mm)
-- Durabilidade: 700–900 km (sola Rubber Zonal)
-- Preço: ~€140
+No estudo de Malisoux e colegas (2015), com 264 corredores durante 22 semanas, usar mais do que um par em paralelo associou-se a menor risco de lesão (cerca de 39 %). Os autores sugerem que variar o calçado varia a carga sobre o sistema musculoesquelético.
 
-Para quem: corredores de fundo, triatletas, corredores em recuperação de lesão ou que treinam maioritariamente em alcatrão.
+## Estrada: Treino Diário
 
-👉 [Ver review completa e preço actual na nossa página de equipamento](/equipamento)
+É a sapatilha onde vais fazer a maior parte dos quilómetros. Procura conforto, estabilidade que sintas e um ajuste sem pontos de pressão. Modelos atuais para experimentar:
 
----
+- **Brooks Glycerin 23**
+- **Saucony Ride 19**
+- **Hoka Bondi 9**
+- **ASICS GT-2000 15**, se procuras um modelo com mais suporte (confirma o nível de suporte na ficha da ASICS)
 
-### On Cloudmonster 2 — Para Quem Quer Retorno Energético
-
-A tecnologia **CloudTec Phase** da segunda geração resolve o problema histórico das On Running: a sensação de "afundar" nas pods. O Cloudmonster 2 tem uma transição mais fluida e um retorno energético claramente superior ao Cloudmonster 1.
-
-Não é uma sapatilha de velocidade. É uma sapatilha de qualidade para treinos de 15–25 km onde queres conforto e resposta ao mesmo tempo.
-
-**Números reais:**
-- Peso: 278g
-- Stack: 37mm calcanhar / 30mm ante-pé (drop 7mm)
-- Durabilidade: 600–800 km
-- Preço: ~€170
-
-Para quem: corredores que procuram uma experiência premium, com boa forma de corrida e sem historial de lesões por impacto.
-
-👉 [Ver todos os relógios e sapatilhas testados](/equipamento)
-
----
+Para quem tem pés pronados, os modelos de controlo de movimento reduziram o risco de lesão num ensaio com 372 corredores (Malisoux et al., 2016). Se o teu pé é neutro, não precisas deles. Vê o guia [como escolher sapatilhas pelo tipo de pisada](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 
 ## Competição: Quando o Segundo Importa
 
-### Nike Vaporfly 3 — O Sapato dos Recordes Mundiais
+Para provas de 10 km à maratona, as super-sapatilhas são hoje muito usadas. Modelos atuais da categoria de placas de carbono da i-Run:
 
-Eliud Kipchoge usou uma versão do Vaporfly para correr a maratona em 1h59m59s. Kelvin Kiptum usou para bater o recorde mundial em Berlim. A ciência por detrás disto é clara.
+- **Nike Vaporfly Next% 4**
+- **adidas Adizero Adios Pro 5**
+- **ASICS Metaspeed Sky Tokyo** e **Metaspeed Edge Tokyo**
+- **Saucony Endorphin Elite 3**
 
-A placa de carbono integrada na espuma ZoomX aumenta a **eficiência de corrida (economia de corrida) em 4–6%**, segundo um estudo da Nike em colaboração com a Universidade do Colorado. Estudos independentes confirmam ganhos de 2–4%.
+Reserva-as para provas e algumas sessões específicas e usa-as antes da prova para te habituares. Lê o guia de [sapatilhas para 5 km e 10 km](/blog/melhores-sapatilhas-5km-10km-rapidos) e o de [placas de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
 
-2–4% numa maratona de 3 horas equivale a 3–5 minutos. Não é marketing.
+## Trail Running: Aderência e Proteção
 
-**Números reais:**
-- Peso: 238g (tamanho 42)
-- Stack: 40mm / 32mm (drop 8mm)
-- Durabilidade: 250–350 km (a sola desgasta rápido)
-- Preço: ~€260
+Nos trilhos, a sola é o que mais conta. A i-Run aconselha solas com pitons profundos para terrenos lamacentos e destaca a sola agressiva da Salomon Speedcross. Modelos atuais do catálogo de trail:
 
-Limitações importantes: é uma sapatilha de competição, não de treino. Com durabilidade de 300 km e preço de €260, o custo por km é de €0,87 — reserva-a para provas e treinos específicos de velocidade.
+- **Salomon Speedcross 6 Gore-Tex**, para lama e terreno mole (a versão Gore-Tex é impermeável; vê as vantagens e limites no guia de [sapatilhas impermeáveis](/blog/melhores-sapatilhas-corrida-inverno-impermeaveis))
+- **Hoka Mafate 5**
+- **Brooks Cascadia 20 Gore-Tex**
 
-Para quem: corredores com PB de 5km abaixo de 20 minutos ou maratona abaixo de 3h30 que querem maximizar a performance em prova.
-
-👉 [Comparar todas as opções de sapatilhas de competição](/equipamento)
-
----
-
-## Trail Running: Grip é Tudo
-
-### Salomon Speedcross 6 — O Rei do Trail Técnico
-
-Em trail técnico (lama, raízes, pedras soltas), a sapatilha certa pode ser a diferença entre terminar e não terminar a prova. A **Salomon Speedcross 6** tem o grip mais agressivo do mercado mainstream — as pás da sola Contagrip MD penetram terrenos moles com uma tracção que as sapatilhas de estrada simplesmente não conseguem replicar.
-
-O cabedal Sensifit abraça o pé sem pontos de pressão. A língua Quicklace permite ajuste rápido e uniforme — fundamental quando estás a 30km de um ultra e os pés estão inchados.
-
-**Números reais:**
-- Peso: 310g (tamanho 42)
-- Stack: 25mm calcanhar / 20mm ante-pé (drop 5mm)
-- Grip: Contagrip MD (pás de 6mm)
-- Durabilidade: 500–700 km em trail
-- Preço: ~€130
-
-Para quem: corredores de trail técnico, corridas de montanha, provas com muito desnível e terrenos moles. Não é a escolha certa para estradas ou caminhos de terra batida.
-
-👉 [Ver review completa da Salomon Speedcross 6](/equipamento)
-
----
+Se estás a fazer a transição da estrada para os trilhos, lê [da estrada para o trail](/blog/da-estrada-para-o-trail-transicao) e o guia de [sapatilhas para terrenos técnicos](/blog/melhores-sapatilhas-trail-terrenos-tecnicos).
 
 ## Como Escolher: O Quadro de Decisão
 
-| Objetivo | Sapatilha Recomendada | Porquê |
+| Objetivo | O que procurar | Modelos para experimentar |
 |---|---|---|
-| Volume alto / lesão | HOKA Clifton 9 | Amortecimento máximo |
-| Treino misto / qualidade | On Cloudmonster 2 | Equilíbrio conforto/resposta |
-| Prova de estrada | Nike Vaporfly 3 | Eficiência máxima |
-| Trail técnico | Salomon Speedcross 6 | Grip e proteção |
+| Volume semanal / treino diário | Conforto, estabilidade que sentes, ajuste | Brooks Glycerin 23, Saucony Ride 19, Hoka Bondi 9 |
+| Mais suporte (pés pronados) | Modelo de estabilidade | ASICS GT-2000 15 |
+| Provas de estrada | Espuma de competição e placa | Nike Vaporfly Next% 4, adidas Adizero Adios Pro 5, ASICS Metaspeed Sky/Edge Tokyo |
+| Trail com lama | Sola com pitons profundos | Salomon Speedcross 6 Gore-Tex |
 
----
-
-## O que os estudos dizem sobre rotação de sapatilhas
-
-Uma investigação publicada no *Scandinavian Journal of Medicine & Science in Sports* (2015) seguiu 264 corredores durante 22 semanas. Os que rodavam entre dois modelos de sapatilhas tiveram **39% menos lesões** do que os que usavam sempre o mesmo modelo.
-
-A lógica é simples: sapatilhas diferentes ativam padrões de carga muscular ligeiramente distintos, distribuindo o stress ao longo de mais estruturas.
-
-**Rotação recomendada:** uma sapatilha de treino diário (HOKA Clifton 9) + uma de qualidade (On Cloudmonster 2 ou similar). Guarda as sapatilhas de carbono para competição.
-
----
+Os preços mudam com frequência: confirma-os na loja antes de comprar.
 
 ## Conclusão
 
-Não existe a "melhor sapatilha" — existe a melhor sapatilha para o teu objetivo. Se treinas mais de 60 km/semana com foco na durabilidade e na prevenção de lesões, a HOKA é a escolha mais inteligente. Se queres velocidade em prova, o Vaporfly é imbatível. Se fazes trail, a Salomon Speedcross 6 vai fazer-te passar terrenos onde outros desistem.
+Não existe «a melhor sapatilha»; existe a melhor para o teu objetivo e para o teu pé. Uma boa base para a maioria dos corredores é ter dois pares: uma sapatilha de treino diário confortável e uma segunda para treinos rápidos ou para trilhos. As super-sapatilhas ficam para as provas. Lê também [quantos pares de sapatilhas ter em rotação](/blog/quantos-pares-sapatilhas-rotacao).
 
-[Vê as nossas reviews completas com preços actualizados na página de equipamento →](/equipamento)
+[Vê a nossa página de equipamento →](/equipamento)
 
-## Referências
+## Fontes
 
-Hoogkamer, W., et al. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine*, 48(4), 1009–1019.
+1. i-Run. Corrida: sapatilhas e destaques (catálogo). https://www.i-run.com/running/
+2. i-Run. Sapatilhas com placa de carbono (catálogo). https://www.i-run.com/running/shoes/carbon-plates/
+3. i-Run. Trail running (catálogo e guia de escolha). https://www.i-run.com/trail-running/
+4. i-Run. Sapatilhas de trail para homem (catálogo). https://www.i-run.com/man/shoes/trail-running/
 
-Kulmala, J. P., et al. (2018). Running in highly cushioned shoes increases leg stiffness and amplifies impact loading. *Scientific Reports*, 8(1), 17496.
+## Referências Científicas
 
-Taunton, J. E., et al. (2003). A prospective study of running injuries: The Vancouver Sun Run "In Training" clinics. *British Journal of Sports Medicine*, 37(3), 239–244.
-
-Nigg, B. M., et al. (2015). The preferred movement path paradigm: Influence of running shoes on joint movement. *Medicine & Science in Sports & Exercise*, 47(11), 2419–2427.
-
-Luo, G., Stergiou, P., Worobets, J., Nigg, B., & Stefanyshyn, D. (2009). Improved footwear comfort reduces oxygen consumption during running. *Footwear Science*, 1(1), 25–29.
+1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
+2. Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *The American Journal of Sports Medicine*, 48(2), 473–480. https://doi.org/10.1177/0363546519892578
+3. Kulmala, J.-P., Kosonen, J., Nurminen, J., et al. (2018). Running in highly cushioned shoes increases leg stiffness and amplifies impact loading. *Scientific Reports*, 8, 17496. https://doi.org/10.1038/s41598-018-35980-6
+4. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine*, 48(4), 1009–1019. https://doi.org/10.1007/s40279-017-0811-2
+5. Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. *Sports Medicine*, 49(2), 331–342. https://doi.org/10.1007/s40279-018-1012-3
+6. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115.
+7. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. *British Journal of Sports Medicine*, 50(8), 481–487. https://doi.org/10.1136/bjsports-2015-095031

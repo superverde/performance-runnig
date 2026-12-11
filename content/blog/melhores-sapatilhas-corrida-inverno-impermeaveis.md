@@ -2,54 +2,88 @@
 title: "Melhores Sapatilhas Impermeáveis para Correr no Inverno"
 date: '2026-08-17'
 category: "Equipamento"
-excerpt: "Sapatilhas impermeáveis para correr no inverno: vê quando o GORE-TEX compensa, o que procurar na sola e os melhores modelos para chuva e frio."
+excerpt: "Sapatilhas impermeáveis para correr no inverno: quando o GORE-TEX compensa, os seus limites, o que procurar na sola e modelos atuais de estrada e trail."
 keyword: "sapatilhas impermeáveis"
 keywords: ["sapatilhas gore-tex", "correr no inverno", "sapatilhas à prova de água"]
-readTime: 4
+readTime: 5
 faqs:
-  - q: "Qual é a melhor sapatilha impermeável para correr no inverno?"
-    a: "A melhor sapatilha impermeável para correr no inverno depende do perfil e do tipo de corrida. No entanto, as sapatilhas Nike Air Zoom Pegasus e Asics Gel-Kayano são boas opções para corredores de longa distância."
-  - q: "Como escolher a sapatilha certa para mim?"
-    a: "Para escolher a sapatilha certa, considere os critérios técnicos mencionados anteriormente, incluindo isolamento térmico, resistência ao vento e à chuva, drenagem de água, flexibilidade e amplitude de movimento, e sustentação e suporte."
-  - q: "Posso usar sapatilhas impermeáveis para corridas em superfícies macias?"
-    a: "Sim, é possível usar sapatilhas impermeáveis para corridas em superfícies macias. No entanto, é importante considerar a flexibilidade e amplitude de movimento da sapatilha para evitar lesões."
+  - q: "As sapatilhas Gore-Tex mantêm sempre o pé seco?"
+    a: "Mantêm-no seco com chuva fraca, poças rasas e erva molhada. Se a água entrar pela abertura do tornozelo, por exemplo num ribeiro ou numa poça funda, a membrana dificulta a saída e a sapatilha demora a secar. Polainas curtas ou calças por cima ajudam."
+  - q: "Vale a pena ter uma sapatilha impermeável em Portugal?"
+    a: "Depende de onde e quando corres. Para quem treina cedo, com frio e chuva frequente, ou em trilhos com erva molhada, uma versão impermeável dá conforto. Em dias amenos ou com chuva muito forte, uma sapatilha de malha que drene bem pode ser mais prática."
+  - q: "Uma sapatilha impermeável aquece mais o pé?"
+    a: "A membrana reduz a passagem de ar, por isso o pé tende a ficar mais quente do que numa malha aberta. No frio é uma vantagem; em treinos longos ou com temperaturas amenas pode tornar-se desconfortável. Usa meias técnicas que afastem a humidade."
 ---
 
-## Melhores Sapatilhas Impermeáveis para Correr no Inverno
+Correr no inverno com os pés molhados e frios é das experiências menos agradáveis do treino. As sapatilhas impermeáveis, quase sempre com membrana Gore-Tex, resolvem parte do problema, mas não todo. Neste guia vês quando compensam, quais são os seus limites, o que procurar na sola e que modelos atuais existem em versão impermeável.
 
-Ao escolher uma boa sapatilha impermeável para correr no inverno, é importante considerar vários fatores, desde a isolação térmica até a resistência ao vento e à chuva. As sapatilhas impermeáveis podem ajudar a manter os pés secos e confortáveis, mesmo em condições climáticas adversas. No entanto, a escolha certa pode ser difícil, especialmente com tantas opções disponíveis no mercado.
+## Como Funciona uma Sapatilha Impermeável
+
+Uma membrana entre o forro e o cabedal impede que a água de fora entre e foi concebida para deixar sair parte do vapor de água do pé. Na prática, isto significa:
+
+- **Pé seco** com chuva fraca, poças rasas, erva molhada e neve pouco profunda.
+- **Pé mais quente**, o que no frio é uma vantagem.
+- **Limite na abertura do tornozelo:** se a água entrar por cima, a membrana também a impede de sair, e a sapatilha demora mais a secar.
+- **Menos respirável** do que uma malha aberta; em dias amenos ou treinos longos, o pé pode aquecer e transpirar.
 
 ## Como Escolher: Critérios Que Importam
 
-Ao escolher uma sapatilha impermeável para correr, é importante considerar os seguintes critérios técnicos:
+### 1. O teu terreno
 
-- **Isolamento Térmico**: A sapatilha deve ter uma boa isolação térmica para manter os pés quentes e confortáveis em condições climáticas frias.
-- **Resistência ao Vento e à Chuva**: A sapatilha deve ser concebida para resistir ao vento e à chuva, mantendo os pés secos e confortáveis.
-- **Drenagem de Água**: A sapatilha deve ter uma boa drenagem de água para evitar que a água se acumule dentro da sapatilha.
-- **Flexibilidade e Amplitude de Movimento**: A sapatilha deve ser concebida para permitir uma boa flexibilidade e amplitude de movimento para evitar lesões e manter o confort.
-- **Sustentação e Suporte**: A sapatilha deve ter uma boa sustentação e suporte para evitar lesões e manter o confort.
+- **Estrada e passeios:** uma versão impermeável da tua sapatilha de treino diário é a escolha mais simples, porque mantém o ajuste e a sensação que já conheces.
+- **Trilhos, caminhos de terra e lama:** uma sapatilha de trail impermeável, com pitons mais profundos. A i-Run, parceira do Performance Running, aconselha solas com pitons profundos para terreno lamacento.
 
-É importante notar que esses critérios podem variar dependendo do perfil e do tipo de corrida. Por exemplo, um corredor que corre em superfícies duras pode precisar de uma sapatilha com mais sustentação, enquanto um corredor que corre em superfícies macias pode precisar de uma sapatilha com mais flexibilidade.
+### 2. A sola
+
+Com frio e chuva, a aderência é tão importante como a impermeabilidade. Em estrada, procura boa cobertura de borracha; em trilhos, pitons adequados ao terreno. Lê o guia de [sapatilhas para chuva e pisos molhados](/blog/melhores-sapatilhas-corrida-chuva-aderencia).
+
+### 3. O ajuste com meias de inverno
+
+Se usas meias mais grossas no inverno, experimenta a sapatilha com elas. Uma sapatilha apertada torna-se desconfortável ao fim de poucos quilómetros.
+
+### 4. O conforto
+
+Nigg e colegas (2015) concluíram que nem o impacto nem a pronação provaram ser bons preditores de lesão e propuseram o conforto percebido como filtro para escolher calçado. Uma sapatilha impermeável desconfortável não vale a pena, por mais seca que seja.
+
+### 5. A proteção da abertura
+
+Se corres em erva alta molhada ou atravessas poças, umas polainas curtas ou calças compridas por cima da sapatilha ajudam a evitar que a água entre pelo tornozelo. Vê o guia de [calças de corrida para o inverno](/blog/melhores-calcas-corrida-inverno).
 
 ## As Melhores Opções em 2026
 
-Aqui estão algumas das melhores opções de sapatilhas impermeáveis para correr no inverno de 2026:
+Os modelos abaixo existem em versão impermeável (Gore-Tex ou GTX) no catálogo e nos filtros da i-Run em dezembro de 2026. São versões impermeáveis de linhas de estrada e de trail conhecidas. O Performance Running não testou estes modelos nem confirmou especificações, por isso não as indicamos: consulta a ficha do fabricante.
 
-- **Nike Air Zoom Pegasus**: Umlaço para corredores de longa distância que precisam de uma sapatilha com boa isolação térmica e resistência ao vento e à chuva. Entre 150€ e 200€.
-- **Brooks Ghost**: Sapatilha para corredores de longa distância que precisam de uma sapatilha com boa sustentação e suporte. Entre 120€ e 180€.
-- **Asics Gel-Kayano**: Sapatilha para corredores de longa distância que precisam de uma sapatilha com boa isolação térmica e resistência ao vento e à chuva. Entre 180€ e 250€.
-- **New Balance Fresh Foam**: Sapatilha para corredores de curta distância que precisam de uma sapatilha com boa flexibilidade e amplitude de movimento. Entre 80€ e 150€.
-- **Adidas Ultraboost**: Sapatilha para corredores de curta distância que precisam de uma sapatilha com boa sustentação e suporte. Entre 150€ e 200€.
+| Produto | Terreno | Para quem é |
+|---------|---------|-------------|
+| **Nike Vomero 18 Gore-Tex** | Estrada | Quem já usa a linha Vomero e quer a versão impermeável |
+| **ASICS GT-2000 15 Gore-Tex** | Estrada | Quem já usa a GT-2000 e quer a versão impermeável |
+| **ASICS Gel-Cumulus 27 Gore-Tex** | Estrada | Quem já usa a Cumulus e quer a versão impermeável |
+| **Brooks Ghost 17 GTX** | Estrada | Quem já usa a Ghost e quer a versão impermeável |
+| **Saucony Triumph 23 GTX** | Estrada | Quem já usa a Triumph e quer a versão impermeável |
+| **New Balance Fresh Foam X 880 v15 Gore-Tex** | Estrada | Quem já usa a 880 e quer a versão impermeável |
+| **Salomon Speedcross 6 Gore-Tex** | Trail com lama | Quem corre em trilhos lamacentos; a i-Run destaca a sola agressiva |
+| **Brooks Cascadia 20 Gore-Tex** | Trail | Quem corre em trilhos variados e quer a versão impermeável |
+
+Os preços mudam com frequência: confirma-os na loja antes de comprar.
 
 ## Veredicto: Qual Comprar
 
-A escolha da melhor sapatilha impermeável para correr no inverno depende do perfil e do tipo de corrida. Se és um corredor de longa distância que precisa de uma sapatilha com boa isolação térmica e resistência ao vento e à chuva, a Nike Air Zoom Pegasus ou a Asics Gel-Kayano podem ser boas opções. Se és um corredor de curta distância que precisa de uma sapatilha com boa flexibilidade e amplitude de movimento, a New Balance Fresh Foam ou a Adidas Ultraboost podem ser boas opções.
+- **Corres em estrada com frio e chuva frequente:** a versão Gore-Tex/GTX da sapatilha de treino que já usas e de que gostas. Mudas o mínimo possível e ganhas pés secos.
+- **Corres em trilhos com lama e erva molhada:** uma sapatilha de trail impermeável com pitons profundos, como a Salomon Speedcross 6 Gore-Tex.
+- **Corres com chuva muito forte ou atravessas ribeiros:** uma sapatilha de malha aberta que drene bem pode ser melhor do que uma impermeável.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+Uma sapatilha impermeável é um bom segundo par para os dias de pior tempo. Usar mais do que um par em paralelo associou-se a menor risco de lesão num estudo com 264 corredores (Malisoux et al., 2015). Completa o equipamento com o guia de [roupa de corrida para o inverno](/blog/roupa-corrida-inverno-guia-camadas) e o de [luvas de corrida para o inverno](/blog/melhores-luvas-corrida-inverno).
 
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
-## Referências
+## Fontes
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
-2. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-094929
-3. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
+1. i-Run. Corrida: sapatilhas e destaques, incluindo modelos Gore-Tex (catálogo). https://www.i-run.com/running/
+2. i-Run. Sapatilhas de estrada para trilhos (catálogo e filtro de linhas Gore-Tex/GTX). https://www.i-run.com/running/shoes/road-to-trail-shoes/
+3. i-Run. Trail running (catálogo e guia de escolha). https://www.i-run.com/trail-running/
+4. i-Run. Sapatilhas de trail para homem (catálogo, filtros e conselhos sobre solas). https://www.i-run.com/man/shoes/trail-running/
+
+## Referências Científicas
+
+1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
+2. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115.

@@ -2,62 +2,76 @@
 title: "Melhores Sapatilhas de Corrida para Chuva e Pisos Molhados"
 date: '2026-09-12'
 category: "Equipamento"
-excerpt: "Correr à chuva exige aderência e drenagem. Vê as melhores sapatilhas de corrida para chuva e pisos molhados e o que procurar na sola e no cabedal."
+excerpt: "Correr à chuva exige aderência e pés confortáveis. Vê o que procurar na sola e no cabedal, quando compensa o Gore-Tex e como correr em pisos molhados."
 keyword: "sapatilhas de corrida para chuva"
 keywords: ["sapatilhas pisos molhados", "sapatilhas aderência", "correr à chuva"]
-readTime: 5
+readTime: 4
 faqs:
-  - q: "Qual a diferença entre impermeabilidade e drenagem em sapatilhas de corrida?"
-    a: "A impermeabilidade evita a entrada de água, enquanto a drenagem garante que a água que entra seja evacuada rapidamente da sola."
-  - q: "Os materiais de alta tecnologia são mais caros, mas valem o investimento?"
-    a: "Sim, materiais como Gore‑Tex® e micro‑perforações aumentam a durabilidade e o desempenho, reduzindo a necessidade de substituição frequente."
-  - q: "Posso usar sapatilhas de corrida em condições de lama profunda?"
-    a: "É possível, mas recomenda‑se optar por modelos com sola de borracha robusta e sulcos profundos, como o Hoka One One Speedgoat 2026, para garantir tração e resistência."
+  - q: "Qual a diferença entre uma sapatilha impermeável e uma que drena bem?"
+    a: "A impermeável tem uma membrana que impede a entrada de água, mas também dificulta a saída da água que entra por cima do tornozelo. A sapatilha de malha aberta molha-se logo, mas deixa a água sair e seca mais depressa. Para chuva com poças fundas ou ribeiros, a drenagem costuma ser mais prática."
+  - q: "Que tipo de sola agarra melhor em piso molhado?"
+    a: "Em estrada, uma sola com boa cobertura de borracha, em vez de espuma exposta, e com padrão de ranhuras. Em trilhos com lama, pitons mais profundos. Mesmo a melhor sola escorrega em tinta das passadeiras, tampas metálicas e pedra polida molhada: aí, encurta a passada."
+  - q: "Posso usar as mesmas sapatilhas no dia seguinte se ficaram encharcadas?"
+    a: "Podes, se secarem bem. Tira as palmilhas, enche-as de papel de jornal e deixa-as secar à temperatura ambiente, longe de aquecedores. Ter um segundo par em rotação resolve o problema e associou-se a menor risco de lesão num estudo com corredores recreativos."
 ---
 
-Melhores Sapatilhas de Corrida para Chuva e Pisos Molhados  
-Categoria: Equipamento
-
-Quando tens de correr na chuva ou em pisos molhados, o que realmente importa são a tração, a impermeabilidade e a capacidade de drenagem. Estes fatores reduzem o risco de escorregões e mantêm o conforto, permitindo que a tua performance não seja comprometida, mesmo quando o tempo não coopera.
+Em Portugal, o inverno traz semanas de chuva, e quem treina com regularidade acaba por correr em asfalto molhado, calçada escorregadia e trilhos com lama. A sapatilha certa ajuda, mas não há nenhuma que torne um piso molhado tão seguro como um seco. Neste guia vês o que procurar na sola e no cabedal, quando faz sentido uma sapatilha impermeável e como adaptar a técnica.
 
 ## Como Escolher: Critérios Que Importam
 
-A escolha de sapatilhas adequadas para condições húmidas deve fundamentar‑se em parâmetros técnicos comprovados.  
-**Tração**: A banda de susepsão deve ter sulcos profundos e micro‑perforações que aumentam a área de contacto com a superfície. Estudos de biomecânica mostram que a tração em superfícies molhadas reduz a velocidade de reação, elevando o risco de lesões (Nigg et al., 2015).  
-**Impermeabilidade**: Materiais como Gore‑Tex® ou membranas DWR (Durable Water Repellent) criam uma barreira que evita a entrada de água, mantendo os pés secos. Contudo, a impermeabilidade não deve comprometer a respirabilidade, pois a retenção de calor pode causar desconforto e suor excessivo.  
-**Drenagem**: A estrutura da sola, com canelões ou canais, permite que a água seja evacuada rapidamente. A drenagem eficiente previne a formação de poças na sola, que podem alterar a distribuição de peso.  
-**Peso e amortecimento**: Em condições húmidas, a distribuição de peso pode mudar devido à flutuação de água nos calçados. Um amortecimento moderado evita que o pé “afunde” em superfícies molhadas, mantendo a estabilidade.  
-**Durabilidade**: A abrasão aumenta em superfícies húmidas, especialmente em cascalho ou lama. Materiais resistentes, como Kevlar ou reforço de carbono na sola, prolongam a vida útil das sapatilhas.  
-**Custo‑benefício**: A relação entre preço e desempenho é crucial. Modelos de gama média, entre 150 € e 200 €, oferecem tecnologias avançadas sem exceder o orçamento de corredores que não são elite.
+### 1. A sola: borracha, cobertura e padrão
 
-Para além destes critérios, recomenda‑se testar a sapatilha em condições reais, observando a sensação de aderência e a rapidez de secagem. A combinação de tração, impermeabilidade e drenagem é a chave para correr com segurança e eficiência, mesmo quando o céu está a cair.
+A aderência depende sobretudo da sola. Em estrada, procura uma sola com **boa cobertura de borracha** e ranhuras que deixem a água escapar; em sapatilhas muito leves, parte da sola pode ser espuma exposta, o que deixa menos borracha em contacto com o chão. Alguns fabricantes usam compostos de borracha próprios e anunciam-nos pela aderência em molhado; não encontrámos comparações independentes entre marcas, por isso usa estas indicações com cautela.
 
-## As Melhores Opções em 2026
+Em trilhos, a regra muda: em lama e terreno mole, **pitons profundos e espaçados** cravam no terreno e libertam a lama. É o que aconselha a i-Run, parceira do Performance Running, no seu guia de trail.
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **Nike Air Zoom Pegasus 2026** | Corredores de média distância que procuram conforto e tração | Amortecimento responsivo, banda de susepsão em EVA, membrana DWR | Peso ligeiramente superior, não totalmente impermeável | Entre 150 € e 200 € |
-| **Adidas Adizero Boston 2026** | Competidores que exigem velocidade em pista molhada | Suporte leve, sola de goma com sulcos profundos, excelente drenagem | Pouco amortecimento, pode ser desconfortável em longas distâncias | Entre 180 € e 230 € |
-| **Brooks Ghost 2026** | Iniciantes que precisam de estabilidade em terreno húmido | Amortecimento de espuma Gel, sola de borracha com micro‑perforações, boa respirabilidade | Sola mais espessa, pode ser menos responsiva | Entre 140 € e 190 € |
-| **Hoka One One Speedgoat 2026** | Trail runners que correm em lama e pedras | Amortecimento máximo, sola de borracha de alta aderência, impermeável à prova de água | Peso elevado, pode causar fadiga em longas corridas | Entre 170 € e 220 € |
-| **New Balance Fresh Foam 1080 2026** | Corredores de longa distância que precisam de amortecimento | Amortecimento Fresh Foam, sola de borracha com sulcos profundos, membrana DWR | Sola mais macia, pode reduzir a tração em lama | Entre 160 € e 210 € |
-| **Saucony Endorphin Speed 2026** | Corredores de velocidade que enfrentam chuva leve | Amortecimento leve, sola de goma com sulcos profundos, boa drenagem | Sola menos robusta, pode desgastar mais rápido em lama | Entre 150 € e 200 € |
+### 2. Impermeável ou não?
 
-Para além destes modelos, não deixe de explorar a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento). Se procura complementar a tua corrida com acessórios, dá uma olhada nos [óculos de sol para corrida trail – o que importa](/blog/oculos-sol-corrida-trail-o-que-importa) e nos [três pilares da performance: VO₂max, limiar e economia](/blog/tres-pilares-performance-vo2max-limiar-economia) para otimizar a tua preparação.
+As sapatilhas com membrana (como a Gore-Tex) mantêm o pé seco com chuva fraca, poças rasas e erva molhada. Mas têm limites: se a água entrar por cima do tornozelo, demora a sair, e a membrana pode tornar o pé mais quente em dias amenos. Para chuva intensa, ribeiros e poças fundas, muitos corredores preferem uma sapatilha de malha aberta, que se molha mas drena e seca mais depressa. Vê o guia de [sapatilhas impermeáveis para o inverno](/blog/melhores-sapatilhas-corrida-inverno-impermeaveis).
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+### 3. Ajuste firme
 
-## Veredicto: Qual Comprar
+Molhada, a sapatilha fica mais pesada e o pé tende a deslizar dentro dela. Um cabedal que segure bem o calcanhar e o meio do pé dá mais controlo nas curvas e nas descidas. Aperta bem os atacadores antes de saíres.
 
-Para **iniciantes** que correm em pistas húmidas, o **Brooks Ghost 2026** oferece o equilíbrio ideal entre amortecimento e tração, permitindo que desenvolvam técnica sem medo de escorregões.  
-Para **competidores** que procuram velocidade mesmo sob chuva, o **Adidas Adizero Boston 2026** proporciona leveza e tração, reduzindo a carga sobre os músculos.  
-Para quem tem um **orçamento limitado**, o **Nike Air Zoom Pegasus 2026** oferece tecnologia avançada a um preço acessível, mantendo a tração e a impermeabilidade necessárias.
+### 4. Meias técnicas
 
-Em todas as escolhas, lembre‑se de que a adequação ao teu estilo de corrida e a qualidade da sola são tão importantes quanto o preço. Testa sempre o calçado em condições reais antes de comprar.
+Meias de algodão retêm muita água e deformam-se quando molhadas. Usa meias sintéticas ou de lã merino, ajustadas e sem costuras grossas. Lê [prevenção de bolhas](/blog/bolhas-pes-prevencao-ultratrail).
 
+### 5. Conforto acima de tudo
 
-## Referências
+Nigg e colegas (2015) concluíram que nem o impacto nem a pronação provaram ser bons preditores de lesão e propuseram o conforto como filtro para escolher calçado. Não troques uma sapatilha que te serve bem por outra desconfortável só por ter uma sola «para chuva».
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D.
+## Técnica: Correr em Piso Molhado com Segurança
+
+- **Encurta a passada** e aumenta ligeiramente a cadência, sobretudo nas curvas e nas descidas.
+- **Evita as superfícies mais traiçoeiras:** tinta das passadeiras, tampas de esgoto, grelhas metálicas, folhas, calçada portuguesa e pedra polida.
+- **Abranda nas curvas** e evita mudanças de direção bruscas.
+- **Faz as séries noutro sítio ou noutro dia.** Com chuva forte, transfere as sessões rápidas para uma pista ou para um percurso conhecido e com bom piso. Vê [superfícies de treino: qual escolher](/blog/superficies-treino-qual-escolher).
+- **Sê visível.** A chuva reduz a visibilidade dos condutores: usa cores claras e elementos refletores.
+- **No trail**, apoia o pé inteiro nas descidas com lama e usa bastões se o percurso for técnico. Lê [trail no inverno: neve, lama e frio](/blog/trail-inverno-neve-lama-frio).
+
+## Que Sapatilhas Escolher
+
+Não encontrámos testes independentes que comparem a aderência em molhado de modelos atuais de sapatilhas de corrida, e o Performance Running não testou nenhum. Por isso, em vez de um ranking, damos-te um guia por perfil:
+
+- **Corres sobretudo em estrada, com chuva fraca a moderada:** a tua sapatilha de treino habitual serve, desde que tenha boa cobertura de borracha na sola. Se a chuva for frequente e não gostares de pés molhados, considera uma versão Gore-Tex de um modelo de estrada.
+- **Corres em caminhos de terra, parques e trilhos com lama:** uma sapatilha de trail com pitons profundos. No catálogo de trail da i-Run em dezembro de 2026 encontras, por exemplo, a Salomon Speedcross 6 Gore-Tex, que a loja destaca pela sola agressiva para lama.
+- **Chuva intensa, poças fundas, ribeiros:** uma sapatilha de malha aberta que drene bem, com meias de lã merino ou sintéticas.
+
+Os preços mudam com frequência: confirma-os na loja antes de comprar.
+
+## Depois do Treino
+
+Tira as palmilhas, enche as sapatilhas de papel de jornal e deixa-as secar à temperatura ambiente, longe de aquecedores e do sol direto. Vê [como lavar e cuidar das sapatilhas](/blog/como-lavar-cuidar-sapatilhas). Se treinas com chuva várias vezes por semana, ter dois pares em rotação permite que um seque enquanto usas o outro. Num estudo com 264 corredores (Malisoux et al., 2015), usar mais do que um par em paralelo associou-se a menor risco de lesão.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. i-Run. Trail running: guia de escolha e catálogo. https://www.i-run.com/trail-running/
+2. i-Run. Sapatilhas de trail para homem (catálogo e conselhos sobre solas para lama). https://www.i-run.com/man/shoes/trail-running/
+
+## Referências Científicas
+
+1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
+2. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115.
