@@ -1,6 +1,6 @@
 ---
 title: "Atividade Física e Cancro: O Que Mostra o Estudo com 1,44 Milhões de Adultos"
-date: 'PENDENTE'
+date: '2026-12-11'
 category: "Fisiologia"
 excerpt: "Num estudo com 1,44 milhões de adultos e 186 932 cancros, mais atividade física associou-se a menor risco de 13 tipos de cancro. Vê os números e os limites."
 seoTitle: "Atividade Física e Risco de Cancro: O Que Diz o Estudo"

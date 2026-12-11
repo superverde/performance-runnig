@@ -1,6 +1,6 @@
 ---
 title: 'Brooks Ghost Max 3: Para Quem É e Para Que Serve'
-date: PENDENTE
+date: '2026-12-11'
 category: Equipamento
 excerpt: A Brooks Ghost Max 3 tem 6 mm de drop, espuma DNA Loft v3 e geometria rocker. Vê para quem serve segundo a i-Run e o que confirmar antes de comprar.
 seoTitle: 'Brooks Ghost Max 3: Para Quem É e Para Que Serve'
