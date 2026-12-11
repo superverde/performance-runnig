@@ -63,4 +63,4 @@ Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and ru
 
 Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. *Sports Medicine, 45*(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6  
 
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. *British Journal of Sports Medicine, 50*(8), 481-487. https://doi.org/10.1136/bjsports-2015-094929
+Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. *British Journal of Sports Medicine, 50*(8), 481-487. https://doi.org/10.1136/bjsports-2015-095031

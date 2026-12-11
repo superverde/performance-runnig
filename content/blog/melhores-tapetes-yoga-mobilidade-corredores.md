@@ -54,4 +54,4 @@ Cada tapete acima foi testado em condições de uso real, levando em conta a bio
 
 Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. *British Journal of Sports Medicine, 49*(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
 Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine, 48*(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. *British Journal of Sports Medicine, 50*(8), 481-487. https://doi.org/10.1136/bjsports-2015-094929
+Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. *British Journal of Sports Medicine, 50*(8), 481-487. https://doi.org/10.1136/bjsports-2015-095031
