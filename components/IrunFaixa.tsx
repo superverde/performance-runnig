@@ -36,7 +36,7 @@ export function IrunFaixa({ className = '' }: { className?: string }) {
           {/* eslint-disable-next-line @next/next/no-img-element -- SVG oficial do parceiro */}
           <img src="https://static.i-run.fr/746/site_v2/img/logo-simple.svg" alt="i-Run" width={300} height={82} className="mb-4 h-10 w-auto sm:h-12" />
           <p className="mb-2 text-2xl font-black leading-tight text-white sm:text-3xl">Tudo para correr, num só sítio</p>
-          <p className="mb-5 text-sm text-white/55">Envio grátis acima de 75 € · 30 dias para devolver · pagamento em prestações</p>
+          <p className="mb-5 text-sm text-white/55">Envio grátis acima de 60 € · 30 dias para devolver · pagamento em prestações</p>
           <a
             href={trackedLink('i-run-loja', IRUN_LOJA_LINK)}
             target="_blank"

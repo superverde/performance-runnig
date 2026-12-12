@@ -46,7 +46,7 @@ export function IrunBloco({ categoria, semente = '', n = 2, titulo }: { categori
         ))}
       </div>
       <p className="mt-3 text-[11px] text-white/35">
-        Links de afiliado: se comprares, recebemos uma comissão sem custo extra para ti. Envio grátis acima de 75 € e 30 dias para devolver na i-Run.
+        Links de afiliado: se comprares, recebemos uma comissão sem custo extra para ti. Envio grátis acima de 60 € e 30 dias para devolver na i-Run.
       </p>
     </aside>
   )

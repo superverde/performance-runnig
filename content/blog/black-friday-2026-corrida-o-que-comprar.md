@@ -84,7 +84,7 @@ No estudo de Hoogkamer et al. (2018), um protótipo da Nike com placa de carbono
 - **Mudar de modelo à pressa.** Se uma sapatilha te serve bem, comprar a mesma (ou a versão seguinte) costuma ser mais seguro do que arriscar um modelo novo só pelo desconto.
 - **Comprar o tamanho errado porque é o que há.** Meio número abaixo ou acima muda a sapatilha. Se o teu tamanho esgotou, espera.
 - **Fazer stock de nutrição.** Géis e bebidas têm validade, e o que funciona no teu estômago tem de ser testado em treino.
-- **Esquecer os portes e as devoluções.** Na i-Run, a entrega é gratuita acima de 75 € e há 30 dias para devolver. Noutras lojas, confirma antes de comprar.
+- **Esquecer os portes e as devoluções.** Na i-Run, a entrega é gratuita acima de 60 € e há 30 dias para devolver. Noutras lojas, confirma antes de comprar.
 
 ## Veredicto
 

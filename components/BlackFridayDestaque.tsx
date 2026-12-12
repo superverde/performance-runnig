@@ -126,7 +126,7 @@ export function BlackFridayBanner() {
   )
 }
 
-const AVISO = 'Parceiro i-Run · links de afiliado: se comprares, recebemos uma comissão sem custo extra para ti. Preços indicativos, confirma na loja. Envio grátis acima de 75 € e 30 dias para devolver.'
+const AVISO = 'Parceiro i-Run · links de afiliado: se comprares, recebemos uma comissão sem custo extra para ti. Preços indicativos, confirma na loja. Envio grátis acima de 60 € e 30 dias para devolver.'
 
 export function BlackFridayDestaque({ variante }: { variante: Variante }) {
   if (!blackFridayAtiva() || produtosBlackFriday().length === 0) return null
