@@ -1,6 +1,6 @@
 ---
 title: 'Hoka Speedgoat 7: Para Quem É e Para Que Serve'
-date: PENDENTE
+date: '2026-12-12'
 category: Equipamento
 excerpt: A Hoka Speedgoat 7 tem 5 mm de drop e sola Vibram Megagrip. Vê para quem serve segundo a i-Run e o que confirmar antes de comprar.
 seoTitle: 'Hoka Speedgoat 7: Para Quem É e Para Que Serve'

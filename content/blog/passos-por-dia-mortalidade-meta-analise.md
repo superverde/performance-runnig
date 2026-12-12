@@ -1,6 +1,6 @@
 ---
 title: "Quantos Passos Por Dia? O Que Diz a Meta-análise de 15 Coortes"
-date: 'PENDENTE'
+date: '2026-12-12'
 category: "Fisiologia"
 excerpt: "Numa meta-análise com 47 471 adultos, mais passos por dia associaram-se a menor mortalidade, até cerca de 6000 a 8000 aos 60+ anos. Vê os números."
 seoTitle: "Quantos Passos Por Dia? O Que Diz a Ciência"
