@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react'
 import { IRUN_LOJA_LINK, blackFridayAtiva, produtosIrunPara } from '@/lib/irun'
 import { trackedLink } from '@/lib/tracking'
+import { NatalDestaque } from '@/components/NatalDestaque'
 import { BlackFridayBanner } from '@/components/BlackFridayDestaque'
 
 /**
@@ -26,6 +27,8 @@ export function IrunFaixa({ className = '' }: { className?: string }) {
 
   const produtos = produtosIrunPara('Equipamento', 4, 'faixa')
   return (
+    <>
+      <NatalDestaque className={`mb-6 ${className}`} />
     <section
       aria-label="Parceiro i-Run"
       className={`relative overflow-hidden rounded-2xl border border-white/10 bg-black ${className}`}
@@ -73,5 +76,6 @@ export function IrunFaixa({ className = '' }: { className?: string }) {
       </div>
       <p className="relative px-6 pb-4 text-[10px] uppercase tracking-widest text-white/30 sm:px-8">Parceiro · links de afiliado</p>
     </section>
+    </>
   )
 }

@@ -1,5 +1,6 @@
 export const dynamic = 'force-dynamic'
 
+import { NatalDestaque } from '@/components/NatalDestaque'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getLatestArticles, getAllArticles, getTodayArticles, getVideoArticles } from '@/lib/articles'
@@ -143,6 +144,7 @@ export default async function HomePage() {
 
       {/* BLACK FRIDAY — secção grande só entre BLACK_FRIDAY.inicio e .fim (lib/irun-config.ts). */}
       <BlackFridayDestaque variante="home" />
+      <NatalDestaque className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8" />
 
       {/* VÍDEO — apresentação em vídeo (gerado com Synthesia) da filosofia de
           treino, logo a seguir ao hero para reforçar a credibilidade antes
