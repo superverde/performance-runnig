@@ -17,9 +17,9 @@ export function NatalDestaque({ className = '' }: { className?: string }) {
         className="group block overflow-hidden rounded-2xl border border-white/10 bg-[#d9fa85] text-black"
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- banner oficial do parceiro */}
-        <img src={NATAL_IRUN.imagem} alt="i-Run: -20% numa seleção de calçado e roupa" width={1370} height={293} className="block h-auto w-full" />
+        <img src={NATAL_IRUN.imagem} alt="i-Run: até -25% numa seleção de calçado e roupa" width={1370} height={293} className="block h-auto w-full" />
         <span className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
-          <span className="text-base font-black sm:text-lg">Promoção de Natal na i-Run: -20% numa seleção, até 23 de dezembro</span>
+          <span className="text-base font-black sm:text-lg">Promoção de Natal na i-Run: até -25% numa seleção, até 23 de dezembro</span>
           <span className="inline-flex items-center gap-2 rounded-full bg-black px-5 py-2.5 text-xs font-black uppercase tracking-wide text-white">
             Ver promoção <ArrowUpRight size={14} />
           </span>

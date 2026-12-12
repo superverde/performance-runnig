@@ -50,10 +50,11 @@ export function blackFridayAtiva(agora: Date = new Date()): boolean {
 }
 
 /**
- * Campanha de Natal da i-Run: -20% numa seleção de calçado e roupa (com
+ * Campanha de Natal da i-Run: até -25% numa seleção de calçado e roupa (com
  * condições, indicadas na i-Run). Pop-up com o banner oficial da i-Run.
  * 2026-12-02: o Pedro pediu para pôr o pop-up que está no site da i-Run.
  * Fim a 23/12: data da newsletter da i-Run de 2026-12-11.
+ * 2026-12-12: passou de -20% para "até -25%" (banner do i-run.pt visto pelo Pedro).
  */
 export const NATAL_IRUN = {
   inicio: '2026-12-02',

@@ -13,7 +13,7 @@ const ATRASO_MS = 8000
 const SCROLL_MINIMO = 0.35
 
 /**
- * Pop-up de Natal com o banner da campanha da i-Run (-20% numa seleção de
+ * Pop-up de Natal com o banner da campanha da i-Run (até -25% numa seleção de
  * calçado e roupa), a substituir o da Black Friday a 2026-12-02. Regras:
  * - só durante NATAL_IRUN (hora de Lisboa) e nunca em SEM_PUBLICIDADE;
  * - abre uma vez por sessão, depois de 8 s ou de 35% de scroll;
@@ -88,7 +88,7 @@ export function BlackFridayPopup() {
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Natal na i-Run: -20%"
+        aria-label="Natal na i-Run: até -25%"
         className="relative w-full max-w-[680px] overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
@@ -103,7 +103,7 @@ export function BlackFridayPopup() {
         {/* eslint-disable-next-line @next/next/no-img-element -- imagem estática em /public */}
         <img
           src={NATAL_IRUN.imagem}
-          alt="i-Run: -20% numa seleção de calçado e roupa"
+          alt="i-Run: até -25% numa seleção de calçado e roupa"
           width={1370}
           height={293}
           className="block h-auto w-full"
@@ -117,9 +117,9 @@ export function BlackFridayPopup() {
             onClick={fechar}
             className="rounded-full bg-white px-7 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-black"
           >
-            Ver a seleção com -20%
+            Ver promoção até -25%
           </a>
-          <p className="text-[10px] text-black/55">Parceiro i-Run · link de afiliado · -20% numa seleção de calçado e roupa, ver condições na i-Run</p>
+          <p className="text-[10px] text-black/55">Parceiro i-Run · link de afiliado · até -25% numa seleção de calçado e roupa, ver condições na i-Run</p>
         </div>
       </div>
     </div>
