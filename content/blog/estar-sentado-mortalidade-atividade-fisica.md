@@ -1,6 +1,6 @@
 ---
 title: "Passar o Dia Sentado Faz Mal? O Que Mostra o Estudo com Mais de 1 Milhão de Pessoas"
-date: 'PENDENTE'
+date: '2026-12-13'
 category: "Fisiologia"
 excerpt: "Uma meta-análise com mais de 1 milhão de pessoas concluiu que 60 a 75 minutos de atividade moderada por dia anulam o risco de estar sentado mais de 8 horas."
 seoTitle: "Estar Sentado Faz Mal? O Que Diz o Estudo Lancet"
