@@ -1,6 +1,6 @@
 ---
 title: "Treino de Força e Mortalidade: O Que Diz a Meta-análise de 2022"
-date: 'PENDENTE'
+date: '2026-12-14'
 category: "Treino"
 excerpt: "Uma meta-análise de estudos de coorte associou 30 a 60 minutos por semana de treino de força a um risco 10 a 20% menor de morte, independente do aeróbio."
 seoTitle: "Treino de Força e Mortalidade: O Que Diz o Estudo"

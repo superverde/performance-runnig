@@ -1,6 +1,6 @@
 ---
 title: 'Saucony Endorphin Pro 5: Para Quem É e Para Que Serve'
-date: 'PENDENTE'
+date: '2026-12-14'
 category: Equipamento
 excerpt: "A Saucony Endorphin Pro 5 tem placa de carbono e 8 mm de drop. Vê para quem faz sentido esta sapatilha de competição e o que confirmar antes de comprar."
 seoTitle: 'Saucony Endorphin Pro 5: Para Quem É e Para Que Serve'
