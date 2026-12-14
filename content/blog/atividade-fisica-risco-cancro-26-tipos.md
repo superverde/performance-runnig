@@ -11,7 +11,7 @@ faqs:
   - q: "O exercício reduz o risco de cancro?"
     a: "No estudo de Moore e colaboradores (2016), quem tinha níveis altos de atividade física de lazer teve menor risco de 13 dos 26 tipos de cancro analisados, em comparação com quem tinha níveis baixos. É uma associação observada, não uma prova de causa."
   - q: "Para que cancros a associação foi mais forte?"
-    a: "Entre os tipos listados, o risco foi 42% menor no adenocarcinoma do esófago (HR 0,58), 27% menor no fígado (HR 0,73) e 26% menor no pulmão (HR 0,74), comparando atividade alta com baixa."
+    a: "Entre os tipos listados, o risco foi 42% menor no adenocarcinoma do esófago (HR 0,58), 27% menor no fígado (HR 0,73) e 26% menor no pulmão (HR 0,74), comparando atividade alta com baixa. No pulmão, porém, a associação dependeu do tabaco e não se observou em quem nunca fumou."
   - q: "Os resultados dependem do peso ou do tabaco?"
     a: "Os autores concluíram que a maior parte das associações se verificou independentemente do tamanho corporal e do historial de tabagismo. Ajustar para o índice de massa corporal atenuou algumas, mas 10 das 13 associações mantiveram significado estatístico."
 ---
@@ -39,9 +39,11 @@ Níveis altos de atividade física associaram-se a menor risco de **13 dos 26 ti
 
 Um HR de 0,74, como no pulmão, corresponde a um risco 26% menor no grupo mais ativo do que no menos ativo.
 
+Nem todas as associações foram favoráveis. A atividade alta associou-se a **mais** risco de melanoma maligno (HR 1,27; 1,16 a 1,40), que os autores atribuem sobretudo à maior exposição ao sol, e a um risco ligeiramente maior de cancro da próstata (HR 1,05; 1,03 a 1,08), que suspeitam resultar de mais rastreio nas pessoas ativas.
+
 ## E o peso e o tabaco?
 
-Ajustar para o índice de massa corporal atenuou ligeiramente várias associações, mas **10 das 13 continuaram estatisticamente significativas**. Segundo os autores, a maior parte das associações verificou-se independentemente do tamanho corporal e do historial de tabagismo.
+Ajustar para o índice de massa corporal atenuou ligeiramente várias associações, mas **10 das 13 continuaram estatisticamente significativas**. Segundo os autores, a maior parte das associações verificou-se independentemente do tamanho corporal e do historial de tabagismo. A exceção importante foi o cancro do pulmão: o tabagismo modificou a associação, e em quem nunca fumou não houve associação.
 
 ## Limites a ter em conta
 
@@ -58,10 +60,11 @@ Estas ideias são minhas, não do estudo:
 1. **Mais um motivo para manter o hábito.** Se corres, já estás no grupo que os estudos associam a menos risco de várias doenças. O estudo sobre [correr e mortalidade](/blog/correr-viver-mais-tempo-mortalidade) vai no mesmo sentido.
 2. **Não precisas de volumes enormes para começar.** Vê [quanto correr por semana](/blog/quantos-km-por-semana-correr) e sobe devagar.
 3. **O exercício não substitui o rastreio.** Os rastreios recomendados pelo teu médico continuam a ser importantes, corras ou não.
+4. **Protege a pele.** Se treinas muito ao ar livre, usa protetor solar, boné e roupa adequada: o maior risco de melanoma nos mais ativos é um lembrete de que o sol também conta.
 
 ## Em resumo
 
-Em 1,44 milhões de adultos, quem tinha níveis altos de atividade física de lazer teve menor risco de 13 tipos de cancro, com reduções entre 10% e 42% nos exemplos acima. É uma associação robusta ao peso e ao tabaco na maioria dos casos, mas continua a ser observacional.
+Em 1,44 milhões de adultos, quem tinha níveis altos de atividade física de lazer teve menor risco de 13 tipos de cancro, com reduções entre 10% e 42% nos exemplos acima. É uma associação robusta ao peso e ao tabaco na maioria dos casos (no pulmão, não em quem nunca fumou), mas continua a ser observacional. O melanoma foi a exceção, com risco maior nos mais ativos.
 
 ## Referências Científicas
 

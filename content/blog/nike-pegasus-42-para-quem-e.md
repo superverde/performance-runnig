@@ -22,9 +22,9 @@ A Pegasus é das sapatilhas de treino diário mais conhecidas da Nike. Aqui reun
 - **Drop:** 10 mm.
 - **Peso:** 284 g.
 - **Entressola:** espuma descrita como muito reativa, com unidade Air Zoom curvada ao longo de todo o comprimento. A página menciona também a espuma ReactX, com mais 13% de retorno de energia do que a React.
-- **Piso:** a i-Run indica estrada e trilhos.
+- **Piso:** a i-Run indica estrada e trilhos; a Nike apresenta-a como sapatilha de estrada.
 - **Sola:** borracha resistente, com padrão waffle e boa aderência.
-- **Largura:** a página não indica uma categoria de largura. Refere apenas um espaço mais amplo na parte dianteira do pé.
+- **Largura:** a página refere mais espaço na parte dianteira do pé do que no modelo anterior, e a loja tem também uma versão Wide (larga).
 - **Avaliação da i-Run:** amortecimento e dinamismo «excelente».
 
 ## Para quem serve

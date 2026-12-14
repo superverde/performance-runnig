@@ -2,54 +2,84 @@
 title: "Sapatilhas de Corrida para Crianças e Jovens Atletas: Guia de Compra"
 date: '2026-08-10'
 category: "Equipamento"
-excerpt: "Sapatilhas para crianças e jovens atletas: vê o que procurar no ajuste, peso e amortecimento e quando trocar à medida que o pé cresce."
+excerpt: "Sapatilhas para crianças e jovens atletas: o que a ciência sabe, como acertar no tamanho de um pé em crescimento e que modelos júnior existem."
 seoTitle: "Sapatilhas de Corrida para Crianças e Jovens Atletas"
 keyword: "sapatilhas para crianças"
 keywords: ["sapatilhas de corrida para jovens", "calçado atletismo juvenil", "sapatilhas para jovens atletas"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "Uma criança que corre precisa de sapatilhas de corrida caras?"
+    a: "Não. Não há estudos que mostrem que um tipo de calçado reduza as lesões em jovens corredores. O mais importante é o tamanho certo, conforto, flexibilidade e pouco peso. Um modelo júnior simples, bem ajustado, chega para a maioria."
+  - q: "Posso comprar um número acima para durar mais tempo?"
+    a: "Um pouco de folga é necessário, cerca da largura de um polegar à frente do dedo mais comprido. Mais do que isso deixa o pé solto, aumenta o risco de tropeçar e de bolhas. É preferível confirmar o tamanho com frequência e trocar quando ficar curto."
+  - q: "Os jovens devem usar sapatilhas com placa de carbono?"
+    a: "Não há estudos sobre super-sapatilhas em crianças e adolescentes. Para jovens em crescimento, o ganho possível é pequeno face ao custo e à falta de dados. Nas provas de pista, as regras de calçado e de bicos dependem da federação e do escalão: confirma com o clube."
 ---
 
-## Sapatilhas de Corrida para Crianças e Jovens Atletas: Guia de Compra
+Comprar sapatilhas para um jovem corredor levanta dúvidas que os adultos não têm: o pé cresce depressa, o calçado fica pequeno em poucos meses e o marketing promete tecnologias pensadas para adultos. Neste guia vês o que a ciência sabe (e o que ainda não sabe) sobre calçado em jovens, como acertar no ajuste e que modelos júnior existem. Se procuras sapatilhas de pista e bicos, vê também o guia de [sapatilhas de atletismo para jovens](/blog/melhores-sapatilhas-crianca-atletismo-jovens).
 
-As sapatilhas de corrida são uma peça fundamental para qualquer corredor, independentemente da idade ou do nível de experiência. Para os jovens atletas, o equipamento de corrida é crucial para uma prática segura e eficaz. Neste artigo, vamos explorar os critérios importantes para escolher as melhores sapatilhas de corrida para crianças e jovens atletas.
+## O Que Diz a Ciência
+
+### Faltam estudos sobre calçado e lesões em jovens
+
+O consenso internacional sobre corrida juvenil, publicado no *British Journal of Sports Medicine* (Krabak et al., 2021), é claro: **não há dados prospetivos sobre o efeito do calçado no risco de lesão em jovens corredores**. Alguns estudos transversais sugerem que correr descalço ou com calçado minimalista poderá associar-se a menos lesões, mas a evidência é limitada. Ou seja: ninguém pode garantir que uma sapatilha específica previne lesões numa criança.
+
+### O calçado muda a forma como a criança se move
+
+A revisão sistemática de Wegener e colegas (2011), com crianças sobretudo entre os 7 e os 11 anos, mostrou que, ao caminhar calçadas, as crianças dão passadas mais longas, com menor cadência, e o calçado reduz o movimento natural das articulações do pé, um efeito de «tala». Os autores concluíram que o calçado afeta a marcha das crianças, que os efeitos a longo prazo no desenvolvimento do pé são desconhecidos e que não é possível prescrever o calçado ideal. Estes dados são de marcha, não de corrida, mas reforçam uma ideia prudente: para crianças, sapatilhas leves e flexíveis que não limitem demasiado o pé fazem mais sentido do que modelos muito estruturados.
+
+### O que pesa mais do que a sapatilha
+
+O mesmo consenso dá mais importância a outros fatores:
+
+- **Crescimento e maturação:** a prontidão para distâncias mais longas deve depender do crescimento e do desenvolvimento, não só da idade.
+- **Descanso:** pelo menos um dia de descanso por semana e pausas regulares ao longo do ano.
+- **Especialização precoce:** desaconselha a especialização exclusiva na corrida antes de a puberdade terminar.
+- **Energia e osso:** os jovens corredores, sobretudo raparigas, têm risco de lesões de stress ósseo; comer o suficiente para treinar e crescer é essencial.
+
+Aprofunda em [treino de meio-fundo e fundo para jovens atletas](/blog/jovens-atletas-treino-meio-fundo-fundo).
 
 ## Como Escolher: Critérios Que Importam
 
-Quando se trata de escolher sapatilhas de corrida para crianças e jovens atletas, existem vários critérios a considerar. Em primeiro lugar, é importante lembrar que as sapatilhas devem ser adequadas para a idade e o nível de experiência do corredor.
-
-* **Ajusta e conforto**: As sapatilhas devem ser confortáveis e ajustáveis para evitar desconforto ou lesões.
-* **Suporte e estabilidade**: As sapatilhas devem oferecer suporte e estabilidade ao pé para evitar desconforto ou lesões.
-* **Amortecimento**: As sapatilhas devem ter um amortecimento adequado para absorver as sobrecargas e reduzir o stress nos pés.
-* **Ligação**: As sapatilhas devem ter uma ligação adequada para evitar desconforto ou lesões.
-* **Peso e durabilidade**: As sapatilhas devem ser leves e duráveis para evitar desconforto ou lesões.
-
-Além disso, é importante considerar as preferências pessoais do corredor, como o estilo de corrida e a prática regular.
-
-* **Prática regular**: Se o corredor pratica regularmente, é importante escolher sapatilhas que sejam duráveis e resistentes a desgaste.
-* **Estilo de corrida**: Se o corredor tem um estilo de corrida específico, é importante escolher sapatilhas que sejam adequadas para esse estilo.
+1. **Tamanho certo.** Deixa cerca da largura de um polegar entre o dedo mais comprido e a ponta da sapatilha. Mede os dois pés, ao fim do dia, com as meias de desporto, e escolhe pelo pé maior.
+2. **Não compres «para durar».** Uma sapatilha dois números acima deixa o pé a deslizar, causa bolhas e tropeções. Confirma o tamanho com frequência, sobretudo nas fases de crescimento rápido, e troca quando a ponta do pé já toca à frente.
+3. **Flexibilidade e peso.** A sapatilha deve dobrar com facilidade na zona dos dedos e não ser pesada. Modelos júnior costumam ser mais leves do que os de adulto.
+4. **Conforto dito pela criança.** Pergunta e observa: se ela se queixa de pressão ou tira as sapatilhas assim que pode, não são as certas.
+5. **Apoio só se fizer falta.** Pés planos são comuns em crianças e muitas vezes não dão sintomas. Não há razão para sapatilhas de estabilidade «preventivas». Se houver dor persistente no pé, no calcanhar ou no joelho, a avaliação deve ser feita por um médico ou fisioterapeuta, porque nesta idade há lesões próprias das zonas de crescimento.
+6. **Adolescentes com pé de adulto.** A partir de certa altura, o pé entra nos tamanhos de adulto. Nessa fase, uma sapatilha de treino de adulto, leve e confortável, é uma opção válida.
+7. **Calçado usado.** Sapatilhas herdadas podem ter a sola gasta ou estar deformadas pelo pé de outra pessoa. Confirma o estado antes de as usar para treinar.
 
 ## As Melhores Opções em 2026
 
-Aqui estão algumas das melhores opções de sapatilhas de corrida para crianças e jovens atletas em 2026:
+Os modelos abaixo são versões júnior de linhas de corrida conhecidas, à venda em 2026. Não os testámos e não indicamos especificações que não confirmámos: consulta a ficha do fabricante e experimenta-os na loja.
 
-* **Asics Gel-Kayano 28**: Para corredores de todos os níveis, estas sapatilhas oferecem suporte e estabilidade para evitar desconforto ou lesões. (Para quem é: corredores de todos os níveis; Pontos fortes: suporte e estabilidade; Fracos: pode ser pesado para alguns corredores; Faixa de preço: entre 150€ e 200€)
-* **Nike Air Zoom Pegasus 39**: Para corredores de todos os níveis, estas sapatilhas oferecem amortecimento e ligação adequados para reduzir o stress nos pés. (Para quem é: corredores de todos os níveis; Pontos fortes: amortecimento e ligação; Fracos: pode ser caro para alguns corredores; Faixa de preço: entre 150€ e 200€)
-* **Brooks Ghost 14**: Para corredores de todos os níveis, estas sapatilhas oferecem suporte e estabilidade para evitar desconforto ou lesões. (Para quem é: corredores de todos os níveis; Pontos fortes: suporte e estabilidade; Fracos: pode ser pesado para alguns corredores; Faixa de preço: entre 100€ e 150€)
-* **New Balance Fresh Foam 1080v11**: Para corredores de todos os níveis, estas sapatilhas oferecem amortecimento e ligação adequados para reduzir o stress nos pés. (Para quem é: corredores de todos os níveis; Pontos fortes: amortecimento e ligação; Fracos: pode ser caro para alguns corredores; Faixa de preço: entre 100€ e 150€)
-* **Saucony Guide 14**: Para corredores de todos os níveis, estas sapatilhas oferecem suporte e estabilidade para evitar desconforto ou lesões. (Para quem é: corredores de todos os níveis; Pontos fortes: suporte e estabilidade; Fracos: pode ser pesado para alguns corredores; Faixa de preço: entre 100€ e 150€)
+| Produto | Para quem é | Observações |
+|---------|-------------|-------------|
+| **ASICS GT-1000 14 GS** | Crianças e jovens que treinam com regularidade | A ASICS indica uma forma específica para criança e um verificador de tamanho na palmilha para acompanhar o crescimento |
+| **Saucony Ride KDZ** | Jovens que procuram uma sapatilha de treino com bom amortecimento | Versão júnior da Ride; tamanhos de «Big Kid» |
+| **Nike Pegasus 41 (Big Kids)** | Jovens que preferem a linha Pegasus | Versão júnior de uma sapatilha de treino diário; confirma a versão disponível |
+
+Para adolescentes que já calçam tamanhos de adulto, vê o guia de [sapatilhas de treino diário](/blog/melhores-sapatilhas-treino-diario-daily-trainers-2026) e o de [melhor relação qualidade-preço](/blog/sapatilhas-corrida-melhor-relacao-qualidade-preco).
+
+Os preços mudam muito com promoções e cores: confirma-os na loja antes de comprar.
 
 ## Veredicto: Qual Comprar
 
-A escolha das melhores sapatilhas de corrida para crianças e jovens atletas depende de vários fatores, incluindo o nível de experiência, o estilo de corrida e as preferências pessoais. Em geral, é recomendável escolher sapatilhas que sejam confortáveis, ajustáveis e duráveis.
+- **Criança que começa no clube ou na escola:** uma sapatilha júnior simples, leve e flexível, no tamanho certo. Não precisa de ser o modelo mais caro.
+- **Jovem atleta com treino regular:** um modelo júnior de linha de corrida, como a ASICS GT-1000 14 GS ou a Saucony Ride KDZ, e controlo frequente do tamanho.
+- **Adolescente com pé de adulto:** uma sapatilha de treino de adulto confortável. Placas de carbono e super-sapatilhas não são prioridade.
+- **Pista:** bicos e sapatilhas de competição dependem da disciplina e das regras do escalão; fala com o treinador do clube.
 
-* **Iniciantes**: Para os iniciantes, é recomendável escolher sapatilhas que sejam confortáveis e ajustáveis, como as Asics Gel-Kayano 28 ou as Brooks Ghost 14.
-* **Competidores**: Para os competidores, é recomendável escolher sapatilhas que sejam duráveis e resistentes a desgaste, como as Nike Air Zoom Pegasus 39 ou as New Balance Fresh Foam 1080v11.
-* **Orçamento limitado**: Para os corredores com orçamento limitado, é recomendável escolher sapatilhas que sejam leves e duráveis, como as Saucony Guide 14.
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+## Fontes
 
-## Referências
+1. ASICS. GT-1000 14 GS (ficha do produto). https://www.asics.com/ca/en-ca/gt-1000-14-gs-1014a382-005
+2. Saucony. Ride KDZ (ficha do produto). https://www.saucony.com/en/ride-kdz-sneaker/59439K.html
+3. Nike. Pegasus 41 Big Kids' Road Running Shoes (ficha do produto). https://www.nike.com/t/pegasus-41-big-kids-road-running-shoes-kX3l1b
+4. Fleet Feet. Best Running Shoes for Kids (conselhos de ajuste). https://www.fleetfeet.com/running-shoe-buyers-guide/best-running-shoes-kids
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
-3. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-095031
+## Referências Científicas
+
+1. Krabak, B. J., Roberts, W. O., Tenforde, A. S., Ackerman, K. E., Adami, P. E., Baggish, A. L., Barrack, M., Cianca, J., Davis, I., D'Hemecourt, P., Fredericson, M., Goldman, J. T., Harrast, M. A., Heiderscheit, B. C., Hollander, K., Kraus, E., Luke, A., Miller, E., Moyer, M., Rauh, M. J., Toresdahl, B. G., & Wasfy, M. M. (2021). Youth running consensus statement: minimising risk of injury and illness in youth runners. *British Journal of Sports Medicine*, 55(6), 305–318. https://doi.org/10.1136/bjsports-2020-102518
+2. Wegener, C., Hunt, A. E., Vanwanseele, B., Burns, J., & Smith, R. M. (2011). Effect of children's shoes on gait: a systematic review and meta-analysis. *Journal of Foot and Ankle Research*, 4, 3. https://doi.org/10.1186/1757-1146-4-3

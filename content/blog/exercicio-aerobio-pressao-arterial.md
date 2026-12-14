@@ -59,7 +59,7 @@ As sugestões seguintes são minhas, não da meta-análise:
 1. **Mede a tua pressão com regularidade**, sobretudo depois dos 40 anos. A frequência cardíaca de repouso também é um indicador útil; vê [FC de repouso](/blog/fc-repouso-indicador-simples).
 2. **Se tens hipertensão ou história familiar,** fala com o teu médico antes de aumentares a intensidade.
 3. **Se tomas medicação,** não a alteres sem indicação médica, mesmo que a pressão desça com o treino.
-4. **Começa com intensidade controlada** e vai subindo. O guia de [controlo da intensidade por esforço percebido](/blog/rpe-frequencia-cardiaca-controlo-intensidade) pode ajudar.
+4. **Começa com intensidade controlada** e aumenta-a de forma gradual. O guia de [controlo da intensidade por esforço percebido](/blog/rpe-frequencia-cardiaca-controlo-intensidade) pode ajudar.
 
 ## Sinais para parar e procurar ajuda
 

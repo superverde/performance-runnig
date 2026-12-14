@@ -13,14 +13,14 @@ faqs:
   - q: "Quem está parado, mas pouco tempo sentado, está protegido?"
     a: "Não. O maior risco de morte foi o de quem era fisicamente inativo, independentemente do tempo sentado: entre 28% e 59% maior do que no grupo mais ativo, segundo os autores."
   - q: "Preciso de ir ao ginásio para anular o efeito?"
-    a: "O investigador principal disse que é possível reduzir ou eliminar estes riscos sendo ativo o suficiente, mesmo sem praticar desporto formal ou ir ao ginásio. A atividade moderada diária é o que conta."
+    a: "No comunicado da Universidade de Cambridge, o investigador principal disse que é possível reduzir ou eliminar estes riscos sendo ativo o suficiente, mesmo sem praticar desporto formal ou ir ao ginásio. A atividade moderada diária é o que conta."
 ---
 
 Muitas pessoas passam o dia de trabalho sentadas e saem à noite para correr. Compensa o treino as horas na cadeira? Foi esta a pergunta de uma análise harmonizada de dados de mais de um milhão de homens e mulheres, publicada na revista Lancet.
 
 ## O estudo
 
-Ekelund e colaboradores (2016) pesquisaram seis bases de dados até outubro de 2015 e incluíram dados de **16 estudos prospetivos**, com informação sobre o tempo sentado ou a ver televisão e sobre a atividade física, e dados de mortalidade. A análise foi feita com um protocolo harmonizado: o tempo sentado foi dividido em quatro grupos e a atividade física em quartis.
+Ekelund e colaboradores (2016) pesquisaram seis bases de dados até outubro de 2015 e incluíram **16 estudos prospetivos**, com informação sobre o tempo sentado ou a ver televisão e sobre a atividade física, e dados de mortalidade. A análise da mortalidade por todas as causas em função do tempo sentado usou 13 desses estudos, com 1 005 791 pessoas e 84 609 mortes. A análise foi feita com um protocolo harmonizado: o tempo sentado foi dividido em quatro grupos e a atividade física em quartis.
 
 ## O que encontraram
 
@@ -30,6 +30,7 @@ O ponto de comparação foi o grupo com **menos de 4 horas sentado por dia e o q
 - **no quartil mais ativo, o tempo sentado não se associou a maior mortalidade;**
 - segundo os autores, **60 a 75 minutos de atividade moderada por dia** bastaram para eliminar o aumento do risco de morte de quem passa mais de 8 horas sentado;
 - o maior risco de morte foi o dos fisicamente inativos, quaisquer que fossem as horas sentados: entre 28% e 59% mais provável do que no quartil mais ativo.
+- no tempo a ver **televisão** o resultado foi diferente: a atividade elevada atenuou, mas não eliminou, o risco associado a muitas horas em frente ao ecrã.
 
 ## Limites a ter em conta
 

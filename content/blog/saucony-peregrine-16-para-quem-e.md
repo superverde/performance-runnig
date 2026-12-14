@@ -13,7 +13,7 @@ faqs:
 - {q: 'Serve para ultra trail?', a: 'A página recomenda outro modelo da marca, a Xodus Ultra 4, para ultra trail.'}
 ---
 
-A Peregrine é a sapatilha de trail mais versátil da Saucony. Esta é a versão 16. Reunimos o que a i-Run diz sobre ela, sem exageros e sem preços.
+A Peregrine é a sapatilha de trail polivalente da Saucony, e esta é a versão 16. Reunimos o que a i-Run diz sobre ela, sem exageros e sem preços.
 
 **Nota:** a i-Run é parceira do Performance Running. Se comprares através dos nossos links, podemos receber uma comissão, sem custo extra para ti. Não falamos de preços neste artigo porque mudam com frequência. Os pesos indicados são os que a i-Run mediu no tamanho 42, e variam com o tamanho.
 
@@ -23,7 +23,8 @@ A Peregrine é a sapatilha de trail mais versátil da Saucony. Esta é a versão
 - **Peso:** 275 g.
 - **Amortecimento:** espuma macia que absorve impactos e devolve energia. A página associa-a às tecnologias PWRRUN e PWRRUN+.
 - **Piso:** borracha Vibram Megagrip, com pitões de 4 mm, descrita como para todo-o-terreno e durável.
-- **Parte superior:** malha respirável com reforços nas zonas de maior desgaste, biqueira de borracha e anel em D para polainas.
+- **Proteção:** placa de borracha anti-rochas que envolve o antepé.
+- **Parte superior:** malha respirável com reforços nas zonas de maior desgaste e anel em D para polainas.
 - **Outros:** palmilha removível e materiais reciclados e veganos.
 - **Novidades face à Peregrine 15:** nova sola exterior, pitões ligeiramente mais curtos e parte superior redesenhada.
 - **Avaliação da i-Run:** amortecimento e dinamismo «excelente».
@@ -66,7 +67,7 @@ A Saucony Peregrine 16 é uma sapatilha de trail com 4 mm de drop, 275 g no tama
 
 Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
 
-Noutro ensaio com corredores recreativos, o drop da sapatilha, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo pareceram mais arriscadas para corredores regulares e preferíveis para corredores ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
+Num ensaio aleatorizado com 553 corredores recreativos, seguidos durante seis meses com sapatilhas de 10, 6 ou 0 mm de drop, o drop, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo associaram-se a mais risco nos corredores regulares e a menos risco nos ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
 
 Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
 

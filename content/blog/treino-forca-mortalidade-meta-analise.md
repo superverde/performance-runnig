@@ -45,6 +45,8 @@ Não houve associação entre o treino de força e o risco de alguns cancros esp
 ## Limites a ter em conta
 
 - **Observacional.** São estudos de coorte, que mostram associação e não causa.
+- **Certeza baixa.** Os próprios autores classificaram a certeza da evidência como muito baixa para a maioria dos desfechos.
+- **Força + aeróbio com poucos dados.** A análise conjunta, em que a combinação de força e aeróbio se associou a um risco de morte cerca de 40% menor do que não fazer nenhum dos dois, juntou apenas três estudos.
 - **Não distingue o tipo de treino.** Falam de atividades de fortalecimento muscular em geral.
 - **Dose elevada incerta.** A curva em J deixa dúvidas sobre o efeito de volumes altos.
 

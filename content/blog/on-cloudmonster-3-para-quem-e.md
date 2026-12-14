@@ -67,9 +67,9 @@ A On Cloudmonster 3 é uma sapatilha de amortecimento máximo, com 6 mm de drop,
 
 Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
 
-Num ensaio aleatorizado e duplo-cego com 848 corredores recreativos, quem recebeu a versão mais rígida do mesmo modelo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
+Num ensaio aleatorizado com 848 corredores recreativos, seguidos durante seis meses, quem recebeu a versão mais rígida de um protótipo teve maior risco de lesão do que quem recebeu a versão mais macia (Malisoux et al., 2020). O efeito protetor do maior amortecimento só se observou nos corredores mais leves. Este estudo testou protótipos que só diferiam no amortecimento, não sapatilhas comerciais, por isso não prova que um modelo em particular te proteja de lesões.
 
-Noutro ensaio com corredores recreativos, o drop da sapatilha, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo pareceram mais arriscadas para corredores regulares e preferíveis para corredores ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
+Noutro ensaio aleatorizado, com 553 corredores recreativos e sapatilhas de 10, 6 ou 0 mm de drop, o drop, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo associaram-se a mais risco nos corredores regulares e a menos risco nos ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
 
 Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
 

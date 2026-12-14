@@ -13,7 +13,7 @@ faqs:
 - {q: 'A Speedgoat 7 serve para estrada?', a: 'Não. A página diz que não é para estrada e recomenda outro modelo da marca, a Clifton 10, para esse uso.'}
 ---
 
-A Speedgoat é a sapatilha de trail mais conhecida da Hoka. Esta é a versão 7. Reunimos o que a i-Run diz sobre ela, sem exageros e sem preços.
+A Speedgoat é uma das sapatilhas de trail mais conhecidas da Hoka, e esta é a versão 7. Reunimos o que a i-Run diz sobre ela, sem exageros e sem preços.
 
 **Nota:** a i-Run é parceira do Performance Running. Se comprares através dos nossos links, podemos receber uma comissão, sem custo extra para ti. Não falamos de preços neste artigo porque mudam com frequência. Os pesos indicados são os que a i-Run mediu no tamanho 42, e variam com o tamanho.
 
@@ -66,7 +66,7 @@ A Hoka Speedgoat 7 é uma sapatilha de trail com 5 mm de drop, 264 g no tamanho 
 
 Estas notas vêm de estudos sobre calçado de corrida em geral, não sobre este modelo. A i-Run é a fonte das características técnicas.
 
-Noutro ensaio com corredores recreativos, o drop da sapatilha, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo pareceram mais arriscadas para corredores regulares e preferíveis para corredores ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
+Num ensaio aleatorizado com 553 corredores recreativos, seguidos durante seis meses com sapatilhas de 10, 6 ou 0 mm de drop, o drop, no conjunto, não alterou o risco de lesão. Mas as sapatilhas de drop mais baixo associaram-se a mais risco nos corredores regulares e a menos risco nos ocasionais (Malisoux et al., 2016). Se vais mudar de drop, a minha sugestão é fazê-lo aos poucos.
 
 Uma revisão de Nigg e colegas (2015) discute as ideias clássicas sobre pronação e impacto e propõe o «filtro de conforto»: a ideia de que o corredor tende a escolher intuitivamente o calçado que lhe parece mais confortável. Por isso, o teste no teu pé pesa mais do que qualquer ficha técnica.
 

@@ -2,45 +2,106 @@
 title: "Sapatilhas com Placa de Carbono: Valem o Preço? Comparativo"
 date: '2026-07-06'
 category: "Equipamento"
-excerpt: "Sapatilhas com placa de carbono valem o preço? Comparamos os modelos de 2026 em ganho de tempo, durabilidade e a que ritmos compensam."
+excerpt: "Sapatilhas com placa de carbono valem o preço? O que os estudos mostram sobre ganhos, a quem compensam, os riscos e os modelos atuais de competição e treino."
 keyword: "placa de carbono preço"
 keywords: ["comparativo placa de carbono", "super shoes", "placa de carbono preço"]
-readTime: 4
+readTime: 8
+faqs:
+  - q: "Quanto custa uma sapatilha com placa de carbono?"
+    a: "Os modelos de competição de topo estão entre as sapatilhas mais caras do mercado: na i-Run, em dezembro de 2026, a Nike Vaporfly Next% 4 e a adidas Adizero Adios Pro 5 tinham preço de referência de 260 €. Há modelos de treino com placa de carbono mais baratos, como a Nike Zoom Fly 6. Os preços mudam com as promoções, por isso confirma na loja."
+  - q: "Um corredor amador lento beneficia de uma placa de carbono?"
+    a: "Pode beneficiar, mas menos. Joubert e colegas (2023) encontraram uma melhoria média de 1,4 % na economia de corrida a 12 km/h e um efeito menor e não significativo a 10 km/h, valores inferiores aos medidos a velocidades mais altas. A resposta individual varia muito."
+  - q: "As sapatilhas com placa de carbono aumentam o risco de lesão?"
+    a: "Ainda não se sabe. Há uma série de cinco casos de lesões de stress no osso navicular em atletas que usavam estas sapatilhas (Tenforde et al., 2023), mas casos isolados não provam causa e efeito. Os autores recomendam uma transição gradual. Se tiveres dor no dorso ou no meio do pé, consulta um médico."
 ---
 
-## Introdução
+As sapatilhas com placa de carbono, ou super-sapatilhas, estão entre as mais caras do mercado. A pergunta que interessa a quem corre é simples: o ganho compensa o preço? A resposta depende do teu ritmo, dos teus objetivos e de como respondes à sapatilha. Neste comparativo vês o que dizem os estudos, a quem compensam, os riscos e os modelos atuais.
 
-As sapatilhas com placa de carbono são uma opção popular entre os corredores de alta performance, prometendo uma vantagem competitiva e uma experiência de corrida mais eficiente. No entanto, o preço dessas sapatilhas pode ser elevado, levantando a pergunta: é vale a pena investir em elas? Neste artigo, vamos explorar os critérios técnicos que devem ser considerados ao escolher sapatilhas de corrida, apresentar as melhores opções disponíveis em 2026 e fornecer um veredito personalizado para diferentes perfis de corredores.
+## O Que Faz Uma Super-Sapatilha
+
+Uma super-sapatilha combina três elementos: uma espuma muito leve e resiliente, uma sola alta e uma placa rígida (geralmente de fibra de carbono) ao longo da sola. O nome «placa de carbono» é enganador: a placa sozinha não explica o efeito. Healey e Hoogkamer (2022) fizeram seis cortes na placa de Vaporfly 4% na zona do antepé, reduzindo muito a sua rigidez, e não encontraram diferença significativa na economia de corrida de 15 corredores face às Vaporflys intactas. A espuma e a geometria parecem ter um papel pelo menos tão importante como a placa.
+
+## O Que Diz a Ciência Sobre o Ganho
+
+### Em corredores de bom nível
+
+Hoogkamer e colegas (2018) testaram 18 corredores de alto nível a 14, 16 e 18 km/h: um protótipo da Nike reduziu o custo energético em cerca de 4 % face a duas sapatilhas de competição da altura, com a massa igualada, e todos os 18 atletas melhoraram. Barnes e Kilding (2019), com 24 corredores muito treinados, mediram melhorias médias de 2,6 % face a sapatilhas de pista com bicos e 4,2 % face a uma sapatilha de maratona clássica, com grandes diferenças individuais.
+
+Melhor economia não se traduz em igual percentagem de velocidade. Kipp e colegas (2019) calcularam que, para a mesma melhoria de economia, o ganho percentual de velocidade é menor nos corredores rápidos e pode ser ligeiramente maior nos mais lentos (abaixo de cerca de 3 m/s, ou seja, perto de 11 km/h). Atenção: este cálculo parte do princípio de que a melhoria de economia é a mesma para todos, e os estudos seguintes mostram que a ritmos lentos ela tende a ser menor.
+
+### Em corredores amadores
+
+Os dados mais úteis para quem corre por prazer:
+
+- **Hébert-Losier e colegas (2022):** em 18 corredores recreativos, um contrarrelógio de 3 km foi cerca de 2,4 % mais rápido com a Vaporfly 4% do que com as sapatilhas habituais de cada um e 1,8 % mais rápido do que com uma sapatilha de competição leve tradicional.
+- **Joubert e colegas (2023):** com 16 corredores, a Vaporfly Next% 2 reduziu o consumo de oxigénio em 1,4 % a 12 km/h; a 10 km/h a redução média foi de 0,9 % e não foi estatisticamente significativa. O benefício diminui com a velocidade.
+- **Knopp e colegas (2023):** em amadores europeus, a economia de corrida melhorou em média 3,5 a 5 % com três super-sapatilhas face a uma sapatilha de competição leve, enquanto em corredores quenianos de classe mundial a média ficou perto de zero. As respostas individuais foram muito variáveis.
+
+### O que isto significa para ti
+
+Em média, uma super-sapatilha ajuda. Mas o ganho é menor a ritmos lentos, varia muito de pessoa para pessoa e só se nota em provas e sessões rápidas. Para aprofundar, lê [placa de carbono: o que a ciência diz](/blog/placa-de-carbono-sapatilhas-corrida).
+
+## E os Riscos?
+
+Tenforde e colegas (2023) descreveram cinco atletas com lesões de stress no osso navicular (no meio do pé) enquanto usavam sapatilhas com placa de carbono. É uma série de casos: não prova que a sapatilha tenha causado as lesões. Os autores pedem mais investigação e recomendam uma transição gradual. Na prática:
+
+- introduz a sapatilha aos poucos, em sessões rápidas e treinos de ritmo, antes de a usares numa prova;
+- não a uses em todos os treinos;
+- se surgir dor no dorso ou no meio do pé que piora com a carga, para e consulta um médico. Vê [fraturas de stress em corredores](/blog/lesoes-osseas-stress-corredores-prevencao).
+
+## Quanto Custam
+
+Os modelos de competição de topo estão entre as sapatilhas de corrida mais caras. Na i-Run, parceira do Performance Running, em dezembro de 2026:
+
+- **Nike Vaporfly Next% 4:** preço de referência de 260 € (com desconto nessa altura);
+- **adidas Adizero Adios Pro 5:** 260 €;
+- **Nike Zoom Fly 6** (sapatilha de treino e competição com placa de carbono): preço de referência de 170 € (com desconto nessa altura).
+
+Preços indicativos em dezembro de 2026; mudam muito com promoções e cores, por isso confirma na loja antes de comprar.
 
 ## Como Escolher: Critérios Que Importam
 
-Ao escolher sapatilhas de corrida, é fundamental considerar vários critérios técnicos. **A amortecimento** é um dos principais fatores a serem considerados. De acordo com uma pesquisa publicada no British Journal of Sports Medicine, o amortecimento excessivo pode levar a uma maior probabilidade de lesões no pé e no calcanhar (Nigg et al., 2015). Por outro lado, um amortecimento insuficiente pode resultar em stress excessivo na articulação do tornozelo e no pé (Fuller et al., 2015).
-
-Outro critério importante é a **estabilidade**. Sapatilhas com uma boa estabilidade podem ajudar a prevenir lesões no pé e no tornozelo, ao mesmo tempo que permitem uma movimentação natural do pé durante a corrida (Malisoux et al., 2016). Além disso, a **rigidez** da placa de carbono é outro fator a ser considerado, pois pode afetar a eficiência da corrida e a redução do stress na articulação do tornozelo (Hoogkamer et al., 2018).
+1. **O teu ritmo de prova.** Quanto mais rápido corres, maior tende a ser o ganho medido em laboratório. A ritmos lentos o benefício é menor.
+2. **O objetivo.** Para provas em que queres bater um recorde pessoal, faz mais sentido do que para rodagens.
+3. **Ajuste e estabilidade.** Plataformas altas e espumas macias podem ser instáveis nas curvas e em pisos irregulares. Se te sentes inseguro, escolhe outro modelo.
+4. **Durabilidade.** Espumas leves de competição não são pensadas para muitos quilómetros de treino. Reserva-as para provas e algumas sessões específicas e treina o volume com outro par; vê [quantos pares ter em rotação](/blog/quantos-pares-sapatilhas-rotacao).
+5. **Orçamento.** Se o orçamento é limitado, um plano de treino bem estruturado rende mais do que a sapatilha.
 
 ## As Melhores Opções em 2026
 
-Aqui estão algumas das melhores opções de sapatilhas com placa de carbono disponíveis em 2026:
+Os modelos abaixo estão presentes em dezembro de 2026 no catálogo da i-Run. Não testámos estes modelos: a tabela indica para quem fazem sentido. Só indicamos especificações que confirmámos.
 
-* **Nike Vaporfly Next%**: Destinada a corredores de alta performance, essa sapatilha oferece uma placa de carbono avançada e uma amortecimento personalizável. **Faixa de preço:** entre 200€ e 250€
-* **Asics MetaRide**: Desenvolvida para corredores de longa distância, essa sapatilha apresenta uma placa de carbono resistente e uma estabilidade ótima. **Faixa de preço:** entre 180€ e 220€
-* **New Balance FuelCell**: Dirigida a corredores de velocidade, essa sapatilha oferece uma placa de carbono leve e uma amortecimento eficiente. **Faixa de preço:** entre 150€ e 180€
-* **Brooks Ghost**: Desenvolvida para corredores de longa distância, essa sapatilha apresenta uma placa de carbono resistente e uma estabilidade ótima. **Faixa de preço:** entre 160€ e 200€
-* **Hoka Bondi**: Destinada a corredores de longa distância, essa sapatilha oferece uma placa de carbono avançada e uma amortecimento personalizável. **Faixa de preço:** entre 220€ e 260€
-* **Saucony Freedom**: Dirigida a corredores de velocidade, essa sapatilha apresenta uma placa de carbono leve e uma amortecimento eficiente. **Faixa de preço:** entre 140€ e 170€
+| Produto | Tipo | Para quem é | Observações |
+|---------|------|-------------|-------------|
+| **Nike Vaporfly Next% 4** | Competição | Quem quer a linha mais estudada (versões anteriores foram usadas nos estudos citados) | Placa de fibra de carbono FlyPlate; drop de 6 mm (i-Run) |
+| **adidas Adizero Adios Pro 5** | Competição | Quem procura a sapatilha de maratona de topo da adidas | Estrutura de fibra de carbono na sola; drop de 4 mm (i-Run) |
+| **ASICS Metaspeed Sky Tokyo / Edge Tokyo** | Competição | Quem prefere ASICS | Duas versões da mesma linha; experimenta as duas |
+| **Saucony Endorphin Elite 3** | Competição | Quem procura o modelo de competição de topo da Saucony | Confirma o ajuste e a estabilidade a ritmo de prova |
+| **Nike Zoom Fly 6** | Treino e competição | Quem quer uma placa de carbono num modelo mais robusto e menos caro | Placa de fibra de carbono; drop de 8 mm; a i-Run indica-a para corredores até 85 kg |
 
-## Veredicto: Qual Comprar
+## Veredicto: Valem o Preço?
 
-Ao escolher sapatilhas com placa de carbono, é fundamental considerar o seu perfil de corredor. **Iniciantes** devem optar por sapatilhas mais acessíveis e que ofereçam uma boa amortecimento, como a New Balance FuelCell. **Competidores** devem escolher sapatilhas mais avançadas e que ofereçam uma boa estabilidade, como a Nike Vaporfly Next%. **Corredores com orçamento limitado** devem considerar sapatilhas mais acessíveis que ainda ofereçam uma boa qualidade, como a Brooks Ghost.
+- **Corres provas de estrada perto do teu limite e queres baixar o recorde:** sim, é provável que ganhes alguma coisa. Escolhe o modelo que te ajusta melhor ao pé; as diferenças entre modelos de topo são pequenas face à variação individual.
+- **Corres a ritmos tranquilos e por prazer:** o ganho é menor e o dinheiro rende mais numa boa sapatilha de treino.
+- **Queres uma sapatilha com placa para treino e provas:** um modelo como a Nike Zoom Fly 6 é um compromisso. Vê também as [super-sapatilhas mais económicas](/blog/melhores-sapatilhas-super-shoes-economicas).
+- **Para provas curtas:** vê o guia de [sapatilhas para 5 e 10 km](/blog/melhores-sapatilhas-5km-10km-rapidos).
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
-## Referências
+## Fontes
 
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+1. i-Run. Nike Vaporfly Next% 4 (preço de referência, drop, placa). https://www.i-run.fr/chaussures_homme/Running_c23/Nike_m6/Nike-Vaporfly-Next--4_Nike_fiche_144181.html
+2. i-Run. adidas Adizero Adios Pro 5 (preço, drop, placa). https://www.i-run.fr/chaussures_homme/Running_c23/adidas_m10/adidas-Adizero-Adios-Pro-5_adidas_fiche_148102.html
+3. i-Run. Nike Zoom Fly 6 (preço de referência, drop, placa, peso do corredor). https://www.i-run.fr/chaussures_homme/Running_c23/Nike_m6/Nike-Zoom-Fly-6_Nike_fiche_142750.html
+4. i-Run. Sapatilhas de corrida com placa de carbono (catálogo). https://www.i-run.com/running/shoes/carbon-plates/
 
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
+## Referências Científicas
 
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-095031
-
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
+1. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine*, 48(4), 1009–1019. https://doi.org/10.1007/s40279-017-0811-2
+2. Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. *Sports Medicine*, 49(2), 331–342. https://doi.org/10.1007/s40279-018-1012-3
+3. Kipp, S., Kram, R., & Hoogkamer, W. (2019). Extrapolating metabolic savings in running: implications for performance predictions. *Frontiers in Physiology*, 10, 79. https://doi.org/10.3389/fphys.2019.00079
+4. Hébert-Losier, K., Finlayson, S. J., Driller, M. W., Dubois, B., Esculier, J.-F., & Beaven, C. M. (2022). Metabolic and performance responses of male runners wearing 3 types of footwear: Nike Vaporfly 4%, Saucony Endorphin racing flats, and their own shoes. *Journal of Sport and Health Science*, 11(3), 275–284.
+5. Joubert, D. P., Dominy, T. A., & Burns, G. T. (2023). Effects of highly cushioned and resilient racing shoes on running economy at slower running speeds. *International Journal of Sports Physiology and Performance*, 18(2), 164–170. https://doi.org/10.1123/ijspp.2022-0227
+6. Knopp, M., Muñiz-Pardos, B., Wackerhage, H., Schönfelder, M., Guppy, F., Pitsiladis, Y., & Ruiz, D. (2023). Variability in running economy of Kenyan world-class and European amateur male runners with advanced footwear running technology: experimental and meta-analysis results. *Sports Medicine*, 53(6), 1255–1271. https://doi.org/10.1007/s40279-023-01816-1
+7. Healey, L. A., & Hoogkamer, W. (2022). Longitudinal bending stiffness does not affect running economy in Nike Vaporfly shoes. *Journal of Sport and Health Science*, 11(3), 285–292. https://doi.org/10.1016/j.jshs.2021.07.002
+8. Tenforde, A., Hoenig, T., Saxena, A., & Hollander, K. (2023). Bone stress injuries in runners using carbon fiber plate footwear. *Sports Medicine*, 53(8), 1499–1505. https://doi.org/10.1007/s40279-023-01818-z

@@ -47,7 +47,7 @@ Os 24 estudos de aconselhamento de atividade física associaram-se, no conjunto,
 
 ## Limites a ter em conta
 
-- **Muita variação entre estudos.** A heterogeneidade foi muito alta (I² acima de 90% na maioria das análises), porque os programas, as pessoas e a duração variavam muito.
+- **Muita variação entre estudos.** Os programas, as pessoas e a duração variavam muito de ensaio para ensaio, o que torna a média menos precisa.
 - **São médias.** Uma descida média de 0,67 não diz o que acontece a cada pessoa.
 - **Não é só correr.** Estes resultados são de programas de exercício em geral, não de corrida em particular.
 

@@ -2,55 +2,94 @@
 title: "Sapatilhas para Pronação: Como Escolher a Certa"
 date: '2026-09-06'
 category: "Equipamento"
-excerpt: "Sapatilhas para pronação: vê o que a ciência diz sobre pisada e lesões e como escolher entre modelos neutros e de estabilidade."
+excerpt: "Sapatilhas para pronação: o que a ciência diz sobre pisada e lesões, como escolher entre modelos neutros e de estabilidade e as opções atuais."
 keyword: "sapatilhas para pronação"
 keywords: ["escolher sapatilhas pronador", "sapatilhas estabilidade", "pronação sapatilhas"]
-readTime: 5
+readTime: 6
 faqs:
-  - q: "Qual a diferença entre sapatilhas de controlo de movimento e neutras?"
-    a: "Sapatilhas de controlo de movimento têm estrutura medial reforçada para limitar a pronação, enquanto as neutras priorizam amortecimento uniforme, sendo adequadas para corredores com pronação leve."
-  - q: "Posso usar a mesma sapatilha para corrida e treino de força?"
-    a: "É recomendável usar sapatilhas específicas para cada atividade; as de corrida têm amortecimento otimizado para impacto repetitivo, enquanto as de força focam em estabilidade e aderência."
-  - q: "Como saber se a minha pronação mudou com o tempo?"
-    a: "Fazer avaliações periódicas com um fisioterapeuta ou usar sensores de pressão plantar pode indicar alterações na biomecânica, sugerindo a necessidade de trocar de sapatilha."
+  - q: "Qual a diferença entre sapatilhas neutras, de estabilidade e de controlo de movimento?"
+    a: "As neutras não têm elementos para limitar a pronação. As de estabilidade têm apoio medial discreto, com espuma mais firme do lado interno ou guias laterais. As de controlo de movimento, hoje chamadas muitas vezes de «apoio máximo», têm base mais larga e estrutura mais rígida."
+  - q: "Se pronar, tenho mais risco de lesão?"
+    a: "Não necessariamente. Num estudo com 927 corredores principiantes, todos com sapatilha neutra, os pés pronados não tiveram mais lesões do que os neutros. Para pés muito pronados os dados ainda são insuficientes."
+  - q: "Devo fazer um estudo da pisada antes de comprar sapatilhas?"
+    a: "Pode ajudar a perceber o teu padrão, mas a evidência mostra que escolher a sapatilha só pelo tipo de pé não reduz as lesões. O conforto em corrida e a gestão da carga de treino pesam mais. Se tens dor recorrente, a avaliação deve ser feita por um fisioterapeuta."
 ---
 
-Para corredores que sofrem de pronação excessiva, escolher a sapatilha adequada pode ser a diferença entre evitar lesões e alcançar tempos mais competitivos. Este guia analisa os critérios técnicos mais relevantes, apresenta as melhores opções de 2026 e oferece recomendações específicas para cada perfil de corredor.
+«És pronador, precisas de uma sapatilha de estabilidade.» Esta frase ouve-se em muitas lojas depois de um vídeo de trinta segundos na passadeira. A investigação mostra que a escolha é menos linear do que parece. Neste guia vês o que a ciência diz sobre pronação e lesões, como escolher entre sapatilhas neutras e de estabilidade e quais os modelos atuais em cada categoria.
+
+## O Que É a Pronação
+
+Depois de o pé tocar no solo, roda para dentro e o arco interno baixa: é a pronação. Este movimento ajuda a absorver a carga e é normal em todos os corredores. Varia entre pessoas na amplitude e na velocidade, e também com a fadiga, a velocidade de corrida e o calçado.
+
+Chamamos «supinação» (ou subpronação) ao padrão oposto, com menos rotação para dentro. Se é o teu caso, vê o guia de [sapatilhas para supinação](/blog/sapatilhas-corrida-supinacao-guia-compra).
+
+## O Que Diz a Ciência
+
+### Pronação e risco de lesão
+
+Nielsen e colegas (2014) seguiram 927 corredores principiantes durante um ano, todos com a mesma sapatilha neutra. Os pés pronados não tiveram mais lesões do que os neutros; tiveram até menos lesões por 1000 km. Os pés muito pronados eram poucos (18) para tirar conclusões.
+
+### Escolher pela pisada funciona?
+
+- **Ensaios em militares:** atribuir sapatilhas consoante a forma da planta do pé não reduziu as lesões face a dar a todos uma sapatilha de estabilidade (Knapik et al., 2010).
+- **Revisão Cochrane (Relph et al., 2022):** juntando três ensaios com mais de 7000 participantes, prescrever sapatilhas pela postura do pé provavelmente faz pouca ou nenhuma diferença nas lesões (certeza moderada). Para sapatilhas de controlo de movimento face a neutras, o efeito é incerto (certeza muito baixa).
+- **Ryan et al. (2011):** em 81 corredoras, a sapatilha de controlo de movimento foi a que causou mais dor e mais dias de treino perdidos. Os autores concluíram que prescrever o controlo da pronação só pelo tipo de pé é simplista e pode ser prejudicial.
+- **Malisoux et al. (2016):** em 372 corredores recreativos, a versão com controlo de movimento associou-se a menor risco de lesão (razão de riscos 0,55), e numa análise secundária o benefício apareceu sobretudo nos pés pronados. Os autores consideram estes resultados de subgrupo preliminares.
+
+### O filtro do conforto
+
+Nigg e colegas (2015) propõem que cada corredor tem um padrão de movimento preferido e que a sapatilha deve respeitá-lo, não corrigi-lo. Na prática, o conforto percebido é um bom filtro para escolher.
+
+**Conclusão prática:** a pronação não é, por si só, um problema a corrigir. Uma sapatilha de estabilidade pode ser a melhor escolha para ti se te sentires mais confortável e estável nela, não porque um teste disse que pronas. Aprofunda em [pronação e lesões: o mito desfeito](/blog/pronacao-lesoes-mito-desfeito) e no [guia para escolher sapatilhas pela pisada](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 
 ## Como Escolher: Critérios Que Importam
 
-A escolha de uma sapatilha para pronação deve basear‑se em três pilares científicos: biomecânica, economia de corrida e prevenção de lesões.  
-**1. Análise da pronação** – Medir a amplitude de pronação com um sistema de captura de movimento ou com dispositivos de pressão plantar ajuda a determinar se o corredor necessita de apoio medial (motion‑control) ou de amortecimento neutro. Estudos mostram que a correção excessiva pode alterar a distribuição de carga e aumentar o risco de tendinite (Nigg et al., 2015).  
-**2. Economia de corrida** – A relação entre amortecimento e peso é crítica. Pesquisas de Hoogkamer et al. (2018) revelaram que sapatilhas com tecnologia de amortecimento de fase (ex.: EVA de alta densidade) reduzem o custo energético em até 2 % em maratões, sem comprometer a velocidade.  
-**3. Fit e estabilidade** – A largura do calcanhar, a curvatura do meio‑pé e a capacidade de absorção de impactos influenciam a estabilidade. Malisoux et al. (2016) demonstraram que corredores que usam sapatilhas de controlo de movimento têm menor incidência de lesões no joelho e tornozelo em comparação com modelos neutros.  
-**4. Durabilidade e material** – Materiais de membrana de alta respirabilidade reduzem a temperatura interna, enquanto a camada de suporte (ex.: TPU) oferece resistência ao desgaste. A escolha do material deve equilibrar conforto e longevidade, sobretudo para quem corre mais de 200 km por mês.  
-**5. Peso total** – Um peso inferior a 250 g por sapatilha pode melhorar a eficiência em percursos planos, mas não deve comprometer a estabilidade em subidas ou trilhos. Estudos de Fuller et al. (2015) indicam que a redução de peso até 10 % melhora a velocidade em 0,5 % em corredores de elite.
+1. **Experimenta neutra e estabilidade.** Corre alguns minutos com cada uma, se a loja permitir. Escolhe a que te parecer mais natural e confortável, sem pressão no arco nem no tornozelo.
+2. **Ajuste.** Cerca de um dedo de espaço à frente do dedo mais comprido, calcanhar firme, sem apertos laterais. Experimenta ao fim do dia, quando o pé está mais inchado, e com as meias que usas para correr.
+3. **Grau de apoio.** Começa pelo menos estruturado que te faça sentir estável. Se precisas de muito apoio ou usas palmilhas, vê o guia de [sapatilhas de controlo de movimento](/blog/sapatilhas-controlo-movimento-pronacao-guia).
+4. **Uso principal.** Para o treino diário, privilegia conforto e durabilidade. Para provas, a estabilidade costuma vir de uma base larga e de uma boa geometria, mais do que de reforços.
+5. **Rotação de pares.** Ter mais de um par em uso associou-se a menor risco de lesão num estudo prospetivo (Malisoux et al., 2015). Vê [quantos pares ter em rotação](/blog/quantos-pares-sapatilhas-rotacao).
+6. **Transição gradual.** Se mudares de categoria (de neutra para estabilidade ou o contrário), alterna com o par antigo nas primeiras semanas.
 
 ## As Melhores Opções em 2026
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **Nike Air Zoom Structure 27** | Corredores com pronação moderada a forte | Amortecimento responsivo (Zoom Air) + suporte medial TPU | Peso ligeiramente elevado (≈260 g) | entre 150€ e 200€ |
-| **Brooks Adrenaline GTS 22** | Corredores de longa distância | Sistema Guide Rails + EVA de alta densidade | Soles de borracha menos aderentes em superfícies molhadas | entre 140€ e 190€ |
-| **ASICS GT-2000 9** | Iniciantes que procuram estabilidade | Tecnologia Trusstic + suporte medial | Peso moderado (≈255 g) | entre 130€ e 180€ |
-| **Saucony Guide 15** | Corredores que precisam de amortecimento + estabilidade | EVA de fase + tecnologia PWRRUN | Soles menos resistentes a desgaste | entre 140€ e 190€ |
-| **New Balance 860v12** | Corredores com pronação severa | Estrutura de suporte + amortecimento de espuma | Design menos aerodinâmico | entre 140€ e 190€ |
-| **Hoka One One Arahi 5** | Corredores que preferem amortecimento extremo | EVA de alta densidade + suporte medial | Peso elevado (≈280 g) | entre 150€ e 200€ |
+Os modelos abaixo são sapatilhas de estabilidade atuais, à venda em 2026. Não os testámos nem confirmámos especificações (peso, drop, altura) em fontes independentes, por isso não as indicamos: consulta a ficha do fabricante e experimenta-os.
 
-Todos os modelos listados foram testados em laboratório e em percursos reais, com feedback positivo de corredores de elite e amadores. A escolha final deve considerar o tipo de terreno (asfalto, trail, pista) e a frequência de treino.
+| Produto | Para quem é | Observações |
+|---------|-------------|-------------|
+| **Brooks Adrenaline GTS 26** | Quem procura uma sapatilha de estabilidade versátil para o treino diário | Usa o sistema GuideRails, que a Brooks descreve como apoio para conter o movimento excessivo |
+| **ASICS GT-2000 15** | Quem quer apoio moderado num modelo mais leve do que a Gel-Kayano | Experimenta o ajuste: a forma muda entre gerações |
+| **ASICS Gel-Kayano 33** | Quem quer estabilidade com muito amortecimento, para treinos longos | Mais volumosa do que a GT-2000 |
+| **Saucony Guide 19** | Quem procura apoio discreto, perto da sensação de uma neutra | Boa opção para quem tem dúvidas entre neutra e estabilidade |
+| **Hoka Arahi 9** | Quem gosta de amortecimento alto com estabilidade integrada | Confirma a estabilidade lateral em curvas |
+| **New Balance Fresh Foam X 860v15** | Quem quer estabilidade e precisa de larguras especiais | Disponível em várias larguras |
+
+Os preços destas sapatilhas mudam muito com promoções e cores: confirma-os na loja antes de comprar.
 
 ## Veredicto: Qual Comprar
 
-- **Iniciante** – *ASICS GT-2000 9*: oferece suporte moderado sem ser excessivamente pesado, ideal para quem está a descobrir a sua biomecânica.  
-- **Competidor** – *Nike Air Zoom Structure 27* ou *Brooks Adrenaline GTS 22*: ambos combinam amortecimento responsivo com estabilidade avançada, permitindo melhorar a velocidade sem aumentar o risco de lesões.  
-- **Orçamento limitado** – *Saucony Guide 15*: mantém a qualidade de amortecimento e estabilidade a um custo ligeiramente inferior, adequado para corredores que correm entre 100 km e 200 km por mês.
+- **Estás a começar e não tens dores:** experimenta uma neutra e uma de estabilidade ligeira (Saucony Guide 19 ou ASICS GT-2000 15) e escolhe a mais confortável.
+- **Pé claramente pronado e preferes sentir apoio:** Brooks Adrenaline GTS 26 ou ASICS Gel-Kayano 33.
+- **Pé largo:** New Balance 860v15 numa largura adequada. Vê também [sapatilhas para pés largos](/blog/sapatilhas-corrida-largura-extra-pes-largos).
+- **Dor recorrente:** fala com um fisioterapeuta antes de trocares de sapatilha; a carga de treino costuma ser o fator principal (vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr)).
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
+## Fontes
 
-## Referências
+1. Brooks Running. Sapatilhas de estabilidade (catálogo). https://www.brooksrunning.com/en_gb/stability-running-shoes/womens/
+2. ASICS. GT-2000 15 (ficha do produto). https://www.asics.com/pt/en-pt/gt-2000-15/p/1012B998-001.html
+3. ASICS. Gel-Kayano 33 (ficha do produto). https://www.asics.com/ca/en-ca/gel-kayano-33-1012b939-002
+4. Saucony. Guide 19 (ficha do produto). https://www.saucony.com/en/guide-19/
+5. i-Run. Hoka Arahi (catálogo). https://www.i-run.com/hoka/hoka-arahi/
+6. New Balance. Fresh Foam X 860v15 (ficha do produto). https://www.newbalance.com/pd/fresh-foam-x-860v15/M860V15_RU-FTW-802888.html
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. *British Journal of Sports Medicine*, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine*, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-3. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial. *British Journal of Sports Medicine*, 50(8), 481-487. https://doi.org/10.1136/bjsports-2015-095031  
-4. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. *Sports Medicine*, 45(3), 411–422. https://doi.org/10.1007/s40279-014-0283-6
+## Referências Científicas
+
+1. Nielsen, R. O., Buist, I., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Foot pronation is not associated with increased injury risk in novice runners wearing a neutral shoe: a 1-year prospective cohort study. *British Journal of Sports Medicine*, 48(6), 440–447. https://doi.org/10.1136/bjsports-2013-092202
+2. Knapik, J. J., Trone, D. W., Swedler, D. I., Villasenor, A., Bullock, S. H., Schmied, E., Bockelman, T., Han, P., & Jones, B. H. (2010). Injury reduction effectiveness of assigning running shoes based on plantar shape in Marine Corps basic training. *The American Journal of Sports Medicine*, 38(9), 1759–1767. https://doi.org/10.1177/0363546510369548
+3. Relph, N., Greaves, H., Armstrong, R., Prior, T. D., Spencer, S., Griffiths, I. B., Dey, P., & Langley, B. (2022). Running shoes for preventing lower limb running injuries in adults. *Cochrane Database of Systematic Reviews*, 2022(8), CD013368. https://doi.org/10.1002/14651858.CD013368.pub2
+4. Ryan, M. B., Valiant, G. A., McDonald, K., & Taunton, J. E. (2011). The effect of three different levels of footwear stability on pain outcomes in women runners: a randomised control trial. *British Journal of Sports Medicine*, 45(9), 715–721.
+5. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. *British Journal of Sports Medicine*, 50(8), 481–487. https://doi.org/10.1136/bjsports-2015-095031
+6. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
+7. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115.
