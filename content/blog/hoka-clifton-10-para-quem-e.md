@@ -1,6 +1,6 @@
 ---
 title: 'Hoka Clifton 10: Para Quem É e Para Que Serve'
-date: 'PENDENTE'
+date: '2026-12-15'
 category: Equipamento
 excerpt: "A Hoka Clifton 10 é uma sapatilha neutra de treino diário com 8 mm de drop e três larguras. Vê para quem serve e o que confirmar antes de comprar."
 seoTitle: 'Hoka Clifton 10: Para Quem É e Para Que Serve'

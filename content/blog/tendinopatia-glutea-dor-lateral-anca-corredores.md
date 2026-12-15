@@ -1,6 +1,6 @@
 ---
 title: "Tendinopatia Glútea: Dor na Parte de Fora da Anca em Corredores"
-date: 'PENDENTE'
+date: '2026-12-15'
 category: "Lesões"
 excerpt: "A dor na parte lateral da anca, antes chamada bursite trocantérica, é muitas vezes uma tendinopatia glútea. Vê o que diz a ciência e como gerir a carga."
 seoTitle: "Tendinopatia Glútea: Dor Lateral da Anca no Corredor"
