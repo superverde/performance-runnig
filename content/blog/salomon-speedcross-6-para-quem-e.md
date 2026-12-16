@@ -1,6 +1,6 @@
 ---
 title: 'Salomon Speedcross 6: Para Quem É e Para Que Serve'
-date: 'PENDENTE'
+date: '2026-12-16'
 category: Equipamento
 excerpt: "A Salomon Speedcross 6 tem pitões de 5 mm, sola Mud Contagrip e 10 mm de drop. Vê para que terrenos serve e o que confirmar antes de comprar."
 seoTitle: 'Salomon Speedcross 6: Para Quem É e Para Que Serve'

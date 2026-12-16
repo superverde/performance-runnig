@@ -1,6 +1,6 @@
 ---
 title: "Bochechar Hidratos de Carbono: O Truque do Cérebro Para Provas de 1 Hora"
-date: 'PENDENTE'
+date: '2026-12-16'
 category: "Nutrição"
 excerpt: "Bochechar uma solução de hidratos e cuspir pode melhorar esforços de cerca de uma hora, sem chegar aos músculos. Vê o mecanismo, os estudos e os limites."
 seoTitle: "Bochechar Hidratos de Carbono na Corrida: Funciona?"
