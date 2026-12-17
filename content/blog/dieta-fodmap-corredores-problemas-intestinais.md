@@ -1,6 +1,6 @@
 ---
 title: "Dieta Pobre em FODMAP Para Corredores: Quando Ajuda o Intestino"
-date: 'PENDENTE'
+date: '2026-12-17'
 category: "Nutrição"
 excerpt: "Uma dieta pobre em FODMAP durante poucos dias reduziu sintomas intestinais em corredores com queixas. Vê os estudos, para quem serve e os seus limites."
 seoTitle: "Dieta FODMAP Para Corredores: O Que Dizem os Estudos"

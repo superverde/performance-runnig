@@ -1,6 +1,6 @@
 ---
 title: 'Hoka Mafate 5: Para Quem É e Para Que Serve'
-date: 'PENDENTE'
+date: '2026-12-17'
 category: Equipamento
 excerpt: "A Hoka Mafate 5 é uma sapatilha de trail técnico com muito amortecimento e sola Vibram Megagrip. Vê para quem serve e o que confirmar antes de comprar."
 seoTitle: 'Hoka Mafate 5: Para Quem É e Para Que Serve'
