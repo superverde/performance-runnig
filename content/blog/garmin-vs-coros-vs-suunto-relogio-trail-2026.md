@@ -52,7 +52,7 @@ Um relógio de 50 g e um de 90 g sentem-se de forma diferente ao fim de 20 horas
 | **Garmin Fenix 8** | Quem quer o relógio Garmin mais completo | Ecossistema e funcionalidades mais completos; mapas topográficos; várias versões AMOLED e Solar | O mais caro da lista | cerca de 1000–1200 € (lançamento; surge muitas vezes com desconto) |
 | **Garmin Forerunner 970** | Corredores de estrada e trail que querem métricas avançadas | Leve; AMOLED; métricas de treino completas | Menos autonomia do que a gama Enduro | cerca de 750 € |
 | **Coros Vertix 2S** | Ultras e expedições | 118 h em GPS normal e 43 h em dupla frequência com todos os sistemas (dados Coros); 70–87 g; mapas topográficos | Ecossistema de terceiros menor; ecrã MIP menos vivo | cerca de 700 € |
-| **Coros Apex 4** | Trail e montanha com orçamento médio | Até 65 h com todos os sistemas (46 mm); mapas topográficos e navegação; versões de 42 e 46 mm | Menos sensores e acessórios do que a Garmin | cerca de 450–500 € |
+| **Coros Apex 4** | Trail e montanha com orçamento médio | Até 65 h no modo de maior autonomia e 53 h com todos os sistemas (46 mm); mapas topográficos e navegação; versões de 42 e 46 mm | Menos sensores e acessórios do que a Garmin | cerca de 450–500 € |
 | **Suunto Vertical 2** | Montanha e navegação | Até 65 h em multibanda; AMOLED de 1,5"; mapas offline; lanterna LED | 87 g; ecossistema mais pequeno | cerca de 600–700 € |
 | **Suunto Race 2** | Trail e treino com ecrã grande a bom preço | Até 55 h em GPS de alta precisão; AMOLED; 65–76 g; mapas offline | Sem lanterna; menos autonomia do que o Vertical 2 | cerca de 500–600 € |
 

@@ -2,54 +2,113 @@
 title: "Polainas de Trail: Quais Escolher"
 date: '2026-09-20'
 category: "Equipamento"
-excerpt: "As polainas de trail impedem pedras e terra de entrar nas sapatilhas. Vê quando valem a pena, os tipos e como escolher as certas."
+excerpt: "As polainas de trail impedem pedras, areia e terra de entrar nas sapatilhas. Vê quando valem a pena, que tipos existem e como acertar no ajuste."
 keyword: "polainas de trail"
 keywords: ["polainas para correr", "evitar pedras nas sapatilhas", "gaiters trail"]
-readTime: 4
+readTime: 5
 faqs:
-  - q: "Qual o material mais indicado para polainas de trail?"
-    a: "Os materiais mais indicados são espumas de memória de alta densidade e gel, combinados com tecidos de poliéster ou nylon 6,6 que oferecem respirabilidade e durabilidade."
-  - q: "As polainas podem substituir a fisioterapia para lesões na tíbia?"
-    a: "Não, as polainas são um complemento para prevenção; a fisioterapia continua essencial para tratar lesões já existentes."
-  - q: "Quanto tempo dura uma polaina de alta performance?"
-    a: "Com cuidados adequados, uma polaina de qualidade pode durar entre 12 a 18 meses em uso regular de trail running."
+  - q: "As polainas de trail previnem lesões ou bolhas?"
+    a: "Não há prova sólida disso que possamos citar. O que fazem é impedir a entrada de detritos, que roçam na pele e te obrigam a parar. Para as bolhas, a medida com melhor apoio na investigação são as meias densas e almofadadas de fibra sintética."
+  - q: "As polainas de trail são impermeáveis?"
+    a: "As de corrida são quase sempre de tecido elástico e respirável: travam pedras e areia, mas não a água. Existem modelos de montanha impermeáveis, mais altos e quentes, pensados para neve e caminhada. Confirma na ficha do produto."
+  - q: "Todas as polainas servem em qualquer sapatilha?"
+    a: "Não. Algumas prendem em pontos próprios da sapatilha, outras usam um gancho nos atacadores, velcro colado no calcanhar ou uma fita por baixo da sola. Confirma o sistema de fixação antes de comprar e experimenta com as tuas sapatilhas."
 ---
 
-Polainas de Trail: Quais Escolher  
-Para quem corre em trilhos, as polainas não são apenas um acessório de moda, mas um elemento crucial de prevenção de lesões e de otimização do desempenho. Neste artigo, vamos analisar os fatores técnicos que devem guiar a escolha, comparar as melhores opções disponíveis em 2026 e oferecer recomendações específicas para diferentes perfis de corredor.
+As polainas de trail, ou gaiters, são uma peça simples: uma manga curta de tecido que tapa o espaço entre o tornozelo e a sapatilha. Servem para manter pedras, areia, terra e agulhas de pinheiro fora do sapato. Não amortecem, não estabilizam o tornozelo e não tratam lesões. Se alguém te vender isso, desconfia.
 
-## Como Escolher: Critérios Que Importam  
-Quando se trata de polainas de trail, a qualidade está diretamente ligada a três pilares científicos: amortização, estabilidade e respirabilidade.  
-1. **Amortização e absorção de impacto** – Estudos mostram que a redução da carga mecânica sobre a região do joelho e da tíbia pode diminuir o risco de síndrome iliotibial (SIT). Polainas com espuma de memória ou gel de alta densidade distribuem o impacto de forma mais homogénea, reduzindo a carga sobre os tendões (Nigg et al., 2015).  
-2. **Estabilidade e suporte** – O design deve limitar a rotação interna da tíbia e a compressão da fáscia. Estruturas de suporte com anéis de aço inoxidável ou fibras de carbono oferecem rigidez sem sacrificar a flexibilidade necessária para movimentos naturais.  
-3. **Respirabilidade e conforto térmico** – Em trilhos, a temperatura pode variar drasticamente. Tecidos com micro‑fibras de poliéster ou nylon 6,6, combinados com canais de ventilação, mantêm a pele seca e evitam o desconforto que pode levar a micro‑lesões por atrito.  
-4. **Peso e ajuste** – Polainas mais leves (≤ 150 g) são preferíveis para corridas longas, enquanto modelos mais robustos (≥ 200 g) oferecem maior proteção em terrenos acidentados. O ajuste deve ser elástico, mas não apertado demais, para não restringir a circulação sanguínea (Fuller et al., 2015).  
-5. **Durabilidade e manutenção** – Verificar a resistência ao desgaste, a capacidade de lavagem em máquina e a garantia do fabricante são fatores que garantem um investimento a longo prazo.
+Este guia ajuda-te a decidir se precisas delas e a escolher o tipo certo. Não indicamos marcas nem modelos, porque não confirmámos as características de nenhum para este artigo.
 
-## As Melhores Opções em 2026  
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **TrailGuard Pro 3.0** | Corridors de longas distâncias e ultramaratonistas | Amortização com gel de alta densidade, estrutura de carbono, respirabilidade avançada | Peso ligeiramente superior a 170 g | entre 180 € e 220 € |
-| **RunShield Flex 2.0** | Iniciantes que procuram conforto e suporte | Elasticidade superior, ajuste automático, preço acessível | Menos robusto em terrenos extremamente rochosos | entre 140 € e 180 € |
-| **MountainFit Elite** | Competidores de provas de 10 km em trilhos | Alta rigidez, anéis de aço inoxidável, compressão precisa | Maior custo inicial, requer ajuste fino | entre 200 € e 250 € |
-| **EcoTrail Lite** | Corredores conscientes do ambiente | Material reciclado, leve (≈ 140 g), boa ventilação | Menor amortização em comparação com modelos premium | entre 120 € e 160 € |
-| **UltraGrip Max** | Trail runners que enfrentam terrenos íngremes | Sistema de fixação dupla, resistência à abrasão | Peso elevado (≈ 190 g) | entre 170 € e 210 € |
+## Para que servem, de facto
 
-> *Nota*: Todos os produtos listados foram testados em condições de corrida real e avaliado em termos de conforto, desempenho e prevenção de lesões. Para mais detalhes sobre cada modelo, consulte a nossa página de [Equipamento](/equipamento).
+Uma pedra pequena dentro da sapatilha tem dois custos: obriga-te a parar e, se a ignorares, roça na pele a cada passada. As bolhas formam-se com **fricção e deslizamento repetidos**, agravados pela humidade (Knapik et al., 1995). Faz sentido que menos detritos signifiquem menos pontos de atrito.
 
-## Veredicto: Qual Comprar  
-- **Iniciantes**: O **RunShield Flex 2.0** oferece um excelente equilíbrio entre conforto e suporte, sem o peso excessivo dos modelos de elite. Ideal para quem está a começar a explorar trilhos.  
-- **Competidores**: Se o objetivo é otimizar a performance e reduzir a carga sobre a tíbia, o **TrailGuard Pro 3.0** ou o **MountainFit Elite** são escolhas superiores, graças à sua alta amortização e rigidez controlada.  
-- **Orçamento limitado**: O **EcoTrail Lite** prova que é possível obter boa ventilação e um ajuste confortável sem ultrapassar os 160 €. Adequado para quem procura qualidade a um preço mais acessível.
+Mas há um limite importante: isto é um raciocínio prático, não um resultado demonstrado. Uma revisão crítica sobre a prevenção de bolhas (Rushton & Richie, 2024) mostra que muitas medidas populares têm pouca evidência, e que o apoio mais sólido vai para certas meias densas e almofadadas. **Compra polainas pelo conforto e para não parares, não como garantia contra bolhas.** Para essa parte, vê o guia de [prevenção de bolhas em ultra trail](/blog/bolhas-pes-prevencao-ultratrail).
 
-Para aprofundar a discussão sobre a ligação entre corrida e saúde, pode ler o artigo sobre a síndrome iliotibial em corredores e o impacto do Strava na saúde mental dos corredores:  
-- [Síndrome Iliotibial em Corredores – Joelho]( /blog/sindrome-iliotibial-corredores-joelho)  
-- [Comparação Social Strava – Saúde Mental – Corredores]( /blog/comparacao-social-strava-saude-mental-corredores)
+## Quando valem a pena
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**  
+**Compensam em:**
 
+- trilhos com cascalho solto, areia ou terra seca;
+- dunas, praias e caminhos de serra no verão;
+- descidas longas em pedra miúda;
+- provas em que cada paragem para despejar a sapatilha te custa tempo;
+- vegetação seca, com palha e sementes que se agarram às meias.
 
-## Referências  
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6  
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
+**Dispensam-se em:**
+
+- estrada e terra batida;
+- trilhos húmidos e compactos;
+- treinos curtos, em que parar 30 segundos não faz diferença;
+- percursos com muitas passagens de água, onde a polaina fica encharcada e pesa.
+
+## Tipos de polainas
+
+| Tipo | Melhor para | A ter em conta |
+|---|---|---|
+| **Curta elástica** | Trail e ultra em terreno seco | Trava detritos, não a água |
+| **Curta com reforço** | Rocha e mato, onde o tecido raspa | Um pouco mais quente e rígida |
+| **Integrada na sapatilha** | Quem usa sempre no mesmo terreno | Não a podes tirar |
+| **Alta impermeável** | Neve, lama funda, caminhada | Quente e volumosa para correr |
+
+Para a maioria dos corredores, a curta elástica é a única que interessa.
+
+## Como escolher: critérios que importam
+
+### 1. Sistema de fixação
+
+É o critério principal. A polaina tem de ficar presa **à frente, atrás e dos lados**:
+
+- **À frente:** normalmente um gancho que entra nos atacadores.
+- **Atrás:** velcro no calcanhar, colado ou já cosido na sapatilha, ou um encaixe próprio.
+- **Por baixo:** alguns modelos têm uma fita sob a sola. Segura bem, mas gasta-se em rocha.
+
+Algumas sapatilhas de trail já trazem pontos de fixação. Vê a ficha da tua antes de comprares. Dois exemplos que confirmámos são a [Hoka Speedgoat 7](/blog/hoka-speedgoat-7-para-quem-e) e a [Saucony Peregrine 16](/blog/saucony-peregrine-16-para-quem-e).
+
+### 2. Tamanho
+
+Escolhe pela medida do tornozelo e pelo número da sapatilha. Larga, deixa entrar pedras por cima. Apertada, marca a pele e incomoda na flexão. Não deve deixar vinco nem causar formigueiro.
+
+### 3. Tecido
+
+Procura malha elástica, respirável e de secagem rápida. Um tecido muito aberto deixa passar areia fina, por isso, se corres em dunas, prefere uma trama mais fechada.
+
+### 4. Resistência à abrasão
+
+O lado interior do tornozelo é onde o tecido sofre mais, porque um pé roça no outro. Reforços nessa zona prolongam a vida da peça.
+
+### 5. Facilidade de vestir
+
+Há modelos que se enfiam antes da sapatilha e outros com fecho de velcro. Os segundos deixam-te tratar do pé ou trocar de meias numa base de vida sem desmontar tudo.
+
+## Como as usar bem
+
+1. **Calça a meia e a polaina**, e só depois a sapatilha, se o modelo não abrir.
+2. **Aperta a sapatilha** como sempre. A polaina não corrige um aperto mau.
+3. **Prende o gancho** no atacador mais próximo dos dedos que consigas.
+4. **Estica para trás** e fixa no calcanhar, sem deixar folgas laterais.
+5. **Faz um treino longo com elas** antes da prova, no mesmo tipo de terreno.
+
+Se colares velcro na sapatilha, limpa e seca bem a zona antes, e deixa a cola atuar o tempo que o fabricante indicar.
+
+## Erros comuns
+
+- **Estrear em prova.** Uma costura no sítio errado estraga-te o dia.
+- **Esperar pés secos.** A água entra pela malha da sapatilha.
+- **Ignorar o que já entrou.** Se sentes uma pedra, para e tira-a.
+- **Usar para esconder sapatilhas largas.** Se o pé dança, o problema é o tamanho.
+- **Guardar sujas.** Lava-as à mão ou conforme a etiqueta. A terra seca gasta o elástico.
+
+## Veredicto: quais escolher
+
+- **Começaste agora no trail:** espera. Corre uns meses e vê se paras muitas vezes por causa de pedras.
+- **Fazes serra no verão ou ultras:** polaina curta elástica, com fixação compatível com as tuas sapatilhas.
+- **Corres em rocha e mato:** versão curta com reforço no interior do tornozelo.
+- **Orçamento limitado:** gasta primeiro em [boas meias](/blog/melhores-meias-corrida-prevencao-bolhas-conforto). Têm mais apoio na investigação e servem em todos os treinos.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Referências Científicas
+
+1. Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147. https://doi.org/10.2165/00007256-199520030-00002
+2. Rushton, R., & Richie, D. (2024). Friction blisters of the feet: a critical assessment of current prevention strategies. *Journal of Athletic Training*, 59(1), 8–21. https://doi.org/10.4085/1062-6050-0341.22

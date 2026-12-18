@@ -2,57 +2,104 @@
 title: "Protetor Solar Desportivo Resistente ao Suor: Guia de Compra"
 date: '2026-08-23'
 category: "Equipamento"
-excerpt: "O protetor solar desportivo tem de aguentar suor e horas ao sol. Vê o que procurar no fator, na resistência à água e na textura para correr protegido."
+excerpt: "O protetor solar desportivo tem de aguentar suor e horas ao sol. Vê o que procurar no fator, na proteção UVA, na resistência à água e como reaplicar."
 keyword: "protetor solar desportivo"
 keywords: ["protetor solar para correr", "protetor resistente ao suor", "proteção solar corrida"]
-readTime: 5
+readTime: 6
 faqs:
-  - q: "Qual a diferença entre SPF e PA?"
-    a: "O SPF indica a proteção contra UVB (radição que causa queimaduras solares), enquanto PA mede a proteção contra UVA (radição que penetra mais profundamente na pele). Ambos são importantes para a proteção total."
-  - q: "Preciso reaplicar o protetor solar a cada hora?"
-    a: "Se estiver a suar muito ou a nadar, a reaplicação a cada 2 h é recomendada. Em condições de pouca exposição, a cada 4 h pode ser suficiente."
-  - q: "O protetor solar pode interferir na hidratação da pele?"
-    a: "Alguns protetores com base oleosa podem bloquear a hidratação natural. Opta por fórmulas com agentes humectantes, como glicerina ou aloe vera, para equilibrar a proteção e a hidratação."
+  - q: "De quanto em quanto tempo devo reaplicar o protetor a correr?"
+    a: "Pelo menos de duas em duas horas, e mais cedo se suares muito, te molhares ou te limpares com uma toalha. É a orientação da autoridade de saúde norte-americana (FDA). Não há uma regra de quatro horas para dias de pouco sol."
+  - q: "Existe protetor solar à prova de água?"
+    a: "Não. Todos acabam por sair com a água e o suor. O rótulo «resistente à água» significa que o produto mantém a proteção durante um tempo limitado em ensaio, que nos Estados Unidos é de 40 ou 80 minutos. Segue as instruções do rótulo."
+  - q: "Um fator alto deixa-me ficar mais tempo ao sol?"
+    a: "Não contes com isso. O fator de proteção mede sobretudo a defesa contra a queimadura solar em laboratório, com uma camada generosa. Na vida real aplica-se menos e o suor remove parte. Reaplica na mesma e usa roupa, boné e sombra."
 ---
 
-Para quem corre, a proteção solar não é apenas um extra: é um componente essencial da sua rotina de treino. Este guia vai esclarecer porquê escolher um protetor solar desportivo resistente ao suor, como avaliar as suas características técnicas e quais são os melhores produtos disponíveis em 2026, para que possa maximizar o conforto e a segurança enquanto corre.
+Correr ao ar livre soma muitas horas de sol ao longo do ano. O protetor solar desportivo ajuda, mas só funciona se for o certo, em quantidade suficiente e reaplicado. Este guia explica como ler o rótulo, quanto pôr e como organizar a proteção num treino longo.
 
-## Como Escolher: Critérios Que Importam
+Não recomendamos marcas. Não confirmámos a composição nem os ensaios de produtos concretos, e a tolerância da pele é individual. Numa farmácia ajudam-te a encontrar uma opção para o teu caso.
 
-Ao seleccionar um protetor solar desportivo, o primeiro critério a avaliar é a **proteção espectral**. Procura produtos com cobertura UVA e UVB, indicadas por “SPF” (fator de proteção solar) e “PA” (proteção UVA). Para corredores que se expõem ao sol durante longos períodos, um SPF 50+ e PA+++ são recomendados, pois garantem maior retenção de energia solar e proteção contra radiação ultravioleta de curta e longa duração.
+## Porque interessa a quem corre
 
-O segundo critério é a **resistência ao suor e à água**. A norma EU 12312‑2:2011 define “resistência à água” como a capacidade de manter a eficácia após 30 minutos de exposição a água em 30 °C. Produtos com certificação “Water‑Resistant” ou “Sport” indicam formulações com agentes filmogênicos que formam uma barreira aderente à pele, reduzindo a perda de cobertura por sudorese.
+Uma revisão sobre radiação ultravioleta em desportos de exterior (Snyder et al., 2020) reúne estudos que encontraram mais sinais (nevos), sinais atípicos e lentigos solares em maratonistas. São marcadores associados à exposição ao sol, não um diagnóstico. Os autores recomendam **roupa, sombra e protetor em conjunto** e desaconselham confiar só no protetor.
 
-A **textura e sensação** também são cruciais. Fórmulas “dry‑touch” ou “gel‑cream” evitam a sensação pegajosa que pode atrapalhar a corrida, enquanto as versões “water‑based” proporcionam maior respirabilidade. Testes de dermatologia revelam que produtos com base aquosa mantêm a hidratação da pele e minimizam irritações, especialmente em corredores com pele sensível.
+A hora do treino conta muito. Num estudo de viabilidade com quatro corredores na África do Sul (Nurse et al., 2015), os treinos do início da manhã e do fim da tarde deram doses de UV baixas. A amostra é mínima, mas a lógica é sólida: **mudar a hora do treino é uma das formas mais simples de reduzir o sol que apanhas.**
 
-Por fim, a **compatibilidade com equipamentos** como óculos de sol e chapéus deve ser considerada. Alguns protetores solares liberam resíduos que podem manchar lentes; optar por formulações “non‑greasy” e “non‑stick” assegura que o equipamento permaneça limpo. A literatura científica sobre dermatologia do desporto destaca que a aplicação correta e a manutenção de uma camada uniforme são fundamentais para a eficácia a longo prazo (Nigg et al., 2015).
+## Como ler o rótulo
 
-## As Melhores Opções em 2026
+### 1. Largo espetro: UVB e UVA
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **La Roche‑Posay Anthelios Sport SPF 50+** | Corredores de alta intensidade, peles claras | Alta proteção UVA/UVB, fórmula de base aquosa, não obstrui a visão | Pode ser um pouco caro | Entre 150 € e 200 € |
-| **Vaseline Intensive Care Advanced Protection SPF 50** | Corredores com pele sensível | Óleo de vaselina, excelente retenção, efeito hidratante | Textura mais oleosa pode causar escorrimento | Entre 100 € e 150 € |
-| **Neutrogena Ultra Sheer Dry‑Touch SPF 70** | Corredores que preferem sensação seca | Alta proteção, textura leve, não deixa resíduos | Pode não ser tão resistente à água quanto outros | Entre 120 € e 170 € |
-| **Supergoop! Unseen Sunscreen SPF 40** | Corredores que usam maquiagem ou anti‑idade | Fórmula transparente, não deixa película branca, boa resistência | SPF mais baixo, pode precisar de reaplicação frequente | Entre 130 € e 180 € |
-| **Eucerin Advanced Repair SPF 50** | Corredores com pele seca ou rachada | Hidratação profunda, proteção robusta, adequado para pele áspera | Menos eficaz em ambientes muito úmidos | Entre 110 € e 160 € |
-| **Bioré UV Aqua Rich Watery Essence SPF 50+** | Corredores que preferem produtos leves | Essência aquosa, alta proteção, não obstrui a visão | Pode precisar de reaplicação a cada 2 h | Entre 90 € e 140 € |
+O fator de proteção solar (FPS ou SPF) mede sobretudo a defesa contra a radiação UVB, a principal responsável pela queimadura. A radiação UVA também danifica a pele. Na União Europeia, procura o **símbolo UVA**, criado para indicar que o produto cumpre a proteção mínima recomendada pela Comissão Europeia.
 
-Todos os produtos listados cumprem a norma EU 12312‑2 e têm avaliações positivas em testes de suor de corredores profissionais. A escolha entre eles depende do seu perfil de pele, orçamento e preferência de textura.
+### 2. Fator de proteção
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+A FDA recomenda largo espetro com fator 15 ou superior. Para quem corre horas ao sol, faz sentido ir mais alto, com fator 30 ou 50, porque quase ninguém aplica a camada usada nos ensaios. É uma margem de segurança, não uma autorização para ficar mais tempo exposto.
 
-## Veredicto: Qual Comprar
+### 3. Resistência à água
 
-- **Iniciantes**: Se está a começar a correr e procura simplicidade, o **Bioré UV Aqua Rich Watery Essence SPF 50+** oferece boa proteção, textura leve e preço acessível. Ideal para quem não quer complicar a rotina de cuidados.
-- **Corredores Competidores**: Para quem participa em maratões ou treinos de alta intensidade, o **La Roche‑Posay Anthelios Sport SPF 50+** oferece a combinação ideal de proteção extrema, resistência ao suor e sensação confortável, mesmo em condições de calor extremo.
-- **Orçamento Limitado**: Se o seu bolso não permite produtos premium, o **Vaseline Intensive Care Advanced Protection SPF 50** mantém a eficácia e a durabilidade, oferecendo excelente relação custo‑benefício, especialmente para peles sensíveis.
+Nenhum protetor é à prova de água. Nos Estados Unidos, um produto «resistente à água» tem de indicar se mantém a eficácia durante **40 ou 80 minutos** a nadar ou a suar. Na Europa, o ensaio e o texto do rótulo podem ser diferentes. Em qualquer caso, é um limite de laboratório: não planeies o treino até ao último minuto.
 
-Para mais detalhes sobre como medir a frequência cardíaca e otimizar a sua corrida, consulte o nosso artigo sobre [monitor de frequência cardíaca](/blog/monitor-frequencia-cardiaca-precisao-aplicacoes). Se estiver a lidar com fascite plantar, descubra as causas e soluções no nosso artigo sobre [fascite plantar em corredores](/blog/fascite-plantar-corredores-ciencia).
+Cuidado com rótulos e artigos que citam a norma EN ISO 12312-2 como certificação de protetores: essa norma é de filtros para observação direta do sol, não de cremes.
 
+### 4. Textura
 
-## Referências
+É o que decide se o usas ou não. Gel, fluido, creme ou stick têm vantagens diferentes:
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. *British Journal of Sports Medicine*, 50(8), 481–487.
+| Formato | Bom para | A ter em conta |
+|---|---|---|
+| **Fluido ou gel** | Pernas, braços, pele com pelo | Alguns contêm álcool e ardem na pele irritada |
+| **Creme** | Cara, pescoço, pele seca | Pode ser mais pesado com calor |
+| **Stick** | Nariz, orelhas, reaplicar em prova | Precisa de várias passagens |
+| **Spray** | Reaplicar depressa | Fácil aplicar pouco; não inalar; evitar o vento |
+
+### 5. Olhos
+
+O suor leva o protetor para os olhos e arde. Um stick na testa e à volta dos olhos, mais uma fita ou um [boné](/blog/melhores-viseiras-bones-corrida-sol), costuma ajudar. Experimenta em treino.
+
+## Quanto pôr e onde
+
+- **Quantidade:** cerca de 30 ml, o equivalente a um copo de *shot*, para o corpo todo de um adulto, segundo a FDA. De calções e T-shirt precisas de menos, mas quase sempre de mais do que pensas.
+- **Quando:** cerca de **15 minutos antes** de saíres.
+- **Reaplicação:** pelo menos **de duas em duas horas**, e mais cedo se suares muito.
+- **Zonas esquecidas:** orelhas, nariz, lábios (com bálsamo com FPS), parte de trás do pescoço, mãos, linha do cabelo e couro cabeludo com pouco cabelo. Na corrida, junta a parte de trás dos joelhos, os gémeos e os ombros de quem usa camisola de alças.
+
+Se usas vaselina ou creme anti-fricção, não os ponhas por cima das zonas expostas ao sol acabadas de tratar. Deixa o protetor assentar primeiro.
+
+## Plano para treinos e provas
+
+- **Até uma hora, cedo:** aplica antes de sair nas zonas expostas. Consulta o índice UV do dia.
+- **Uma a duas horas:** aplicação completa, boné e óculos.
+- **Mais de duas horas:** leva um stick ou uma embalagem pequena e marca um ponto para reaplicar, por exemplo um abastecimento. Seca o suor primeiro.
+- **Trail e montanha:** a radiação UV aumenta com a altitude e é refletida pela neve, segundo a OMS. Protege também o queixo e o nariz por baixo.
+
+O resto do equipamento faz boa parte do trabalho. Uma camisola que cobre os ombros não sai com o suor. Completa com [óculos de sol](/blog/oculos-sol-corrida-trail-o-que-importa).
+
+**O protetor não evita o golpe de calor.** São problemas diferentes. Para correr com temperaturas altas, precisas de adaptação, hidratação e ritmo ajustado: vê o [protocolo de aclimatação ao calor](/blog/aclimatacao-calor-protocolo-10-dias).
+
+## Conservação
+
+Não o deixes ao sol nem no carro quente. Respeita a validade e o símbolo do boião aberto, que indica os meses de uso depois de abrir. Se mudou de cheiro, de cor ou de textura, deita fora.
+
+## Quando falar com um médico
+
+Marca consulta se um sinal mudar de forma, cor ou tamanho, se sangrar ou se for muito diferente dos outros, ou se tiveres uma ferida que não cicatriza. Fala também com o médico ou o farmacêutico se tomas medicamentos que aumentam a sensibilidade ao sol, se tiveste cancro de pele ou se fazes reação aos protetores. Para bebés e crianças pequenas há recomendações próprias: pergunta ao pediatra.
+
+## Veredicto: o que comprar
+
+- **Treino diário:** largo espetro com símbolo UVA, fator 30 ou 50, textura que não te incomode.
+- **Maratona e ultra:** o mesmo, com resistência à água indicada, mais um stick para reaplicar.
+- **Pele sensível:** sem perfume, experimentado uns dias antes numa zona pequena.
+- **Orçamento limitado:** um protetor simples aplicado com generosidade vale mais do que um caro usado com parcimónia.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. FDA. Sunscreen (largo espetro, resistência à água, quantidade, reaplicação, conservação). https://www.fda.gov/sunscreen
+2. Comissão Europeia. Sunscreen products (símbolo UVA e recomendação sobre rotulagem). https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-products-specific-topics/sunscreen-products_en
+3. Organização Mundial da Saúde. Ficha informativa sobre radiação ultravioleta. https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
+
+## Referências Científicas
+
+1. Snyder, A., Valdebran, M., Terrero, D., Amber, K. T., & Kelly, K. M. (2020). Solar ultraviolet exposure in individuals who perform outdoor sport activities. *Sports Medicine – Open*, 6, 42. https://doi.org/10.1186/s40798-020-00272-9
+2. Nurse, V., Wright, C. Y., Allen, M., & McKenzie, R. L. (2015). Solar ultraviolet radiation exposure of South African marathon runners during competition marathon runs and training sessions: a feasibility study. *Photochemistry and Photobiology*, 91(4), 971–979. https://doi.org/10.1111/php.12461

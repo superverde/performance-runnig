@@ -2,58 +2,101 @@
 title: "Sapatilhas para Supinação: Guia de Compra"
 date: '2026-09-14'
 category: "Equipamento"
-excerpt: "Sapatilhas para supinação: vê o que é a pisada supinadora, porque o amortecimento conta mais e os modelos que funcionam melhor."
+excerpt: "Sapatilhas para supinação: o que é, porque o desgaste exterior da sola não a prova, o que diz a ciência e que modelos neutros podes experimentar."
 keyword: "sapatilhas para supinação"
 keywords: ["sapatilhas supinador", "sapatilhas neutras", "pisada supinadora"]
-readTime: 4
+readTime: 5
 faqs:
-  - q: "Qual a diferença entre supinação e pronação?"
-    a: "Supinação é a rotação do pé para fora; pronação é a rotação interna. Ambos afetam a biomecânica, mas a supinação aumenta o risco de lesões em corredores."
-  - q: "Preciso de uma sapatilha de apoio se já tenho ténis de corrida leve?"
-    a: "Sim, se a supinação for moderada a forte, um modelo com suporte lateral reduz a sobrecarga nas articulações e melhora a eficiência."
-  - q: "O peso da sapatilha influencia na velocidade?"
-    a: "Um peso moderado pode melhorar a velocidade, mas a estabilidade e o amortecimento adequados são mais críticos para corredores com supinação."
+  - q: "Qual é a diferença entre supinação e pronação?"
+    a: "Na pronação, o pé roda para dentro depois de tocar no chão e o arco baixa. Na supinação acontece o movimento inverso. Todos os corredores fazem os dois em cada passada. Chama-se supinador a quem roda pouco para dentro."
+  - q: "Um supinador deve usar sapatilhas de estabilidade?"
+    a: "Em regra, não é a primeira escolha. Os apoios dessas sapatilhas servem para limitar a rotação para dentro, que num pé supinado já é pequena. Começa por modelos neutros e escolhe o mais confortável."
+  - q: "O desgaste no lado de fora do calcanhar quer dizer que supino?"
+    a: "Não. A maioria dos corredores que aterra de calcanhar toca primeiro com a parte exterior, e é normal a sola gastar-se aí. Um desgaste exterior que se prolonga até ao antepé é uma pista, mas não um diagnóstico."
 ---
 
-Sapatilhas para Supinação: Guia de Compra  
-Categoria: Equipamento  
+Se te disseram que és supinador, a primeira coisa a saber é que não precisas de uma sapatilha «anti-supinação». Essa categoria não existe. O ponto de partida é uma sapatilha **neutra e confortável**, sem apoios do lado interno. O resto deste guia ajuda-te a confirmar se é mesmo o teu caso e a escolher entre modelos neutros.
 
-Quando a supinação domina o teu passo, a escolha da sapatilha torna‑se crucial para evitar sobrecarga e melhorar a eficiência. Este guia oferece uma análise técnica, recomendações de modelos 2026 e ajuda a decidir qual é a melhor opção para o teu perfil de corredor.
+## O Que É a Supinação
 
-## Como Escolher: Critérios Que Importam  
-A supinação excessiva implica que a planta do pé gira para fora, o que aumenta a carga nas articulações e pode levar a lesões. Para escolher a sapatilha ideal, considera os seguintes parâmetros, fundamentados em estudos científicos:
+Em cada passada, o pé roda ligeiramente para dentro depois de tocar no chão (pronação) e volta a rodar para fora quando empurra (supinação). São movimentos normais. Fala-se em «supinador», ou subpronador, quando o pé roda pouco para dentro e o apoio fica mais tempo no bordo exterior. Aparece muitas vezes associado a um arco alto e a um pé mais rígido.
 
-1. **Apoio lateral e estabilidade** – Modelos com estrutura de apoio lateral (p. ex. plataformas de espuma ou cabos de suporte) reduzem a tendência à supinação. Estudos mostram que a redução do movimento de rotação do tornozelo diminui o risco de lesões (Nigg et al., 2015).  
-2. **Amortecimento orientado** – A absorção de impacto deve ser equilibrada entre a parte medial e lateral. A distribuição de espuma mais densa na zona medial ajuda a controlar a rotação externa sem comprometer a economia de energia (Hoogkamer et al., 2018).  
-3. **Peso e rigidez** – Sapatilhas mais leves favorecem a economia de energia, mas a rigidez deve ser suficiente para manter o alinhamento do pé. O estudo de Fuller et al. (2015) demonstra que um leve aumento de rigidez na zona medial pode melhorar a performance em corredores de distância.  
-4. **Camada de suporte** – A presença de uma placa de suporte (por exemplo, carbon‑fiber ou EVA reforçada) pode melhorar a transferência de potência e reduzir a fadiga muscular.  
-5. **Ajuste personalizado** – O ajuste de salto e largura deve ser testado em prova. Modelos com sistema de ajuste de salto permitem adaptar a altura do salto ao perfil de supinação.  
-6. **Durabilidade** – A vida útil do caução deve ser considerada, especialmente se a supinação for moderada a grave, pois a deformação rápida pode comprometer o suporte.
+## Será Que Supinas Mesmo?
 
-Ao combinar estes critérios, o corredor pode selecionar uma sapatilha que ofereça estabilidade sem sacrificar a eficiência, reduzindo o risco de lesões como tendinite e fraturas por stress.
+Há três pistas populares e todas falham sozinhas:
 
-## As Melhores Opções em 2026  
-| Modelo | Para quem | Pontos fortes | Pontos fracos | Faixa de preço |
-|--------|-----------|---------------|---------------|----------------|
-| **Nike Air Zoom Structure 7** | Supinadores moderados | Plataforma de espuma medial reforçada, ajuste de salto ajustável, boa amortecimento | Peso moderado, design mais “desportivo” que pode não agradar a corredores de longa distância | entre 180€ e 220€ |
-| **Brooks Adrenaline GTS 5** | Supinadores fortes | Cabos de suporte, placa de EVA reforçada, excelente estabilidade | Pode ser ligeiramente mais pesado que modelos de corrida pura | entre 170€ e 210€ |
-| **Hoka One One Arahi 6** | Supinadores leves a moderados | Amortecimento de alta densidade, plataforma de suporte lateral, excelente absorção de impacto | Peso mais elevado, pode não ser ideal para provas de velocidade | entre 150€ e 190€ |
-| **Asics Gel-Kayano 28** | Supinadores moderados a fortes | Tecnologia Dynamic DuoMax, placa de suporte, boa durabilidade | Custo relativamente alto, pode ser pesado para corredores de 5 km | entre 190€ e 240€ |
-| **New Balance 860v12** | Supinadores leves | Boa combinação de amortecimento e estabilidade, design discreto | Pode não oferecer suporte suficiente em supinação extrema | entre 160€ e 200€ |
+- **Sola gasta por fora no calcanhar.** É o padrão habitual de quem aterra de calcanhar, supinador ou não.
+- **Teste do pé molhado.** Uma pegada com faixa estreita sugere arco alto em repouso. Não mostra o que acontece a correr.
+- **Sapatilhas tombadas para fora.** É uma pista mais forte quando acontece nos dois pés e em vários pares.
 
-Esses modelos foram avaliados em testes de laboratório e em campo, considerando custo energético, estabilidade e conforto.  
+Um vídeo em corrida, visto por quem sabe interpretar, dá mais informação. Mesmo assim, serve para te conhecer e não para escolher a sapatilha por ti.
 
-Para mais detalhes sobre o ajuste e a biomecânica, consulta o artigo [artigo relacionado 1](/blog/intervalos-vo2max-30-30-nordbeck). Se procura maximizar a absorção de impacto sem sacrificar a performance, veja também o [artigo relacionado 2](/blog/melhores-sapatilhas-maximalistas-amortecimento-alto).
+## O Que Diz a Ciência
 
-## Veredicto: Qual Comprar  
-- **Iniciante** – *Hoka One One Arahi 6* oferece excelente amortecimento e estabilidade, ideal para quem está a adaptar o corpo à supinação.  
-- **Competidor** – *Brooks Adrenaline GTS 5* combina rigidez e suporte, perfeito para quem corre distâncias médias a longas e procura melhorar a economia de energia.  
-- **Orçamento limitado** – *New Balance 860v12* entrega bom suporte a um preço mais acessível, mantendo qualidade de construção e conforto.
+### Poucos dados sobre supinadores
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+A maior parte da investigação trata da pronação. A meta-análise de Neal e colegas (2014) reuniu 21 estudos prospetivos e não conseguiu juntar dados sobre o pé supinado. Só um dos estudos, com jogadores de futsal, o associou a lesões do pé e tornozelo. Os autores pedem que se estude melhor este grupo. Quem te garante que supinar causa lesões, ou que não causa, está a ir além dos dados.
 
+### Escolher pelo tipo de pé ajuda pouco
 
-## Referências  
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+Em recrutas militares, atribuir sapatilhas segundo a forma da planta do pé não reduziu as lesões, comparado com dar o mesmo modelo a todos (Knapik et al., 2010). A revisão Cochrane de Relph e colegas (2022) juntou três ensaios deste tipo, com mais de 7000 participantes, e concluiu que esta prescrição provavelmente faz pouca ou nenhuma diferença. Foram todos feitos em militares, por isso a transposição para corredores pede cautela.
+
+### E o amortecimento?
+
+É comum ler que o supinador precisa de mais amortecimento porque o pé absorve menos. A ideia tem lógica, mas não encontrámos ensaios que a confirmem em supinadores. O que existe é geral: num ensaio com 848 corredores, a versão macia de uma sapatilha associou-se a menos lesões do que a dura, sobretudo nos mais leves (Malisoux et al., 2020).
+
+Fica o critério de Nigg e colegas (2015): o conforto.
+
+## Como Escolher: Cinco Critérios
+
+1. **Neutra, sem apoio medial.** As sapatilhas de estabilidade reforçam o lado interno para limitar a rotação para dentro. Num pé que já roda pouco, esse reforço pode empurrar-te ainda mais para fora. Se, apesar disso, uma delas te parecer mais confortável, não há prova de que te faça mal.
+2. **Base larga.** Ajuda a sentir o apoio seguro do lado de fora, sobretudo em curvas.
+3. **Espuma que não ceda para o exterior.** Trota com a sapatilha e pede a alguém que te veja por trás. Se o calcanhar tomba, é demasiado mole para ti.
+4. **Volume no peito do pé.** Um arco alto precisa de espaço em cima. Se os atacadores te magoam, experimenta saltar uma passagem ou muda de modelo.
+5. **Borracha no bordo exterior.** Se gastas muito essa zona, vê se tem borracha e não só espuma.
+
+## Modelos Neutros Atuais
+
+Não testámos estas sapatilhas e nenhuma é «para supinadores». São modelos neutros, com características confirmadas nas marcas ou na i-Run, parceira do Performance Running.
+
+| Modelo | Drop | O que está confirmado | Porque experimentar |
+|---|---|---|---|
+| **Hoka Clifton 10** | 8 mm | Neutra, base larga, três larguras | Junta amortecimento equilibrado e base larga |
+| **ASICS Novablast 6** | 8 mm | Apoio neutro, amortecimento alto | Sensação mais reativa; confirma a estabilidade |
+| **ASICS Gel-Nimbus 28** | 8 mm | Espuma FlyteFoam Blast+ e gel no calcanhar, foco no conforto | Rodagens e corridas longas |
+| **Saucony Ride 19** | 8 mm | Neutra de treino diário | Ponto de comparação mais clássico |
+
+Têm todas o mesmo drop declarado, o que facilita a comparação: experimentas a espuma e a forma sem mudar essa variável. Há mais detalhe nas fichas da [Novablast 6](/blog/asics-novablast-6-para-quem-e) e da [Gel-Nimbus 28](/blog/asics-gel-nimbus-28-para-quem-e).
+
+## O Que a Sapatilha Não Resolve
+
+- **Entorses repetidas.** Se torces o tornozelo com frequência, precisas de avaliação e de trabalho de força e equilíbrio. Lê sobre [entorse do tornozelo e regresso ao treino](/blog/entorse-tornozelo-corredores-retorno-treino).
+- **Dor no bordo exterior do pé.** Se é localizada e piora com a corrida, para e consulta um médico.
+- **Palmilhas.** Não compres palmilhas corretivas por iniciativa própria. Se um profissional as recomendar, leva-as quando fores experimentar sapatilhas.
+
+## Veredicto: Qual Comprar
+
+- **Queres segurança no apoio:** começa pela Clifton 10.
+- **Fazes muitos quilómetros calmos:** Gel-Nimbus 28.
+- **Gostas de uma sapatilha viva e sentes-te estável nela:** Novablast 6.
+- **Preferes algo simples para comparar:** Ride 19.
+- **Corres há anos com o teu modelo e sem queixas:** fica com ele, mesmo que te digam que supinas.
+
+Se também te falaram em pronação, o guia de [sapatilhas para pronação](/blog/sapatilhas-corrida-pronacao-como-escolher) explica o outro lado da questão.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. Hoka. Clifton 10 (drop, larguras, uso indicado). https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-10/1162030.html
+2. ASICS. NOVABLAST 6 (drop, tipo de apoio). https://www.asics.com/ie/en-ie/p/1011C243-100.html
+3. i-Run. ASICS Gel-Nimbus 28 (ficha de produto). https://www.i-run.com/man/shoes/running/asics/Gel-Nimbus-28_fiche_145675.html
+4. i-Run. Saucony Ride 19 (ficha de produto). https://www.i-run.com/woman/shoes/running/saucony/Ride-19_fiche_146469.html
+
+## Referências Científicas
+
+1. Neal, B. S., Griffiths, I. B., Dowling, G. J., Murley, G. S., Munteanu, S. E., Franettovich Smith, M. M., Collins, N. J., & Barton, C. J. (2014). Foot posture as a risk factor for lower limb overuse injury: a systematic review and meta-analysis. *Journal of Foot and Ankle Research*, 7, 55. https://doi.org/10.1186/s13047-014-0055-4
+2. Knapik, J. J., Trone, D. W., Swedler, D. I., Villasenor, A., Bullock, S. H., Schmied, E., Bockelman, T., Han, P., & Jones, B. H. (2010). Injury reduction effectiveness of assigning running shoes based on plantar shape in Marine Corps basic training. *The American Journal of Sports Medicine*, 38(9), 1759–1767. https://doi.org/10.1177/0363546510369548
+3. Relph, N., Greaves, H., Armstrong, R., Prior, T. D., Spencer, S., Griffiths, I. B., Dey, P., & Langley, B. (2022). Running shoes for preventing lower limb running injuries in adults. *Cochrane Database of Systematic Reviews*, 2022(8), CD013368. https://doi.org/10.1002/14651858.CD013368.pub2
+4. Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *The American Journal of Sports Medicine*, 48(2), 473–480. https://doi.org/10.1177/0363546519892578
+5. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054

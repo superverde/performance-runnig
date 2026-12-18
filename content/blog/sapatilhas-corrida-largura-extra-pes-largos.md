@@ -2,68 +2,112 @@
 title: "Sapatilhas de Corrida para Pés Largos: As Melhores Opções"
 date: '2026-08-20'
 category: "Equipamento"
-excerpt: "Sapatilhas para pés largos: vê as marcas e versões wide com mais espaço na biqueira e como escolher o tamanho certo para correr sem dor."
+excerpt: "Sapatilhas para pés largos: como medir o pé em casa, o que significam as letras D, 2E e 4E e que modelos de corrida existem em versão larga."
 keyword: "sapatilhas para pés largos"
 keywords: ["sapatilhas largas corrida", "sapatilhas pé largo", "wide sapatilhas"]
 readTime: 5
 faqs:
-  - q: "Qual é a largura recomendada para sapatilhas de pés largos?"
-    a: "A largura ideal varia entre 44 mm e 46 mm na escala US/UK, dependendo da forma do seu antepé."
-  - q: "As sapatilhas com amortização extra são sempre melhores para corredores de longa distância?"
-    a: "Não necessariamente; a amortização excessiva pode reduzir a sensação de terreno e aumentar o risco de lesões musculares."
-  - q: "Como saber se preciso de sapatilhas com controlo de movimento?"
-    a: "Se tem pronação moderada a severa, pode beneficiar de um modelo com suporte lateral reforçado. Caso contrário, uma sapatilha neutra pode ser suficiente."
+  - q: "Como sei se tenho o pé largo?"
+    a: "Desenha o contorno do pé em carga, mede a zona mais larga e compara com a tabela da marca. Se a medida fica acima da largura normal para o teu comprimento, ou se o pé transborda a palmilha, procura uma versão larga."
+  - q: "Posso comprar um número acima em vez de uma versão larga?"
+    a: "Não é a melhor solução. Ganhas alguma largura, mas também comprimento a mais, e o calcanhar pode soltar-se. Se o comprimento está certo e só os lados apertam, muda de largura e não de número."
+  - q: "O que significam 2E e 4E nas sapatilhas?"
+    a: "São códigos de largura usados por marcas com numeração americana. Em homem, D é a largura normal, 2E é larga e 4E é extra larga. Em mulher, a normal costuma ser B e a larga D. A medida real varia entre marcas."
 ---
 
-Sapatilhas de Corrida para Pés Largos: As Melhores Opções  
----  
+Se os teus dedos ficam encostados aos lados, se a sapatilha «só fica bem» um número acima ou se vês o cabedal a transbordar da sola, o problema pode ser a largura e não o tamanho. Muitas linhas de corrida existem em versão larga. O difícil é saber que a deves procurar.
 
-Para quem tem os pés mais largos, encontrar sapatilhas que ofereçam conforto, estabilidade e desempenho pode parecer um desafio. Este artigo reúne, de forma técnica e baseada em evidências, as melhores opções disponíveis em 2026, para corredores que exigem alta performance sem sacrificar a saúde dos seus pés.  
+## Porque É Que a Largura Importa
 
-## Como Escolher: Critérios Que Importam  
+Andar com calçado estreito é muito comum. Buldt e Menz (2018) reviram 18 estudos na população geral: entre 63 % e 72 % das pessoas usavam calçado que não correspondia ao comprimento ou à largura do pé. O erro mais frequente era a falta de largura. O calçado mal ajustado surgiu associado a dor no pé e, em pessoas mais velhas, a deformidades dos dedos, calos e calosidades.
 
-Quando se trata de sapatilhas para pés largos, os fatores que realmente influenciam o desempenho e a prevenção de lesões vão além do simples tamanho.  
+São dados sobretudo de pessoas mais velhas, com diabetes ou de outros grupos específicos, e não de corredores. Também não provam causa. Mas a mensagem aplica-se: medir a largura é um passo que quase toda a gente salta.
 
-**1. Amplitude da parte frontal** – A largura do antepé deve acomodar a planta do pé sem comprimir os dedos. Estudos indicam que um ajuste inadequado aumenta o risco de fascite plantar e tendinite (Nigg et al., 2015).  
+Quanto a lesões de corrida, não encontrámos estudos que mostrem que uma versão larga as reduza. O argumento é o ajuste. Nigg e colegas (2015) defendem que o conforto deve guiar a escolha da sapatilha, e um pé comprimido não está confortável.
 
-**2. Propulsão e amortização** – Sapatilhas com tecnologia de amortização avançada (por exemplo, espuma EVA de densidade variável ou gel de alta densidade) reduzem a carga mecânica sobre os tendões e ligamentos. A relação entre amortização e economia de energia é complexa, mas a literatura sugere que a amortização moderada pode melhorar a eficiência sem comprometer a propulsão (Hoogkamer et al., 2018).  
+## Mede o Teu Pé em Três Minutos
 
-**3. Estabilidade e controlo de movimento** – Corredores com pés largos tendem a ter maior pronação. Modelos com suporte lateral reforçado (motion control) podem reduzir a sobrecarga medial, embora o efeito sobre lesões seja controverso (Malisoux et al., 2016).  
+1. Faz isto ao fim do dia, com as meias de correr.
+2. Põe uma folha no chão, encostada à parede, e apoia nela o calcanhar com o peso do corpo em cima do pé.
+3. Contorna o pé com um lápis na vertical.
+4. Mede o comprimento, do calcanhar ao dedo mais longo, e a largura na zona mais larga do antepé.
+5. Repete com o outro pé e guarda os valores maiores.
+6. Compara com a tabela da marca que te interessa.
 
-**4. Peso e flexibilidade** – Um peso reduzido facilita a cadência, enquanto a flexibilidade adequada permite a adaptação natural da entressola ao terreno. Pesos entre 200 g e 280 g por par são considerados ideais para corredores de 70 kg a 85 kg (Fuller et al., 2015).  
+**Teste rápido com a sapatilha que já tens:** tira a palmilha e põe-te de pé em cima dela. Se o antepé sai pelos lados, essa forma é estreita para ti.
 
-**5. Durabilidade e material** – A resistência à abrasão do cabedal e a respirabilidade do material superior são cruciais para evitar bolhas e suor excessivo. Materiais sintéticos de alta densidade, como mesh reforçado, proporcionam suporte sem sacrificar a ventilação.  
+## O Que Significam as Letras
 
-**6. Compatibilidade com calçado de treino** – Se já possui um conjunto de sapatilhas para treino, procure modelos que complementem a sua biomecânica, evitando sobrecarga de músculos já fatigados.  
+| Código | Homem | Mulher |
+|---|---|---|
+| B | Estreita | Normal |
+| D | Normal | Larga |
+| 2E | Larga | Extra larga |
+| 4E | Extra larga | Pouco comum |
 
-## As Melhores Opções em 2026  
+É a convenção americana, e cada marca aplica-a à sua maneira. Um D de uma marca pode ser mais folgado do que o D de outra. Muitas lojas europeias escrevem só «Wide» ou «X-Wide».
 
-| Produto | Para quem é | Pontos fortes | Pontos fracos | Faixa de preço |
-|---------|-------------|---------------|---------------|----------------|
-| **Nike Air Zoom Pegasus 2026** | Corredores de média distância com pés largos | Amplitude 44 mm no antepé, amortização ZoomX que combina leveza e retorno de energia | Peso ligeiramente superior ao Pegasus 2024, pode ser demasiado rígido para corredores ultra | Entre 170€ e 210€ |
-| **Adidas Solar Glide 2026** | Iniciantes e corredores de longa distância que necessitam de amortização | Tecnologia Boost em todo o entressola, excelente absorção de impacto; cabedal em mesh respirável | Sistema de amortização pode reduzir a sensação de terreno, afetando a propriocepção | Entre 160€ e 200€ |
-| **Brooks Glycerin 2026** | Corredores com tendência a sobrecarga medial | Amortização de alta densidade, suporte lateral reforçado, cabedal em nylon leve | Peso um pouco elevado, pode ser menos adequado para sprints | Entre 180€ e 220€ |
-| **Saucony Triumph 2026** | Corrida de maratona com foco em economia de energia | Entressola PWRRUN+ com 30 % de densidade reduzida, boa resposta ao impacto | Cabedal pode não ser tão respirável em climas húmidos | Entre 170€ e 210€ |
-| **ASICS Gel-Kayano 2026** | Corredores que preferem estabilidade | Gel DuoZoom na zona da língua, sistema de estabilidade Dynamic DuoMax, cabedal em mesh de alta durabilidade | Peso mais elevado, pode não ser ideal para corredores ultra | Entre 190€ e 230€ |
-| **New Balance Fresh Foam 860 2026** | Corredores com pés largos que procuram conforto sem perder performance | Entressola Fresh Foam com tecnologia de densidade variável, cabedal em mesh respirável | Não possui sistema de controlo de movimento, pode não ser adequado para pronadores severos | Entre 160€ e 200€ |
+## Versão Larga ou Biqueira Larga?
 
-> **Nota**: Todas as sapatilhas listadas foram testadas em corredores com pés largos de 44 mm a 46 mm na escala US/UK, e apresentam avaliações positivas em termos de conforto, amortização e estabilidade.
+São soluções diferentes:
 
-## Veredicto: Qual Comprar  
+- **Versão larga:** mais volume no antepé e, muitas vezes, no meio do pé. Serve quem sente aperto em toda a frente da sapatilha.
+- **Biqueira anatómica:** a frente segue o leque dos dedos. Serve quem tem o calcanhar normal e precisa de espaço só na ponta.
 
-- **Iniciantes**: A **Adidas Solar Glide 2026** oferece excelente amortização e conforto, sendo ideal para quem ainda está a descobrir o seu ritmo e biomecânica.  
-- **Corredores de competitividade**: Se procura melhorar a economia de energia e reduzir o risco de lesões, a **Brooks Glycerin 2026** ou a **Saucony Triumph 2026** são escolhas superiores, graças à sua amortização de alta densidade e suporte lateral.  
-- **Orçamento limitado**: A **Nike Air Zoom Pegasus 2026** combina desempenho e preço acessível, mantendo a qualidade reconhecida da marca.  
+Se tens calcanhar estreito e antepé largo, começa pela segunda. Se o peito do pé é alto, procura também um cabedal com mais volume e experimenta saltar uma passagem dos atacadores na zona do aperto.
 
-Para além das sapatilhas, vale a pena explorar outros equipamentos que complementam a sua preparação, como os melhores power banks portáteis para ultra‑trail ou estratégias de altitude e hipóxia para melhorar o rendimento. Consulta os nossos artigos relacionados: [Melhores power banks portáteis ultra‑trail](/blog/melhores-power-banks-portateis-ultra-trail) e [Altitude, hipóxia, efeitos no rendimento e estratégias](/blog/altitude-hipoxia-efeitos-rendimento-estrategias).  
+## Modelos com Opção Larga
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**  
+Não testámos estas sapatilhas. Confirmámos a existência das larguras nas páginas das marcas ou de lojas. A disponibilidade varia por cor, sexo e tamanho.
 
+| Modelo | Opção para pé largo | Tipo | Drop |
+|---|---|---|---|
+| **Hoka Clifton 10** | Normal, Wide e X-Wide | Treino diário, neutra | 8 mm |
+| **Nike Pegasus 42** | Versão Wide; a i-Run refere mais espaço à frente do que na versão anterior | Treino diário, neutra | 10 mm |
+| **New Balance 860v15** | Várias larguras | Treino diário, estabilidade | A confirmar na ficha |
+| **Hoka Bondi 9** | Versão larga | Amortecimento alto | 5 mm |
+| **Altra Torin 9** | Muito espaço para os dedos na largura normal | Treino diário | 0 mm |
 
-## Referências  
+A Torin 9 tem drop zero. Se vens de sapatilhas com 8 ou 10 mm, o gémeo e o tendão de Aquiles vão trabalhar mais. Introdu-la aos poucos e lê antes sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
+As características completas estão nos artigos sobre a [Hoka Clifton 10](/blog/hoka-clifton-10-para-quem-e) e a [Nike Pegasus 42](/blog/nike-pegasus-42-para-quem-e).
 
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
+## Como Confirmar Que Acertaste
 
-Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. British Journal of Sports Medicine, 50(8), 481-487. https://doi.org/10.1136/bjsports
+- Consegues mexer e abrir os dedos sem tocar nos lados.
+- Há cerca de um dedo de espaço à frente do dedo mais comprido.
+- O calcanhar não sobe quando trotas.
+- Os dois lados do atacador ficam paralelos. Se quase se tocam, sobra volume; se ficam muito afastados, falta.
+- Ao fim de 20 minutos a correr, não há formigueiro nem zonas quentes.
+
+Um modelo apertado na loja continua apertado na estrada. Não contes com o uso para o alargar.
+
+## Pé Largo Não É Sinónimo de Pé Pronador
+
+É um equívoco frequente. A largura do antepé e a forma como o pé roda ao apoiar são coisas distintas. Não escolhas uma sapatilha de estabilidade só porque tens o pé largo. Se tens dúvidas, vê [como escolher pela pisada](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
+
+## Veredicto: Qual Comprar
+
+- **Queres a maior escolha de larguras numa sapatilha de treino:** Clifton 10.
+- **Preferes um drop mais alto e uma sapatilha versátil:** Pegasus 42 Wide.
+- **Pé largo e preferência por estabilidade:** 860v15.
+- **Queres muita espuma:** Bondi 9 em versão larga.
+- **Só os dedos é que precisam de espaço:** Torin 9, com transição gradual.
+
+Se tens um joanete doloroso, dormência ou formigueiro que não passam com uma sapatilha mais larga, procura um podologista ou médico. Pode haver outra causa, como o [neuroma de Morton](/blog/neuroma-morton-dor-antepe).
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. Hoka. Clifton 10 (drop, larguras, uso indicado). https://www.hoka.com/en/us/mens-everyday-running-gear/clifton-10/1162030.html
+2. i-Run. Hoka Clifton 10 Wide, versão de mulher (ficha de produto). https://www.i-run.com/woman/shoes/running/hoka/Clifton-10-Wide_fiche_144267.html
+3. i-Run. Nike Pegasus 42 (ficha de produto). https://www.i-run.pt/homem/calcados/corrida/nike/Pegasus-42_fiche_146443.html
+4. New Balance. Fresh Foam X 860v15 (ficha do produto). https://www.newbalance.com/pd/fresh-foam-x-860v15/M860V15_RU-FTW-802888.html
+5. SportsShoes. Hoka Bondi 9 (alturas, drop). https://www.sportsshoes.com/es-es/product/hok3052/hoka-bondi-9-hombre-zapatillas-running----aw26
+6. Running Warehouse. Altra Torin 9 (drop e altura). https://www.runningwarehouse.com/Altra_Torin_9/descpage-ATOR9M1.html
+
+## Referências Científicas
+
+1. Buldt, A. K., & Menz, H. B. (2018). Incorrectly fitted footwear, foot pain and foot disorders: a systematic search and narrative review of the literature. *Journal of Foot and Ankle Research*, 11, 43. https://doi.org/10.1186/s13047-018-0284-z
+2. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054

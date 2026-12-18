@@ -2,50 +2,108 @@
 title: "Óculos de Sol para Corrida e Trail: O Que Importa"
 date: '2026-07-23'
 category: "Equipamento"
-excerpt: "Óculos de sol para corrida: vê o que importa em lentes, ajuste e ventilação para estrada e trail e porque a proteção UV é obrigatória."
+excerpt: "Óculos de sol para corrida: vê o que importa na proteção UV, na categoria da lente, no ajuste e na ventilação para correr em estrada e em trail."
 keyword: "óculos de sol para corrida"
 keywords: ["óculos de corrida", "óculos trail", "lentes desportivas"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "Uma lente mais escura protege mais do sol?"
+    a: "Não necessariamente. A cor e a categoria dizem quanta luz visível passa, e a proteção UV é uma propriedade separada. Confirma sempre a indicação de proteção UVA e UVB e a marcação CE, mesmo em lentes muito escuras."
+  - q: "Que categoria de lente devo usar para correr?"
+    a: "Para sol forte em estrada, a categoria 3 é a escolha habitual. Para floresta, madrugada e fim de tarde, uma lente mais clara ou fotocromática é mais segura. A categoria 4 fica para neve e alta montanha e não serve para conduzir."
+  - q: "As lentes polarizadas são boas para o trail?"
+    a: "São uma questão de preferência. Reduzem os reflexos na água e no asfalto, mas podem dificultar a leitura de alguns ecrãs digitais e disfarçar o brilho de piso molhado. Experimenta em treino antes de as levares para uma prova técnica."
 ---
 
-## Óculos de Sol para Corrida e Trail: O Que Importa
+Uns bons óculos de sol para correr fazem três coisas: protegem os olhos da radiação ultravioleta, deixam-te ver bem o chão e ficam no sítio. Tudo o resto é secundário. Este guia explica como ler a informação da lente e o que experimentar antes de comprar.
 
-Quando se trata de corrida e trail, é comum que os corredores sejam atraídos por equipamentos que prometem melhorar a sua performance. No entanto, é importante não esquecer que a segurança é igualmente importante. Neste artigo, vamos explorar o papel dos óculos de sol na corrida e trail, e como escolher os melhores para atender às suas necessidades.
+Não indicamos modelos. Não confirmámos fichas técnicas de óculos concretos para este artigo, e o ajuste à tua cara conta mais do que qualquer lista.
 
-## Como Escolher: Critérios Que Importam
+## Porque deves proteger os olhos
 
-Os óculos de sol para corrida e trail não são apenas uma questão de estilo, mas sim de segurança e confort. Aqui estão alguns critérios técnicos que importam ao escolher os melhores óculos de sol:
+Segundo a Organização Mundial da Saúde, a exposição à radiação UV pode causar, a curto prazo, fotoqueratite (uma «queimadura» da córnea) e contribuir para cataratas a longo prazo. A radiação aumenta com a altitude e é refletida pela neve fresca, o que torna a montanha mais exigente. A OMS recomenda óculos envolventes com 99 a 100% de proteção UVA e UVB.
 
-- **Visão periférica**: Os óculos de sol devem ter uma visão periférica ampla para permitir que vejas o seu entorno sem ter que mudar a posição da cabeça. Isso é especialmente importante em corridas e trilhos, onde a visibilidade pode ser limitada.
-- **Transparência**: Os óculos de sol devem ter uma transparência adequada para permitir que vejas com clareza. Alguns óculos de sol são concebidos para serem mais transparentes do que outros, o que pode ser útil em condições de iluminação baixa.
-- **Confort**: Os óculos de sol devem ser confortáveis para usar durante longos períodos de tempo. Isso inclui a forma da armação, a suavidade do material e a ajustabilidade.
-- **Resistência**: Os óculos de sol devem ser resistentes a impactos e choques, especialmente em corridas e trilhos onde podes se encontrar com obstáculos.
-- **Manutenção**: Os óculos de sol devem ser fáceis de limpar e manter. Alguns óculos de sol têm uma superfície lisa que é fácil de limpar, enquanto outros podem ter um design mais complexo que requer mais manutenção.
+Quem corre passa muitas horas ao ar livre. Uma revisão sobre desportos de exterior (Snyder et al., 2020) aconselha a combinar várias medidas de proteção solar, como roupa, sombra e protetor, em vez de confiar numa só. Os óculos são uma dessas peças.
 
-Além disso, é importante considerar a sua atividade específica e o tipo de iluminação que vais encontrar. Por exemplo, Se for correr em condições de iluminação baixa, podes querer óculos de sol com uma transparência superior.
+O horário também pesa. Num pequeno estudo com dosímetros em corredores sul-africanos (Nurse et al., 2015), os treinos do início da manhã e do fim da tarde deram doses de UV baixas. A amostra era de apenas quatro corredores, mas a ideia é simples: ao meio-dia de julho precisas de muito mais proteção do que às oito da manhã.
 
-## As Melhores Opções em 2026
+## Como escolher: critérios que importam
 
-Aqui estão algumas das melhores opções de óculos de sol para corrida e trail em 2026:
+### 1. Proteção UV e marcação CE
 
-- **Oakley Flak 2.0**: Os Oakley Flak 2.0 são óculos de sol versáteis que podem ser usados numa variedade de atividades, incluindo corrida e trail. Eles têm uma visão periférica ampla e uma transparência adequada para permitir que vejas com clareza. Preço: entre 150€ e 200€.
-- **Polarized Smith Optics**: Os óculos de sol Polarized Smith Optics são concebidos para corrida e trail e têm uma visão periférica ampla e uma transparência superior. Eles também têm uma superfície lisa que é fácil de limpar. Preço: entre 150€ e 200€.
-- **Maui Jim Peahi**: Os óculos de sol Maui Jim Peahi são concebidos para corrida e trail e têm uma visão periférica ampla e uma transparência superior. Eles também têm uma forma confortável e ajustável. Preço: entre 200€ e 250€.
-- **Tifosi Optics Hadley**: Os óculos de sol Tifosi Optics Hadley são concebidos para corrida e trail e têm uma visão periférica ampla e uma transparência adequada. Eles também têm uma superfície lisa que é fácil de limpar. Preço: entre 100€ e 150€.
-- **Uvex Sports Uvex 902**: Os óculos de sol Uvex Sports Uvex 902 são concebidos para corrida e trail e têm uma visão periférica ampla e uma transparência superior. Eles também têm uma forma confortável e ajustável. Preço: entre 100€ e 150€.
+É o único critério obrigatório. Procura a indicação de proteção UVA e UVB, por vezes escrita como «UV400», e a marcação CE. **Uma lente escura sem proteção UV não é segura.** Evita óculos sem qualquer informação técnica.
 
-## Veredicto: Qual Comprar
+### 2. Categoria da lente
 
-Ao escolher óculos de sol para corrida e trail, é importante considerar a sua atividade específica e o tipo de iluminação que vais encontrar. Além disso, é importante escolher óculos de sol que sejam confortáveis e fáceis de usar.
+A norma ISO 12312-1 classifica as lentes de 0 a 4 conforme a luz visível que deixam passar.
 
-- **Iniciante**: Se és um iniciante, eu recomendaria os Tifosi Optics Hadley ou os Uvex Sports Uvex 902. Eles são fáceis de usar e têm uma visão periférica ampla.
-- **Competidor**: Se és um competidor, eu recomendaria os Oakley Flak 2.0 ou os Polarized Smith Optics. Eles têm uma visão periférica ampla e uma transparência superior.
-- **Orçamento limitado**: Se tens um orçamento limitado, eu recomendaria os Uvex Sports Uvex 902 ou os Tifosi Optics Hadley. Eles são fáceis de usar e têm uma visão periférica ampla.
+| Categoria | Tonalidade | Uso na corrida |
+|---|---|---|
+| **0** | Transparente ou quase | Noite, vento, pó, insetos |
+| **1** | Clara | Amanhecer, céu muito nublado |
+| **2** | Média | Nuvens, floresta aberta |
+| **3** | Escura | Sol forte em estrada ou serra |
+| **4** | Muito escura | Neve, glaciar, alta montanha; nunca para conduzir |
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+### 3. Ajuste
 
-## Referências
+Os óculos não podem saltar nem escorregar com o suor. Plaquetas nasais e hastes em borracha ajudam. Na loja, abana a cabeça, olha para baixo e corre no sítio. Se precisas de os empurrar logo ali, escolhe outros.
 
-1. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
-3. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
+### 4. Ventilação
+
+Em subidas lentas, com humidade ou com frio, a lente embacia. Algum espaço entre a lente e a cara e aberturas na armação reduzem o problema. Uns óculos muito fechados protegem melhor do vento, mas embaciam mais.
+
+### 5. Campo de visão
+
+No trail, olhas para baixo e para a frente em rápida alternância. Confirma que a armação não tapa a zona inferior, onde estão as pedras. Lentes envolventes protegem também da luz lateral.
+
+### 6. Material da lente
+
+Uma lente de policarbonato ou de material semelhante resiste melhor ao impacto de ramos e quedas do que o vidro. Vê se vem com estojo, porque os riscos tiram nitidez.
+
+### 7. Compatibilidade
+
+Experimenta com o [boné ou a viseira](/blog/melhores-viseiras-bones-corrida-sol), a lanterna frontal e os auriculares que usas. Se tens graduação, pergunta por lentes graduadas ou por um suporte interior.
+
+## Estrada e trail pedem coisas diferentes
+
+**Estrada.** A luz é mais constante. Uma lente fixa de categoria 3 resolve a maioria dos dias de sol, e os óculos leves e com bom apoio no nariz são os mais confortáveis.
+
+**Trail.** Passas do sol para a floresta em segundos, e uma lente escura à sombra esconde raízes e pedras. Tens duas saídas: lentes intercambiáveis ou uma lente fotocromática, que muda de tonalidade com a radiação UV. A mudança não é instantânea. Explicamos as limitações no guia de [óculos fotocromáticos para correr](/blog/oculos-fotocromaticos-para-correr).
+
+**Se não vês bem o chão, tira os óculos.** Numa descida técnica à sombra, ver onde pões os pés é mais importante. Leva-os na cabeça ou no colete até voltares ao sol.
+
+## Cores e polarização
+
+A cor da lente altera o contraste. Muitos corredores preferem tons castanhos, âmbar ou rosados na floresta e cinzentos na estrada, porque o cinzento altera menos as cores. É uma preferência pessoal, não uma regra.
+
+A polarização reduz reflexos. É agradável junto ao mar e no asfalto, mas não aumenta por si a proteção UV e pode tornar alguns ecrãs digitais mais difíceis de ler. Confirma com o teu relógio.
+
+## Cuidados
+
+- Passa a lente por água antes de a limpares. O pó e o sal riscam.
+- Usa um pano de microfibra, não a camisola suada.
+- Não os deixes no tablier do carro ao sol.
+- Troca a lente quando os riscos te atrapalham a visão.
+
+## Veredicto: o que comprar
+
+- **Corres em estrada com sol:** lente fixa de categoria 3, proteção UV indicada e bom apoio no nariz.
+- **Alternas sol e floresta:** fotocromáticos ou lentes intercambiáveis.
+- **Corres cedo ou ao fim do dia:** lente clara, que também protege do vento e dos insetos.
+- **Neve ou alta montanha:** categoria 4 e modelo envolvente.
+- **Orçamento limitado:** não abdiques da proteção UV nem da marcação CE. Abdica das lentes extra e do nome na haste.
+
+Se tens dor, visão turva, muita sensibilidade à luz ou os olhos muito vermelhos depois de um dia de sol ou neve, procura um médico. E lembra-te de que os óculos só protegem os olhos: para a pele, vê o guia do [protetor solar desportivo](/blog/protetor-solar-desportivo-corredores-resistente-suor).
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. Organização Mundial da Saúde. Ficha informativa sobre radiação ultravioleta (efeitos nos olhos, altitude, neve, recomendação de óculos). https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
+2. ISO. Norma ISO 12312-1:2022, óculos de sol para uso geral (categorias de filtro). https://www.iso.org/standard/77321.html
+
+## Referências Científicas
+
+1. Snyder, A., Valdebran, M., Terrero, D., Amber, K. T., & Kelly, K. M. (2020). Solar ultraviolet exposure in individuals who perform outdoor sport activities. *Sports Medicine – Open*, 6, 42. https://doi.org/10.1186/s40798-020-00272-9
+2. Nurse, V., Wright, C. Y., Allen, M., & McKenzie, R. L. (2015). Solar ultraviolet radiation exposure of South African marathon runners during competition marathon runs and training sessions: a feasibility study. *Photochemistry and Photobiology*, 91(4), 971–979. https://doi.org/10.1111/php.12461

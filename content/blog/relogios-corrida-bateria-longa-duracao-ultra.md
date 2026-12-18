@@ -2,55 +2,101 @@
 title: "Relógios com Bateria de Longa Duração para Ultra Trail"
 date: '2026-09-16'
 category: "Equipamento"
-excerpt: "Um relógio com bateria de longa duração é obrigatório em ultra trail. Vê os modelos que aguentam dias com GPS e como poupar bateria em prova."
+excerpt: "Relógio com bateria de longa duração para ultra trail: compara seis modelos no mesmo modo de GPS e vê como calcular a autonomia e poupar em prova."
 keyword: "relógio bateria longa duração"
 keywords: ["relógio para ultra trail", "autonomia relógio gps", "relógio com mais bateria"]
-readTime: 4
+readTime: 5
 faqs:
-  - q: "Qual é a diferença entre GPS e altímetro barométrico em relógios de ultra trail?"
-    a: "O GPS determina a posição horizontal, enquanto o altímetro barométrico mede a pressão atmosférica para estimar a altitude; juntos fornecem dados mais precisos de elevação."
-  - q: "É possível usar um relógio de ultra trail em condições de chuva intensa?"
-    a: "Sim, se o modelo tiver classificação IP68 ou superior, resistirá a água e poeira; contudo, recomenda‑se evitar submersões prolongadas em água salgada ou lama espessa."
-  - q: "Os relógios com bateria de longa duração exigem manutenção especial?"
-    a: "Não há necessidade de manutenção específica; apenas garantir que a bateria esteja totalmente carregada antes de longos treinos e evitar temperaturas extremas que possam degradar a bateria."
+  - q: "Quantas horas de GPS preciso para um ultra de 100 km?"
+    a: "Parte do teu tempo previsto e soma uma margem de cerca de um terço. Se contas com 20 horas, procura perto de 27 horas no modo de satélites que vais mesmo usar, com navegação ligada. Os valores dos fabricantes são máximos em condições de teste."
+  - q: "Posso carregar o relógio durante a prova?"
+    a: "Muitos relógios continuam a gravar enquanto carregam, mas confirma no teu. Precisas de uma bateria externa pequena e do cabo próprio da marca. Ensaia em treino, porque o encaixe pode soltar-se com o balanço do braço."
+  - q: "A dupla frequência gasta mais bateria?"
+    a: "Sim. No COROS Vertix 2S, por exemplo, a autonomia declarada passa de 118 horas em GPS normal para 43 horas em dupla frequência. Usa-a em vales e floresta fechada e muda de modo quando a duração for o problema."
 ---
 
-Para quem corre ultra trail, a escolha do relógio pode ser decisiva: baterias que duram dias, GPS preciso, resistência à água e funcionalidades de treino avançadas são essenciais. Este artigo apresenta os modelos que, em 2026, oferecem a melhor relação entre autonomia, desempenho e durabilidade.
+Num ultra, um relógio sem bateria a meio da noite deixa-te sem percurso, sem hora de corte e sem registo. A autonomia é o primeiro critério, mas o número grande da caixa raramente é o que vais ter. Este guia mostra-te como comparar modelos com o mesmo modo de GPS e como fazer a bateria durar.
 
-## Como Escolher: Critérios Que Importam
+**Nota:** não experimentámos estes relógios. As autonomias são as declaradas pelos fabricantes ou pelas lojas indicadas no fim. Não falamos de preços, porque mudam com frequência.
 
-Quando se trata de ultra trail, a bateria é o primeiro critério técnico a considerar. Estudos mostram que a energia consumida durante longas distâncias depende tanto da resolução de GPS quanto da frequência de atualização do sensor. Relógios que permitem reduzir a frequência de GPS a 5 s ou 10 s, ou que utilizam modos de economia de energia (e‑Stop, Power‑Save), podem prolongar a vida útil da bateria de até 30 %.  
+## O número que conta
 
-O segundo ponto é a precisão do GPS e do altímetro. A diferença entre o sensor de barómetro interno e o GPS pode chegar a 3 m de erro em terrenos montanhosos. Modelos equipados com barómetro de alta resolução (± 0,1 m) combinados com GPS de múltiplos satélites (GPS/GLONASS/Galileo) reduzem significativamente a deriva de altitude, crucial para medir a carga total de subida.  
+Cada relógio tem várias autonomias. Antes de comparares, confirma três coisas:
 
-A robustez física e a resistência à água são cruciais. O padrão IP68 garante proteção contra poeira e submersão a 10 m, mas para ultra trail que atravessam rios e lama, a construção em fibra de carbono ou alumínio reforçado, junto com bordas anti‑impacto, garante longevidade.  
+1. **O modo de satélites.** GPS normal, todos os sistemas ou dupla frequência. O último é o mais gastador.
+2. **O ecrã.** Um AMOLED sempre ligado reduz a autonomia. Um ecrã MIP gasta menos.
+3. **A navegação.** Seguir um mapa consome mais, e há marcas que a excluem do valor anunciado.
 
-Por fim, a integração de métricas de treino (VO₂max, taxa de recuperação, lactato estimado) e a capacidade de sincronizar com plataformas de treino (Strava, Garmin Connect, Suunto App) permitem monitorizar a evolução e ajustar o regime de forma científica, como recomendado por estudos sobre economia de corrida (Fuller et al., 2015).
+Frio, retroiluminação, música e uma bateria já com anos também baixam o resultado.
 
-## As Melhores Opções em 2026
+### Uma conta simples
 
-| Modelo | Para quem é | Pontos Fortes | Pontos Fracos | Faixa de Preço |
-|--------|-------------|---------------|---------------|----------------|
-| **Garmin Fenix 7X** | Competidores de ultra‑maratona e trilhos de 100 km+ | Bateria de até 21 dias em modo smartwatch; GPS multi‑satélite; altímetro barométrico; resistência IP68 | Peso ~ 80 g; custo elevado | entre 450 € e 600 € |
-| **Coros Vertix 2** | Atletas que priorizam autonomia e preço | Bateria de até 120 h em modo GPS; sensor de barómetro de 10 g; preço competitivo; ecrã de alta luminosidade | Menos apps de terceiros; interface menos intuitiva | entre 250 € e 350 € |
-| **Suunto 9 Baro** | Runners que procuram longa duração em qualquer clima | Bateria de 120 h em modo GPS; GPS + GLONASS + Galileo; altímetro barométrico; modo “Smart Power” que alterna GPS e sensor de frequência cardíaca | Design mais tradicional; menos recursos de treino avançado | entre 300 € e 400 € |
-| **Polar Grit X** | Ultrarunners que usam sensores Polar | Bateria de 90 h em modo GPS; GPS + GLONASS + Galileo; altímetro barométrico; integração nativa com Polar Flow | Interface menos fluida; preço moderado | entre 350 € e 450 € |
+Pega no teu tempo previsto, com paragens, e soma cerca de um terço. É uma margem prática nossa, não uma regra científica.
 
-Todos os modelos citados suportam **Bluetooth Low Energy** para sincronização com smartphones, permitindo o envio automático de métricas para plataformas como a [performancerunning.pt/equipamento](/equipamento) e o acompanhamento de treinos em tempo real.
+- 60 km em 10 horas: procura perto de 14 horas.
+- 100 km em 20 horas: perto de 27 horas.
+- 100 milhas em 36 horas: perto de 48 horas.
 
-## Veredicto: Qual Comprar
+## As opções, com o modo indicado
 
-- **Iniciantes**: Se a prioridade é experimentar ultra trail sem investir muito, o **Coros Vertix 2** oferece autonomia quase incomparável a um preço acessível.  
-- **Competidores**: Para quem já tem experiência e procura dados precisos de altitude e economia de energia, o **Garmin Fenix 7X** é a escolha mais completa, apesar do custo.  
-- **Orçamento limitado**: O **Suunto 9 Baro** combina longa duração e GPS múltiplo a um preço mais moderado, ideal para quem quer equilibrar desempenho e custo.
+| Modelo | Autonomia declarada | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Garmin Enduro 4** | Até 320 h em GPS com carregamento solar | 66 g; mapas | O máximo depende do sol; confirma o valor sem solar |
+| **COROS Vertix 2S** | 118 h em GPS normal; 43 h em dupla frequência | Mapas topográficos offline | Ecrã MIP menos vivo; não calcula rotas |
+| **COROS Apex 4 (46 mm)** | 65 h no modo mais económico; 53 h com todos os sistemas; 41 h em dupla frequência | Mapas; vidro de safira; 51 g com nylon | A versão de 42 mm fica por 41 h no máximo |
+| **Suunto Vertical 2** | Até 65 h em multibanda | AMOLED de 1,5"; mapas offline; lanterna | 87 g |
+| **Suunto Race 2** | Até 55 h em dupla frequência | AMOLED de 1,5"; mapas offline | 76 g na versão em aço; sem lanterna |
+| **Polar Grit X2 Pro** | Até 43 h em modo de desempenho | AMOLED com safira; mapas offline | 79 g; o valor exclui a navegação |
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+Repara no Vertix 2S: anuncia 118 horas em GPS normal, mas em dupla frequência fica abaixo do Vertical 2 e do Race 2. **O «melhor» depende do modo que vais usar.**
 
+Se os teus ultras ficam abaixo das 24 horas, um relógio leve pode chegar. O [COROS Pace 4](/blog/coros-pace-4-para-quem-e) declara até 41 horas no modo de precisão com todos os sistemas e pesa 32 g com bracelete de nylon.
 
-## Referências
+## O que não deves esperar do relógio
 
-Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054
+**Distância exata.** Num estudo com oito relógios de várias marcas, todos mediram a menos em floresta, com erros médios entre 3,5% e 8,5% (Gilgen-Ammann et al., 2020). Não eram os modelos desta lista, mas a regra serve: usa o quilómetro do relógio como estimativa e os pontos de controlo como referência.
 
-Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2
+**Frequência cardíaca perfeita.** A precisão dos sensores de pulso varia entre aparelhos e tipos de exercício, e a cinta com elétrodos aproxima-se mais do eletrocardiograma (Gillinov et al., 2017). Num ultra, o esforço percebido continua a ser um bom guia.
 
-Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. Sports Medicine, 45(3), 411-422. https://doi.org/10.1007/s40279-014-0283-6
+**Altitude ao metro.** O altímetro barométrico reage às mudanças de tempo. Calibra-o num ponto de altitude conhecida antes da partida.
+
+## Como poupar bateria em prova
+
+- **Escolhe o modo por troços.** Se o relógio o permitir, usa dupla frequência em vales e um modo mais leve em cristas abertas. Confirma antes se podes mudar sem parar a atividade.
+- **Desliga o ecrã sempre ligado** e baixa o brilho.
+- **Corta notificações e música.** Desliga o Bluetooth se não usares sensores.
+- **Mantém o mapa fora do ecrã principal.** Deixa o alerta de desvio a trabalhar e abre o mapa nas dúvidas.
+- **Começa a 100%** e com o relógio atualizado alguns dias antes, não na véspera.
+- **Protege do frio.** Em noites geladas, usa-o por baixo da manga.
+
+## Plano B
+
+Leva uma bateria externa pequena e o cabo do relógio. Vê como escolher no guia de [carregadores portáteis para relógio](/blog/melhores-carregadores-portateis-relogio-gps). Grava o percurso também no telemóvel e conhece os pontos de abandono. Se a prova exigir telemóvel carregado, o relógio não o substitui.
+
+Antes da prova, [carrega o GPX no relógio](/blog/seguir-gpx-no-relogio-guia) e faz um treino de várias horas com as definições que vais usar. Vê quanta bateria gastou por hora e multiplica. **Esse é o teu número, não o da caixa.**
+
+## Veredicto: qual comprar
+
+- **Ultras de vários dias:** Garmin Enduro 4 ou COROS Vertix 2S.
+- **100 km a 100 milhas, com o modo mais preciso:** Suunto Vertical 2. Se contas passar as 40 horas, a dupla frequência do Vertix 2S, do Apex 4 ou do Grit X2 Pro já não te dá margem.
+- **Menos peso, com mapas:** COROS Apex 4 com bracelete de nylon.
+- **Provas até um dia:** um relógio que já tenhas, com uma bateria externa, pode bastar.
+
+Para comparares as marcas em pormenor, lê [Garmin, COROS ou Suunto para trail](/blog/garmin-vs-coros-vs-suunto-relogio-trail-2026).
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Fontes
+
+1. PC-WELT. Garmin Enduro 4 (especificações). https://www.pcwelt.de/?p=3255430
+2. the5krunner. Coros Vertix 2S: especificações. https://the5krunner.com/specs/coros/vertix-2s/
+3. i-Run. COROS Apex 4 46 mm (autonomia por modo, peso, mapas). https://www.i-run.com/sports-electronics/watches/coros/Apex-4_fiche_145805.html
+4. i-Run. Suunto Vertical 2. https://www.i-run.fr/electronique/Cardio-Gps_c59/Suunto_m99/Suunto-Vertical-2_Suunto_fiche_145606.html
+5. the5krunner. Suunto Race 2: especificações. https://the5krunner.com/specs/suunto/race-2/
+6. the5krunner. Polar Grit X2 Pro: especificações. https://the5krunner.com/specs/polar/grit-x2-pro/
+7. COROS. PACE 4 (comunicado de lançamento). https://coros.com/stories/press-release/coros-unveils-pace-4
+
+## Referências Científicas
+
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118
+2. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284
