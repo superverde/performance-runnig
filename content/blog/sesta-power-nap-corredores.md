@@ -2,75 +2,106 @@
 title: "Sesta para Corredores: Duração, Timing e Efeito no Treino"
 date: '2026-08-25'
 category: "Recuperação"
-excerpt: "Uma sesta para corredores de 20 a 30 minutos reduz a fadiga e ajuda a recuperar. Vê quando a fazer, quanto tempo e quando atrapalha a noite."
+excerpt: "A sesta para corredores pode compensar uma noite curta, se for breve e feita cedo. Vê quanto tempo dormir, a que horas e quando é melhor evitá-la."
 keyword: "sesta para corredores"
 keywords: ["sesta e treino", "dormir a sesta", "sono e recuperação"]
 readTime: 5
 faqs:
-  - q: "Qual a duração ideal de uma sesta para corredores?"
-    a: "A sesta ideal varia entre 20 e 30 minutos; períodos mais curtos (≤20 min) evitam a inercia do sono, enquanto 30 min permitem um ligeiro aprofundamento sem atrasar a recuperação noturna."
-  - q: "Quando devo tomar a sesta após um treino intenso?"
-    a: "Recomenda‑se esperar 2‑4 h após o treino, permitindo que a temperatura corporal retorne ao normal e que os marcadores de fadiga comecem a diminuir, facilitando o adormecer."
-  - q: "A sesta pode substituir o sono noturno?"
-    a: "Não; a sesta é uma ferramenta de recuperação complementar. O sono noturno continua a ser essencial para a síntese proteica, consolidação de memória e regulação hormonal."
+  - q: "Quanto tempo deve durar uma sesta?"
+    a: "A revisão de higiene do sono para atletas aconselha no máximo uma hora. Uma sesta de cerca de 20 minutos é um bom ponto de partida, porque tende a deixar menos sonolência ao acordar."
+  - q: "Até que horas posso fazer a sesta?"
+    a: "A mesma revisão aconselha não a fazer depois das 15h, para não dificultar o adormecer à noite. Se costumas ter insónia, o mais prudente é evitá-la."
+  - q: "A sesta substitui o sono da noite?"
+    a: "Não. É um complemento útil quando a noite foi curta, mas não a repõe por inteiro. Se precisas de sesta todos os dias para funcionar, revê o teu sono noturno e, se continuar, fala com o teu médico."
 ---
 
-Uma sesta de 20‑30 minutos, tomada 2‑4 h após o treino, pode reduzir a sensação de fadiga muscular e acelerar a recuperação, mas não substitui a noite de sono completa.  
-Para corredores que procuram otimizar a performance sem comprometer a qualidade do descanso noturno, o timing e a duração da sesta são cruciais e devem ser ajustados ao perfil individual e ao volume de treino.
+Dormiste pouco, treinaste cedo e às duas da tarde mal abres os olhos. Uma sesta pode ajudar, desde que seja curta, cedo e não sirva de desculpa para noites más. É uma ferramenta de recurso, com evidência razoável para o estado de alerta e muito menos certezas sobre o rendimento na corrida.
 
-A recuperação é um processo complexo que envolve restauração de glicogênio, reparação de fibras musculares, regulação hormonal e reposição de energia cerebral. Estudos mostram que a sesta ativa mecanismos de recuperação semelhantes aos do sono profundo, mas em menor escala, o que a torna uma ferramenta valiosa quando a noite de sono não é suficiente ou quando o cronograma de treinos exige descanso imediato.  
+## O que diz a ciência
 
-## Base Científica
+O consenso de especialistas sobre sono e atletas (Walsh et al., 2021) recomenda dar prioridade à duração e à regularidade do sono noturno e considera as sestas uma estratégia útil, sobretudo quando a noite é encurtada, por exemplo por treinos matinais.
 
-A literatura indica que a sesta curta (≤30 min) favorece a redução da cortisol e a elevação de adrenalina, promovendo um estado de alerta sem induzir a fase de sono profundo que pode interferir com o ciclo circadiano. Kellmann et al. (2018) destacam que a recuperação ativa de 20‑30 min pode melhorar a força muscular e a performance em séries subsequentes.  
+A razão para te preocupares com noites curtas está bem descrita. Na revisão de Fullagar et al. (2015), a perda de sono afetou de forma mais consistente o rendimento de resistência e as funções cognitivas do que a força máxima, com respostas muito variáveis entre pessoas.
 
-Bishop, Jones e Woods (2008) apontam que a recuperação de 20 min após exercícios de alta intensidade reduz a percepção de esforço e melhora a capacidade de executar a próxima sessão com menor fadiga. Duas pesquisas de Dupuy et al. (2018) confirmam que a sesta curta diminui marcadores de dano muscular (CK, IL‑6) sem comprometer as adaptações de longo prazo.  
+### O que não está demonstrado
 
-Walsh et al. (2021) recomendam que a sesta seja incorporada quando há deficiências de sono noturno, mas enfatizam que a duração ideal varia de 20 a 60 min, dependendo da carga de treino e da idade do atleta. Howatson et al. (2010) demonstraram que uma sesta de 20 min após um maratona reduziu significativamente a dor muscular tardia (DOMS) em 18 % quando comparada a um controlo sem sesta.
+Vais encontrar textos que prometem percentagens de redução das dores musculares, menos marcadores de lesão muscular ou reposição de glicogénio graças a uma sesta. Não temos estudos sólidos com corredores que sustentem esses números, por isso não os repetimos. Se uma sesta te deixa mais desperto e de melhor humor, já cumpriu a sua função.
 
-## Aplicação Prática
+## Quanto tempo
 
-### Quando e quanto?
+A revisão de higiene do sono para atletas de Vitale et al. (2019) aconselha **sestas até uma hora**. Dentro desse limite, a duração depende do objetivo:
 
-| Situação | Duração recomendada | Timing | Observações |
-|----------|---------------------|--------|-------------|
-| Pós‑treino de velocidade (intervalos, fartlek) | 20 min | 1–2 h após o treino | Evita o pico de cortisol, favorece a recuperação neuromuscular. |
-| Treino de resistência (long run, tempo run) | 20–30 min | 2–4 h após o treino | Ajuda a restaurar glicogênio muscular e a reduzir a inflamação. |
-| Treino de força (cross‑training) | 30 min | 3–5 h após o treino | Permite a síntese proteica sem interferir com o sono noturno. |
-| Recuperação pós‑competição | 30 min | 2 h após a prova | Minimiza a dor muscular tardia e acelera a reposição de energia. |
+| Duração | Para quê | Atenção |
+|---|---|---|
+| 10–20 min | Mais alerta para a tarde ou para o segundo treino | Pouca sonolência ao acordar, em regra |
+| 30 min | Noite claramente curta | Podes acordar pesado durante algum tempo |
+| Até 60 min | Dia de descanso, depois de uma noite má | Maior risco de atrasar o sono dessa noite |
 
-### Como fazer a sesta
+A sensação de moleza ao acordar chama-se inércia do sono. Tende a ser maior quando acordas de um sono mais profundo. Deixa passar pelo menos meia hora antes de conduzires, treinares forte ou usares ferramentas, e mais se ainda te sentes lento.
 
-1. **Ambiente**: quarto silencioso, temperatura entre 18–20 °C, luz reduzida (filtro de luz azul).  
-2. **Posição**: deitado de costas, apoio lombar leve, cabeça ligeiramente elevada com travesseiro.  
-3. **Alimentação**: evitar refeições pesadas 1 h antes; uma pequena porção de hidrato de carbono complexo (ex.: 30 g de pão integral) pode ser benéfica.  
-4. **Alarme**: configurar um alarme para não ultrapassar o limite de 30 min.  
-5. **Post‑sesta**: levantar lentamente, alongamento leve (5 min) e hidratação adequada.
+## A que horas
 
-### Exemplo de protocolo semanal
+A mesma revisão aconselha **não dormir depois das 15h**, para não comprometer a noite (Vitale et al., 2019). O início da tarde, a seguir ao almoço, costuma ser a altura mais fácil, porque a sonolência aumenta naturalmente nessa fase do dia.
 
-- **Segunda**: treino de velocidade + sesta 20 min às 18:30.  
-- **Quarta**: long run 20 km + sesta 30 min às 20:00.  
-- **Sexta**: treino de força + sesta 25 min às 19:00.  
-- **Domingo**: recuperação ativa (caminhada) + sesta opcional de 20 min.
+Uma sesta às 19h, depois do trabalho e antes do jantar, é quase sempre má ideia. Se chegas a essa hora a cair de sono, deita-te mais cedo nessa noite.
 
-## Erros Comuns
+## Como encaixar no treino
 
-1. **Sesta excessiva (>60 min)**: pode induzir a “inercia do sono” e atrasar a retomada do treino.  
-2. **Timing inadequado (imediatamente após o treino)**: a temperatura corporal elevada pode dificultar o adormecer, reduzindo a eficácia da sesta.  
-3. **Ambiente inadequado**: ruído ou luz excessiva diminuem a profundidade do sono, comprometendo a recuperação.  
-4. **Falta de consistência**: usar a sesta apenas em dias de grande fadiga pode levar a um desequilíbrio no regime de recuperação.  
-5. **Ignorar sinais de sono noturno**: se a noite de sono já é insuficiente, a sesta pode exacerbar a privação de sono profundo.
+- **Treino de manhã cedo:** come e bebe primeiro, toma banho e faz a sesta depois do almoço.
+- **Dois treinos no mesmo dia:** 20 minutos entre sessões, com margem para acordar bem antes da segunda. Vê [recuperação entre treinos duplos](/blog/recuperacao-entre-treinos-duplos).
+- **Treino ao fim da tarde:** a sesta do início da tarde pode deixar-te mais desperto. Acorda pelo menos uma hora antes.
+- **Corrida longa ao domingo:** depois de comeres e reidratares, uma sesta curta é um bom mimo, se ainda for cedo.
 
-## Protocolo/Conclusão
+Não precisas de esperar um número certo de horas após o treino. Precisas de estar confortável, alimentado e sem calor.
 
-Para corredores que desejam maximizar a performance sem sacrificar a qualidade do sono, a sesta de 20‑30 minutos, realizada 2‑4 h após o treino, emerge como uma estratégia eficaz e prática. A sua implementação deve ser guiada por monitorização de carga (Halson, 2014) e de sinais fisiológicos (cortisol, lactato) para ajustar a duração e o timing individualmente. Quando usada corretamente, a sesta reduz a sensação de fadiga, diminui a dor muscular tardia e mantém a capacidade de responder a sessões subsequentes, contribuindo para adaptações de longo prazo sem comprometer o descanso noturno.
+## Como fazer
 
+1. Escolhe um sítio escuro, silencioso e fresco, ou usa máscara e tampões.
+2. Põe um alarme com mais 5 a 10 minutos do que o tempo que queres dormir, para contar com o adormecer.
+3. Deixa o telemóvel longe da mão.
+4. Se não adormeceres, descansa de olhos fechados e levanta-te à hora marcada.
+5. Ao acordar, procura luz natural, bebe água e mexe-te.
+
+Não te obrigues. Há pessoas que não conseguem fazer sesta ou que acordam pior do que estavam, e isso não é um defeito.
+
+## Antes e durante provas
+
+Na véspera ou no dia de uma prova à tarde ou à noite, uma sesta curta e cedo pode ajudar, desde que já a tenhas testado.
+
+Nos ultras, a lógica é outra: a sesta passa a ser uma questão de segurança. Num inquérito a ultramaratonistas, Martin et al. (2018) verificaram que 74 % geriam ativamente o sono antes das provas, e a estratégia mais comum era dormir mais nos dias anteriores. Durante a prova, só 16 % dormiam em provas de uma noite, contra 56 % nas de duas noites.
+
+Noutro inquérito, com finalistas de dois ultras de montanha, 82 % das sestas em prova duraram menos de 30 minutos (Kishi et al., 2024). Isto mostra o que os corredores fazem, não o que é ótimo. Se preparas uma prova destas, lê [dormir em ultras](/blog/dormir-em-ultra-privacao-sono).
+
+## Quando é melhor não fazer sesta
+
+- Tens dificuldade em adormecer ou em manter o sono à noite.
+- Já são mais de três da tarde.
+- Usas a sesta para poderes deitar-te tarde todos os dias.
+- Acordas sempre pior, com dor de cabeça ou mal-disposto.
+
+## Quando a sonolência é um sinal
+
+Precisar de uma sesta de vez em quando, numa semana puxada, é normal. Precisar dela todos os dias, mesmo a dormir horas suficientes, não é. Fala com o teu médico se:
+
+- adormeces sem querer, sobretudo **ao volante** ou em conversas;
+- ressonas muito ou alguém repara em pausas na tua respiração durante a noite;
+- o cansaço dura semanas, apesar de treinares menos;
+- tens também quebra de rendimento, infeções frequentes, perda de peso sem querer ou alterações do ciclo menstrual.
+
+Apneia do sono, anemia, problemas da tiroide, depressão ou falta de energia na alimentação são algumas das causas possíveis, e têm tratamento.
+
+## Primeiro a noite, depois a sesta
+
+A sesta tapa um buraco; não constrói a casa. Antes de a pôres na agenda, cuida do que pesa mais: horário regular, quarto escuro e fresco, menos ecrãs antes de deitar e cafeína só até ao almoço. Tens o guia completo em [higiene do sono para corredores](/blog/higiene-do-sono-corredores-recomendacoes).
+
+## Em resumo
+
+Faz a sesta quando a noite foi curta, começa com cerca de 20 minutos, não passes de uma hora e evita-a depois das 15h. Observa como dormes nessa noite: se a sesta a estraga, não vale a pena.
 
 ## Referências Científicas
 
-1. Kellmann, M., Bertollo, M., Bosquet, L., et al. (2018). Recovery and Performance in Sport: Consensus Statement. International Journal of Sports Physiology and Performance, 13(2), 240-245. https://doi.org/10.1123/ijspp.2017-0759  
-2. Bishop, P. A., Jones, E., & Woods, A. K. (2008). Recovery from training: a brief review. Journal of Strength and Conditioning Research, 22(3), 1015-1024. https://doi.org/10.1519/JSC.0b013e31816eb518  
-3. Dupuy, O., Douzi, W., Theurot, D., Bosquet, L., & Dugue, B. (2018). An evidence-based approach for choosing post-exercise recovery techniques to reduce markers of muscle damage, soreness, fatigue, and inflammation: a systematic review with meta-analysis. Frontiers in Physiology, 9, 403. https://doi.org/10.3389/fphys.2018.00403  
-4. Walsh, N. P., Halson, S. L., Sargent, C., et al. (2021). Sleep and the athlete: narrative review and 2021 expert consensus recommendations. British Journal of Sports Medicine, 55(7), 356-368. https://doi.org/10.1136/bjsports-2020-102025  
-5. Howatson, G., McHugh, M. P., Hill, J. A., et al. (2010). Influence of tart cherry juice on indices of recovery following marathon running. Scandinavian Journal of Medicine & Science in Sports, 20(6), 843-852. https://doi.org/10.1111/j.1600-0838
+1. Walsh, N. P., Halson, S. L., Sargent, C., Roach, G. D., Nédélec, M., Gupta, L., et al. (2021). Sleep and the athlete: narrative review and 2021 expert consensus recommendations. *British Journal of Sports Medicine*, 55(7), 356–368. https://doi.org/10.1136/bjsports-2020-102025
+2. Vitale, K. C., Owens, R., Hopkins, S. R., & Malhotra, A. (2019). Sleep hygiene for optimizing recovery in athletes: review and recommendations. *International Journal of Sports Medicine*, 40(8), 535–543. https://doi.org/10.1055/a-0905-3103
+3. Fullagar, H. H., Skorski, S., Duffield, R., Hammes, D., Coutts, A. J., & Meyer, T. (2015). Sleep and athletic performance: the effects of sleep loss on exercise performance, and physiological and cognitive responses to exercise. *Sports Medicine*, 45(2), 161–186. https://doi.org/10.1007/s40279-014-0260-0
+4. Martin, T., Arnal, P. J., Hoffman, M. D., & Millet, G. Y. (2018). Sleep habits and strategies of ultramarathon runners. *PLoS ONE*, 13(5), e0194705. https://doi.org/10.1371/journal.pone.0194705
+5. Kishi, A., Millet, G. Y., Desplan, M., Lemarchand, B., & Bouscaren, N. (2024). Sleep and ultramarathon: exploring patterns, strategies, and repercussions of 1,154 mountain ultramarathons finishers. *Sports Medicine – Open*, 10. https://doi.org/10.1186/s40798-024-00704-w

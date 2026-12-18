@@ -2,87 +2,104 @@
 title: "Simular a Maratona em Treino: Os Blocos de Corrida Específica"
 date: '2026-08-23'
 category: "Treino"
-excerpt: "Simular a maratona em treino com blocos específicos a ritmo de prova. Vê como combinar longos, ritmo e recuperação nas últimas semanas."
+excerpt: "Simular a maratona em treino não é correr 42 km. Vê como usar longos com blocos a ritmo de prova, quando os fazer e o que testar antes do dia."
 seoTitle: "Simular a Maratona em Treino: Os Blocos Específicos"
 keyword: "simular a maratona"
 keywords: ["treinos específicos de maratona", "ritmo de maratona", "blocos de maratona"]
 readTime: 5
 faqs:
-  - q: "Quanto tempo deve durar um bloco de longos num programa de maratona?"
-    a: "Um bloco de longos costuma durar entre 20 e 35 km, dependendo do nível de experiência; a cada semana aumenta-se 2–3 km até atingir a distância alvo."
-  - q: "Qual é a zona de intensidade mais adequada para o bloco tempo?"
-    a: "A zona ideal é 85–90 % da FC máxima, equivalendo a 4–5 km h⁻¹ acima do ritmo de 10 km, para estimular a tolerância ao lactato."
-  - q: "É necessário usar medidor de frequência cardíaca para aplicar o protocolo?"
-    a: "Sim, o monitor de FC permite ajustar a intensidade de cada bloco com precisão, garantindo que o atleta não ultrapasse a zona prescrita."
+  - q: "Devo correr os 42 km em treino antes da maratona?"
+    a: "Não. O desgaste é grande, a recuperação demora e pouco ganhas com isso. Para a maioria dos amadores, um longo de 28 a 30 km com uma parte a ritmo de prova dá-te a informação de que precisas."
+  - q: "Quando devo fazer a última grande simulação?"
+    a: "Cerca de quatro semanas antes da prova, para entrares na redução de carga com tempo. Depois disso, só blocos curtos ao ritmo de maratona, para manteres a sensação."
+  - q: "E se não conseguir aguentar o ritmo na simulação?"
+    a: "Vê primeiro se houve calor, sono mau ou falta de hidratos. Se não houve, e se falhaste em mais do que uma sessão, o objetivo está ambicioso. Ajusta-o em 10 a 15 segundos por quilómetro."
 ---
 
-Para simular a maratona em treino, divide o volume em blocos de corrida específica, combinando longos, tempo, intervalos e recuperação, ajustados a zonas de frequência cardíaca e VO2max.
+**Simular a maratona** não é correr a maratona antes do tempo. É fazer alguns longos com blocos ao ritmo que queres levar no dia, com a comida, as sapatilhas e a hora da prova. Três ou quatro sessões bem colocadas dizem-te se o objetivo é realista e treinam o que mais falha: os quilómetros finais.
 
-A maratona não é apenas uma prova de resistência; é um teste de capacidade aeróbica, de eficiência metabólica e de adaptação neuromuscular. Assim, o treino deve reproduzir as demandas fisiológicas da prova em fases distintas, permitindo que o atleta evolua de forma controlada e segura. A seguir, descreve‑se a base científica, a aplicação prática e o protocolo recomendado para a simulação da maratona em blocos de corrida específica.
+## Porque vale a pena
 
-## Base Científica
+**O mesmo ritmo fica mais caro com o tempo.** Numa análise de 82 303 maratonistas amadores, a relação entre a frequência cardíaca e o ritmo deteriorou-se ao longo da prova, em média a partir do km 25. Quem perdeu menos terminou mais depressa (Smyth et al., 2022). Só correndo com fadiga percebes como reages.
 
-O modelo de blocos de treino – longos (L), tempo (T) e intervalos (I) – baseia‑se em evidências que demonstram que a distribuição de volume e intensidade afeta diretamente a capacidade aeróbica, a eficiência glicémica e a tolerância à fadiga (Seiler, 2010). A fase de longos aumenta o volume total, melhora a capacidade de utilização de gordura e fortalece o sistema cardiovascular. A fase de tempo, executada a 85–90 % da frequência cardíaca máxima (FCM) ou a 4–5 km h⁻¹ acima do ritmo de 10 km, estimula o sistema glicémico, reduz a taxa de perda de glicogênio e melhora a tolerância ao lactato. Os intervalos de alta intensidade, em 90–100 % da FC máxima, promovem adaptações neuromusculares e aumentam a VO₂max, essencial para a fase final da prova (Laursen, 2010).
+**Muita gente quebra.** Em mais de 4 milhões de registos de maratonas, cerca de 28% dos homens e 17% das mulheres «bateram no muro», com uma quebra tardia e sustentada do ritmo (Smyth, 2021).
 
-Buchheit & Laursen (2013) mostram que a combinação de intervalos de 4 × 3 min a 90 % da FC máxima, com recuperação ativa de 3 min, aumenta a capacidade de produção de lactato, mantendo a taxa de glicogênio mais estável durante a maratona. Bompa & Buzzichelli (2018) destacam que a periodização em blocos permite a aplicação de sobrecarga de forma progressiva, reduzindo o risco de sobrecarga e lesões.
+**Sair depressa demais paga-se.** Noutra análise com cerca de 1,7 milhões de participações, quem começou muito acima do seu ritmo médio terminou mais tarde (Smyth, 2018). Conhecer bem o teu ritmo é metade do trabalho.
 
-## Aplicação Prática
+**Os longos associam-se a melhores tempos.** Tal como o volume semanal e a frequência de treino, a distância da corrida mais longa associou-se a maratonas mais rápidas numa meta-análise de 85 estudos (Doherty et al., 2020). É uma associação, não prova de causa.
 
-### Bloco Longo (L)
+Nenhum destes estudos testou um «treino de simulação» em si. O formato que se segue é prática de treino.
 
-- **Objetivo:** aumentar o volume total e a eficiência de gordura.
-- **Frequência:** 1–2 vezes por semana.
-- **Distância:** 20–30 km, aumentando 2–3 km a cada semana, até atingir 32–35 km.
-- **Intensidade:** 60–70 % da FC máxima (zona 2).
-- **Exemplo:** 25 km a 5 km h⁻¹, com 5 min de pausa a 3 km h⁻¹ a cada 5 km.
+## As quatro sessões
 
-### Bloco Tempo (T)
+Exemplo para um objetivo de 4 horas, ou seja, 5:41/km. Os quilómetros fáceis são a cerca de 6:30/km. Supõe que já corres 45 a 55 km por semana e que fazes longos de 20 km sem dificuldade.
 
-- **Objetivo:** melhorar a tolerância à fadiga e a capacidade de manter ritmo.
-- **Frequência:** 1 vez por semana.
-- **Distância:** 8–12 km.
-- **Intensidade:** 85–90 % da FC máxima ou 4 km h⁻¹ acima do ritmo de 10 km.
-- **Exemplo:** 10 km a 4 km h⁻¹ acima do ritmo de 10 km, com 2 min de trote leve entre 2 km.
+| Semanas antes da prova | Sessão | Total | A ritmo de maratona | Tempo aproximado |
+|---|---|---|---|---|
+| 10 | 10 km fáceis + 2 × 4 km (1 km fácil entre eles) + 3 km fáceis | 22 km | 8 km | 2h17 |
+| 8 | 10 km fáceis + 3 × 4 km (1 km fácil entre eles) + 2 km fáceis | 26 km | 12 km | 2h39 |
+| 6 | 10 km fáceis + 2 × 7 km (1 km fácil entre eles) + 3 km fáceis | 28 km | 14 km | 2h51 |
+| 4 | **Ensaio geral:** 8 km fáceis + 16 km seguidos + 4 km fáceis | 28 km | 16 km | 2h49 |
 
-### Bloco Intervalar (I)
+Nas semanas pelo meio, o longo é todo fácil e mais curto, entre 18 e 24 km. Não faças outra sessão dura nos dois dias antes nem nos dois dias depois.
 
-- **Objetivo:** aumentar VO₂max e resistência ao lactato.
-- **Frequência:** 1 vez por semana.
-- **Repetições:** 4–6 intervalos.
-- **Duração:** 3 min cada.
-- **Intensidade:** 90–100 % da FC máxima.
-- **Recuperação:** 3 min de trote leve (zona 2).
-- **Exemplo:** 4 × 3 min a 90 % FC máxima + 3 min de recuperação.
+### Se o teu objetivo é outro
 
-### Bloco de Recuperação
+Mantém a estrutura e pensa em tempo, não em distância. Para um objetivo de 4h30 ou mais, limita estas sessões a cerca de 3 horas, mesmo que isso dê 24 a 26 km. Se é a tua primeira maratona e só queres terminar, duas sessões chegam.
 
-- **Objetivo:** permitir a supercompensação.
-- **Frequência:** 1–2 dias após blocos intensos.
-- **Atividade:** 30–45 min de trote leve (zona 1) ou cross‑training de baixo impacto.
+## O ensaio geral, passo a passo
 
-## Erros Comuns
+**Na véspera:** jantar com os hidratos que planeias para a prova e tudo preparado à noite.
 
-1. **Sobrecarga Excessiva:** Aumentar o volume de longos sem reduzir a intensidade dos blocos pode levar à fadiga crónica e lesões musculares.
-2. **Falta de Recuperação:** Não incluir dias de recuperação ativa impede a supercompensação e aumenta o risco de overtraining.
-3. **Falta de Variedade:** Repetir o mesmo padrão de intensidade (ex.: apenas longos) impede o desenvolvimento de todas as capacidades exigidas na maratona.
-4. **Ignorar Feedback Fisiológico:** Não ajustar a carga com base em variáveis como FC, lactato ou sensação de esforço pode resultar em adaptações sub‑ótimas.
+**No dia:**
 
-## Protocolo/Conclusão
+1. Acorda à hora a que vais acordar e come o pequeno-almoço da prova.
+2. Usa as sapatilhas, as meias e a roupa da maratona, já com alguns treinos feitos.
+3. Escolhe um percurso com perfil parecido.
+4. Começa mesmo devagar nos 8 km fáceis.
+5. Nos 16 km, trava nos primeiros dois. Devem parecer fáceis demais.
+6. Toma os géis e a água às horas que planeaste.
 
-A simulação da maratona em treino exige uma abordagem estruturada em blocos. Um programa típico de 12 semanas pode ser organizado da seguinte forma:
+### Treina a comida
 
-| Semana | Bloco L | Bloco T | Bloco I | Recuperação |
-|--------|---------|---------|---------|-------------|
-| 1–4    | 20 km, 60 % FC | 8 km, 85 % FC | 4 × 3 min, 90 % FC | 2 dias leves |
-| 5–8    | 24 km, 65 % FC | 10 km, 90 % FC | 5 × 3 min, 95 % FC | 2 dias leves |
-| 9–12   | 30 km, 70 % FC | 12 km, 90 % FC | 4 × 3 min, 100 % FC | 2 dias leves |
+O intestino adapta-se à ingestão de hidratos durante o exercício, embora ainda não haja estudos que definam o tempo ideal de treino (Jeukendrup, 2017). Começa com cerca de 30 g por hora e sobe até ao valor da prova, se tolerares. No ensaio de 2h49, 30 g por hora são cerca de 85 g no total. A 60 g por hora, são cerca de 170 g. Vê como progredir em [treinar o intestino](/blog/gut-training-estomago-corrida-longa).
 
-Ao final do 12.º ciclo, o atleta deve ser capaz de correr 32–35 km a 85–90 % FC máxima, mantendo ritmo estável e tolerância ao lactato. Este protocolo, fundamentado na literatura (Seiler, 2010; Laursen, 2010; Buchheit & Laursen, 2013; Bompa & Buzzichelli, 2018), oferece uma base sólida para a preparação de maratonistas que desejam simular a prova em treino.
+## Como interpretar o resultado
 
+| O que aconteceu | O que te diz |
+|---|---|
+| Aguentaste o ritmo com esforço controlado | Objetivo realista |
+| Aguentaste, mas os últimos 4 km foram uma luta | Sai 5 s/km mais lento na primeira metade |
+| Perdeste ritmo em duas sessões diferentes | Ajusta o objetivo em 10 a 15 s/km |
+| Problemas de estômago | Muda a dose ou o produto e repete num longo fácil |
+| Bolhas ou fricção | Resolve já, não na semana da prova |
+
+São critérios de treino, não regras validadas. Para teres noção da escala, 15 segundos por quilómetro são mais de 10 minutos no fim da maratona.
+
+Desconta o calor. Um ensaio a 25 °C não diz o que vales numa manhã fresca.
+
+## E depois do ensaio?
+
+Descansa ou corre muito fácil durante três a quatro dias. A seguir vem a redução de carga. Em cerca de 158 mil maratonistas amadores, reduções de três semanas, cumpridas de forma disciplinada, associaram-se a tempos mais rápidos do que reduções curtas ou irregulares (Smyth & Lawlor, 2021). Nessa fase, 2 × 3 km a ritmo de maratona, uma vez por semana, bastam. Lê o guia do [taper da maratona](/blog/taper-maratona-semana-final).
+
+## Erros comuns
+
+1. **Transformar o ensaio numa prova.** Se acabas de rastos, gastaste no treino o que era para o dia.
+2. **Fazer todos os longos a ritmo de maratona.** Não recuperas entre eles.
+3. **Marcar a sessão maior a duas semanas da prova.**
+4. **Testar tudo menos a comida.**
+5. **Treinar a um ritmo de sonho.** Usa uma prova recente de 10 km ou de meia maratona para definires o objetivo.
+6. **Insistir com dor.** Se a passada muda, para. Nenhum ensaio vale uma lesão a um mês da prova.
+
+## Em resumo
+
+Quatro sessões, blocos a crescer de 8 para 16 km, comida testada e a última a quatro semanas da partida. Se queres o plano completo onde isto encaixa, vê o [plano de maratona sub-4](/blog/plano-treino-maratona-sub4).
 
 ## Referências Científicas
 
-1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276
-2. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x
-3. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle. Sports Medicine, 43(5), 313-338. https://doi.org/10.1007/s40279-013-0029-x
-4. Bompa, T. O., & Buzzichelli, C. (2018). Periodization: Theory and Methodology of Training (6th ed.). Human Kinetics.
+1. Doherty, C., Keogh, A., Davenport, J., Lawlor, A., Smyth, B., & Caulfield, B. (2020). An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression. *Journal of Science and Medicine in Sport*, 23(2), 182–188. https://doi.org/10.1016/j.jsams.2019.09.013
+2. Jeukendrup, A. E. (2017). Training the gut for athletes. *Sports Medicine*, 47(Suppl 1), 101–110. https://doi.org/10.1007/s40279-017-0690-6
+3. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*. https://doi.org/10.3233/JSA-170205
+4. Smyth, B. (2021). How recreational marathon runners hit the wall: a large-scale data analysis of late-race pacing collapse in the marathon. *PLOS ONE*, 16(5), e0251513. https://doi.org/10.1371/journal.pone.0251513
+5. Smyth, B., & Lawlor, A. (2021). Longer disciplined tapers improve marathon performance for recreational runners. *Frontiers in Sports and Active Living*, 3, 735220. https://doi.org/10.3389/fspor.2021.735220
+6. Smyth, B., Maunder, E., Meyler, S., Hunter, B., & Muniz-Pumares, D. (2022). Decoupling of internal and external workload during a marathon: an analysis of durability in 82,303 recreational runners. *Sports Medicine*, 52(9), 2283–2295. https://doi.org/10.1007/s40279-022-01680-5

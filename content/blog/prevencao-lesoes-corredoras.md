@@ -2,81 +2,113 @@
 title: "Prevenção de Lesões em Corredoras"
 date: '2026-09-23'
 category: "Lesões"
-excerpt: "A prevenção de lesões em corredoras passa por força, energia suficiente e atenção ao ciclo. Vê as estratégias com base científica."
+excerpt: "A prevenção de lesões em corredoras passa por carga bem gerida, energia suficiente e força. Vê o que diz a evidência e os sinais de alarme a respeitar."
 keyword: "prevenção de lesões corredoras"
 keywords: ["lesões em mulheres corredoras", "corredoras", "prevenir lesões"]
 readTime: 5
 faqs:
-  - q: "Como saber se o aumento de volume semanal está seguro?"
-    a: "Verifica se a dor não ultrapassa 3 no RPE de esforço. Se a dor persistir, reduza o volume em 10–15 %."
-  - q: "Qual a frequência ideal de treino de força para corredoras?"
-    a: "Dois dias por semana, separados por pelo menos 48 h de corrida intensa, são suficientes para manter a força muscular sem sobrecarga."
-  - q: "O que fazer se sentir dor na região do joelho após um dia de corrida?"
-    a: "Aplica gelo, eleva a perna e faz alongamento leve. Se a dor persistir por mais de 48 h, consulta um fisioterapeuta especializado em corrida."
+  - q: "As mulheres lesionam-se mais a correr do que os homens?"
+    a: "Não há uma resposta única. Os fatores com melhor suporte, como lesões anteriores e saltos bruscos de carga, aplicam-se a toda a gente. O que muda nas corredoras é sobretudo a atenção à saúde hormonal e à energia disponível."
+  - q: "Devo treinar de forma diferente em cada fase do ciclo?"
+    a: "Não há evidência para um plano rígido. Em média, os efeitos do ciclo no rendimento são triviais a pequenos e variam muito entre mulheres. Regista o teu ciclo e ajusta o treino ao que sentes."
+  - q: "É normal perder a menstruação por treinar muito?"
+    a: "Não. É um sinal de alerta de que podes estar a comer pouco para o treino que fazes, com risco para os ossos. Marca consulta com o teu médico, mesmo que te sintas bem."
 ---
 
-A prevenção de lesões em corredoras envolve a combinação de carga controlada, fortalecimento muscular específico e correção de desequilíbrios biomecânicos. Se implementares um plano equilibrado, reduzirás significativamente o risco de dor e interrupções no teu treino.
+A prevenção de lesões em corredoras assenta nas mesmas bases que a de qualquer corredor: carga que sobe com critério, recuperação e força. Há, no entanto, um ponto que merece atenção especial e que muitas vezes é ignorado: ter energia suficiente e um ciclo menstrual saudável.
 
-Corredoras que correm mais de 30 km por semana têm quase o dobro de probabilidade de sofrerem lesões comparadas com quem corre menos de 20 km. A maioria das lesões está ligada a sobrecarga, desequilíbrios musculares e falhas na técnica. Por isso, a prevenção não é apenas um complemento, mas uma parte central da rotina.
+Nenhum plano elimina o risco. O objetivo é reduzir o que depende de ti e reagir cedo ao resto.
 
-## Base Científica
+## O que aumenta o risco
 
-Os estudos de van Gent et al. (2007) identificam que 30 % das corredoras apresentam lesões nas extremidades inferiores, sendo que a carga semanal e o volume acumulado são fatores decisivos. Lopes et al. (2012) confirmam que tendinite do Aquiles, síndrome da banda iliotibial e lesões na região do joelho são as mais frequentes, associadas a desequilíbrios entre perna e tronco e a um padrão de corrida pouco eficiente.
+Na revisão de Hulme et al. (2017), o historial de lesões foi o fator que mais claramente se associou a novas lesões. Muitos outros fatores estudados deram resultados inconsistentes. A mesma revisão associou a ausência ou irregularidade da menstruação a maior risco de fratura de stress.
 
-A biomecânica desempenha um papel crítico: Ceyssens et al. (2019) demonstram que uma maior carga de impacto e uma menor amplitude de flexão do joelho durante a aterragem aumentam o risco de lesões. Já Gabbett (2016) alerta que a sobrecarga de volume sem recuperação adequada gera um paradoxo de treino‑prevenção, onde mais treino pode levar a mais lesões.
+Duas conclusões práticas:
 
-## Aplicação Prática
+- Se já te lesionaste, a tua margem de erro é menor. Progride mais devagar.
+- A saúde menstrual faz parte da prevenção de lesões. Não é um assunto à parte.
 
-### 1. Planeamento da Carga
-- **Volume semanal**: 1,5–2 % de aumento semanal. Exemplo: se corres 30 km, não ultrapasses 30,45 km na próxima semana.
-- **Densidade de treino**: 70 % de sessões de baixa intensidade, 20 % de sessões de média intensidade (tempo) e 10 % de sessões de alta intensidade (intervalos).
-- **Descanso**: 1–2 dias sem corrida por semana; alterna com treino de força.
+## Pilar 1: carga sem saltos
 
-### 2. Treino de Força Específico
-| Exercício | Repetições | Séries | Descanso |
-|-----------|------------|--------|----------|
-| Agachamento com peso corporal | 12–15 | 3 | 90 s |
-| Levantamento terra com halteres | 10–12 | 3 | 90 s |
-| Elevação de tronco (prancha lateral) | 30 s | 3 | 60 s |
-| Extensão de joelho em banco | 15–20 | 3 | 60 s |
+Num estudo com mais de 5000 corredores, a comparação do volume de uma semana para a outra não se associou às lesões. O que se associou foi fazer **uma corrida mais longa do que o habitual**: ultrapassar em mais de 10 % a corrida mais longa dos 30 dias anteriores aumentou o risco de lesão por sobrecarga (Frandsen et al., 2025).
 
-Foca na estabilização do quadril: exercícios de abdução e rotação externa (clamshell, hip thrust) reduzem a sobrecarga na banda iliotibial.
+Aplica assim:
 
-### 3. Correção de Técnica
-- **Frequência de passos**: 180–190 passos/min. Usa um cronómetro ou app confiável.
-- **Aterragem**: tenta aterrizar na região média da perna, evitando impacto excessivo no calço (perna).
-- **Postura**: tronco ligeiramente inclinado para a frente, ombros relaxados e braços a 90°.
+- Olha para a tua corrida mais longa do último mês antes de decidires a próxima. Se foi de 12 km, fica por volta dos 13 km.
+- Não juntes mais quilómetros, mais séries e sapatilhas novas na mesma semana.
+- Depois de férias, doença ou paragem, recomeça abaixo de onde ficaste.
 
-### 4. Recuperação Ativa
-- **Alongamento dinâmico** antes da corrida: balanço de pernas, rotações de tronco.
-- **Massagem miofascial** (roll) após a corrida, focando em glúteos e quadríceps.
-- **Sono**: 7–8 h por noite; qualidade superior a quantidade.
+O estudo é observacional e mostra associações, não causas. Mesmo assim, evitar picos é um conselho de baixo custo. Vê mais em [progressão de volume e a regra dos 10 %](/blog/progressao-volume-regra-10-porcento).
 
-## Erros Comuns
+## Pilar 2: energia suficiente
 
-1. **Aumento de volume excessivo**: saltar de 10 km para 20 km numa semana aumenta a taxa de lesões em 35 % (van Gent et al., 2007).
-2. **Falta de fortalecimento**: 40 % das corredoras não realizam exercícios de estabilidade de quadril, elevando o risco de síndrome da banda iliotibial (Lopes et al., 2012).
-3. **Ignorar sinais de fadiga**: continuar a correr com dor pode transformar uma lesão aguda numa crónica, exigindo meses de recuperação.
-4. **Padrão de corrida inadequado**: aterragem excessiva no calço (perna) aumenta a carga na articulação do joelho, favorecendo tendinite.
+Este é o ponto que mais corredoras descobrem tarde. Quando comes pouco para o treino que fazes, de propósito ou sem dar por isso, o corpo poupa onde não devia. O consenso do Comité Olímpico Internacional sobre a deficiência energética relativa no desporto (REDs) descreve efeitos nas hormonas, nos ossos, na imunidade e no rendimento (Mountjoy et al., 2023).
 
-## Protocolo/Conclusão
+Vigia estes sinais:
 
-1. **Avaliação inicial**: mede a frequência de passos, a amplitude de flexão do joelho e a força de quadril com dinamometria manual.
-2. **Plano de carga**: segue o modelo 70/20/10, ajustando semanalmente com base na sensação de esforço (RPE 4–6).
-3. **Treino de força**: 2×/semana, com foco em quadril e core.
-4. **Correção técnica**: sessões de 15 min 2×/semana, usando vídeo ou feedback de treinador.
-5. **Recuperação**: 1 dia de corrida leve + 1 dia de descanso ativo por semana.
-6. **Monitorização**: regista volume, intensidade e dor em diário; revisa a cada 4 semanas.
+- menstruação irregular, muito espaçada ou ausente;
+- cansaço que não passa com dias leves;
+- lesões ósseas ou lesões que se repetem;
+- infeções frequentes, sono pior, irritabilidade.
 
-Seguindo este protocolo, as corredoras reduzem o risco de lesões em até 50 % (van Gent et al., 2007; Ceyssens et al., 2019). A prevenção não é um luxo, mas uma exigência para quem pretende evoluir sem interrupções.
+A falta da menstruação **não é um sinal de boa forma**. Se usas contraceção hormonal, as hemorragias podem não refletir o teu ciclo natural, e por isso repara ainda mais nos outros sinais. Em qualquer destes casos, fala com o teu médico. Lê também [RED-S e disponibilidade energética](/blog/red-s-disponibilidade-energetica-corredores).
 
+As corredoras têm ainda maior risco de défice de ferro, sobretudo com menstruações abundantes. Não tomes suplementos às cegas: pede análises. Explicamos em [ferro e anemia nos corredores](/blog/ferro-anemia-corredores).
+
+## Pilar 3: força
+
+Numa meta-análise de ensaios em vários desportos, o treino de força reduziu as lesões desportivas para menos de um terço (Lauersen et al., 2014). A maioria desses estudos não foi feita com corredores de estrada.
+
+Na corrida, o resultado é menos claro. Num ensaio com 720 inscritos na Maratona de Nova Iorque, um programa autoguiado de 12 semanas, com core, anca e quadricípites, não reduziu as lesões por sobrecarga que impediram a participação. A adesão foi baixa (Toresdahl et al., 2020).
+
+Ou seja, a força é uma boa aposta, mas não um seguro. Um exemplo simples, duas vezes por semana:
+
+| Exercício | Séries × repetições |
+|---|---|
+| Agachamento ou sentar e levantar com carga | 3 × 8–10 |
+| Peso morto romeno | 3 × 8–10 |
+| Elevação de calcanhar a uma perna | 3 × 10–12 |
+| Ponte de glúteos a uma perna | 3 × 8–10 |
+| Prancha lateral | 3 × 20–30 s |
+
+Começa com uma carga que controles bem e aumenta aos poucos. Se sentes dor, reduz ou pede ajuda a um fisioterapeuta.
+
+## E o ciclo menstrual?
+
+A meta-análise de McNulty et al. (2020) concluiu que os efeitos das fases do ciclo no rendimento são, em média, triviais a pequenos, com grande variação entre mulheres. Não há base para planos rígidos por fases.
+
+O mais útil é registares o ciclo, o sono e a forma como te sentes durante alguns meses. Se há dias que te custam sempre mais, adapta a sessão sem culpa. Dores menstruais que te obrigam a parar ou hemorragias muito abundantes merecem consulta. Mais em [corrida e ciclo menstrual](/blog/corrida-ciclo-menstrual-adaptar-treino-fases).
+
+## Gravidez, pós-parto e menopausa
+
+São fases que mudam a tolerância à carga e pedem acompanhamento próprio. No pós-parto, perdas de urina, sensação de peso na zona pélvica ou dor a correr são motivos para procurar um médico ou um fisioterapeuta do pavimento pélvico, e não para apertar os dentes. Vê [corrida na gravidez e regresso pós-parto](/blog/corrida-gravidez-retorno-pos-parto).
+
+## Como reagir a uma dor
+
+- **Dor ligeira**, que não aumenta a correr e desaparece até ao dia seguinte: reduz um pouco a carga e vigia.
+- **Dor que sobe durante a corrida** ou altera a tua passada: para nesse dia.
+- **Dor que dura mais de uma a duas semanas**, apesar de carga reduzida: marca consulta.
+
+**Para de correr e procura um médico** se tens dor num ponto preciso do osso, dor em repouso ou à noite, dor ao saltar ao pé-coxinho, ou dor profunda na virilha ou na anca, sobretudo com ciclos irregulares. Pode ser uma fratura de stress.
+
+## Lista para cada semana
+
+1. A corrida longa está próxima da mais longa do último mês?
+2. Fiz as duas sessões de força?
+3. Comi o suficiente nos dias mais duros?
+4. Dormi bem na maior parte das noites?
+5. Há alguma dor a subir?
+6. O meu ciclo está como de costume?
+
+## Em resumo
+
+Evita saltos de carga, come à altura do treino, faz força e leva a sério as alterações do ciclo. Não há protocolo que garanta zero lesões, mas estes hábitos são os que mais dependem de ti.
 
 ## Referências Científicas
 
-1. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners. British Journal of Sports Medicine, 41(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548
-
-2. Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? Sports Medicine, 42(10), 891-905. https://doi.org/10.1007/BF03262301
-
-3. Ceyssens, L., Vanelderen, R., Barton, C., Malliaras, P., & Dingenen, B. (2019). Biomechanical risk factors associated with running-related injuries: A systematic review. Sports Medicine, 49(7), 1095-1115. https://doi.org/10.1007/s40279-019-01110-z
-
-4. Gabbett, T. J. (2016). The training-injury prevention paradox: should athletes be training smarter and harder? British Journal of Sports Medicine, 50(5), 273-280. https://doi.org/10.1136/bjsports-2015-095788
+1. Hulme, A., Nielsen, R. O., Timpka, T., Verhagen, E., & Finch, C. F. (2017). Risk and protective factors for middle- and long-distance running-related injury. *Sports Medicine*, 47(5), 869–886. https://doi.org/10.1007/s40279-016-0636-4
+2. Frandsen, J. S. B., Hulme, A., Parner, E. T., et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380
+3. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+4. McNulty, K. L., Elliott-Sale, K. J., Dolan, E., Swinton, P. A., Ansdell, P., Goodall, S., Thomas, K., & Hicks, K. M. (2020). The effects of menstrual cycle phase on exercise performance in eumenorrheic women: a systematic review and meta-analysis. *Sports Medicine*, 50(10), 1813–1827. https://doi.org/10.1007/s40279-020-01319-3
+5. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
+6. Toresdahl, B. G., McElheny, K., Metzl, J., Ammerman, B., Chang, B., & Kinderknecht, J. (2020). A randomized study of a strength training program to prevent injuries in runners of the New York City Marathon. *Sports Health*, 12(1), 74–79. https://doi.org/10.1177/1941738119877180

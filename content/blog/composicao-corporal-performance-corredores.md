@@ -48,7 +48,7 @@ Por último, comparar a composição corporal entre atletas diferentes ignora qu
 
 ## Protocolo / Conclusão
 
-Para a maioria dos corredores, a recomendação prática é: priorizar a consistência de treino e a saúde hormonal e óssea acima de qualquer meta de peso específica. Se pretendes explorar a relação entre composição corporal e performance, fá-lo de forma gradual (défices calóricos ligeiros, na ordem de 300-500 kcal/dia, como orientação prática), fora de picos de treino, com acompanhamento nutricional, e sempre monitorizando marcadores funcionais de saúde. A pergunta a fazer não é "quanto mais leve posso ficar", mas "qual é a composição corporal mais leve que ainda me permite treinar com consistência, recuperar bem e manter-me saudável durante anos" — porque a performance de longo prazo depende mais de anos de treino ininterrupto do que de qualquer otimização pontual de peso.
+Para a maioria dos corredores, a recomendação prática é: priorizar a consistência de treino e a saúde hormonal e óssea acima de qualquer meta de peso específica. Se pretendes explorar a relação entre composição corporal e performance, fá-lo de forma gradual, fora de picos de treino, sempre com acompanhamento de um nutricionista ou médico, e sempre monitorizando marcadores funcionais de saúde. A pergunta a fazer não é "quanto mais leve posso ficar", mas "qual é a composição corporal mais leve que ainda me permite treinar com consistência, recuperar bem e manter-me saudável durante anos" — porque a performance de longo prazo depende mais de anos de treino ininterrupto do que de qualquer otimização pontual de peso.
 
 ## Referências Científicas
 

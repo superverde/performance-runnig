@@ -1,81 +1,95 @@
 ---
-title: "Nitratos e Sumo de Beterraba: Quanto Melhoram Mesmo a Economia de Corrida"
+title: "Nitratos e Sumo de Beterraba: O Que Fazem à Economia de Corrida"
 date: '2026-09-08'
 category: "Nutrição"
-excerpt: "O sumo de beterraba, rico em nitratos, melhora a economia de corrida em 2 a 4%. Vê a dose, quando o tomar antes da prova e quem beneficia mais."
+excerpt: "O sumo de beterraba, rico em nitratos, pode melhorar a economia de corrida, mas nem todos respondem. Vê a dose do consenso, o timing e os cuidados a ter."
 seoTitle: "Sumo de Beterraba: Quanto Melhora a Economia de Corrida"
 keyword: "sumo de beterraba"
 keywords: ["nitratos e corrida", "beterraba desporto", "nitratos economia de corrida"]
 readTime: 5
 faqs:
-  - q: "Quais são os efeitos colaterais mais comuns da suplementação com sumo de beterraba?"
-    a: "A ingestão excessiva pode causar náuseas, diarréia e, em casos raros, hiponatremia se não houver hidratação adequada."
-  - q: "É seguro usar beterraba em atletas com hipertensão?"
-    a: "Sim, a vasodilatação pode ajudar a controlar a pressão arterial, mas deve ser feita sob supervisão médica e com monitorização contínua."
-  - q: "Posso substituir o sumo de beterraba por outros alimentos ricos em nitrato?"
-    a: "Sim, espinafre, rúcula e alface roxa também contêm nitrato, mas a concentração em beterraba é mais elevada, facilitando a dosagem controlada."
+  - q: "Quanto nitrato devo tomar e quando?"
+    a: "O consenso do Comité Olímpico Internacional aponta para 5 a 9 mmol de nitrato, ou seja, 310 a 560 mg, com efeito agudo cerca de 2 a 3 horas depois. Conta o nitrato indicado no rótulo e não apenas os mililitros de sumo."
+  - q: "O sumo de beterraba tem efeitos indesejáveis?"
+    a: "A urina e as fezes podem ficar avermelhadas, o que é inofensivo. Algumas pessoas sentem desconforto digestivo, e por isso deves testá-lo em treino antes de o usares numa prova."
+  - q: "Posso tomar se tiver tensão alta ou fizer medicação?"
+    a: "Fala primeiro com o teu médico. O óxido nítrico dilata os vasos e pode somar-se ao efeito de medicamentos para a tensão ou para o coração. O sumo não substitui nenhum tratamento."
 ---
 
-Os nitratos e o sumo de beterraba melhoram a economia de corrida em torno de 2 – 4 % em distâncias de 10 km a maratona, o que se traduz em 1 – 2 minutos de ganho de tempo em provas de 42 km.  
+O sumo de beterraba é um dos poucos suplementos com evidência razoável em esforços de resistência. O nitrato que contém pode reduzir o oxigénio que gastas para correr a um dado ritmo submáximo. Não é um atalho: o efeito varia de pessoa para pessoa, parece mais difícil de obter em atletas muito treinados e não se converte, de forma automática, em minutos ganhos na maratona.
 
-O ganho deriva principalmente da redução da carga de oxigénio necessária para produzir a mesma quantidade de ATP, graças ao aumento da eficiência da mitocondria e à diminuição da pressão arterial durante o exercício.  
+## Como atua o nitrato
 
-A seguir, detalho a base científica, a aplicação prática, os erros mais comuns e um protocolo de uso que pode ser integrado ao regime de preparação de corredores de elite e amadores.  
+Quando bebes sumo de beterraba, parte do nitrato é transformada em nitrito pelas bactérias da boca e, depois, em óxido nítrico. Este gás participa na dilatação dos vasos sanguíneos e no funcionamento do músculo.
 
-## Base Científica  
+O efeito que interessa a um corredor é descrito na revisão de Jones (2014): a suplementação com nitrato reduz o custo de oxigénio do exercício submáximo. Na prática, isto é uma melhoria da economia de corrida, um dos fatores que determinam o ritmo que consegues manter. Vê os restantes em [economia de corrida: fatores determinantes](/blog/economia-corrida-fatores-determinantes).
 
-Os nitratos (NO₃⁻) presentes na beterraba são convertidos em nitritos (NO₂⁻) na saliva e, posteriormente, em óxido nítrico (NO). O NO atua como vasodilatador, reduzindo a resistência vascular periférica e, consequentemente, a pressão arterial sistêmica. Estudos de **Jones (2014)** mostraram que a ingestão de 6 g de nitrato em forma de sumo de beterraba 2 h antes da corrida diminui a frequência cardíaca em 10 – 15 % a 70 % da FCmáx, mantendo a mesma velocidade.  
+## Quanto podes esperar
 
-Além da vasodilatação, o NO estimula a produção de ATP por via oxidativa, aumentando a eficiência do consumo de oxigénio. Isso se traduz numa economia de 2 – 4 % em distâncias entre 10 km e 42 km. A literatura de **Jeukendrup (2014)** destaca que a suplementação de nitratos complementa a estratégia de hidratos de carbono, permitindo a manutenção de glicose sérica mais estável e reduzindo a necessidade de ingestão de hidratos de carbono durante a prova.  
+Aqui convém ter cuidado com as promessas. O consenso do Comité Olímpico Internacional (COI) sobre suplementos inclui os nitratos no pequeno grupo com boa evidência, ao lado da cafeína e da creatina, mas sublinha que o benefício depende do tipo de esforço e que os ganhos parecem mais difíceis de obter em atletas muito treinados (Maughan et al., 2018).
 
-A segurança a longo prazo ainda está em investigação, mas estudos de 6 meses de suplementação de beterraba não revelaram efeitos adversos significativos em atletas saudáveis.  
+Três ideias ajudam a manter as expectativas no sítio:
 
-## Aplicação Prática  
+- **Economia não é tempo de prova.** Gastar um pouco menos de oxigénio a um ritmo fixo não significa cortar a mesma percentagem ao teu tempo final.
+- **Há quem não sinta nada.** A ausência de efeito não quer dizer que fizeste algo mal.
+- **O suplemento vem no fim da lista.** Treino consistente, sono e hidratos de carbono suficientes pesam muito mais.
 
-### 1. Quantidade e Timing  
-- **Dose**: 6 g de nitrato por dia, equivalente a 250 ml de sumo de beterraba concentrado (≈ 12 g de beterraba fresca).  
-- **Frequência**: 3 dias antes da prova, 1 dia antes e 1 h antes do início.  
-- **Formato**: Sumo fresco ou concentrado em pó, misturado a água ou chá verde.  
+## Dose e timing
 
-### 2. Integração com a Estratégia de Hidratos de carbono  
-- **Pré‑corrida**: 60 min antes da prova, consumir 0,5 g kg⁻¹ de hidratos de carbono (p. ex., 30 g de gel de glicose).  
-- **Durante a prova**: Se a distância for > 30 km, ingerir 30 g h⁻¹ de hidratos de carbono.  
-- **Hidratação**: Manter 0,5 l h⁻¹ de líquido isotônico, ajustado conforme a temperatura e suor.  
+O COI refere que os benefícios agudos surgem normalmente 2 a 3 horas depois de uma dose de **5 a 9 mmol de nitrato, isto é, 310 a 560 mg**. Tomas prolongadas, de mais de três dias, também parecem benéficas (Maughan et al., 2018).
 
-### 3. Monitorização  
-- **Frequência cardíaca**: Registar FC média em 10 km e 20 km para avaliar a economia.  
-- **Percepção de esforço**: Escala Borg 6–20; uma redução de 1–2 pontos indica benefício.  
-- **Tempo de prova**: Comparar com sessões sem suplementação.  
+Repara na unidade: são **miligramas**. Se leres recomendações de vários gramas de nitrato por dia, desconfia, porque estão muito acima do intervalo estudado. Mais dose não é sinónimo de mais efeito.
 
-### 4. Exemplos de Protocolos  
+A quantidade de nitrato varia muito entre produtos e entre beterrabas. Por isso:
 
-| Dia | Atividade | Suplemento | Observação |
-|-----|-----------|------------|------------|
-| 3 | Treino longo (15 km) | 250 ml Sumo | Avaliar FC e percepção de esforço |
-| 2 | Treino de velocidade (8 × 400 m) | 250 ml Sumo | Monitorizar lactato basal |
-| 1 | Treino leve (5 km) | 250 ml Sumo | Evitar sobrecarga |
-| 0 | Corrida | 250 ml Sumo 1 h antes | Manter hidratação adequada |
+1. Escolhe um produto que indique o **teor de nitrato por dose** no rótulo.
+2. Não faças a conta pelos mililitros de sumo nem pelo peso da beterraba.
+3. Se o rótulo só disser «extrato de beterraba», sem teor, não sabes o que estás a tomar.
 
-## Erros Comuns  
+## Como testar em treino
 
-1. **Dosagem excessiva**: Ingerir > 10 g dia pode causar náuseas e diarréia, prejudicando a performance.  
-2. **Ignorar a hidratação**: A suplementação de nitratos aumenta a vasodilatação; se a hidratação for insuficiente, pode ocorrer hipotensão.  
-3. **Substituir os hidratos de carbono**: Embora a economia de oxigénio seja real, a ingestão de hidratos de carbono continua essencial para manter os níveis de glicose sérica, especialmente em provas de > 30 km.  
-4. **Não testar antes da competição**: Cada atleta reage de forma diferente; testar em treinos longos evita surpresas no dia da prova.  
+| Passo | O que fazer |
+|---|---|
+| Escolher a sessão | Um treino a ritmo controlado que repitas com frequência |
+| Tomar | Uma dose dentro do intervalo, 2 a 3 horas antes |
+| Observar | Conforto digestivo, perceção de esforço e frequência cardíaca ao mesmo ritmo |
+| Repetir | Noutra semana, em condições parecidas, com e sem sumo |
+| Decidir | Só levar para a prova se o estômago tolerar bem |
 
-## Protocolo/Conclusão  
+Uma diferença pequena de um dia para o outro pode dever-se ao calor, ao sono ou ao cansaço. Não tires conclusões de uma única sessão.
 
-Para corredores que procuram otimizar a economia de corrida, a suplementação com nitratos via sumo de beterraba é uma estratégia eficaz, com benefícios comprovados de 2 – 4 % na eficiência de oxigénio. A dose recomendada (6 g dia) aplicada 2 h antes da prova, combinada com a ingestão adequada de hidratos de carbono e hidratação, resulta em ganhos de 1 – 2 minutos em maratonas.  
+## No dia da prova
 
-A prática deve ser sempre acompanhada de monitorização individualizada, ajustando a dose e o timing conforme a resposta fisiológica. Quando incorporada corretamente, a beterraba torna‑se um aliado valioso no arsenal de preparação de corredores de elite e de quem pretende melhorar a performance em distâncias de longa duração.  
+Se testaste e correu bem, toma a mesma dose, do mesmo produto, à mesma distância da partida. Uma prova às 9h obriga a tomá-lo entre as 6h e as 7h, e isso tem de encaixar no pequeno-almoço.
 
+O sumo não substitui os hidratos de carbono. Para esforços com mais de 60 minutos, a posição conjunta do American College of Sports Medicine aponta para 1 a 4 g de hidratos por kg de peso, 1 a 4 horas antes (Thomas et al., 2016). Vê como organizar a manhã na [rotina do dia de prova](/blog/dia-de-prova-maratona-rotina).
 
-## Referências Científicas  
+## Cuidados
 
-Jones, A. M. (2014). Dietary nitrate supplementation and exercise performance. Sports Medicine, 44(Suppl 1), S35-S45. https://doi.org/10.1007/s40279-014-0149-y  
+- **Cor da urina e das fezes.** Podem ficar avermelhadas, o que é inofensivo. Se a cor persistir vários dias depois de parares, ou se não comeste beterraba, procura um médico.
+- **Elixir bucal antissético.** Pode reduzir o efeito, porque elimina bactérias que convertem o nitrato.
+- **Estômago.** O sumo concentrado não cai bem a toda a gente, sobretudo antes de correr depressa.
+- **Saúde.** Se tens tensão baixa, doença cardíaca ou renal, historial de pedras nos rins, se estás grávida ou se tomas medicação para a tensão ou para o coração, fala com o teu médico antes de suplementar.
 
-Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Medicine, 44(Suppl 1), 25-33. https://doi.org/10.1007/s40279-014-0148-z  
+Tonturas, sensação de desmaio, dor no peito ou falta de ar anormal não são «efeitos do sumo» a tolerar: para e pede ajuda médica.
 
-Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. Medicine & Science in Sports & Exercise, 48(3), 543-568. https://doi.org/10.1249/MSS.0000000000000852  
+## E os alimentos?
 
-Maughan, R. J., & Shirreffs, S. M. (2010). Dehydration and rehydration in competitive sport. Scandinavian Journal of Medicine & Science in Sports, 20(s3), 40-47. https://doi.org/10.1111/j.1600-0838.2010.01207.x
+A beterraba não é a única fonte. Vegetais de folha verde, como o espinafre e a rúcula, também são ricos em nitrato. Comê-los com regularidade faz sentido pela qualidade da alimentação, mas é difícil controlar a dose exata, e é por isso que os produtos com teor declarado são mais práticos quando queres testar o efeito em corrida.
+
+## Erros comuns
+
+- **Estrear o sumo na prova.** É a forma mais fácil de acabar com problemas de estômago.
+- **Tomar mesmo antes da partida.** O efeito agudo descrito surge horas depois.
+- **Exagerar na dose.** Não há razão para ir acima do intervalo do consenso.
+- **Esperar que compense mau treino ou más noites.** Não compensa.
+
+## Em resumo
+
+O nitrato pode melhorar ligeiramente a economia de corrida, com uma dose de 310 a 560 mg tomada 2 a 3 horas antes. Testa em treino, regista a tua resposta e mantém-no no lugar certo: um detalhe, depois de tudo o resto estar feito. Para veres como se compara com outras opções, lê [suplementos com evidência real](/blog/suplementos-com-evidencia-real).
+
+## Referências Científicas
+
+1. Jones, A. M. (2014). Dietary nitrate supplementation and exercise performance. *Sports Medicine*, 44(S1), 35–45. https://doi.org/10.1007/s40279-014-0149-y
+2. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027
+3. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
