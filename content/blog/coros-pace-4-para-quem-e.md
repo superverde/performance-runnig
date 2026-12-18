@@ -1,6 +1,6 @@
 ---
 title: 'COROS Pace 4: Para Quem É e Para Que Serve'
-date: 'PENDENTE'
+date: '2026-12-18'
 category: Equipamento
 excerpt: "O COROS Pace 4 pesa 32 g com bracelete de nylon e tem ecrã AMOLED e GPS de dupla frequência. Vê para quem serve e como tirar partido dos dados."
 seoTitle: 'COROS Pace 4: Para Quem É e Para Que Serve'

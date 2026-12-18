@@ -1,6 +1,6 @@
 ---
 title: "Método Corrida-Caminhada: O Que a Ciência Diz Para Principiantes e Maratona"
-date: 'PENDENTE'
+date: '2026-12-18'
 category: "Treino"
 excerpt: "Alternar corrida e caminhada não é batota. Vê o que mostrou o ensaio na maratona, o que se sabe sobre progressão em principiantes e como aplicar o método."
 seoTitle: "Método Corrida-Caminhada: O Que Diz a Ciência"
