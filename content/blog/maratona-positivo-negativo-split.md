@@ -2,79 +2,103 @@
 title: "Positive vs Negative Split em Maratona: Qual é Mais Rápido?"
 date: '2026-09-06'
 category: "Treino"
-excerpt: "Positive vs negative split na maratona: qual é mais rápido? Vê o que mostram os dados de milhares de provas e como planear o teu ritmo."
+excerpt: "Positive vs negative split na maratona: qual é mais rápido? Vê o que mostram os dados de milhares de provas e como planear as tuas duas metades."
 keyword: "positive vs negative split"
 keywords: ["negative split maratona", "estratégia de ritmo", "split maratona"]
-readTime: 6
+readTime: 5
 faqs:
-  - q: "Qual é a diferença prática entre um positive e um negative split?"
-    a: "Um positive split tem a primeira metade mais rápida que a segunda, enquanto um negative split tem a segunda metade mais rápida. O negative split geralmente leva a tempos finais mais curtos."
-  - q: "É seguro tentar um negative split se não tenho experiência em maratona?"
-    a: "Sim, mas deve‑se começar com treinos de 10 km e 30 km em ritmo de negative split para treinar o corpo a manter a velocidade na segunda metade."
-  - q: "O negative split funciona igualmente para corredores de elite e amadores?"
-    a: "Para elite, a diferença pode ser de 10 s a 30 s, enquanto para amadores pode ser de 30 s a 1 min, mas a tendência permanece a mesma."
+  - q: "Qual é a diferença entre um positive e um negative split?"
+    a: "Num positive split, a primeira metade é mais rápida do que a segunda. Num negative split é ao contrário: a segunda metade é a mais rápida. Quando as duas metades são quase iguais, fala-se de even split ou ritmo regular."
+  - q: "O negative split é sempre mais rápido?"
+    a: "Não. Os melhores resultados associam-se a um ritmo regular. Um negative split ligeiro é um bom sinal, mas terminar muito mais rápido do que começaste costuma indicar que foste demasiado cauteloso na primeira metade."
+  - q: "Devo tentar um negative split na primeira maratona?"
+    a: "Aponta para um ritmo regular com uma saída contida. Se chegares ao km 32 com energia, acelera um pouco. É uma forma segura de acabar bem sem teres de planear uma segunda metade muito mais rápida."
 ---
 
-A resposta curta é: para a maioria dos corredores, um **negative split** (a segunda metade da prova mais rápida que a primeira) leva a tempos finais mais rápidos do que um positive split, porque permite um melhor controlo da fadiga e evita a sobrecarga prematura.
+Resposta curta: **nenhum dos extremos**. Os dados apontam para um ritmo regular, com as duas metades muito próximas, como a estratégia associada aos melhores resultados na maratona. Entre um *positive split* grande e um *negative split* ligeiro, ganha claramente o segundo. Mas correr a segunda metade muito mais depressa do que a primeira também não é o ideal: quer dizer que deixaste tempo na estrada.
 
-Quando se planifica a estratégia de ritmo, o objetivo principal é maximizar a eficiência metabólica ao longo dos 42,195 km, mantendo a velocidade média dentro dos limites fisiológicos que o atleta pode sustentar. Se a metade inicial for demasiado rápida, a reserva de glicogeno e a capacidade de manter a velocidade caem nos últimos 10 km, resultando num “fading” que pode custar até 30 s em provas de elite.
+## O que significa cada termo
 
-## Base Científica
+- ***Positive split***: a primeira metade é mais rápida do que a segunda.
+- ***Negative split***: a segunda metade é mais rápida do que a primeira.
+- ***Even split***: as duas metades são praticamente iguais.
 
-A fisiologia do corredor revela que a produção de ATP durante a corrida é sustentada por três fontes: fosfato de creatina, glicogeno muscular e glicose plasmática. Quando a velocidade ultrapassa o limiar anaeróbico, a produção de lactato aumenta, provocando uma diminuição do pH muscular e, consequentemente, uma redução da potência. Estudos de Seiler (2010) demonstram que a distribuição de intensidade (intensidade de treino versus volume) influencia diretamente a capacidade de manter ritmos próximos ao limiar, sendo o negative split uma extensão natural desse princípio.  
+Na prática, uma diferença de um minuto entre metades, numa maratona de 3 ou 4 horas, é quase um ritmo regular. O que interessa não é ficar de um ou de outro lado da linha, é o tamanho da diferença.
 
-Laursen (2010) argumenta que o treino de alta intensidade (HIIT) melhora a capacidade de tolerar lactato, mas se a primeira metade da prova for demasiado rápida, a acumulação de lactato pode ultrapassar a capacidade de remoção, resultando numa desaceleração no fim da prova. A pesquisa de Buchheit & Laursen (2013) reforça que a capacidade de recuperação entre esforços de alta intensidade determina a capacidade de manter ritmos consistentes.  
+## O que mostram os dados
 
-Por outro lado, a meta‑analise de Bosquet et al. (2007) mostra que o tapering (redução de volume e intensidade na última fase de preparação) melhora a performance em 5 % a 10 %, mas apenas se a carga de trabalho anterior não exceder o limiar anaeróbico de forma descontrolada. Isto indica que, para que o negative split seja eficaz, a primeira metade não pode ultrapassar a zona de “fatiga tolerável” durante a preparação.
+### Nos amadores
 
-## Aplicação Prática
+Numa análise de cerca de 1,7 milhões de participações de maratonistas amadores, Smyth (2018) encontrou dois padrões:
 
-### Estratégia de Ritmo
+- quem **começou muito mais rápido** do que o seu ritmo médio terminou, em média, com piores tempos e tinha maior probabilidade de quebrar na segunda metade;
+- quem **terminou muito mais rápido** do que o seu ritmo médio também tendeu a ter tempos piores, provavelmente por ter sido demasiado cauteloso no início.
 
-Para um atleta com tempo alvo de 3 h, a velocidade média necessária é de 4 min 12 s/km. Um plano de negative split pode distribuir os ritmos da seguinte forma:
+Os melhores tempos surgiram em quem começou perto do seu ritmo médio.
 
-| Fase | Distância | Ritmo alvo | Tempo acumulado |
-|------|-----------|------------|-----------------|
-| 1ª metade | 21,097 km | 4 min 15 s/km | 1 h 48 min |
-| 2ª metade | 21,097 km | 4 min 10 s/km | 1 h 52 min |
+O *positive split* é, ainda assim, o padrão mais comum. Em 91 929 resultados de 14 maratonas norte-americanas, homens e mulheres abrandaram em média na segunda metade, e os homens abrandaram mais (Deaner et al., 2015).
 
-A diferença de 5 s/km na segunda metade permite compensar o efeito de fadiga, mantendo a velocidade média final de 4 min 12 s/km.  
+### Na elite
 
-### Treino de Pacing
+Na análise dos recordes mundiais da maratona, a estratégia associada às melhores marcas foi um ritmo muito estável, com pouca variação entre parciais (Díaz et al., 2018). Nos recordes de 5000 e 10 000 m, o primeiro e o último quilómetro foram mais rápidos do que os do meio: ritmo regular com um sprint final, e não uma aceleração contínua (Tucker et al., 2006).
 
-- **Corrida de 10 km em ritmo de negative split**: 1 h 20 min (4 min 00 s/km), 2ª metade 1 min 30 s mais rápida que a primeira.  
-- **Intervalos de 5 km**: 2 × 5 km a 3 min 55 s/km, 1 min de recuperação.  
-- **Treino de longa distância**: 30 km em ritmo de 4 min 20 s/km, última metade 10 s mais rápida que a primeira.
+E a elite também erra. No Campeonato do Mundo feminino de maratona de 2009, as atletas que acabaram mais atrás escolheram velocidades iniciais que não conseguiram manter, enquanto as melhores começaram de forma mais contida (Renfree & St Clair Gibson, 2013).
 
-Esses treinos condicionam o corpo a manter a velocidade média desejada, ao mesmo tempo que treinam a tolerância ao lactato na segunda metade da prova.
+### Atenção à interpretação
 
-## Erros Comuns
+São estudos observacionais. Quem está mais bem preparado quebra menos, por isso parte da associação entre ritmo regular e bons tempos reflete a forma física, não só a estratégia. O pacing não te dá capacidade que não tens; evita que desperdices a que tens.
 
-1. **Iniciar com ritmo “quente”** – Muitos corredores iniciam a prova a 4 min 05 s/km, 10 s mais rápido que o ritmo alvo, o que resulta numa queda de 15 s/km na segunda metade.  
-2. **Falta de monitorização de lactato** – Sem medir a taxa de acúmulo de lactato (ou usar um GPS com algoritmo de ritmo), o atleta não percebe quando está a ultrapassar o limiar.  
-3. **Ignorar a recuperação pós‑treino** – O tapering inadequado (ex.: reduzir o volume em 20 % em vez de 30 %) pode levar a um estado de “overreaching”, prejudicando o desempenho no dia da prova.
+## Porque é que a segunda metade custa mais
 
-## Protocolo/Conclusão
+Ao longo da maratona, o mesmo ritmo fica mais caro. Num estudo com dados de relógio de 82 303 maratonistas amadores, a relação entre frequência cardíaca e ritmo deteriorou-se durante a prova, em média a partir do km 25, com grandes diferenças entre corredores. Quem se «desacoplou» menos terminou mais depressa (Smyth et al., 2022). Ou seja: manter o ritmo na segunda metade exige mais esforço, mesmo numa prova bem gerida. Se a primeira metade já foi no limite, não há margem para esse aumento. Lê mais em [durabilidade e resistência à fadiga](/blog/durabilidade-resistencia-fadiga-maratona).
 
-### Plano de Treino de 12 Semanas
+## Como ficam as contas
 
-| Semana | Volume total | Volume negativo split | Volume positivo split | Objetivo |
-|--------|--------------|-----------------------|-----------------------|----------|
-| 1–3 | 120 km | 60 km (20 km negative, 20 km positive) | 60 km | Construir base aeróbica |
-| 4–6 | 140 km | 70 km (25 km negative, 25 km positive) | 70 km | Introduzir tempo de ritmo |
-| 7–9 | 160 km | 80 km (30 km negative, 30 km positive) | 80 km | Simular provas de 30 km |
-| 10 | 140 km | 70 km (35 km negative, 35 km positive) | 70 km | Tapering 25 % |
-| 11 | 120 km | 60 km (40 km negative, 20 km positive) | 60 km | Tapering 35 % |
-| 12 | 90 km | 45 km (45 km negative) | 45 km | Tapering 45 % |
+Exemplos para dois objetivos. A distância total é 42,195 km e cada metade tem 21,1 km.
 
-O protocolo acima garante que a segunda metade da prova seja treinada como a primeira, mas com um leve “boost” de velocidade. A progressão gradual evita sobrecarga e permite que o corpo se adapte às exigências de negative split.
+| Objetivo | Estratégia | 1.ª metade | 2.ª metade |
+|---|---|---|---|
+| 3h00 | Regular | 1h30:00 (4:16/km) | 1h30:00 (4:16/km) |
+| 3h00 | *Negative* ligeiro | 1h30:30 (4:17/km) | 1h29:30 (4:15/km) |
+| 3h00 | *Positive* ligeiro | 1h29:00 (4:13/km) | 1h31:00 (4:19/km) |
+| 4h00 | Regular | 2h00:00 (5:41/km) | 2h00:00 (5:41/km) |
+| 4h00 | *Negative* ligeiro | 2h01:00 (5:44/km) | 1h59:00 (5:38/km) |
+| 4h00 | *Positive* ligeiro | 1h58:00 (5:36/km) | 2h02:00 (5:47/km) |
 
-Em síntese, o negative split é mais rápido porque alinha a fisiologia do corredor com a distribuição de esforço que maximiza a eficiência metabólica. Contudo, só funciona se o atleta tiver uma base sólida, um plano de pacing bem estruturado e evitar os erros mais comuns de início precoce e falta de tapering.
+Repara como as diferenças são pequenas. Um *negative split* bem feito joga-se em 2 a 6 segundos por quilómetro, não em 20.
 
+## Como planear a tua prova
+
+1. **Escolhe um ritmo-alvo realista**, a partir de uma meia maratona recente e do teu treino. O cálculo está explicado em [pacing: gerir o ritmo na maratona](/blog/pacing-estrategia-ritmo-maratona).
+2. **Sai 5 a 10 segundos por quilómetro mais lento** nos primeiros 3 a 5 km.
+3. **Mantém o ritmo-alvo até ao km 30.** Passa à meia com a sensação de que ainda podias conversar em frases curtas.
+4. **Decide ao km 32.** Se estás bem, acelera pouco e de forma progressiva. Se não, protege o ritmo.
+5. **Adapta ao percurso e ao tempo.** Se a segunda metade sobe, se há vento de frente ou se vai aquecer, um *positive split* pequeno pode ser a distribuição de esforço mais regular.
+
+## Como treinar a saída contida
+
+- **Corrida progressiva:** 10 a 12 km em que cada terço é ligeiramente mais rápido do que o anterior, sem passar do limiar.
+- **Longo com final a ritmo de maratona:** por exemplo, 24 km com os últimos 6 a 8 km ao ritmo-alvo.
+- **Séries regulares:** faz a primeira repetição ao ritmo da última. Se a última sai sempre mais lenta, estás a sair depressa demais também nos treinos.
+
+São propostas da prática de treino, para encaixar no volume que já fazes, e não um plano completo. Tens mais ideias em [como treinar o negative split](/blog/negative-split-como-treinar).
+
+## Erros comuns
+
+1. **«Ganhar tempo» no início para gastar no fim.** Os dados dos amadores mostram o contrário.
+2. **Guardar demasiado.** Acabar com um sprint épico pode saber bem, mas talvez pudesses ter corrido mais depressa.
+3. **Seguir o ritmo instantâneo do GPS.** Usa os marcadores e o tempo por volta.
+4. **Esquecer a alimentação.** Sem hidratos suficientes, nenhuma estratégia de ritmo aguenta os últimos 10 km.
+
+## Conclusão
+
+Entre *positive* e *negative split*, o mais rápido costuma ser quase nenhum dos dois: um ritmo regular, com uma saída ligeiramente contida. Planeia metades iguais, aceita um desvio de um ou dois minutos e reserva a aceleração para quando já souberes que tens pernas.
 
 ## Referências Científicas
 
-1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276  
-2. Laursen, P. B. (2010). Training for intense exercise performance: high‑intensity or high‑volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x  
-3. Buchheit, M., & Laursen, P. B. (2013). High‑intensity interval training, solutions to the programming puzzle. Sports Medicine, 43(5), 313-338. https://doi.org/10.1007/s40279-013-0029-x  
-4. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta‑analysis. Medicine & Science in Sports & Exercise, 39(8), 1358-1365. https://doi.org/10.1249/mss.0b013e31806010e0
+1. Deaner, R. O., Carter, R. E., Joyner, M. J., & Hunter, S. K. (2015). Men are more likely than women to slow in the marathon. *Medicine & Science in Sports & Exercise*, 47(3), 607–616. https://doi.org/10.1249/MSS.0000000000000432
+2. Díaz, J. J., Fernández-Ozcorta, E. J., & Santos-Concejero, J. (2018). The influence of pacing strategy on marathon world records. *European Journal of Sport Science*, 18(6), 781–786. https://doi.org/10.1080/17461391.2018.1450899
+3. Renfree, A., & St Clair Gibson, A. (2013). Influence of different performance levels on pacing strategy during the women's World Championship marathon race. *International Journal of Sports Physiology and Performance*, 8(3), 279–285. https://doi.org/10.1123/ijspp.8.3.279
+4. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*, 4(3), 229–242. https://doi.org/10.3233/JSA-170205
+5. Smyth, B., Maunder, E., Meyler, S., Hunter, B., & Muniz-Pumares, D. (2022). Decoupling of internal and external workload during a marathon: an analysis of durability in 82,303 recreational runners. *Sports Medicine*, 52(9), 2283–2295. https://doi.org/10.1007/s40279-022-01680-5
+6. Tucker, R., Lambert, M. I., & Noakes, T. D. (2006). An analysis of pacing strategies during men's world-record performances in track athletics. *International Journal of Sports Physiology and Performance*, 1(3), 233–245. https://doi.org/10.1123/ijspp.1.3.233

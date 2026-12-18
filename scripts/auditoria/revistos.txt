@@ -214,9 +214,15 @@ long-run-funcao-fisiologica-estruturar
 luvas-corrida-inverno-guia-compra
 mantas-termicas-emergencia-kit-seguranca-trail
 mantas-termicas-pos-prova-recuperacao
+maratona-positivo-negativo-split
+massagem-desportiva-recuperacao-corrida
+massagem-vs-libertacao-miofascial
 master-runners-treino-acima-40
+material-obrigatorio-trail-running
 medidores-potencia-corrida-stryd-vale-a-pena
+medo-de-falhar-corredores-prova-alvo
 meia-maratona-sub-1h30-treino
+meia-maratona-sub-2h-principiantes
 meias-compressao-recuperacao-pos-corrida
 meias-mangas-compressao-corrida-beneficios
 melhor-relogio-gps-corrida-2026
@@ -275,6 +281,8 @@ melhores-tapetes-mobilidade-compactos-viagem
 melhores-tapetes-yoga-mobilidade-corredores
 melhores-toucas-gorros-corrida-inverno
 melhores-viseiras-bones-corrida-sol
+mental-toughness-trail-running-psicologia
+metodos-recuperacao-ranking-meta-analise
 mitocondrias-endurance-treino-aerobico
 monitor-cardiaco-treino-zonas-polar-h10
 negative-split-como-treinar
@@ -284,9 +292,12 @@ oculos-fotocromaticos-para-correr
 oculos-sol-corrida-trail-o-que-importa
 off-season-corredor-o-que-fazer
 on-cloudmonster-3-para-quem-e
+overreaching-vs-overtraining-como-distinguir-e-resolver
+pacing-estrategia-ritmo-maratona
 passadeiras-treinar-em-casa-guia-compra
 passos-por-dia-mortalidade-meta-analise
 perder-peso-sem-perder-performance
+periodizacao-em-bloco-para-corredores-de-estrada
 periodizacao-nutricional-train-low-compete-high
 periodizacao-treino-anual-corrida
 plano-maratona-sub-3h30
@@ -298,14 +309,19 @@ plano-treino-maratona-sub3
 plano-treino-maratona-sub4
 plano-treino-meia-maratona
 polainas-trail-gaiters-quais-escolher
+postura-e-inclinacao-do-tronco-na-corrida
 prendas-corredores-melhores-ideias-orcamento
+preparacao-mental-para-ultra-trail-do-medo-ao-flow-state
 primeira-100-milhas-preparacao-mental-fisica
 primeira-maratona-gerir-expectativas
 progressao-volume-regra-10-porcento
+pronacao-lesoes-mito-desfeito
 proteina-antes-de-dormir-corredores
 protetor-solar-desportivo-corredores-resistente-suor
 prova-trail-primeira-vez-conselhos
 quantos-km-por-semana-correr
+recuperacao-ativa-vs-passiva-quando
+recuperacao-ativa-vs-passiva-quando-descansar-e-quando-mover
 recuperacao-depois-dos-40-o-que-muda
 recuperacao-entre-treinos-duplos
 recuperar-de-uma-maratona-4-semanas
@@ -313,6 +329,7 @@ relogio-gps-metricas-corrida-importantes
 relogios-corrida-bateria-longa-duracao-ultra
 relogios-corrida-pulso-pequeno
 relogios-polar-corrida-vale-a-pena
+retorno-treino-apos-ferias
 rolo-espuma-pistolas-massagem-valem-a-pena
 rotina-pos-treino-15-minutos
 rotinas-pre-prova-construir
@@ -330,6 +347,7 @@ sapatilhas-placa-carbono-vale-a-pena-comparativo
 sapatilhas-recomendadas-reabilitacao-pos-lesao
 saucony-endorphin-pro-5-para-quem-e
 saucony-peregrine-16-para-quem-e
+sauna-calor-corrida-recuperacao
 saunas-portateis-corredores-vale
 seguir-gpx-no-relogio-guia
 semana-recorde-pessoal-como-planear-pico
@@ -340,6 +358,7 @@ sinais-fadiga-acumulada-vigiar
 smartwatches-baratos-comecar-correr-ate-250
 sono-e-performance-desportiva-a-ciencia-do-que-acontece-a-noite
 sono-profundo-hormona-crescimento
+spikes-atletismo-como-escolher-guia
 stress-trabalho-carga-treino
 superficies-treino-qual-escolher
 suplementos-com-evidencia-real
@@ -363,3 +382,4 @@ treino-forca-prevencao-lesoes-meta-analise
 treino-indoor-pista-coberta-vantagens
 treino-intervalado-30-15-ift
 treino-passadeira-vs-estrada-diferencas
+vo2max-genetico-vs-treinavel-o-que-a-ciencia-diz

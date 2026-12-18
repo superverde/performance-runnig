@@ -1,121 +1,100 @@
 ---
 title: 'Pacing: A Arte de Gerir o Ritmo e Não Morrer ao Km 30'
-excerpt: "O pacing separa quem faz boa maratona de quem sobrevive à segunda metade. Percebe a fisiologia de gerir o ritmo e aprende a estratégia certa para a prova."
+excerpt: "O pacing decide grande parte da tua maratona. Percebe porque quebras depois do km 30, calcula um ritmo realista e aprende a gerir a prova por setores."
 keyword: "pacing"
 keywords: ["gerir o ritmo", "ritmo em prova", "não quebrar no km 30"]
 date: '2026-06-22'
 category: Treino
-readTime: 6
+readTime: 5
+faqs:
+  - q: "O que é o pacing na corrida?"
+    a: "É a forma como distribuis o esforço ao longo da prova. Na maratona, o objetivo da maioria dos corredores deve ser um ritmo regular, com uma saída contida e o mínimo de quebra nos últimos 10 km."
+  - q: "Quantos segundos mais devagar devo começar a maratona?"
+    a: "Como orientação prática, 5 a 10 segundos por quilómetro mais lento do que o ritmo-alvo nos primeiros 3 a 5 km chega. Muito mais do que isso é tempo que dificilmente recuperas no fim."
+  - q: "Porque é que quebro no km 30?"
+    a: "As causas mais comuns são ter saído acima do ritmo que conseguias sustentar, ter comido pouco durante a prova e não ter feito volume ou corridas longas suficientes. As reservas de glicogénio são limitadas e gastam-se mais depressa quanto mais rápido corres."
 ---
 
-Há uma estatística curiosa na maratona: mais de 90% dos corredores amadores fazem a segunda metade mais devagar do que a primeira. Em média, os participantes de uma maratona de massas abrandam 8-15 minutos na segunda metade comparado com a primeira.
+Quase todos os maratonistas amadores conhecem a história: primeira metade fácil, km 30 pesado, últimos 10 km a contar postes. Nos resultados de 14 maratonas norte-americanas, com 91 929 corredores, tanto homens como mulheres abrandaram, em média, na segunda metade, e os homens mais (Deaner et al., 2015). O **pacing**, a forma como distribuis o esforço, é uma das coisas que mais controlas nesse resultado.
 
-Isso não é má sorte. É física.
+## Porque é que sair depressa sai caro
 
-## O Problema do Início Rápido
+Na partida estás descansado, com adrenalina e rodeado de gente a correr depressa. O ritmo de prova parece lento. É uma ilusão que se paga mais tarde.
 
-A adrenalina da partida, o ritmo dos corredores à volta, o sentimento de estar "bem demais" nos primeiros quilómetros — são forças poderosas que puxam para começar demasiado rápido. E os efeitos pagam-se caro.
+A explicação passa em boa parte pelo combustível. Quanto mais depressa corres, maior é a fração de energia que vem dos hidratos de carbono, e as reservas de glicogénio são limitadas. O ponto em que se tornam críticas depende do ritmo, da massa muscular, da alimentação nos dias anteriores e do que comes durante a prova (Rapoport, 2010). Se sais acima do que consegues sustentar, chegas a esse ponto mais cedo.
 
-A fisiologia explica porquê: quando excedes o teu limiar de lactato logo nos primeiros quilómetros, o lactato começa a acumular-se no sangue. O metabolismo anaeróbio contribui para o esforço, as reservas de glicogénio esgotam-se mais rápido, e a fadiga instala-se muito antes do km 35.
+Os dados de corredores reais apontam no mesmo sentido. Numa análise de cerca de 1,7 milhões de participações de maratonistas amadores, quem começou muito mais rápido do que o seu ritmo médio terminou, em média, com tempos piores (Smyth, 2018). Noutra análise, com mais de 4 milhões de registos, cerca de 28% dos homens e 17% das mulheres «bateram no muro», definido como uma quebra tardia e sustentada do ritmo (Smyth, 2021). São dados observacionais, mas a mensagem é consistente.
 
-Mesmo uma diferença de 5-10 segundos por km nos primeiros 15 km, mantida de forma consistente acima do ritmo de prova ideal, pode resultar numa queda dramática nos últimos 10 km.
+## Que estratégia seguir
 
-## O que é Pacing Equal Splits e Negative Splits
+- **Ritmo regular (*even split*)**: as duas metades em tempos muito próximos. É o alvo mais sensato para a maioria. Também nos recordes mundiais da maratona, a estratégia associada às melhores marcas foi um ritmo muito estável (Díaz et al., 2018).
+- ***Negative split***: segunda metade mais rápida. Ligeiro, é ótimo. Muito marcado costuma significar que foste demasiado cauteloso.
+- ***Positive split***: segunda metade mais lenta. É o mais comum nos amadores e quase nunca é planeado.
 
-**Equal splits**: correr a primeira e segunda metade exactamente ao mesmo ritmo. É o objetivo realista para a maioria dos corredores.
+A comparação detalhada está em [positive vs negative split](/blog/maratona-positivo-negativo-split).
 
-**Negative splits**: correr a segunda metade mais rápido do que a primeira. É a estratégia de elite — Eliud Kipchoge fez o seu recorde mundial com negative splits. Para amadores, é possível mas exige experiência e auto-controlo excepcional nos primeiros quilómetros.
+## Como calcular um ritmo realista
 
-**Positive splits**: a segunda metade mais devagar — o que acontece a 90% dos corredores amadores.
+As calculadoras partem de uma prova recente e estimam o tempo noutra distância. A tabela usa a fórmula de equivalência mais comum, a de Riegel (tempo × razão entre distâncias elevada a 1,06):
 
-O objetivo para qualquer corredor que queira maximizar o seu potencial numa maratona é equal splits ou ligeiros negative splits.
+| Prova recente | Tempo | Maratona estimada | Ritmo |
+|---|---|---|---|
+| 10 km | 45:00 | cerca de 3h27 | 4:54/km |
+| 10 km | 50:00 | cerca de 3h50 | 5:27/km |
+| 10 km | 60:00 | cerca de 4h36 | 6:32/km |
+| Meia maratona | 1h45 | cerca de 3h39 | 5:11/km |
+| Meia maratona | 2h00 | cerca de 4h10 | 5:56/km |
 
-## A Fisiologia do "Bater na Parede"
+Lê estes valores como um teto, não como uma promessa. Pressupõem que treinaste para a maratona. Se fazes pouco volume ou nunca passaste dos 25 km em treino, o tempo real deve ser mais lento, e faz sentido apontar para um ritmo mais prudente. Uma meia maratona é melhor referência do que uma prova de 10 km, porque está mais perto da distância-alvo. Podes fazer contas com os teus tempos nas [ferramentas](/ferramentas).
 
-O "muro" da maratona — tipicamente entre os km 30-35 — tem uma causa fisiológica específica: depleção de glicogénio muscular.
+## A prova por setores
 
-O músculo esquelético armazena cerca de 300-500g de glicogénio (dependendo do tamanho corporal e do estado de treino). A uma intensidade de maratona, esse glicogénio esgota-se em aproximadamente 28-35 km. Quando isso acontece, o corpo recorre quase exclusivamente à gordura — que é mais lenta a oxidar, exigindo ritmo mais lento.
+### Km 0 a 5: contém-te
 
-Há três formas de adiar ou evitar o muro:
+Corre 5 a 10 segundos por quilómetro mais lento do que o ritmo-alvo. Não ziguezagueies para ultrapassar. Nesta fase confia no relógio e nos marcadores, porque a sensação engana.
 
-1. **Começar mais devagar**: ritmo abaixo do limiar = menor taxa de utilização de glicogénio
-2. **Carbo-loading**: maximizar as reservas de glicogénio antes da prova
-3. **Nutrição durante a prova**: ingerir 40-60g de hidratos por hora a partir do km 10-15
+### Km 5 a 20: instala o ritmo
 
-## Como Calcular o Teu Ritmo de Prova Ideal
+Entra no ritmo-alvo e deixa-te estar. Deve parecer controlado, quase fácil. Se já estás a trabalhar aos 15 km, o objetivo é ambicioso demais: abranda agora, não aos 32.
 
-A forma mais fiável de calcular o ritmo de maratona é a partir das tuas performances recentes noutras distâncias.
+### Km 20 a 30: disciplina
 
-**Calculadoras de equivalência (fórmula de Riegel):**
+É aqui que a atenção se perde. Divide a prova em troços de 5 km, mantém a ingestão de hidratos e não aceleres só porque te sentes bem.
 
-| Distância | Tempo | Ritmo de maratona equivalente |
-|---|---|---|
-| 10km | 45:00 | ~3:30/km → 2h27 |
-| 10km | 50:00 | ~3:54/km → 2h45 |
-| 10km | 60:00 | ~4:41/km → 3h18 |
-| Meia maratona | 1:45 | ~4:56/km → 3h29 |
-| Meia maratona | 2:00 | ~5:38/km → 3h58 |
+### Km 30 a 42: gere o que tens
 
-**Nota importante**: as calculadoras assumem preparação específica para a distância. Se fizeste o teu 10km mas nunca correste além de 25 km em treino, o ritmo calculado é otimista — começa 5-10s/km mais devagar.
+- **Se estás bem:** acelera pouco, 3 a 5 segundos por quilómetro, e reavalia a cada 2 km.
+- **Se está a custar:** manter o ritmo já é ganhar lugares.
+- **Se quebraste:** abranda de forma controlada, come, bebe e, se precisares, caminha nos abastecimentos.
 
-## Estratégia de Pacing por Sectores
+Tonturas, confusão, desmaio ou dor no peito não são «o muro». Para e pede ajuda médica.
 
-Uma abordagem prática para gerir o ritmo numa maratona:
+## Alimentação e ritmo andam juntos
 
-### Km 0-10: Mais devagar do que o ritmo de prova
-Começa 8-10 segundos por km mais devagar do que o teu ritmo alvo. Parece desnecessariamente conservador. Não é.
+O melhor pacing não compensa um depósito vazio. Para esforços de mais de 2h30, as recomendações vão até cerca de 90 g de hidratos por hora, com misturas de glicose e frutose, desde que o intestino esteja treinado para isso (Jeukendrup, 2014). Se nunca o treinaste, começa por quantidades mais baixas, na ordem dos 30 a 60 g por hora, desde os primeiros 30 a 45 minutos e sem esperar pela fome. Ensaia tudo nos longos. Vê [hidratos durante a maratona](/blog/carboidratos-durante-maratona-ciencia).
 
-Nesta fase: os músculos ainda estão "frios", o sistema cardiorrespiratório ainda está a ajustar, e a adrenalina está a mascarar o esforço real. Confia no relógio, não na sensação.
+## O pacing treina-se
 
-### Km 10-20: Ritmo de prova estável
-Encontra o ritmo alvo e mantém-no com precisão. O esforço deve parecer "controlado mas sustentado". Se parecer fácil, está certo — nos km 30-40 já não vai parecer.
+1. **Corre às cegas.** Tapa o relógio durante 1 ou 2 km, tenta acertar no ritmo-alvo e confirma no fim.
+2. **Longos com final a ritmo de maratona.** Por exemplo, 24 km com os últimos 6 a 8 km ao ritmo-alvo. Aprendes como esse ritmo se sente com as pernas cansadas.
+3. **Prova de teste.** Uma meia maratona 4 a 8 semanas antes serve para afinar o objetivo e ensaiar a saída contida.
 
-### Km 20-30: Manter a disciplina
-Esta é a fase psicologicamente mais difícil. As pernas começam a ficar pesadas, a motivação pode vacilar. Não aumentes o ritmo mesmo que te sintas bem — paga os dividendos nos últimos 12 km.
+## Ferramentas no dia
 
-Mantém o foco em pequenos objetivos: chegar ao próximo km, ao próximo posto de água, ao próximo marcador.
+- **Marcadores de quilómetro:** o GPS costuma medir a mais. Usa a volta manual em cada marca, ou de 5 em 5 km.
+- **Grupos de ritmo:** ajudam a poupar decisões. Confirma nos primeiros quilómetros se a lebre está mesmo no ritmo anunciado.
+- **Pulseira de tempos:** tempos de passagem a cada 5 km, para quando a cabeça já não faz contas.
+- **Ajuste às condições:** com calor, vento ou muito desnível, gere pelo esforço e aceita um ritmo mais lento.
 
-### Km 30-42: Gerir e (se possível) acelerar
-Se seguiste a estratégia, chegaste ao km 30 com reservas. Agora podes testar.
+## Em suma
 
-Se tens pernas: aumenta 5-10 seg/km progressivamente.
-Se estás a sofrer: mantém o ritmo — é melhor do que abrandar.
-Se o muro chegou mesmo: abranda controladamente, não entres em colapso.
+O melhor pacing é o mais aborrecido: km 5 quase igual ao km 25 e, se tudo correr bem, ao km 38. Escolhe um objetivo que o teu treino justifique, sai contido, come cedo e guarda a coragem para depois do km 30. É aí que ela vale alguma coisa.
 
-## Ferramentas de Pacing
+## Referências Científicas
 
-**Relógio GPS com alertas de ritmo**: configura alertas de "mínimo" e "máximo" por km. Se sair da zona, sabes de imediato.
-
-**Pacemakers (liebres)**: em provas grandes, sigue o pacemaker do teu objetivo. É a forma mais eficaz de manter ritmo — remove a decisão e a ansiedade de calcular.
-
-**Bandas de ritmo no braço**: cartões de ritmo por km para cada sector. Úteis em provas sem GPS fiável (túneis, zonas urbanas densas).
-
-## O Treino do Pacing
-
-O pacing é uma competência — e como tal, treina-se.
-
-**Treino de sensação de ritmo**: corre 1-2 km sem olhar para o relógio, tenta acertar no teu ritmo alvo. Compara. Com prática, a sensação afina-se.
-
-**Simulações parciais**: nos últimos 6-8 km das corridas longas progressivas, mantém o ritmo de prova. O corpo aprende como soa e sente esse esforço com pernas já fatigadas.
-
-**Corridas de meia maratona como teste**: uma meia maratona bem pacida 8-10 semanas antes da maratona dá informação preciosa sobre o ritmo real e a gestão de esforço.
-
-## O Princípio Final
-
-O melhor pacing não é o mais dramático — é o mais chato. É correr o km 5 quase igual ao km 25, igual ao km 38.
-
-Os corredores que chegam ao km 40 ainda a correr bem não são super-heróis. São corredores que foram pacientes nos primeiros 30 km quando toda a gente ao redor estava a ir mais rápido.
-
-A maratona recompensa quem espera. Sempre.
-
-## Referências
-
-Abbiss, C. R., & Laursen, P. B. (2008). Describing and understanding pacing strategies during athletic competition. *Sports Medicine*, 38(3), 239–252.
-
-Hanley, B. (2016). Pacing, packing and sex-based differences in Olympic and IAAF World Championship marathons. *Journal of Sports Sciences*, 34(17), 1675–1681.
-
-Tucker, R., & Noakes, T. D. (2009). The anticipatory regulation of performance: The physiological basis for pacing strategies and the development of a perception-based model for exercise performance. *British Journal of Sports Medicine*, 43(6), 392–400.
-
-Santos-Lozano, A., et al. (2014). Pacing strategy of the best performersNT in the world half-marathon record. *Journal of Strength and Conditioning Research*, 28(4), 1143–1150.
-
-Renfree, A., & Gibson, A. S. C. (2013). Influence of different performance levels on pacing strategy during the women's world championship marathon race. *International Journal of Sports Physiology and Performance*, 8(3), 267–273.
+1. Deaner, R. O., Carter, R. E., Joyner, M. J., & Hunter, S. K. (2015). Men are more likely than women to slow in the marathon. *Medicine & Science in Sports & Exercise*, 47(3), 607–616. https://doi.org/10.1249/MSS.0000000000000432
+2. Díaz, J. J., Fernández-Ozcorta, E. J., & Santos-Concejero, J. (2018). The influence of pacing strategy on marathon world records. *European Journal of Sport Science*, 18(6), 781–786. https://doi.org/10.1080/17461391.2018.1450899
+3. Jeukendrup, A. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
+4. Rapoport, B. I. (2010). Metabolic factors limiting performance in marathon runners. *PLOS Computational Biology*, 6(10), e1000960. https://doi.org/10.1371/journal.pcbi.1000960
+5. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*, 4(3), 229–242. https://doi.org/10.3233/JSA-170205
+6. Smyth, B. (2021). How recreational marathon runners hit the wall: a large-scale data analysis of late-race pacing collapse in the marathon. *PLOS ONE*, 16(5), e0251513. https://doi.org/10.1371/journal.pone.0251513

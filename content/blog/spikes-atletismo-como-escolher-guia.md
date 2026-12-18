@@ -2,61 +2,113 @@
 title: "Spikes de Atletismo: Como Escolher os Certos"
 date: '2026-08-27'
 category: "Equipamento"
-excerpt: "A escolha dos spikes certos muda a tua prova de 100 m, 400 m ou 1500 m. Vê como escolher spikes de atletismo por distância, rigidez e número de pregos."
+excerpt: "Como escolher spikes de atletismo: a disciplina, o ajuste, a rigidez da placa, os pregos e o regulamento, explicados sem marcas nem promessas."
 keyword: "spikes de atletismo"
 keywords: ["sapatilhas de pregos", "spikes de pista", "escolher spikes"]
 readTime: 5
 faqs:
-  - q: "Qual é a diferença entre spikes de carbono e spikes de plástico?"
-    a: "Os spikes de carbono têm maior rigidez e melhor transferência de potência, mas são mais caros e menos flexíveis; os de plástico são mais baratos e confortáveis, mas menos eficientes em termos de energia."
-  - q: "Quantos clipes devo ter no meu spike para 400 m?"
-    a: "Para 400 m, recomenda‑se entre 5 e 6 clipes para garantir estabilidade sem sacrificar a velocidade, conforme indicado em estudos de biomecânica de elite."
-  - q: "Os spikes precisam de ser trocados a cada prova?"
-    a: "Não necessariamente; a durabilidade depende do uso e da pista. Em pistas de areia, o desgaste é mais rápido, enquanto em pistas sintéticas a vida útil pode ultrapassar 30 km se os clipes forem mantidos adequadamente."
+  - q: "Que spikes devo comprar como primeiro par?"
+    a: "Um modelo polivalente, pensado para iniciação e para várias disciplinas. Só compensa um par específico de velocidade, meio-fundo ou saltos quando já sabes em que provas vais competir. Fala com o treinador do clube antes de comprares."
+  - q: "Quantos pregos devem ter os spikes e de que tamanho?"
+    a: "O número vem definido pela placa de cada modelo. O comprimento e a forma dos pregos que podes usar dependem do regulamento da competição e das regras da pista. Confirma com o clube ou com a organização antes de cada prova."
+  - q: "Posso fazer todos os treinos de pista com spikes?"
+    a: "Não é boa ideia, sobretudo no início. São rígidos e têm pouco amortecimento, o que pede mais aos gémeos e aos pés. Usa-os em poucas repetições rápidas e faz o aquecimento, as séries longas e o retorno à calma com sapatilhas de treino."
 ---
 
-Spikes de Atletismo: Como Escolher os Certos
+Os spikes, também chamados sapatilhas de pregos ou de bicos, são a ferramenta mais especializada do corredor. São leves, justos, rígidos à frente e quase sem amortecimento. Bem escolhidos, dão aderência e uma sensação de resposta imediata. Mal escolhidos, são um par caro que magoa ao fim de duas voltas.
 
-A escolha do spike ideal pode transformar a tua performance numa prova de 100 m, 400 m ou 1500 m. Este artigo desvenda os critérios técnicos, apresenta as melhores opções de 2026 e recomenda‑os segundo o teu nível de experiência e orçamento.
+Este é um guia de critérios, sem marcas nem modelos. Se queres exemplos concretos, vê [sapatilhas e bicos para a pista](/blog/melhores-sapatilhas-atletismo-pista-treino). Para os mais novos, há um guia próprio de [sapatilhas de atletismo para crianças e jovens](/blog/melhores-sapatilhas-crianca-atletismo-jovens).
+
+## Precisas mesmo de spikes?
+
+Provavelmente sim, se competes ou vais competir em velocidade, barreiras, saltos, meio-fundo ou corta-mato.
+
+Provavelmente não, se corres estrada e vais à pista uma vez por semana fazer séries. Aí, uma sapatilha leve chega. Num estudo com 24 corredores de fundo muito treinados, uma sapatilha de competição de estrada com placa de carbono deu até melhor economia de corrida do que uns spikes, cerca de 2,6% em média, com grandes diferenças entre atletas (Barnes & Kilding, 2019). É um resultado com modelos específicos e não prova que os spikes sejam maus. Mostra que, para correr longo na pista, não são a escolha óbvia.
 
 ## Como Escolher: Critérios Que Importam
 
-A seleção de spikes deve basear‑se em três pilares científicos: biomecânica, economia de energia e prevenção de lesões.  
-**1. Fit e rigidez** – Estudos mostram que a rigidez longitudinal reduz o gasto energético em 1,5 % a 3 % (Hoogkamer et al., 2018). Um spike com uma estrutura de carbono ou fibra de vidro oferece maior transferência de potência, mas pode ser menos confortável em terrenos irregulares.  
-**2. Distribuição do peso** – A distribuição centrada permite um centro de gravidade mais baixo, facilitando a aceleração. Modos de fixação (clipes, velcro ou lacas) influenciam a estabilidade; clipes de 4 a 6 pontos são recomendados para corredores de velocidade.  
-**3. Material do cabedal** – Tecidos de mesh com micro‑forros aumentam a ventilação, reduzindo a fadiga muscular. A presença de amortecimento nas zonas de impacto (e.g. Gel‑DS) pode diminuir a carga sobre os tendões, mitigando o risco de lesões (Malisoux et al., 2016).  
-**4. Durabilidade e resistência** – A espessura da sola e a qualidade da cola de adesão determinam a longevidade do spike. Marcas que utilizam compostos de poliuretano de alta densidade tendem a manter a aderência em mais de 30 km.  
-**5. Compatibilidade com o tipo de prova** – Para 100 m e 200 m, spikes ultralivres com 3 a 4 clipes são preferíveis. Para 400 m e 800 m, spikes com 5 a 6 clipes e maior amortecimento garantem conforto sem sacrificar velocidade.  
+### 1. A tua disciplina
 
-A combinação destes fatores, validada por pesquisas como a de Nigg et al. (2015), permite escolher spikes que maximizam a eficiência biomecânica e minimizam o risco de lesões.
+É o critério que elimina mais opções. As características exatas mudam de marca para marca, mas a lógica geral é esta:
 
-## As Melhores Opções em 2026
+| Disciplina | O que procurar |
+|---|---|
+| **Velocidade e barreiras** | Muito justos, placa rígida, quase nada debaixo do calcanhar |
+| **Meio-fundo** | Compromisso: leves e reativos, mas toleráveis durante várias voltas |
+| **Fundo em pista** | Mais conforto e algum amortecimento no calcanhar |
+| **Corta-mato** | Sola exterior com relevo e pregos adequados a lama e relva |
+| **Saltos e lançamentos** | Modelos próprios da disciplina, escolhidos com o treinador |
+| **Ainda não sabes** | Polivalentes de iniciação |
 
-| Produto | Para quem | Pontos Fortes | Pontos Fracos | Faixa de Preço |
-|---------|-----------|---------------|---------------|----------------|
-| **Nike Zoom Superfly 8** | Corredores de velocidade (100–400 m) | Carbon fibre plate, 4 clipes, excelente transfer de potência | Pouco amortecimento, pode ser desconfortável para atletas com maior massa | entre 180 € e 220 € |
-| **Adidas Adizero Pro** | 400–800 m, atletas de meio‑distância | Mesh respirável, 5 clipes, amortecimento de EVA | Peso ligeiramente superior ao de spikes ultralivres | entre 160 € e 200 € |
-| **Saucony Endorphin Pro** | 800 m a 1500 m, corredores de resistência | Sistema de clipes 6‑pontos, amortecimento DuoMax, boa tração | Custo de manutenção elevado (reposição de clipes) | entre 170 € e 210 € |
-| **Asics Gel‑DS Trainer** | 400–800 m, atletas que priorizam a proteção | Gel‑DS na zona de impacto, 5 clipes, design ergonómico | Sola mais grossa, menor rigidez | entre 150 € e 190 € |
-| **New Balance Fresh Foam 1** | Iniciantes e atletas de 100–400 m | Amortecimento Fresh Foam, 4 clipes, preço acessível | Menos rigidez comparado a spikes de carbono | entre 140 € e 180 € |
+Se estás a começar, compra polivalente. Especializar o calçado antes de especializares a prova é gastar duas vezes.
 
-Todas as opções acima foram testadas em condições de pista de atletismo em Portugal e apresentam certificação de qualidade de marcas líderes no setor.  
+### 2. O ajuste
 
-Para mais informações sobre equipamentos de corrida, visita a nossa página de [Equipamento](/equipamento). Se procura melhorar a tua mobilidade antes da prova, não deixes de ler o nosso artigo sobre [stretching e mobilidade com evidência científica](/blog/stretching-mobilidade-evidencia-cientifica). E, após a corrida, descobre por que o cool‑down é crucial na nossa publicação sobre [arrefecimento e a importância do cool‑down](/blog/arrefecimento-cool-down-importancia).
+Os spikes usam-se mais justos do que uma sapatilha de treino. O [guia de atletismo da i-Run](https://www.i-run.com/athletics/) aconselha um ajuste muito justo, com pouca folga à frente, para velocidade e saltos, alguns milímetros extra para meio-fundo e fundo, e um pouco mais para corta-mato.
 
-👉 **Vê a nossa seleção completa de equipamento testado em [performancerunning.pt/equipamento](/equipamento)**
+Justo não quer dizer doloroso. Verifica:
 
-## Veredicto: Qual Comprar
+- o calcanhar não sai quando corres em pontas;
+- o pé não desliza para o lado nas curvas;
+- os dedos não ficam dobrados;
+- não sentes a base dos pregos a pressionar a planta do pé.
 
-Para **iniciantes**: o New Balance Fresh Foam 1 oferece um bom equilíbrio entre conforto, preço e rigidez, ideal para quem está a começar a competir em 100 m e 200 m.  
-Para **competidores de velocidade**: o Nike Zoom Superfly 8, com a sua placa de carbono e 4 clipes, maximiza a transferência de potência e a velocidade, mas requer um orçamento ligeiramente superior.  
-Para **atletas de meio‑distância** com orçamento limitado: o Adidas Adizero Pro oferece a combinação de amortecimento e rigidez que favorece a eficiência em 400–800 m, mantendo o custo controlado.  
+Experimenta-os com as meias, ou sem elas, tal como os vais usar em prova.
 
-Escolher o spike certo depende de alinhar a tua biomecânica com o perfil de prova, e não há substituto para testar diferentes modelos em pista real.
+### 3. A rigidez da placa
 
+A placa na frente do pé segura os pregos e dá firmeza ao apoio. Mais rígida não é automaticamente melhor para ti: costuma ser também mais exigente para os gémeos e para os dedos, e o ganho depende do atleta. Para um primeiro par, prefere uma placa que consigas dobrar um pouco com a mão.
 
-## Referências
+### 4. O peso
 
-1. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms. British Journal of Sports Medicine, 49(20), 1290-1294. https://doi.org/10.1136/bjsports-2015-095054  
-2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009-1019. https://doi.org/10.1007/s40279-017-0811-2  
-3. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. *British Journal of Sports Medicine*, 50(8), 481–487.
+Numa revisão sistemática, sapatilhas mais leves associaram-se a pequenos benefícios na economia de corrida face a sapatilhas pesadas (Fuller et al., 2015). Entre dois pares de spikes, que já são todos leves, a diferença será pequena. Usa o peso para desempatar, não para decidir.
+
+### 5. O conforto
+
+Nigg e colegas (2015) defendem que o conforto percebido é um bom filtro para escolher calçado. Nos spikes, o conforto é relativo, mas a ideia mantém-se: se magoa na loja, vai magoar mais aos 300 metros.
+
+### 6. Os pregos
+
+- **Número:** é definido pela placa. Não escolhas por aí.
+- **Amovíveis:** compensam, porque se gastam antes da sapatilha. Confirma que vem a chave e que encontras pregos de substituição.
+- **Comprimento e forma:** dependem da superfície e das regras. A pista sintética e o corta-mato pedem pregos diferentes, e muitas pistas limitam o que podes usar.
+
+### 7. O regulamento
+
+As regras sobre calçado e pregos variam com a competição, o escalão e a instalação, e mudam com o tempo. Confirma que o modelo é permitido antes de comprares, sobretudo se for um modelo de competição recente. O clube é a fonte mais rápida.
+
+## Como começar a usá-los
+
+Os spikes mudam a forma como carregas os pés, os gémeos e os tendões de Aquiles. Não há um protocolo validado, mas esta progressão é prudente:
+
+1. **Semanas 1 e 2:** 4 a 6 acelerações de 60 a 80 m, uma vez por semana, no fim de um treino fácil.
+2. **Semanas 3 e 4:** algumas repetições curtas de uma sessão rápida, com o resto em sapatilhas de treino.
+3. **Depois:** usa-os nas sessões-chave e nas provas.
+
+Aquece e arrefece sempre com outras sapatilhas. Se os gémeos ficam muito presos dois dias seguidos, recua um passo. Uma dor no tendão de Aquiles ou num osso do pé é motivo para parar. Nunca os estreies numa prova.
+
+## Cuidar deles
+
+- Retira a terra e a areia depois de cada uso, sobretudo no corta-mato.
+- Seca-os ao ar, longe de aquecedores.
+- Tira os pregos de vez em quando, limpa as roscas e volta a apertar. Pregos esquecidos enferrujam e ficam presos.
+- Troca os pregos quando estiverem rombos ou desiguais.
+- Reforma o par se a placa rachar ou se uma rosca deixar de segurar.
+
+Não indicamos um número de quilómetros: depende do modelo, do piso e de quanto os usas.
+
+## Veredicto
+
+- **Primeiro ano na pista:** um par polivalente e confortável.
+- **Já escolheste a prova:** um modelo específico da disciplina, com ajuste testado em corrida.
+- **Corres estrada e fazes séries na pista:** poupa o dinheiro e usa sapatilhas leves.
+
+Em caso de dúvida entre dois pares, leva o que te deixa correr uma volta sem pensares nos pés.
+
+👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
+
+## Referências Científicas
+
+1. Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. *Sports Medicine*, 49(2), 331–342. https://doi.org/10.1007/s40279-018-1012-3
+2. Fuller, J. T., Bellenger, C. R., Thewlis, D., Tsiros, M. D., & Buckley, J. D. (2015). The effect of footwear on running performance and running economy in distance runners. *Sports Medicine*, 45, 411–422. https://doi.org/10.1007/s40279-014-0283-6
+3. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054

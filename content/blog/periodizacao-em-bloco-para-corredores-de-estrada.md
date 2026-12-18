@@ -1,76 +1,114 @@
 ---
 title: "Periodização em Bloco para Corredores de Estrada"
-excerpt: "A periodização em bloco concentra o treino num objetivo de cada vez. Vê como montar blocos de 3 a 4 semanas para corrida de estrada sem cair no overtraining."
+excerpt: "A periodização em bloco concentra o treino num objetivo de cada vez. Vê o que diz a evidência e um exemplo realista de 10 semanas para uma prova de 10 km."
 keyword: "periodização em bloco"
 keywords: ["blocos de treino", "periodização corrida de estrada", "ciclos de treino"]
 date: '2026-07-03'
 category: "Treino"
-readTime: 15 minutos
+readTime: 5
 coverImage: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1200&q=80"
+faqs:
+  - q: "O que é a periodização em bloco?"
+    a: "É uma forma de organizar o treino em fases curtas, normalmente de 2 a 4 semanas, em que cada uma dá prioridade a uma ou duas capacidades. As restantes são apenas mantidas, em vez de tentares melhorar tudo ao mesmo tempo."
+  - q: "A periodização em bloco é melhor do que a tradicional?"
+    a: "Não está demonstrado que seja superior para todos os corredores. Os estudos que comparam modelos são poucos e pequenos. O que tem mais peso é a consistência, a progressão da carga e a recuperação."
+  - q: "Um principiante deve treinar por blocos?"
+    a: "Não precisa. Quem corre há pouco tempo melhora com quase qualquer plano regular e progressivo. Os blocos fazem mais sentido quando já treinas 4 ou mais vezes por semana e sentes que estagnaste."
 ---
 
-## Fases de Treino em Bloco
+A **periodização em bloco** parte de uma ideia simples: em vez de tentares melhorar a resistência, o limiar, o VO2max e a velocidade na mesma semana, concentras o treino numa prioridade de cada vez e manténs o resto com doses pequenas. Pode ser útil para um corredor de estrada que estagnou. Mas não é um método mágico, e há muitos exemplos por aí com volumes que não fazem sentido para ninguém.
 
-A periodização em bloco é um método de treino que consiste em dividir o ciclo de treino em fases de volume, intensidade e peak. Este método é particularmente adequado para corredores de estrada que procuram maximizar a adaptação e prevenir o overtraining.
+## Como funciona
 
-### Fase de Volume
+O ciclo divide-se, na versão clássica, em três tipos de bloco:
 
-A fase de volume é a primeira fase do ciclo de treino e dura cerca de 2-3 semanas. Nesta fase, o corredor treina com intensidade baixa a moderada, focando em aumentar a resistência cardiovascular e muscular. A intensidade média da fase de volume é de 50-60% da intensidade máxima do corredor.
+| Bloco | Prioridade | Duração habitual |
+|---|---|---|
+| **Acumulação** | Volume fácil, corrida longa, força | 3 a 4 semanas |
+| **Transformação** | Limiar e intervalos, com volume estável | 2 a 4 semanas |
+| **Realização** | Ritmo de prova e redução de carga | 1 a 2 semanas |
 
-Segundo o estudo de Mujika et al. (2003), a fase de volume é fundamental para a adaptação ao treino e para a preparação do corredor para as fases subsequentes de treino. De acordo com o estudo, a fase de volume deve ser realizada com um volume de treino elevado, cerca de 400-500 km por semana.
+A diferença para um plano tradicional está na concentração. Num plano misto, cada semana tem um pouco de tudo. Num bloco, um estímulo domina e os outros passam a modo de manutenção, por exemplo uma sessão curta por semana ou de duas em duas semanas.
 
-### Fase de Intensidade
+As durações são convenções de treino, não valores exatos definidos pela ciência.
 
-A fase de intensidade é a segunda fase do ciclo de treino e dura cerca de 1-2 semanas. Nesta fase, o corredor treina com intensidade moderada a alta, focando em melhorar a velocidade e a eficiência. A intensidade média da fase de intensidade é de 70-80% da intensidade máxima do corredor.
+## O que diz a evidência
 
-O estudo de Foster et al. (2001) mostrou que a fase de intensidade é fundamental para a melhoria da velocidade e da eficiência do corredor. De acordo com o estudo, a fase de intensidade deve ser realizada com um volume de treino moderado, cerca de 200-300 km por semana.
+**A favor da ideia de concentrar estímulos.** Na sua revisão, Laursen (2010) refere que, em atletas já bem treinados, blocos de cerca de 6 a 8 sessões intervaladas ao longo de 2 a 4 semanas melhoraram o rendimento em provas intensas. É um bom argumento para fases curtas com mais ênfase na intensidade.
 
-### Fase de Peak
+**Contra a ideia de um modelo superior.** Kiely (2018) lembra que a teoria da periodização assenta em pressupostos antigos, e que a resposta ao treino depende muito da pessoa e do contexto: sono, stress, historial. As comparações diretas entre modelos em corredores são escassas. A conclusão sensata é planear com estrutura e ajustar ao que observas.
 
-A fase de peak é a última fase do ciclo de treino e dura cerca de 1 semana. Nesta fase, o corredor treina com intensidade alta, focando em maximizar a performance e preparar-se para a competição. A intensidade média da fase de peak é de 90-100% da intensidade máxima do corredor.
+**O que não muda, seja qual for o modelo.** Os atletas de resistência bem-sucedidos fazem a grande maioria das sessões a baixa intensidade, cerca de 80% (Seiler, 2010). Mesmo num bloco de intensidade, a maior parte dos teus quilómetros deve ser fácil. «Bloco de VO2max» não significa séries todos os dias.
 
-Segundo o estudo de Mujika et al. (2003), a fase de peak é fundamental para a preparação do corredor para a competição. De acordo com o estudo, a fase de peak deve ser realizada com um volume de treino baixo, cerca de 100-200 km por semana.
+## Para quem faz sentido
 
-## Estrutura do Ciclo de Treino
+**Pode ajudar-te se:**
 
-A estrutura do ciclo de treino em bloco consiste em três fases: volume, intensidade e peak. Cada fase dura cerca de 3-4 semanas e é seguida por uma semana de descanso. O ciclo de treino é repetido por 2-3 vezes ao longo do ano.
+- corres 4 ou mais vezes por semana, há pelo menos um ano, sem lesões recentes;
+- tens uma prova-alvo definida;
+- sentes que fazes um pouco de tudo e não melhoras em nada.
 
-### Ciclo de Treino Exemplo
+**Provavelmente não precisas se:**
 
-* Fase de volume (3 semanas): 400-500 km por semana, intensidade baixa a moderada
-* Fase de intensidade (2 semanas): 200-300 km por semana, intensidade moderada a alta
-* Fase de peak (1 semana): 100-200 km por semana, intensidade alta
-* Descanso (1 semana)
+- começaste há poucos meses;
+- tens uma agenda imprevisível e perdes treinos com frequência;
+- estás a voltar de uma lesão.
 
-## Exemplo de Programa de Treino
+Nestes casos, um plano misto e regular é mais simples e mais tolerante. Compara com a [periodização ondulatória](/blog/periodizacao-ondulatoria-corredores), que alterna estímulos dentro da mesma semana.
 
-### Semana 1
+## Exemplo: 10 semanas para uma prova de 10 km
 
-* Segunda-feira: 10 km, intensidade baixa
-* Quarta-feira: 15 km, intensidade moderada
-* Sexta-feira: 20 km, intensidade alta
+Pensado para um amador que já corre cerca de 35 km por semana em 4 ou 5 treinos. Os números são ilustrativos. Se o teu volume habitual é outro, mantém as proporções e não os quilómetros.
 
-### Semana 2
+| Semana | Bloco | Volume | Sessões-chave |
+|---|---|---|---|
+| 1 | Acumulação | 36 km | Longo de 12 km; 6 acelerações |
+| 2 | Acumulação | 40 km | Longo de 13 km; 20 min em ritmo moderado |
+| 3 | Acumulação | 44 km | Longo de 15 km; 6 subidas de 30 s |
+| 4 | Alívio | 30 km | Só corrida fácil e acelerações |
+| 5 | Transformação | 38 km | 3 × 8 min ao limiar; 5 × 3 min rápidos |
+| 6 | Transformação | 40 km | 4 × 8 min ao limiar; 6 × 3 min rápidos |
+| 7 | Transformação | 38 km | 3 × 10 min ao limiar; 5 × 1 km a ritmo de 5 km |
+| 8 | Alívio | 28 km | 1 sessão curta: 4 × 1 km a ritmo de 10 km |
+| 9 | Realização | 26 km | 3 × 2 km a ritmo de 10 km |
+| 10 | Realização | 20 km + prova | 3 × 1 km a ritmo de 10 km; prova |
 
-* Segunda-feira: 12 km, intensidade baixa
-* Quarta-feira: 18 km, intensidade moderada
-* Sexta-feira: 22 km, intensidade alta
+### Como ler a tabela
 
-### Semana 3
+- **Duas sessões duras por semana, no máximo**, separadas por pelo menos um dia fácil. Tudo o resto é a ritmo de conversa.
+- **O volume não sobe durante a transformação.** Aumentar volume e intensidade na mesma semana é o erro clássico.
+- **Manutenção:** na acumulação mantém as acelerações; na transformação mantém um longo fácil de 10 a 12 km.
+- **Força:** duas sessões curtas por semana na acumulação, uma nos blocos seguintes.
 
-* Segunda-feira: 15 km, intensidade baixa
-* Quarta-feira: 20 km, intensidade moderada
-* Sexta-feira: 25 km, intensidade alta
+## O bloco final
+
+Na meta-análise de Bosquet et al. (2007), a estratégia de redução de carga com maior benefício durou cerca de duas semanas, com o volume a descer 41 a 60% de forma progressiva, mantendo a intensidade e a frequência dos treinos. É essa a lógica das semanas 9 e 10: menos quilómetros, mas continuas a tocar no ritmo de prova. Vê os pormenores em [taper de duas semanas](/blog/taper-duas-semanas-como-fazer).
+
+## O risco: concentrar demais
+
+A concentração é a força do modelo e também o seu perigo. O consenso sobre sobretreino aponta a combinação de carga elevada com recuperação insuficiente como o problema central (Meeusen et al., 2013). Nenhuma periodização «previne o overtraining» por si só. Para te protegeres:
+
+- **Não saltes as semanas de alívio**, mesmo que te sintas bem.
+- **Interrompe o bloco** se o rendimento cair em duas ou três sessões seguidas, se dormires mal ou se perderes a vontade de treinar.
+- **Com dor localizada** que altera a passada, para e procura um fisioterapeuta.
+
+Aprende a distinguir o cansaço útil do problema em [overreaching vs overtraining](/blog/overreaching-vs-overtraining-como-distinguir-e-resolver).
+
+## Erros comuns
+
+1. **Copiar volumes de elite.** Centenas de quilómetros por semana não são uma fase de volume para amadores.
+2. **Abandonar tudo o que não é prioridade.** Manter exige pouco, mas exige alguma coisa.
+3. **Encadear blocos duros sem alívio.**
+4. **Fazer blocos longos demais.** Ao fim de 4 semanas com o mesmo foco, muda o estímulo.
 
 ## Conclusão
 
-A periodização em bloco é um método eficaz para maximizar a adaptação e prevenir o overtraining em ciclos de treino de 3-4 semanas. Ao dividir o ciclo de treino em fases de volume, intensidade e peak, é possível preparar o corredor para as fases subsequentes de treino e maximizar a performance.
+A periodização em bloco é uma ferramenta de organização, não um atalho. Se já tens base, uma prova marcada e disciplina para respeitar as semanas fáceis, experimenta um ciclo e compara com o que fazias. Se não notares vantagem, não perdeste nada: a consistência e a recuperação contam mais do que o nome do modelo.
 
-## Referências
+## Referências Científicas
 
-* Foster, C., et al. (2001). "Effects of high-intensity interval training on running performance." Journal of Strength and Conditioning Research, 15(2), 173-178.
-* Mujika, I., et al. (2003). "Training strategies to improve running economy." Journal of Strength and Conditioning Research, 17(2), 245-253.
-* Billat, L. V. (2007). "Perturbation of anaerobic energy production in the 400 m and 800 m races." Journal of Sports Sciences, 25(11), 1167-1174.
-* Lucia, A., et al. (2000). "Physiological responses to a 100 m sprint in elite sprinters." Journal of Strength and Conditioning Research, 14(2), 133-138.
-* Esteves, J. (2015). "Treino de velocidade para corredores de estrada." Lisboa: Edições FMH.
-* Esteves, J., et al. (2018). "Treino de resistência para corredores de estrada." Lisboa: Edições FMH.
+1. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
+2. Kiely, J. (2018). Periodization theory: confronting an inconvenient truth. *Sports Medicine*, 48(4), 753–764. https://doi.org/10.1007/s40279-017-0823-y
+3. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? *Scandinavian Journal of Medicine & Science in Sports*, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x
+4. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *European Journal of Sport Science*, 13(1), 1–24. https://doi.org/10.1080/17461391.2012.730061
+5. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
