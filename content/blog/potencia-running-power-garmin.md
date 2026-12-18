@@ -2,73 +2,107 @@
 title: "Running Power: A Métrica que Vai Substituir o Pace?"
 date: '2026-08-18'
 category: "Treino"
-excerpt: "O running power mede a potência de corrida em watts. Vê se substitui o pace, como definir zonas por potência e quando é mais útil."
+excerpt: "O running power estima em watts o esforço de correr. Vê se substitui o pace, quão fiável é e em que treinos e percursos te dá informação útil."
 keyword: "running power"
 keywords: ["potência de corrida", "treinar por potência", "watts corrida"]
 readTime: 5
 faqs:
-  - q: "Quais são os principais benefícios de usar running power em vez de pace?"
-    a: "O running power fornece dados fisiológicos em tempo real, permitindo ajustes imediatos na carga de treino e na estratégia de prova, algo que o pace não oferece."
-  - q: "Como posso começar a usar um medidor de potência na minha rotina de treino?"
-    a: "Inicie com um teste de 30 min para determinar o Pmax, depois defina zonas de potência e integre-as em treinos de intervalo e de volume, monitorizando sempre a qualidade da técnica."
-  - q: "O running power funciona igualmente bem para corredores de curta distância e de longa distância?"
-    a: "Sim, mas a aplicação difere: corredores de curta distância focam em zonas de potência muito altas (ZP5), enquanto corredores de longa distância beneficiam mais de zonas de base (ZP2 e ZP3) e da estabilidade de potência ao longo de 42 km."
+  - q: "O running power vai substituir o pace?"
+    a: "Não. O pace diz-te a que velocidade vais, e é isso que conta no resultado. A potência ajuda a dosear o esforço quando o ritmo engana, como nas subidas e com vento. Funcionam melhor em conjunto."
+  - q: "Posso comparar os meus watts com os de outro corredor?"
+    a: "Não faz sentido. Cada marca calcula a potência com o seu próprio modelo, e o valor depende também do peso. Compara apenas contigo, sempre com o mesmo aparelho."
+  - q: "Preciso de um sensor de pé para treinar por potência?"
+    a: "Não para começar, porque alguns relógios já a estimam no pulso. Num estudo com cinco tecnologias, o Stryd foi a mais repetível. Se queres basear o plano em watts, a repetibilidade é o critério que mais importa."
 ---
 
-Running Power é uma métrica que complementa, mas ainda não substitui, o pace tradicional; permite avaliar a carga fisiológica em tempo real e adaptar o treino à resposta do atleta, mas a velocidade de percurso continua a ser o indicador mais direto de desempenho em prova.  
+Não, o **running power** não vai substituir o pace. Mostra-te outra coisa: uma estimativa, em watts, do esforço mecânico de correr. Em plano e sem vento, o ritmo continua a chegar para quase tudo. Em subidas, com vento ou em séries curtas, os watts podem ser um guia melhor. A dúvida útil não é qual das métricas ganha, é qual deves olhar em cada treino.
 
-A popularização dos dispositivos que medem a potência em corrida tem levado a um debate intenso sobre a sua utilidade prática. A resposta é que o running power oferece uma perspectiva fisiológica que o pace não revela, mas a sua adoção deve ser guiada por objetivos claros e pela compreensão de que cada atleta responde de forma diferente a esta medida.
+## O que os watts medem na corrida
 
-## Base Científica
+No ciclismo, a potência mede-se no pedal. Na corrida não existe um ponto equivalente. Os aparelhos juntam acelerómetros, velocidade, inclinação e o teu peso e passam tudo por um modelo matemático.
 
-O conceito de running power baseia‑se na lei de potência de Watt, adaptada ao contexto da corrida. O sensor mede a força aplicada na passada e a velocidade de movimento, permitindo calcular a potência em Watts (W). Estudos recentes (Seiler, 2010; Laursen, 2010) demonstram que a distribuição de intensidade de treino, expressa em zonas de potência, correlaciona‑se mais robustamente com a performance em provas de longa duração do que a simples velocidade média.
+Daqui saem duas consequências:
 
-A relação entre potência e velocidade segue a equação \(P = F \times V\), onde \(F\) representa a força aplicada e \(V\) a velocidade. Em corredores de elite, a diferença entre zonas de potência pode chegar a 20 % num mesmo esforço, o que não se reflete no pace. Além disso, a capacidade de medir a resposta anaeróbica em tempo real (Buchheit & Laursen, 2013) permite detectar fadiga precoce e ajustar a carga de forma imediata.
+- **É uma estimativa**, não uma medição direta.
+- **Cada marca tem o seu modelo.** Trezentos watts num aparelho não são trezentos watts noutro.
 
-## Aplicação Prática
+Alguns relógios Garmin calculam a potência a partir do pulso ou de um acessório compatível. O Stryd usa um sensor preso ao atacador.
 
-### 1. Definição de Zonas de Potência  
-Para integrar o running power no treino, é necessário estabelecer zonas de potência (ZP). Um protocolo comum é o teste de 30 min de corrida em ritmo confortável, seguido de 4 min de esforço máximo (similar ao teste de VO₂max). O pico de potência (Pmax) obtém‑se e as zonas são definidas como:
-- ZP1: 0–60 % Pmax  
-- ZP2: 60–70 % Pmax  
-- ZP3: 70–80 % Pmax  
-- ZP4: 80–90 % Pmax  
-- ZP5: > 90 % Pmax  
+## Quão fiável é
 
-Exemplo prático: para um corredor cujo Pmax é 400 W, a ZP3 corresponde a 280–320 W. Corridas de 5 k em 20 min exigem potência média de 320 W, portanto, a zona 3/4.  
+Cerezuela-Espejo et al. (2021) testaram cinco tecnologias, entre elas o Stryd, a da Garmin e a da Polar. O Stryd foi o mais repetível e o que melhor acompanhou o consumo de oxigénio. As restantes mantinham alguma relação com esse consumo, mas a baixa repetibilidade levantou dúvidas sobre a sua utilidade.
 
-### 2. Treinos de Intervalo Baseados em Potência  
-Uma sessão típica de HIIT (High‑Intensity Interval Training) pode ser estruturada assim:
-- 5 min de aquecimento em ZP1  
-- 4 × 4 min em ZP4 (90 % Pmax), com 3 min de recuperação em ZP1  
-- 5 min de desaquecimento em ZP1  
+Noutro estudo, com apenas seis corredores recreativos, a potência do Stryd seguiu de perto o consumo de oxigénio, mas ficou abaixo da potência real, e a diferença cresceu com a velocidade (Imbach et al., 2020).
 
-Este protocolo garante que o esforço máximo é mantido dentro de uma zona fisiológica específica, reduzindo o risco de sobrecarga.  
+Uma revisão sobre estes sensores concluiu que é preciso mais investigação antes de um veredicto sobre a sua validade e fiabilidade (Jaén-Carrillo et al., 2020).
 
-### 3. Monitorização de Provas  
-Durante uma prova, a potência média costuma ser mais estável que o pace, que pode oscilar devido a variações de terreno. Um corredor que mantém 350 W durante uma maratona terá, em média, um pace de 3 min 30 s/km, mas se a potência cair para 300 W nas últimas 10 km, o pace acelerará, indicando fadiga.  
+Na prática, usa os watts para comparares treinos teus, com o mesmo aparelho. Não os uses como valor absoluto.
 
-## Erros Comuns
+## Pace, potência ou frequência cardíaca?
 
-1. **Confundir potência com velocidade** – Muitos atletas interpretam a potência como a velocidade de corrida. Na prática, a mesma velocidade pode gerar potências distintas dependendo da técnica e da biomecânica individual.  
-2. **Ignorar a variabilidade individual** – O Pmax varia de forma não linear entre corredores; usar um único valor de referência pode levar a sub‑ ou sobre‑treino.  
-3. **Focar apenas em zonas de potência** – O running power deve ser complementado por métricas de frequência cardíaca e percepção de esforço, especialmente em treinos de longa duração.  
-4. **Subestimar a importância da qualidade da técnica** – A potência pode aumentar com a técnica errada (por exemplo, passos muito curtos), o que pode levar a lesões.  
+| Situação | Olha primeiro para | Porquê |
+|---|---|---|
+| Prova plana, sem vento | Pace | É o que decide o resultado |
+| Subidas e percurso ondulado | Potência ou sensação de esforço | O mesmo ritmo custa muito mais a subir |
+| Vento forte | Sensação de esforço; potência, se o teu aparelho contar com o vento | O ritmo engana |
+| Séries curtas | Pace na pista, potência fora dela | A frequência cardíaca reage com atraso |
+| Corrida fácil | Conversa e frequência cardíaca | Interessa a resposta do corpo |
+| Descidas técnicas | Sensação de esforço | Os watts baixam, mas as pernas continuam a travar |
 
-## Protocolo/Conclusão
+Esta tabela é uma orientação de treino, não o resultado de um estudo.
 
-Integrar o running power no plano de treino exige:
-- **Testes regulares** (trimestrais) para recalibrar as zonas de potência.  
-- **Treinos de volume** (ZP2) para a base aeróbica.  
-- **Treinos de intensidade** (ZP3‑ZP5) para melhorar a capacidade anaeróbica e a eficiência mecânica.  
-- **Análise de dados** pós‑prova para ajustar a estratégia de pacing, utilizando a potência como indicador de fadiga.
+## Como começar em quatro passos
 
-Em síntese, o running power oferece uma janela fisiológica que o pace não revela, permitindo ajustes finos no treino e na estratégia de prova. Contudo, não substitui o pace como métrica de velocidade; ambos devem ser usados em conjunto para maximizar o desempenho e reduzir o risco de lesões.  
+### 1. Recolhe dados sem mudar nada
 
+Durante três a quatro semanas, treina como sempre e regista os watts. Vais perceber que valores correspondem ao teu ritmo fácil, ao longo e às séries.
+
+### 2. Estima a tua potência crítica
+
+A **potência crítica** marca a fronteira acima da qual só aguentas um esforço durante um tempo limitado, porque vais gastando uma reserva finita de trabalho (Jones & Vanhatalo, 2017). É uma referência muito melhor para as zonas do que a potência máxima de um sprint.
+
+Uma forma simples é fazer dois esforços máximos de duração diferente, em plano e bem recuperado. Um exemplo só para mostrar a conta:
+
+- 3 minutos a 330 W dão 59 400 joules (330 × 180 segundos);
+- 12 minutos a 285 W dão 205 200 joules (285 × 720 segundos);
+- a diferença de trabalho, 145 800 joules, a dividir pela diferença de tempo, 540 segundos, dá **270 W**.
+
+São esforços duros. Se estás a começar a correr, a voltar de uma lesão ou tens uma doença cardíaca, não os faças sem orientação.
+
+### 3. Define as zonas na tua plataforma
+
+Usa as percentagens do sistema que escolheste e não mistures tabelas de marcas diferentes. O passo a passo está em [treinar por potência: zonas](/blog/treinar-por-potencia-corrida-zonas).
+
+### 4. Mantém a distribuição do treino
+
+Medir em watts não muda o essencial. Nos atletas de endurance bem-sucedidos, cerca de 80% das sessões são de baixa intensidade (Seiler, 2010). Se a potência te serve para fazeres os dias fáceis ainda mais depressa, está a ser mal usada.
+
+## Onde se nota a diferença
+
+Pensa num percurso com uma subida de um quilómetro. Se tentares manter o pace do plano, entras num esforço que não consegues sustentar e pagas no topo. Se mantiveres a potência semelhante, abrandas a subir sem culpa e recuperas o ritmo depois.
+
+O mesmo serve para a partida de uma prova. Um limite de watts nos primeiros quilómetros trava o entusiasmo. Testa-o antes em treinos, porque no dia da prova não é altura de estrear uma métrica.
+
+## Erros comuns
+
+- **Comparar watts** com amigos ou entre marcas.
+- **Mudar de aparelho** e manter as zonas antigas.
+- **Não atualizar o peso** nas definições.
+- **Ignorar o corpo.** Com calor, sono em falta ou doença, o mesmo número custa mais.
+- **Comprar um sensor para resolver falta de consistência.** Nenhum número substitui treinar com regularidade.
+
+## Vale a pena para ti?
+
+Faz sentido se corres muitas vezes em percursos ondulados ou ventosos, gostas de dados e já treinas com regularidade. Se corres três vezes por semana em plano, o pace e a sensação de esforço chegam. Antes de gastares dinheiro, lê [Stryd: vale a pena?](/blog/medidores-potencia-corrida-stryd-vale-a-pena).
+
+## Conclusão
+
+O running power é um bom complemento e um mau substituto. O pace mostra o resultado, a frequência cardíaca mostra a resposta do corpo e a potência ajuda a dosear o esforço quando o terreno engana. Usa cada um onde ele é mais forte.
 
 ## Referências Científicas
 
-1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276  
-2. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x  
-3. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle. Sports Medicine, 43(5), 313-338. https://doi.org/10.1007/s40279-013-0029-x  
-4. Bompa, T. O., & Buzzichelli, C. (2018). Periodization: Theory and Methodology of Training (6th ed.). Human Kinetics.
+1. Cerezuela-Espejo V, Hernández-Belmonte A, Courel-Ibáñez J, Conesa-Ros E, Mora-Rodríguez R, Pallarés JG (2021). Are we ready to measure running power? Repeatability and concurrent validity of five commercial technologies. *European Journal of Sport Science*, 21(3), 341-350. https://doi.org/10.1080/17461391.2020.1748117
+2. Imbach F, Candau R, Chailan R, Perrey S (2020). Validity of the Stryd power meter in measuring running parameters at submaximal speeds. *Sports*, 8(7), 103. https://doi.org/10.3390/sports8070103
+3. Jaén-Carrillo D, Roche-Seruendo LE, Cartón-Llorente A, Ramírez-Campillo R, García-Pinillos F (2020). Mechanical power in endurance running: a scoping review on sensors for power output estimation during running. *Sensors*, 20(22), 6482. https://doi.org/10.3390/s20226482
+4. Jones, A. M., & Vanhatalo, A. (2017). The 'Critical Power' concept: applications to sports performance with a focus on intermittent high-intensity exercise. *Sports Medicine*, 47(Suppl 1), 65–78. https://doi.org/10.1007/s40279-017-0688-0
+5. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276

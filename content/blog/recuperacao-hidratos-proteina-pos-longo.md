@@ -2,71 +2,117 @@
 title: "Hidratos e Proteína no Pós-Longo: Rácios, Doses e a Janela Real"
 date: '2026-09-04'
 category: "Nutrição"
-excerpt: "Nutrição depois do longo: quantos hidratos e proteína comer, em que rácio e em que janela de tempo para recuperar e treinar bem no dia seguinte."
+excerpt: "Nutrição depois do longo: quantos hidratos e quanta proteína comer por kg de peso, quando há mesmo pressa e o que pôr no prato para recuperar bem."
 seoTitle: "Nutrição Depois do Longo: Hidratos e Proteína"
 keyword: "nutrição depois do longo"
 keywords: ["hidratos e proteína pós-treino", "janela anabólica", "recuperação depois do longo"]
 readTime: 5
 faqs:
-  - q: "Qual a dose ideal de proteína no pós‑longo para um corredor de 70 kg?"
-    a: "Resposta: Entre 17,5 e 21 g de proteína (0,25 – 0,30 g kg⁻¹) é a dose recomendada para estimular a síntese proteica sem sobrecarregar o sistema digestivo."
-  - q: "Posso substituir a proteína por um suplemento de aminoácidos livre?"
-    a: "Resposta: Sim, um suplemento que contenha leucina (mínimo 2,5 g) pode ser eficaz, mas a ingestão de proteína completa oferece outros aminoácidos essenciais para a recuperação muscular."
-  - q: "É necessário consumir a refeição imediatamente após a corrida ou posso esperar 1 h?"
-    a: "Resposta: A taxa de absorção de glicogénio é máxima nos primeiros 30 minutos; entretanto, a proteína pode ser ingerida até 2 h sem perda de eficácia, proporcionando flexibilidade na logística de refeição."
+  - q: "Quanta proteína devo comer depois de um treino longo?"
+    a: "Cerca de 0,3 g por kg de peso, o que dá 15 a 25 g para a maioria das pessoas. Um corredor de 70 kg fica perto dos 21 g. Depois, repete uma dose parecida a cada 3 a 5 horas, nas refeições normais."
+  - q: "O rácio de 4 para 1 entre hidratos e proteína é obrigatório?"
+    a: "Não. As recomendações de referência dão quantidades por kg de peso e não um rácio. Se comeres 1 a 1,2 g por kg de hidratos e 0,3 g por kg de proteína, ficas perto de 3 ou 4 para 1 sem fazer contas."
+  - q: "Tenho de comer nos primeiros 30 minutos?"
+    a: "Só há verdadeira pressa se voltares a treinar em menos de 8 horas. Com um dia ou mais até à próxima sessão dura, uma refeição completa dentro de uma a duas horas é uma escolha prática e suficiente."
 ---
 
-Para corredores de longa distância, a estratégia mais eficaz no pós‑longo consiste em ingerir entre 3 e 4 g de hidratos por quilograma de peso corporal, acompanhado de 0,25 e 0,30 g de proteína por quilograma, preferencialmente dentro dos primeiros 30 minutos após a corrida.
+A **nutrição depois do longo** tem três tarefas: repor hidratos de carbono, dar proteína ao músculo e recuperar os líquidos perdidos. Para a maioria dos amadores, uma boa refeição na hora ou duas seguintes trata de tudo. A urgência só é real quando voltas a treinar no mesmo dia.
 
-O objetivo principal deste protocolo é reabastecer as reservas de glicogénio muscular e hepático, enquanto a proteína facilita a síntese proteica e a reparação muscular. A janela de recuperação não é tão restrita como se pensava anteriormente; contudo, a distribuição e a composição dos macronutrientes permanecem cruciais para otimizar a recuperação e o desempenho futuro.
+## Primeiro: quando voltas a treinar a sério?
 
-## Base Científica
+É esta a pergunta que define o resto.
 
-O consumo de hidratos após um exercício prolongado é suportado por estudos que demonstram que a reposição de glicogénio a uma taxa de 1,5 g min⁻¹, quando acompanhada por 0,25 g min⁻¹ de proteína, acelera a recuperação mais do que a ingestão de hidratos só (Areta et al., 2013). A proteína, sobretudo a leucina, estimula a síntese de proteína miofibrilar, reduzindo a perda de massa magra que pode ocorrer após corridas de longa distância. Além disso, a ingestão combinada de hidratos e proteína aumenta a absorção de glicogénio em comparação com hidratos isolados (Burke et al., 2011).
+### Em menos de 8 horas
 
-A proporção recomendada de 4:1 (hidratos:proteína) é frequentemente citada na literatura, mas a dose absoluta depende do peso corporal e da intensidade da corrida. Estudos de Jeukendrup (2014) indicam que atletas de elite que consomem 6 g kg⁻¹ de hidratos em 4 h pós‑exercício obtêm melhores níveis de glicogénio que aqueles que ingerem 4 g kg⁻¹, independentemente da proteína. Contudo, a inclusão de 0,3 g kg⁻¹ de proteína não prejudica a reposição de glicogénio e traz benefícios adicionais de recuperação muscular.
+O consenso do American College of Sports Medicine e das associações de nutrição dos Estados Unidos e do Canadá recomenda **1 a 1,2 g de hidratos de carbono por kg de peso por hora, nas primeiras 4 horas**, e depois o regresso às necessidades normais do dia (Thomas et al., 2016). Aqui vale a pena começar logo.
 
-A janela de 30 minutos é baseada em pesquisas que mostram que a taxa de absorção de glicogénio é máxima nos primeiros 30 minutos pós‑exercício. No entanto, a proteína pode ser ingerida até 2 h pós‑exercício sem perda de eficácia, o que permite flexibilidade em situações de logística de refeição (Maughan & Shirreffs, 2010).
+É o caso de quem faz treinos duplos, estágios ou provas por etapas.
 
-## Aplicação Prática
+### No dia seguinte ou mais tarde
 
-### Protocolo de Reabastecimento
+Deixa de contar a primeira meia hora e passa a contar o dia inteiro. As recomendações diárias dependem da carga de treino (Burke et al., 2011; Thomas et al., 2016):
 
-| Item | Dose (g kg⁻¹) | Exemplo (70 kg) | Tempo |
-|------|--------------|-----------------|-------|
-| Hidratos | 3 – 4 | 210 – 280 g | 0 – 30 min |
-| Proteína | 0,25 – 0,30 | 17,5 – 21 g | 0 – 30 min |
-| Líquidos | 500 – 750 ml | 500 – 750 ml | 0 – 30 min |
+| Carga de treino | Hidratos por dia |
+|---|---|
+| Moderada, cerca de 1 hora por dia | 5–7 g/kg |
+| Alta, 1 a 3 horas por dia | 6–10 g/kg |
 
-*Exemplo prático*: Um corredor de 70 kg que terminou uma prova de 21 km pode consumir 280 g de hidratos (por exemplo, 2 tensões de pão integral, 2 bananas, 1 iogurte com granola) e 21 g de proteína (1 scoop de whey, 1 ovo) num total de 750 ml de água ou isotônico. Se não houver acesso imediato a alimentos, uma bebida desportiva contendo 6 g min⁻¹ de hidratos e 0,25 g min⁻¹ de proteína pode ser ingerida durante os 30 minutos de recuperação.
+No dia do longo, um amador costuma caber entre estas duas linhas. Se a refeição seguinte ao treino for boa e as outras também, o glicogénio vai sendo reposto sem pressa.
 
-### Ajustes Personalizados
+## Quanto comer, em números
 
-- **Peso corporal**: atletas mais leves podem reduzir a dose de hidratos para 2,5–3 g kg⁻¹, mantendo a proteína em 0,3 g kg⁻¹.
-- **Intensidade**: em corridas com maior intensidade ou maior duração (>3 h), aumenta-se a dose de hidratos para 4,5 g kg⁻¹.
-- **Estado de hidratação**: se houver sinais de desidratação, prioriza‑se a reidratação (1 L de água + 500 ml de isotônico) antes da ingestão de macronutrientes.
+| Peso | Hidratos por hora (1–1,2 g/kg) | Proteína (0,3 g/kg) |
+|---|---|---|
+| 55 kg | 55–66 g | cerca de 17 g |
+| 65 kg | 65–78 g | cerca de 20 g |
+| 75 kg | 75–90 g | cerca de 23 g |
+| 85 kg | 85–102 g | cerca de 26 g |
 
-## Erros Comuns
+Usa a coluna dos hidratos por hora **só quando o intervalo é curto**. Nos outros dias, serve como tamanho aproximado da primeira refeição.
 
-1. **Subestimar a proteína** – Muitos corredores limitam a proteína a 10 g, insuficiente para estimular a síntese proteica. A dose mínima recomendada é 0,25 g kg⁻¹.
-2. **Consumir apenas hidratos** – A ausência de proteína aumenta o risco de perda de massa magra e prolonga a dor muscular.
-3. **Ignorar a janela de 30 minutos** – Postergar a ingestão pode reduzir a taxa de reposição de glicogénio, especialmente em eventos de alta intensidade.
-4. **Excesso de hidratos** – Ingerir mais de 5 g kg⁻¹ pode levar a desconforto gastrointestinal e não aumenta a recuperação.
-5. **Desconsiderar a hidratação** – A falta de líquidos compromete a absorção e o transporte dos macronutrientes.
+### Porque entra a proteína
 
-## Protocolo/Conclusão
+Os hidratos repõem combustível. A proteína fornece o material para reparar e adaptar o músculo. O consenso indica cerca de 0,3 g/kg depois das sessões importantes e a cada 3 a 5 horas (Thomas et al., 2016).
 
-O protocolo de pós‑longo baseado em 3 – 4 g kg⁻¹ de hidratos e 0,25 – 0,30 g kg⁻¹ de proteína, consumidos nos primeiros 30 minutos, oferece um equilíbrio entre reposição de glicogénio e estímulo proteico. Este regime, apoiado por evidências de Areta et al. (2013) e Burke et al. (2011), maximiza a recuperação muscular e a disponibilidade energética para a próxima sessão de treino.
+O estudo que mais se cita nesta matéria foi feito depois de treino de força, não de corrida. Para o mesmo total de 80 g ao longo de 12 horas, quatro tomas de 20 g estimularam mais a síntese de proteína muscular do que duas de 40 g ou oito de 10 g (Areta et al., 2013). A lição prática é repartir, em vez de despejar tudo num batido gigante.
 
-Para garantir a eficácia, recomenda‑se a escolha de alimentos de absorção rápida (pão integral, bananas, iogurtes, whey) combinados com líquidos isotônicos. Ajustes individuais devem ser feitos com base no peso, na intensidade da corrida e no estado de hidratação. Ao seguir este protocolo, os corredores de longa distância podem reduzir o tempo de recuperação, minimizar a dor muscular e manter um desempenho consistente.
+E há uma ordem de prioridades. Para atletas de resistência, a posição da International Society of Sports Nutrition sublinha que o principal é ingerir hidratos suficientes. A proteína acompanha (Jäger et al., 2017).
 
+## E o rácio de 4 para 1?
+
+As recomendações atuais dão quantidades por quilo, não um rácio a cumprir. Se fizeres a conta com 1 a 1,2 g/kg de hidratos e 0,3 g/kg de proteína, obténs entre 3,3 e 4 para 1. Ou seja, o famoso rácio sai sozinho de uma refeição normal. Não precisas de o procurar num rótulo.
+
+## Líquidos e sal
+
+Pesa-te antes e depois do longo, sem roupa molhada. Se precisares de repor depressa, o alvo é beber cerca de 1,25 a 1,5 L por cada kg perdido, **aos poucos, ao longo das horas seguintes** (Thomas et al., 2016; Shirreffs & Sawka, 2011). Parte do que bebes sai na urina, daí a margem.
+
+Junta sódio através da comida: sopa, pão, queijo ou uma refeição com sal. Se perdeste pouco peso e tens o dia pela frente, bebe com a sede e às refeições. Não forces litros de água: beber muito mais do que perdeste pode baixar o sódio no sangue, e isso é perigoso.
+
+## O que pôr no prato
+
+**Sem fome nenhuma:** leite com chocolate e uma banana, ou um batido de iogurte, fruta e aveia. Os líquidos passam melhor quando o estômago ainda está fechado.
+
+**Com uma refeição à porta:**
+
+- arroz com frango e legumes cozinhados;
+- massa com atum e tomate;
+- batata com ovos e salada;
+- arroz com feijão e tofu, se não comes produtos de origem animal.
+
+**Longe de casa:** pão com queijo ou ovo, fruta e um iogurte líquido.
+
+### Um exemplo de domingo
+
+Longo das 8h às 10h, próximo treino duro na terça-feira:
+
+- **10h15:** água, pão com queijo e uma banana.
+- **12h30:** almoço com uma boa dose de arroz, peixe e legumes, e fruta.
+- **16h30:** iogurte com cereais.
+- **20h00:** massa com leguminosas ou carne, e sopa.
+
+São quatro momentos com proteína e hidratos e nenhum suplemento. É um exemplo prático, ajusta as quantidades ao teu peso e à tua fome.
+
+## Erros comuns
+
+1. **Tomar só um batido de proteína.** Falta-lhe o combustível, que é a prioridade.
+2. **Comer pouco para «aproveitar» as calorias gastas.** Chegas a terça sem pernas e, a longo prazo, arriscas baixa disponibilidade energética.
+3. **Esperar pela tarde** porque não há fome. Começa por algo líquido.
+4. **Tratar uma corrida fácil de 50 minutos como um longo.** Aí basta a refeição seguinte.
+
+## Quando pedir ajuda
+
+Se tens diabetes, doença renal ou outra doença crónica, define as quantidades com o teu médico ou nutricionista. Procura também ajuda se perdes peso sem querer, se andas sempre cansado ou se os vómitos e a diarreia são frequentes depois dos longos.
+
+Para o resto do dia, vê [quanta proteína precisa um corredor](/blog/proteina-corredores-quantidade-timing). Para dias com duas sessões, lê [recuperação entre treinos duplos](/blog/recuperacao-entre-treinos-duplos).
+
+## Conclusão
+
+Depois do longo, come hidratos a sério, junta cerca de 0,3 g/kg de proteína e bebe de forma gradual. Se voltas a treinar em poucas horas, começa já. Se não, senta-te à mesa com calma e faz uma boa refeição.
 
 ## Referências Científicas
 
-Burke, L. M., Hawley, J. A., Wong, S. H., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. Journal of Sports Sciences, 29(sup1), S17-S27. https://doi.org/10.1080/02640414.2011.585473
-
-Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. Sports Medicine, 44(Suppl 1), 25-33. https://doi.org/10.1007/s40279-014-0148-z
-
-Maughan, R. J., & Shirreffs, S. M. (2010). Dehydration and rehydration in competitive sport. Scandinavian Journal of Medicine & Science in Sports, 20(s3), 40-47. https://doi.org/10.1111/j.1600-0838.2010.01207.x
-
-Areta, J. L., Burke, L. M., Ross, M. L., et al. (2013). Timing and distribution of protein ingestion during prolonged recovery from resistance exercise alters myofibrillar protein synthesis. *The Journal of Physiology*, 591(9), 2319–2331. https://doi.org/10.1113/jphysiol.2012.244897
+1. Areta, J. L., Burke, L. M., Ross, M. L., et al. (2013). Timing and distribution of protein ingestion during prolonged recovery from resistance exercise alters myofibrillar protein synthesis. *The Journal of Physiology*, 591(9), 2319–2331. https://doi.org/10.1113/jphysiol.2012.244897
+2. Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(sup1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
+3. Jäger, R., Kerksick, C. M., Campbell, B. I., Cribb, P. J., Wells, S. D., Skwiat, T. M., … Antonio, J. (2017). International Society of Sports Nutrition Position Stand: protein and exercise. *Journal of the International Society of Sports Nutrition*, 14, 20. https://doi.org/10.1186/s12970-017-0177-8
+4. Shirreffs, S. M., & Sawka, M. N. (2011). Fluid and electrolyte needs for training, competition, and recovery. *Journal of Sports Sciences*, 29(Suppl 1), S39–S46. https://doi.org/10.1080/02640414.2011.614269
+5. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852

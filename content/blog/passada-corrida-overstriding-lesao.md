@@ -2,44 +2,101 @@
 title: "Overstriding: O Que É e Como Corrigir a Passada"
 date: '2026-07-24'
 category: "Biomecânica"
-excerpt: "Aterrar à frente do centro de massa trava-te a cada passo e sobrecarrega as articulações. Como identificar overstriding e corrigi-lo em segurança."
+excerpt: "Overstriding é aterrar com o pé demasiado à frente do corpo. Vê como o identificar em vídeo, o que se sabe sobre lesões e como encurtar a passada com calma."
 keyword: "overstriding"
 keywords: ["passada demasiado longa", "corrigir a passada", "overstriding lesões"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "O que é overstriding?"
+    a: "É correr com uma passada demasiado longa para a velocidade: o pé toca no chão bem à frente da anca, muitas vezes com o joelho quase esticado. O efeito mais direto é uma travagem maior em cada apoio."
+  - q: "O overstriding causa lesões?"
+    a: "Não está provado. Corredores lesionados mostraram com mais frequência um joelho mais esticado e o pé mais à frente do corpo, mas isso é uma associação. Aumentar a cadência reduz a carga no joelho e na anca, e ainda falta demonstrar que isso evita lesões."
+  - q: "Aterrar de calcanhar é o mesmo que overstriding?"
+    a: "Não. Podes aterrar de calcanhar com o pé perto do corpo, e podes aterrar de antepé com a perna demasiado adiantada. O que conta aqui é a distância entre o apoio e a anca, não a parte do pé que toca primeiro."
 ---
 
-Overstriding é o termo técnico para um erro de passada muito específico: o pé toca o solo bem à frente do centro de massa do corpo, em vez de aterrar próximo dele. O resultado é um contacto inicial que atua como um travão a cada passo — em vez de propulsão, gera-se uma força de frenagem que o corpo tem de absorver antes de conseguir avançar. É um dos padrões de passada mais associados a lesões de sobrecarga em corredores de fundo, precisamente porque multiplica o número de vezes que essa força de impacto é aplicada ao longo de um treino ou de uma prova.
+Overstriding quer dizer passada demasiado longa: o pé toca no chão muito à frente da anca, quase sempre com o joelho pouco fletido. Cada apoio passa a travar-te um pouco antes de te empurrar. É um padrão fácil de ver em vídeo e, quando faz sentido mexer nele, há uma forma simples de começar.
 
-O problema raramente aparece isolado. Overstriding tende a associar-se a cadências baixas para a velocidade em causa, a uma postura mais vertical com o tronco recuado e a défices de força nos glúteos e na cadeia posterior, que deveriam controlar a queda do centro de massa a cada apoio. Corredores que aumentam volume ou intensidade de forma rápida, sem trabalho de técnica ou de força em paralelo, são os mais suscetíveis a desenvolver ou agravar este padrão.
+## O que acontece quando o pé aterra longe
 
-## Base Científica
+Em todos os passos há uma fase de travagem e outra de propulsão. É normal. Quando o pé aterra mais à frente, a travagem aumenta. Lieberman et al. (2015) mostraram que subir a frequência de passos e aterrar com o pé mais perto do corpo reduz a força de travagem.
 
-Lieberman et al. (2010) demonstraram que o padrão de contacto do pé — e a distância a que esse contacto ocorre relativamente ao centro de massa — determina a magnitude do pico de força de impacto transmitido à perna nos primeiros milissegundos após o apoio. Quanto mais à frente o pé aterra, maior tende a ser esse pico, sobretudo em corredores que aterram de calcanhar com o joelho quase em extensão total.
+Isto é diferente da discussão sobre calcanhar ou antepé. Podes tocar primeiro com o calcanhar e ter o pé bem colocado. E mudar para o antepé não é a solução: uma revisão com meta-análise não encontrou evidência de que essa mudança reduza lesões ou melhore a economia, e mostrou que passa carga do joelho para o tornozelo e o tendão de Aquiles (Anderson et al., 2020). Vê mais em [apoio do pé na corrida](/blog/apoio-pe-corrida-heel-mid-forefoot).
 
-Num estudo retrospetivo com mais de 50 corredores de longa distância, Daoud et al. (2012) associaram o padrão de aterragem ao histórico de lesões de sobrecarga, reforçando que a forma como o pé contacta o solo — e não apenas o volume de treino — é uma variável relevante na equação da lesão. Novacheck (1998), numa revisão de referência sobre a biomecânica da corrida, situa este mecanismo dentro da cadeia cinética completa: overstriding raramente é apenas um "problema do pé", é normalmente o sintoma visível de défices mais acima, na anca e no tronco.
+## Overstriding e lesões: o que se sabe
 
-## Aplicação Prática
+Aqui é preciso cuidado, porque se promete demais.
 
-Corrigir overstriding não passa por forçar um novo padrão de aterragem de um dia para o outro — isso troca um problema por outro (tipicamente sobrecarga no tricípite sural e no tendão de Aquiles). A abordagem com melhor relação risco-benefício trabalha três frentes em simultâneo:
+- **Há uma associação.** Num estudo que comparou 72 corredores lesionados com 36 saudáveis, os lesionados aterravam com o joelho mais esticado e o pé mais à frente do corpo. Ainda assim, o que melhor separou os dois grupos foi a queda da bacia (Bramah et al., 2018).
+- **Não há prova de causa.** Os lesionados já estavam lesionados quando foram medidos. Uma revisão de estudos prospetivos concluiu que a evidência que liga a biomecânica ao risco de lesão é escassa e inconsistente (Ceyssens et al., 2019).
 
-- **Cadência**: aumentar a cadência em 5-8% tende a encurtar naturalmente a passada e a aproximar o ponto de contacto do centro de massa, sem exigir uma reeducação consciente do padrão de aterragem (Moore, 2016).
-- **Postura em corrida**: procurar uma ligeira inclinação do tronco a partir do tornozelo (não da cintura), com o objetivo de "cair para a frente" a cada passo em vez de travar o avanço.
-- **Força específica**: trabalho de glúteos e isquiotibiais — pontes de glúteo unilaterais, peso morto romeno, step-ups — para dar à cadeia posterior a capacidade de controlar a fase de apoio em vez de deixar o impacto ser absorvido passivamente pela articulação do joelho.
+Conclusão prática: uma passada longa é algo a corrigir se tens queixas que combinam com ela, não um defeito a eliminar a todo o custo. Se corres há anos sem dor, talvez não precises de mudar nada.
 
-## Erros Comuns
+## Como saber se te acontece
 
-- Tentar corrigir a aterragem do pé isoladamente (por exemplo, forçar apoio de antepé) sem mexer em cadência ou postura — o resultado mais comum é sobrecarga do gémeo e do tendão de Aquiles em poucas semanas.
-- Ignorar o trabalho de força de anca e glúteos, tratando o overstriding como um problema puramente técnico quando muitas vezes tem origem numa cadeia posterior fraca.
-- Fazer a correção de forma abrupta em vez de progressiva — qualquer mudança de padrão de movimento precisa de semanas de adaptação tecidular, não de uma sessão.
-- Avaliar a passada apenas a olho nu: uma análise de vídeo simples (mesmo com telemóvel, a câmara lenta, de lado) revela muito mais do que a perceção subjetiva durante a corrida.
+Pede a alguém que te filme de lado, em câmara lenta, com o telemóvel à altura da anca. Corre ao teu ritmo fácil habitual, depois de aqueceres. Para a imagem no primeiro contacto com o chão:
 
-## Protocolo/Conclusão
+| O que vês | Leitura |
+|---|---|
+| Canela quase vertical, joelho um pouco fletido | Apoio bem colocado |
+| Pé ligeiramente à frente da anca | Normal |
+| Pé muito à frente, joelho quase esticado, canela inclinada para trás | Provável overstriding |
 
-Overstriding não se resolve com uma correção pontual — resolve-se tratando-o como o sintoma de um sistema (cadência, postura e força) que precisa de ajuste coordenado ao longo de várias semanas. Começa por perceber se o padrão está mesmo presente (vídeo lateral a ritmo de treino habitual), introduz um aumento moderado de cadência como primeira alavanca, e associa trabalho de força de glúteos e cadeia posterior duas a três vezes por semana. É uma correção gradual, não um interruptor — mas é também uma das intervenções técnicas com melhor evidência de redução do risco de lesão de sobrecarga em corredores de fundo.
+Vê vários passos, dos dois lados. Um só fotograma engana. O guia para [analisar a corrida com o telemóvel](/blog/analisar-corrida-com-telemovel) explica os ângulos e os erros de filmagem.
+
+A cadência dá outra pista. Não existe um número certo, e os 180 passos por minuto não são uma regra. Uma cadência baixa para a tua velocidade, somada ao que viste no vídeo, reforça a suspeita.
+
+## Como encurtar a passada
+
+### Começa pela cadência
+
+À mesma velocidade, mais passos por minuto significa passos mais curtos. Heiderscheit et al. (2011) testaram aumentos de 5% e 10% em corredores recreativos. Com mais 5%, o joelho já absorvia menos energia. Com mais 10%, a anca também.
+
+Faz a conta a partir do teu valor:
+
+- Cadência habitual de 158: mais 5% são cerca de 166.
+- Mais 10% são cerca de 174.
+
+Fica pelos 5% durante as primeiras semanas.
+
+### Um exemplo de seis semanas
+
+| Semanas | O que fazer | Vezes por semana |
+|---|---|---|
+| 1–2 | 5 × 1 min com a nova cadência, dentro de uma corrida fácil | 2 |
+| 3–4 | 5 × 3 min, com 2 min livres entre blocos | 2 |
+| 5–6 | 3 × 8 min, e o resto sem pensar nisso | 2 |
+
+É um exemplo prático, não o protocolo de um estudo. Mantém o ritmo: se acelerares, a passada volta a crescer. Mantém também o volume semanal, para não somares duas mudanças. Tens uma versão mais detalhada em [aumentar a cadência com metrónomo](/blog/aumentar-cadencia-metronomo-protocolo).
+
+O treino pode fixar a mudança. Num programa feito em contexto real, com corredores com padrões associados à fratura de stress da tíbia, a cadência subiu em média 8,6% e as alterações mantiveram-se 30 dias depois (Willy et al., 2016).
+
+### Usa uma ideia simples
+
+«Passos leves» ou «pés debaixo de mim» chegam. Evita uma lista de ângulos na cabeça. Uma ligeira inclinação do corpo inteiro para a frente pode ajudar, mas não dobres pela cintura.
+
+### Junta força
+
+Glúteos, quadríceps e gémeos fortes ajudam-te a tolerar o treino. Duas sessões por semana com agachamento, peso morto e elevações de gémeos são uma boa base. Não esperes que a força, sozinha, mude o sítio onde o pé aterra.
+
+## Erros comuns
+
+- **Forçar o antepé.** É a forma mais rápida de sobrecarregar a barriga da perna e o Aquiles.
+- **Saltar para os 180.** Para muitos amadores é um aumento superior a 10%.
+- **Corrigir durante o treino todo.** Trabalha em blocos e depois corre solto.
+- **Mudar a técnica e as sapatilhas na mesma semana.** Se aparecer uma dor, não sabes de onde veio.
+
+Alguma tensão nos gémeos é comum no início. Dor localizada que piora a correr, que te faz coxear ou que se mantém em repouso é motivo para parar e procurar um médico ou fisioterapeuta.
+
+## Em resumo
+
+Overstriding é um problema de distância entre o pé e o corpo, não de calcanhar. Filma-te, confirma e, se houver razão para mudar, sobe a cadência cerca de 5% em blocos curtos. Dá-lhe semanas e avalia de novo, com a mesma câmara e ao mesmo ritmo.
 
 ## Referências Científicas
 
-1. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. Sports Medicine, 46(6), 793-807. https://doi.org/10.1007/s40279-016-0474-4
-2. Lieberman, D. E., Venkadesan, M., Werbel, W. A., Daoud, A. I., D'Andrea, S., Davis, I. S., Mang'eni, R. O., & Pitsiladis, Y. (2010). Foot strike patterns and collision forces in habitually barefoot versus shod runners. Nature, 463(7280), 531-535. https://doi.org/10.1038/nature08723
-3. Novacheck, T. F. (1998). The biomechanics of running. Gait & Posture, 7(1), 77-95. https://doi.org/10.1016/S0966-6362(97)00038-6
-4. Daoud, A. I., Geissler, G. J., Wang, F., Saretsky, J., Daoud, Y. A., & Lieberman, D. E. (2012). Foot strike and injury rates in endurance runners: a retrospective study. Medicine & Science in Sports & Exercise, 44(7), 1325-1334. https://doi.org/10.1249/MSS.0b013e3182465115
+1. Anderson, L. M., Bonanno, D. R., Hart, H. F., & Barton, C. J. (2020). What are the benefits and risks associated with changing foot strike pattern during running? A systematic review and meta-analysis of injury, running economy, and biomechanics. *Sports Medicine*, 50(5), 885–917. https://doi.org/10.1007/s40279-019-01238-y
+2. Bramah, C., Preece, S. J., Gill, N., & Herrington, L. (2018). Is there a pathological gait associated with common soft tissue running injuries? *American Journal of Sports Medicine*, 46(12), 3023–3031. https://doi.org/10.1177/0363546518793657
+3. Ceyssens, L., Vanelderen, R., Barton, C., Malliaras, P., & Dingenen, B. (2019). Biomechanical risk factors associated with running-related injuries: a systematic review. *Sports Medicine*, 49(7), 1095–1115. https://doi.org/10.1007/s40279-019-01110-z
+4. Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). Effects of step rate manipulation on joint mechanics during running. *Medicine & Science in Sports & Exercise*, 43(2), 296–302. https://doi.org/10.1249/MSS.0b013e3181ebedf4
+5. Lieberman, D. E., Warrener, A. G., Wang, J., & Castillo, E. R. (2015). Effects of stride frequency and foot position at landing on braking force, hip torque, impact peak force and the metabolic cost of running in humans. *Journal of Experimental Biology*, 218(21), 3406–3414. https://doi.org/10.1242/jeb.125500
+6. Willy, R. W., Buchenic, L., Rogacki, K., Ackerman, J., Schmidt, A., & Willson, J. D. (2016). In-field gait retraining and mobile monitoring to address running biomechanics associated with tibial stress fracture. *Scandinavian Journal of Medicine & Science in Sports*, 26(2), 197–205. https://doi.org/10.1111/sms.12413
