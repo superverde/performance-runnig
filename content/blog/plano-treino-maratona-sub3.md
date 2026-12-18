@@ -2,22 +2,22 @@
 title: "Plano de Treino para Maratona Sub-3 Horas"
 date: '2026-08-23'
 category: "Treino"
-excerpt: "Plano para a maratona sub 3 horas: 18 semanas, 70 a 95 km semanais, treinos a ritmo de 4:15/km e longos específicos para baixar das 3 horas."
+excerpt: "Plano para a maratona sub 3 horas: 18 semanas, até 92 km semanais, volume e longo semana a semana, ritmos a 4:15/km e um taper de três semanas."
 keyword: "maratona sub 3 horas"
 keywords: ["plano maratona sub 3", "maratona em menos de 3 horas", "plano de treino maratona"]
-readTime: 8
+readTime: 6
 faqs:
   - q: "Qual é a importância dos treinos de limiar num plano sub-3h?"
-    a: "Os treinos de limiar sobem o ritmo que consegues sustentar durante muito tempo. Quanto mais rápido for o teu limiar, mais confortável fica o ritmo de maratona de 4:15 min/km."
+    a: "Os treinos de limiar ajudam a subir o ritmo que consegues sustentar durante muito tempo. Quanto mais rápido for o teu limiar, mais confortável fica o ritmo de maratona de 4:15 min/km."
   - q: "Quantos quilómetros por semana são precisos para uma maratona sub-3?"
-    a: "A maioria dos amadores que baixam das 3 horas faz entre 70 e 95 km por semana na fase de pico, em 5 a 7 corridas. Mais volume só ajuda se o tolerares sem lesões."
+    a: "Não há um número obrigatório. Este plano vai dos 62 aos 92 km por semana, em 5 a 6 corridas, e pede uma base de 55 a 65 km antes de começar. Mais volume só ajuda se o tolerares sem lesões."
   - q: "Que marcas devo ter antes de tentar o sub-3?"
-    a: "Como referência, uma meia maratona por volta de 1h24 a 1h26 ou um 10 km perto dos 38 a 39 minutos. Sem estas marcas, o sub-3 é possível, mas pouco provável neste ciclo."
+    a: "Como referência, uma meia maratona por volta de 1h24 a 1h26 ou um 10 km perto dos 38 a 39 minutos. Se estás mais longe, o sub-3 é pouco provável neste ciclo."
 ---
 
-Baixar das 3 horas na maratona exige um ritmo médio de **4:15 min/km** (4:15,9 para ser exato) durante 42,195 km. É uma das metas mais desejadas da corrida amadora — e uma das que menos perdoa: não chega ter velocidade, é preciso aguentá-la até ao fim.
+Baixar das 3 horas na maratona exige um ritmo médio de **4:16 min/km** em números redondos. Em rigor são 4:15,96: se correres exatamente a 4:16, acabas dois segundos acima das 3 horas. Por isso, o ritmo a fixar é **4:15 min/km**, que dá 2h59m20s.
 
-Este plano de 18 semanas é para quem já tem vários anos de corrida, pelo menos uma maratona completa e uma base de 55–65 km por semana antes de começar.
+Este plano de 18 semanas é para quem já tem vários anos de corrida, pelo menos uma maratona completa, uma base de 55–65 km por semana e um longo recente de 18–20 km. Não é um plano de estreia.
 
 ## Estás Pronto Para o Sub-3?
 
@@ -26,122 +26,97 @@ Como referência prática, o sub-3 é realista se já correste:
 - **meia maratona** em cerca de 1h24–1h26;
 - **10 km** em cerca de 38–39 minutos.
 
-Estas equivalências são aproximadas. Na maratona, a resistência à fadiga pesa tanto como a velocidade: dois corredores com o mesmo 10 km podem ter maratonas muito diferentes. Se estás mais longe destas marcas, prepara primeiro uma meia maratona mais rápida — vê o plano de [meia maratona sub-1h30](/blog/meia-maratona-sub-1h30-treino).
+São equivalências aproximadas: dois corredores com o mesmo 10 km podem ter maratonas muito diferentes. Se estás mais longe, prepara primeiro uma meia mais rápida com o plano de [meia maratona sub-1h30](/blog/meia-maratona-sub-1h30-treino).
 
 ## Base Científica
 
-### Volume
-
-Numa meta-análise com meta-regressão, a distância semanal, a frequência de treino e a corrida mais longa associaram-se a tempos de maratona mais rápidos (Doherty et al., 2020). São associações, não prova de causa, mas a mensagem é coerente com a fisiologia: a maratona depende da capacidade aeróbia e da resistência à fadiga, que se constroem com volume acumulado.
-
-### Distribuição da intensidade
-
-A maior parte do treino dos atletas de resistência que melhor evoluem é feita a intensidade baixa — cerca de 80 % —, com o resto ao limiar e acima (Seiler, 2010). Esta distribuição produziu adaptações superiores às de treino concentrado a intensidade moderada (Stöggl & Sperlich, 2014). Em corredores de fundo de nível mundial, o desempenho foi melhor explicado pelo volume de corrida fácil e pela prática de intervalos curtos e corridas de ritmo (Casado et al., 2021).
-
-### Força
-
-O treino de força melhora a economia de corrida sem prejudicar a composição corporal (Blagrove et al., 2018). Numa prova de quase três horas, gastar menos energia a cada passada conta.
-
-### *Taper*
-
-O melhor efeito no desempenho surge com cerca de duas semanas de redução progressiva do volume, na ordem dos 41–60 %, mantendo a intensidade e a frequência dos treinos (Bosquet et al., 2007).
+- **Volume.** Numa meta-análise com 85 estudos, a distância semanal, a frequência de treino e a corrida mais longa associaram-se a tempos de maratona mais rápidos (Doherty et al., 2020). São associações, não prova de causa.
+- **Intensidade.** Os atletas de resistência bem-sucedidos fazem a maior parte do treino — cerca de 80 % das sessões — a intensidade baixa (Seiler, 2010).
+- **Progressão do longo.** Num estudo com mais de 5200 corredores, sessões mais de 10 % acima da corrida mais longa dos 30 dias anteriores associaram-se a mais lesões por sobrecarga (Frandsen et al., 2025). Neste plano, o longo nunca passa esse limite.
+- ***Taper*.** Em cerca de 158 mil maratonistas amadores, *tapers* de três semanas cumpridos de forma disciplinada associaram-se a tempos mais rápidos do que *tapers* curtos ou irregulares (Smyth & Lawlor, 2021).
 
 ## Os Ritmos do Plano
 
 | Tipo de treino | Ritmo (min/km) | Para que serve |
-|----------------|----------------|----------------|
-| Fácil / recuperação | 4:55–5:30 | Base aeróbia, recuperação |
-| Ritmo de maratona (RM) | 4:12–4:15 | Especificidade, economia e confiança no ritmo |
+|---|---|---|
+| Fácil | 4:55–5:30 | Base aeróbia, recuperação |
+| Ritmo de maratona (RM) | 4:12–4:15 | Especificidade e confiança no ritmo |
 | Limiar | 3:58–4:03 | Subir o ritmo sustentável |
 | Intervalos | 3:40–3:45 | Potência aeróbia (VO₂max) |
 
-Os ritmos assumem um 10 km de cerca de 38:30–39:00. Se os teus resultados forem diferentes, ajusta todos os ritmos na mesma proporção com a nossa [calculadora de previsão de tempos](/ferramentas). Os dias fáceis são mesmo fáceis: correr a 4:40 min/km «porque sabe bem» rouba-te frescura para os treinos que contam.
+Os ritmos assumem um 10 km de 38:30–39:00. Se o teu for diferente, ajusta-os com a nossa [calculadora de previsão de tempos](/ferramentas).
 
-## Estrutura do Plano — 18 Semanas
+## Volume e Longo, Semana a Semana
 
-A cada 3 ou 4 semanas há uma semana de recuperação, com 20–25 % menos volume e sem o treino de qualidade mais duro.
+| Semana | Volume | Longo | | Semana | Volume | Longo |
+|---|---|---|---|---|---|---|
+| 1 | 62 km | 20 km | | 10 | 86 km | 30 km |
+| 2 | 66 km | 22 km | | 11 | 88 km | 32 km |
+| 3 | 70 km | 24 km | | 12 (leve) | 68 km | 24 km |
+| 4 (leve) | 56 km | 18 km | | 13 | 90 km | 32 km |
+| 5 | 72 km | 26 km | | 14 | 92 km | 34 km |
+| 6 | 76 km | 28 km | | 15 | 88 km | 30 km |
+| 7 | 80 km | 28 km | | 16 (*taper*) | 70 km | 24 km |
+| 8 (leve) | 62 km | 22 km | | 17 (*taper*) | 52 km | 16 km |
+| 9 | 82 km | 30 km | | 18 | Prova | 42,195 km |
 
-| Fase | Semanas | Volume semanal | Longo | Qualidade |
-|------|---------|----------------|-------|-----------|
-| Base | 1–5 | 60–72 km | 20 → 26 km fáceis | Acelerações, subidas curtas, 2 sessões de força |
-| Desenvolvimento | 6–10 | 70–85 km | 26 → 30 km | Limiar (3 × 10 min → 3 × 3 km) e intervalos (5–6 × 1 km) |
-| Específico | 11–15 | 80–95 km | 28 → 34 km com blocos a RM | Blocos longos a RM, limiar, intervalos de manutenção |
-| *Taper* | 16–18 | −20 %, −35 %, semana da prova | 26 → 18 km → prova | Estímulos curtos a RM |
+- **Semanas 1–5:** longos fáceis, acelerações, subidas curtas e 2 sessões de força.
+- **Semanas 6–10:** um treino de qualidade a meio da semana, alternando limiar (3 × 10 min, depois 3 × 3 km) com intervalos (5–6 × 1 km).
+- **Semanas 11–15:** a mesma alternância, mais blocos a RM em semanas alternadas do longo.
+- **Semanas 16–17:** menos volume, estímulos curtos a RM. Na semana 18, duas ou três corridas fáceis de 20–40 minutos antes da prova.
 
-### Semana-tipo da fase específica (~88 km)
+### Semana-tipo (semana 11, 88 km)
 
 | Dia | Treino |
-|-----|--------|
-| Seg | Descanso ou 30 min de força/mobilidade |
+|---|---|
+| Seg | Descanso |
 | Ter | 14 km: aquecimento + 6 × 1 km a 3:40–3:45 (2 min de trote) + retorno à calma |
 | Qua | 12 km fáceis + força |
-| Qui | 15 km: aquecimento + 3 × 3 km ao limiar, 3:58–4:03 (2 min de trote) |
-| Sex | 8 km fáceis |
-| Sáb | 10 km fáceis + 6 acelerações de 20 s |
-| Dom | Longo de 29–31 km: 15 km fáceis + 14 km a RM (4:12–4:15) + 1–2 km soltos |
+| Qui | 14 km fáceis |
+| Sex | 7 km fáceis |
+| Sáb | 9 km fáceis + 6 acelerações de 20 s |
+| Dom | 32 km: 18 km fáceis + 12 km a RM + 2 km soltos |
 
-### Os longos que decidem o sub-3
+São 18 km de qualidade em 88: cerca de 80 % da semana é fácil.
 
-O longo é o treino mais importante do plano. Na fase específica, alterna entre:
+### Longos que contam
 
-- **Longo progressivo**: 30–32 km, com os últimos 10–12 km a ritmo de maratona;
-- **Longo com blocos**: 32–34 km com 3 × 6 km a RM e 1–2 km fáceis entre blocos;
-- **Longo fácil**: 28–30 km a ritmo fácil, nas semanas mais carregadas.
+- **Progressivo:** 30–32 km, com os últimos 10–12 km a RM.
+- **Com blocos:** 32 km com 3 × 5 km a RM e 1–2 km fáceis entre blocos.
+- **Fácil:** 28–34 km a ritmo fácil, nas restantes semanas.
 
-Não precisas de correr 40 km no treino. O longo mais comprido fica pelos 32–34 km — cerca de 2h30 a 2h45 de corrida —, feito duas ou três vezes, a 3–5 semanas da prova. Mais do que isso aumenta o tempo de recuperação e o risco de lesão sem ganho evidente.
+Não precisas de correr 40 km no treino. O mais longo, de 34 km, fica a quatro semanas da prova. Se um longo te deixa marcas durante vários dias, encurta o seguinte.
 
-Usa os longos para ensaiar tudo o que vais fazer na prova: equipamento, pequeno-almoço, géis e ritmo.
+### Força
 
-### Força (2× por semana nas fases de base e desenvolvimento, 1× depois)
+Duas vezes por semana até à semana 10, uma vez depois: agachamento ou *leg press* 3 × 5–8, peso morto romeno 3 × 6–8, elevação de gémeos 3 × 12 por perna e prancha 3 × 30–45 s. O porquê está no artigo sobre [força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
 
-- Agachamento ou *leg press*: 3 × 5–8, carga exigente;
-- Peso morto romeno: 3 × 6–8;
-- Elevação de gémeos: 3 × 12 por perna;
-- Saltos (pliometria leve): 3 × 8;
-- Prancha frontal e lateral: 3 × 30–45 s.
+## Nutrição e Estratégia de Prova
 
-## Nutrição Para o Sub-3
+- **Véspera e antevéspera:** reforça os hidratos de carbono para chegares com as reservas cheias. As quantidades estão no [protocolo de carga de hidratos](/blog/carga-hidratos-protocolo-3-dias).
+- **Durante a prova:** até 90 g de hidratos por hora, só se o tiveres treinado nos longos (Jeukendrup, 2014).
+- **Km 0–30:** 4:13–4:15 min/km, estável. Numa análise de cerca de 1,7 milhões de maratonistas amadores, quem começou muito acima do seu ritmo médio terminou bastante mais tarde (Smyth, 2018).
+- **Km 30–42:** se chegares com energia, aperta de forma gradual.
 
-- **Nos dias de treino duro e nos longos**, chega com reservas de glicogénio cheias.
-- **Carga de hidratos**: 10–12 g por kg de peso por dia nas 36–48 horas antes da prova (Burke et al., 2011) — ver o [protocolo de carga de hidratos](/blog/carga-hidratos-protocolo-3-dias).
-- **Durante a prova**: em esforços com mais de 2h30, a ingestão recomendada vai até 90 g de hidratos por hora, consoante a tolerância intestinal que tenhas treinado (Jeukendrup, 2014). Treina-a nos longos; mais em [hidratos durante a maratona](/blog/carboidratos-durante-maratona-ciencia).
-
-## Estratégia de Prova
-
-Numa análise de cerca de 1,7 milhões de participações de maratonistas amadores, começar demasiado rápido associou-se a problemas na parte final e a tempos piores (Smyth, 2018). Para o sub-3:
-
-- **Km 0–10**: 4:13–4:15 min/km, sem pressa. O tempo «ganho» aqui costuma pagar-se com juros depois do km 30.
-- **Km 10–30**: ritmo estável, abastecimentos conforme o plano treinado.
-- **Km 30–42**: é aqui que se faz o sub-3. Se chegares com energia, aperta de forma gradual.
-
-O GPS costuma marcar mais distância do que a oficial, porque raramente corres a trajetória ideal. Usa os marcadores de quilómetro ou os tempos de passagem aos 10, 21,1 e 30 km. Mais em [estratégias de *pacing* na maratona](/blog/estrategias-pacing-maratona).
+O GPS costuma marcar mais distância do que a oficial. Controla os tempos de passagem: 42:30 aos 10 km e cerca de 1h29m40s à meia maratona, para 4:15 min/km.
 
 ## Erros Comuns
 
-1. **Fazer os dias fáceis demasiado rápidos** — chegas cansado aos treinos de qualidade e não os cumpres.
-2. **Longos de 38–40 km** — custam mais em recuperação do que dão em forma.
-3. **Subir o volume depressa demais** — aumenta o risco de lesão; ver [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
-4. **Não treinar o abastecimento** — os géis e a bebida da prova têm de ser testados em vários longos.
-5. **Saltar as semanas de recuperação** — é nelas que a adaptação se consolida.
+1. **Dias fáceis demasiado rápidos.** Chegas cansado aos treinos de qualidade.
+2. **Compensar treinos perdidos.** O que falhou, falhou: segue o plano na semana seguinte.
+3. **Saltar as semanas leves.** São parte do treino.
+4. **Não ensaiar os géis.** O estômago também precisa de treino.
+5. **Treinar por cima da dor.** Dor localizada que altera a passada pede paragem e avaliação.
 
 ## Conclusão
 
-- **18 semanas**, 5–7 corridas por semana, 70–95 km na fase de pico.
-- **Cerca de 80 % fácil**, com um treino de intervalos ou limiar e um longo de qualidade por semana.
-- **Longo máximo de 32–34 km**, com blocos a 4:12–4:15 min/km.
-- **Taper de duas a três semanas**, a cortar volume e não intensidade.
-- **Na prova**: arranque controlado e hidratos treinados até 90 g por hora.
-
-O sub-3 raramente sai de um treino épico. Sai de 18 semanas de treinos sensatos cumpridos quase sem falhas. Para escolher uma maratona plana e com clima ameno, consulta o nosso [calendário de provas](/calendario). Se ainda estás a construir a base, começa pelo [plano de maratona sub-4](/blog/plano-treino-maratona-sub4).
+São 18 semanas, 5 a 6 corridas por semana, um pico de 92 km e um longo máximo de 34 km. Cerca de 80 % fácil, um treino rápido a meio da semana e um longo bem feito. O sub-3 raramente sai de um treino épico; sai de semanas sensatas cumpridas quase sem falhas. Para escolher uma maratona plana, consulta o [calendário de provas](/calendario). Se ainda estás a construir a base, começa pelo [plano de maratona sub-4](/blog/plano-treino-maratona-sub4).
 
 ## Referências Científicas
 
-1. Doherty, C., Keogh, A., Davenport, J., Lawlor, A., Smyth, B., & Caulfield, B. (2020). An evaluation of the training determinants of marathon performance: a meta-analysis with meta-regression. *Journal of Science and Medicine in Sport*, 23(2), 182–188. https://doi.org/10.1016/j.jsams.2019.09.013
+1. Doherty, C., Keogh, A., Davenport, J., Lawlor, A., Smyth, B., & Caulfield, B. (2020). An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression. *Journal of Science and Medicine in Sport*, 23(2), 182–188. https://doi.org/10.1016/j.jsams.2019.09.013
 2. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
-3. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33. https://doi.org/10.3389/fphys.2014.00033
-4. Casado, A., Hanley, B., Santos-Concejero, J., & Ruiz-Pérez, L. M. (2021). World-class long-distance running performances are best predicted by volume of easy runs and deliberate practice of short-interval and tempo runs. *Journal of Strength and Conditioning Research*, 35(9), 2525–2531. https://doi.org/10.1519/JSC.0000000000003176
-5. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
-6. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
-7. Burke, L. M., Hawley, J. A., Wong, S. H., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(sup1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
-8. Jeukendrup, A. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
-9. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*, 4(3), 229–242. https://doi.org/10.3233/JSA-170205
+3. Frandsen, J. S. B., Hulme, A., Parner, E. T., et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380
+4. Smyth, B., & Lawlor, A. (2021). Longer disciplined tapers improve marathon performance for recreational runners. *Frontiers in Sports and Active Living*, 3, 735220. https://doi.org/10.3389/fspor.2021.735220
+5. Jeukendrup, A. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
+6. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*. https://doi.org/10.3233/JSA-170205

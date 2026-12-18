@@ -325,10 +325,12 @@ recuperacao-ativa-vs-passiva-quando-descansar-e-quando-mover
 recuperacao-depois-dos-40-o-que-muda
 recuperacao-entre-treinos-duplos
 recuperar-de-uma-maratona-4-semanas
+red-s-disponibilidade-energetica-corredores
 relogio-gps-metricas-corrida-importantes
 relogios-corrida-bateria-longa-duracao-ultra
 relogios-corrida-pulso-pequeno
 relogios-polar-corrida-vale-a-pena
+retorno-corrida-apos-lesao-progressao
 retorno-treino-apos-ferias
 rolo-espuma-pistolas-massagem-valem-a-pena
 rotina-pos-treino-15-minutos
@@ -350,6 +352,7 @@ saucony-peregrine-16-para-quem-e
 sauna-calor-corrida-recuperacao
 saunas-portateis-corredores-vale
 seguir-gpx-no-relogio-guia
+seguranca-montanha-essencial-trail
 semana-recorde-pessoal-como-planear-pico
 semana-tipo-corredor-3-treinos
 semana-tipo-corredor-5-treinos
@@ -360,6 +363,7 @@ sono-e-performance-desportiva-a-ciencia-do-que-acontece-a-noite
 sono-profundo-hormona-crescimento
 spikes-atletismo-como-escolher-guia
 stress-trabalho-carga-treino
+sumo-cereja-acida-recuperacao-maratona
 superficies-treino-qual-escolher
 suplementos-com-evidencia-real
 suplementos-desnecessarios-corredores-mitos
@@ -369,11 +373,13 @@ tecnica-subida-biomecanica-certa
 tempo-contacto-solo-ground-contact-time
 tempo-run-continuo-vs-fracionado
 tendas-hipoxicas-domesticas-vale-a-pena
+tendinopatia-aquiles-causas-tratamento
 teste-vo2max-campo-protocolos
 trail-inverno-neve-lama-frio
 transicao-calcado-minimalista-sem-lesoes
 treinar-bem-com-4-horas-semana
 treinar-desnivel-sem-montanha
+treino-calor-acclimatacao-maratona-verao
 treino-calor-adaptacao-termica
 treino-corridas-obstaculos-ocr
 treino-em-grupo-vantagens-desvantagens
@@ -382,4 +388,6 @@ treino-forca-prevencao-lesoes-meta-analise
 treino-indoor-pista-coberta-vantagens
 treino-intervalado-30-15-ift
 treino-passadeira-vs-estrada-diferencas
+ultramarathon-primeiro-100k-guia
 vo2max-genetico-vs-treinavel-o-que-a-ciencia-diz
+voltar-a-correr-apos-fratura-stress

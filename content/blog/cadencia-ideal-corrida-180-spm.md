@@ -5,7 +5,14 @@ category: "Biomecânica"
 excerpt: "A cadência de 180 spm vem de uma observação de 1984, não de uma regra. Vê qual é a tua cadência ideal, quando vale a pena subi-la e como o fazer."
 keyword: "cadência 180 spm"
 keywords: ["cadência 180 spm", "cadência ideal corrida", "passos por minuto a correr"]
-readTime: 5
+readTime: 4
+faqs:
+  - q: "Tenho de correr a 180 passos por minuto?"
+    a: "Não. A cadência depende da velocidade, da altura e da técnica. Se quiseres mexer nela, usa como referência a tua cadência habitual e não um número igual para todos."
+  - q: "Quanto devo aumentar a cadência?"
+    a: "Começa com cerca de 5% acima da tua cadência habitual, ao mesmo ritmo, e não passes dos 10%. Introduz a mudança em blocos curtos de corrida fácil, ao longo de várias semanas."
+  - q: "Aumentar a cadência evita lesões?"
+    a: "Reduz a carga no joelho e na anca em estudos de biomecânica, mas ainda faltam estudos que mostrem que, por si só, diminui o número de lesões. Se tens dor, procura um fisioterapeuta."
 ---
 
 A cadência de corrida — o número de passos que dás por minuto — tornou-se um dos números mais discutidos no treino desde que se popularizou a ideia de que os 180 passos por minuto (SPM) seriam o valor «ideal» para qualquer corredor. A origem habitualmente apontada é uma observação informal do treinador Jack Daniels durante os Jogos Olímpicos de 1984: ao contar a cadência dos corredores de fundo em prova, verificou que a maioria rondava ou ultrapassava os 180 SPM. Mais de quarenta anos depois, esse número continua a circular como se fosse uma lei biomecânica.
@@ -22,9 +29,9 @@ Uma passada demasiado longa para a velocidade tende a fazer o pé aterrar à fre
 
 ### Cadência e economia
 
-Uma meta-análise de estudos observacionais encontrou uma associação pequena entre cadência mais alta e melhor economia de corrida (Van Hooren et al., 2024). Moore (2016), numa revisão sobre fatores biomecânicos modificáveis, notou que a maioria dos corredores escolhe espontaneamente uma cadência próxima da que minimiza o seu custo energético — e que os corredores com cadência claramente baixa podem beneficiar de a aumentar ligeiramente.
+Uma meta-análise de estudos observacionais encontrou uma associação pequena entre cadência mais alta e melhor economia de corrida (Van Hooren et al., 2024). Moore (2016), numa revisão sobre fatores biomecânicos modificáveis, notou que os corredores tendem a escolher espontaneamente um comprimento de passo próximo do mais económico, e que encurtá-lo ligeiramente (até cerca de 3%) não parece prejudicar a economia.
 
-Ou seja: existe margem para otimizar em quem está muito abaixo do seu valor eficiente, mas isso é diferente de impor um número fixo a toda a gente.
+Ou seja: pequenos aumentos de cadência servem sobretudo para gerir a carga, não para ganhar velocidade. E nada disto justifica impor um número fixo a toda a gente.
 
 ## Aplicação Prática
 

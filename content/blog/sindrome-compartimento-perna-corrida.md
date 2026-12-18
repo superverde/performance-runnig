@@ -2,43 +2,99 @@
 title: "Síndrome de Compartimento Crónico: A Lesão Mal Diagnosticada"
 date: '2026-08-05'
 category: "Lesões"
-excerpt: "A síndrome de compartimento crónico é muitas vezes confundida com canelite. Vê os sintomas, como é diagnosticada e as opções de tratamento para correr sem dor."
+excerpt: "A síndrome de compartimento crónico confunde-se com a canelite. Vê os sinais típicos, o que é uma urgência e como é feito o diagnóstico pelo médico."
 keyword: "síndrome de compartimento crónico"
 keywords: ["dor nas pernas a correr", "síndrome compartimental", "dor na canela"]
 readTime: 4
+faqs:
+  - q: "Como distinguir a síndrome de compartimento da canelite?"
+    a: "Só um médico o pode fazer com segurança. Como pista, a dor de compartimento costuma surgir como aperto, sempre ao fim de um esforço parecido, e aliviar com o repouso. A canelite dói sobretudo ao apalpar o bordo interno da tíbia."
+  - q: "Posso continuar a correr com síndrome de compartimento crónico?"
+    a: "Não insistas contra a dor. Reduz ou para a corrida que a provoca e marca uma avaliação em medicina desportiva ou ortopedia. Só depois do diagnóstico faz sentido decidir que treino podes manter."
+  - q: "Quando é que a dor na perna é uma urgência?"
+    a: "Quando é intensa, não alivia com o repouso ou aumenta, sobretudo depois de uma pancada, fratura ou esforço invulgar, com perna muito tensa, dormência ou falta de força. Pode ser uma síndrome de compartimento aguda: liga 112 ou vai à urgência."
 ---
 
-A corrida é um desporto altamente exigeante, que requer uma combinação de força, agilidade e resistência. No entanto, apesar dos benefícios físicos e mentais que a prática da corrida pode trazer, também existe um risco significativo de lesões. Uma das lesões mais comuns em corredores é a síndrome de compartimento crónico. Esta lesão pode ser mal diagnosticada e pode levar a consequências graves se não for tratada de forma adequada.
+Corres dez minutos e a perna começa a apertar. Aos quinze, tens de parar. Descansas um pouco, passa, e no treino seguinte acontece tudo outra vez, quase ao mesmo minuto. Este padrão é diferente do da canelite comum e merece uma avaliação médica, porque pode tratar-se de **síndrome de compartimento crónico de esforço**.
 
-A síndrome de compartimento crónico é uma condição que afeta os músculos e nervos dos membros inferiores, causando dor e desconforto. A lesão é geralmente causada por uma compressão excessiva dos músculos e nervos dentro do compartimento, que é uma fenda óssea que contém os músculos e nervos dos membros inferiores. A compressão pode ser causada por uma variedade de fatores, incluindo a prática excessiva do desporto, a sobrecarga de peso, a deformidade óssea e as lesões anteriores.
+## Primeiro, a urgência
 
-A síndrome de compartimento crónico é uma lesão silenciosa, que pode não apresentar sintomas imediatos. No entanto, a queixa mais comum é a dor aguda ou crónica no membro inferior, que pode ser acompanhada de inflamação, calor e sensibilidade ao toque. Se a lesão não for tratada de forma adequada, pode levar a consequências graves, incluindo a perda da função do membro inferior e até mesmo a incapacidade de realizar atividades diárias.
+Existe uma forma **aguda** da síndrome de compartimento, e é uma emergência cirúrgica. Surge sobretudo depois de uma fratura ou de um traumatismo e, mais raramente, depois de um esforço muito intenso.
 
-## Base Científica
+**Vai de imediato à urgência ou liga 112** se tiveres:
 
-A síndrome de compartimento crónico é uma condição complexa que envolve a interação de vários fatores, incluindo a anatomia, a biomecânica e a fisiologia. Estudos têm mostrado que a compressão excessiva dos músculos e nervos dentro do compartimento é a principal causa da lesão (van Gent et al., 2007). Além disso, a sobrecarga de peso e a prática excessiva do desporto também são fatores de risco para a síndrome de compartimento crónico (Lopes et al., 2012).
+- dor muito forte na perna, que não alivia com o repouso ou que aumenta;
+- perna dura e tensa ao toque;
+- dor intensa ao esticar os dedos ou o pé;
+- dormência, formigueiro que não passa ou falta de força no pé;
+- pé pálido ou frio.
 
-A lesão pode ser causada por uma variedade de fatores, incluindo a deformidade óssea, as lesões anteriores e a sobrecarga de peso. Além disso, a síndrome de compartimento crónico também pode ser causada por uma combinação de fatores, incluindo a prática excessiva do desporto, a sobrecarga de peso e a deformidade óssea.
+Não ponhas ligaduras apertadas nem meias de compressão, e não esperes pelo dia seguinte. O resto deste artigo é sobre a forma crónica, que aparece com o exercício e alivia com o descanso.
 
-## Aplicação Prática
+## O que é a forma crónica
 
-A síndrome de compartimento crónico é uma lesão que pode ser difícil de diagnosticar, especialmente em corredores que não apresentam sintomas óbvios. No entanto, existem alguns sinais e sintomas que podem indicar a presença da lesão. A dor aguda ou crónica no membro inferior é o sintoma mais comum, mas também pode haver inflamação, calor e sensibilidade ao toque.
+Os músculos da perna estão agrupados em **compartimentos**, envolvidos por uma membrana resistente e pouco elástica, a fáscia. Durante o esforço, os músculos recebem mais sangue e aumentam de volume. Em algumas pessoas, a pressão dentro do compartimento sobe demasiado e provoca dor e, por vezes, sintomas nos nervos que por ali passam.
 
-Além disso, a síndrome de compartimento crónico pode ser diagnosticada através de exames de imagem, como a ressonância magnética. O tratamento da lesão depende da gravidade da lesão e pode incluir a aplicação de gelo e compressão, a prática de exercícios de alongamento e força e a realização de procedimentos cirúrgicos.
+Os mecanismos exatos continuam em discussão. Não se trata de um problema no osso, e não quer dizer que tenhas feito algo de errado.
 
-## Erros Comuns
+## Sinais que levantam a suspeita
 
-Uma das principais dificuldades em diagnosticar a síndrome de compartimento crónico é a falta de conhecimento sobre a lesão. Muitos corredores e treinadores não sabem que a síndrome de compartimento crónico é uma lesão comum em corredores. Além disso, a lesão pode ser mal diagnosticada, o que pode levar a consequências graves se não for tratada de forma adequada.
+- **Aperto, pressão ou dor em cãibra** na parte da frente, de fora ou de trás da perna.
+- **Início previsível**, depois de um tempo ou de uma intensidade semelhantes em cada treino.
+- **Agravamento** se continuas a correr.
+- **Alívio** com o repouso, normalmente em minutos.
+- Por vezes, **formigueiro ou pé «mole»** durante o esforço.
+- Muitas vezes, aparece **nas duas pernas**.
 
-Outra dificuldade é a falta de tratamento adequado. Muitos corredores e treinadores não sabem como tratar a síndrome de compartimento crónico de forma eficaz. Além disso, a lesão pode ser tratada de forma inadequada, o que pode levar a consequências graves se não for tratada de forma adequada.
+Fora do exercício, a perna pode parecer completamente normal. É uma das razões pelas quais o diagnóstico demora.
 
-## Protocolo/Conclusão
+## O que mais pode ser
 
-A síndrome de compartimento crónico é uma lesão comum em corredores que pode ser difícil de diagnosticar e tratar. No entanto, existem alguns sinais e sintomas que podem indicar a presença da lesão e existem alguns tratamentos que podem ser eficazes. Além disso, é importante ter conhecimento sobre a lesão e saber como tratar a síndrome de compartimento crónico de forma adequada.
+A dor na perna a correr tem várias causas, e algumas são mais frequentes do que esta:
+
+| Problema | Pista habitual |
+|---|---|
+| Canelite | Dor ao longo do bordo interno da tíbia, sensível ao toque |
+| Fratura de stress | Dor num ponto preciso do osso, que piora com a carga e pode doer em repouso |
+| Compressão de um nervo | Formigueiro ou dormência numa zona definida |
+| Compressão de uma artéria | Cãibra com o esforço, por vezes com pé frio |
+| Trombose venosa | Perna inchada, quente e dorida, sem relação clara com o treino: **é urgente** |
+
+São pistas e não um autodiagnóstico. Para os dois primeiros casos, vê os artigos sobre [canelite](/blog/canelite-shin-splints-corredores) e [fratura de stress do metatarso](/blog/fratura-stress-metatarso-prevencao).
+
+## Como é feito o diagnóstico
+
+Começa pela história: quando dói, ao fim de quanto tempo, onde e como passa. Ajuda muito levares um registo de três ou quatro treinos.
+
+Depois, o médico pode pedir exames para excluir outras causas. Uma revisão sistemática recente descreve a **medição da pressão dentro do compartimento**, feita com uma agulha, como um método de diagnóstico frequente nesta síndrome (referência 1). É um exame invasivo, que se faz em consulta especializada.
+
+Uma radiografia ou uma ressonância em repouso normais **não excluem** o problema.
+
+## Que tratamentos existem
+
+A decisão é sempre do médico que te acompanha, e depende dos sintomas, do compartimento afetado e dos teus objetivos.
+
+- **Sem cirurgia:** reduzir a atividade que provoca a dor, trabalho com fisioterapeuta e, em alguns casos, alterar a técnica de corrida. Para esta última, encontrámos sobretudo relatos de casos (referência 3), o que é evidência fraca.
+- **Com cirurgia:** a fasciotomia, em que se abre a fáscia para reduzir a pressão. A mesma revisão indica-a como tratamento frequente (referência 1). Como qualquer cirurgia, tem riscos e não resulta em toda a gente. Pergunta ao cirurgião que resultados espera no teu caso.
+
+Gelo, massagem e meias de compressão não resolvem a causa. Não compres soluções antes de teres um diagnóstico.
+
+## O que podes fazer já
+
+1. **Para de correr contra a dor.** Forçar não «alarga» o compartimento.
+2. **Regista os treinos:** minuto em que começa, zona, ritmo, piso, sapatilhas e tempo até aliviar.
+3. **Marca consulta** de medicina desportiva ou ortopedia.
+4. **Mantém-te ativo com o que não dói**, se o médico concordar. A [bicicleta ou a natação](/blog/cross-training-corredores-natacao-bicicleta) são opções comuns.
+5. **Regressa por fases** quando tiveres autorização. Vê [como voltar a correr depois de uma lesão](/blog/retorno-corrida-apos-lesao-progressao).
+
+## Em resumo
+
+Um aperto na perna que aparece sempre à mesma altura da corrida e passa com o descanso não é algo para treinar por cima. Pode ser síndrome de compartimento crónico, mas também outros problemas, e só uma avaliação médica os distingue. Se a dor for intensa e não ceder com o repouso, trata-a como urgência.
+
+*Este artigo é informativo e não substitui uma consulta médica.*
 
 ## Referências Científicas
 
-1. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners. British Journal of Sports Medicine, 41(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548
-2. Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? Sports Medicine, 42(10), 891-905. https://doi.org/10.1007/BF03262301
-3. Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. Journal of Orthopaedic & Sports Physical Therapy, 44(10), 749-765. https://doi.org/10.2519/jospt.2014.5334
-4. Taunton, J. E., Ryan, M. B., Clement, D. B., McKenzie, D. C., Lloyd-Smith, D. R., & Zumbo, B. D. (2002). A retrospective case-control analysis of 2002 running injuries. British Journal of Sports Medicine, 36(2), 95-101. https://doi.org/10.1136/bjsm.36.2.95
+1. Chronic exertional compartment syndrome is frequently diagnosed through static compartment pressure measurements and managed with fasciotomy: A systematic review. PubMed 37778507. https://pubmed.ncbi.nlm.nih.gov/37778507/
+2. Clinical Consensus on Diagnosis and Treatment of Patients with Chronic Exertional Compartment Syndrome of the Leg: A Delphi Analysis. PMC9691483. https://pmc.ncbi.nlm.nih.gov/articles/PMC9691483/
+3. Chronic Exertional Compartment Syndrome Resolved With Running Gait Retraining: A Case Report. PMC11215636. https://pmc.ncbi.nlm.nih.gov/articles/PMC11215636/

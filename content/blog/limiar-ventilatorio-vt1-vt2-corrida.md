@@ -5,7 +5,7 @@ category: "Fisiologia"
 excerpt: "Os limiares ventilatórios VT1 e VT2 dividem o treino em três zonas reais. Vê o que são, como os detetar sem picar o dedo e como os usar."
 keyword: "limiares ventilatórios"
 keywords: ["vt1 e vt2", "limiar ventilatório", "zonas de treino"]
-readTime: 7
+readTime: 5
 faqs:
   - q: "Qual é a diferença entre VT1 e VT2?"
     a: "VT1 é o primeiro ponto em que a ventilação sobe mais depressa do que o consumo de oxigénio, e marca o topo do esforço verdadeiramente fácil. VT2 é o segundo ponto de inflexão, acima do qual a acidose obriga a ventilação a disparar e o esforço deixa de ser sustentável por muito tempo."
@@ -15,21 +15,21 @@ faqs:
     a: "Não são o mesmo fenómeno, mas costumam ocorrer a intensidades próximas no mesmo atleta. VT1 aproxima-se do primeiro limiar de lactato e VT2 situa-se perto do segundo, embora não coincidam exatamente; para organizar o treino, servem o mesmo fim prático sem picadas no dedo."
 ---
 
-VT1 e VT2 são os dois pontos em que a tua respiração muda de comportamento durante um esforço progressivo, e dividem o teu treino em três zonas com significados fisiológicos distintos: abaixo de VT1 é sustentável quase indefinidamente, entre VT1 e VT2 é desconfortável mas controlável, acima de VT2 o relógio está a contar. Saber onde estão estes dois pontos vale mais do que qualquer tabela de percentagens de frequência cardíaca máxima.
+VT1 e VT2 são os dois pontos em que a tua respiração muda de comportamento durante um esforço progressivo, e dividem o teu treino em três zonas com significados fisiológicos distintos: abaixo de VT1 é um esforço que consegues manter durante muito tempo, entre VT1 e VT2 é desconfortável mas controlável, acima de VT2 o relógio está a contar. Saber onde estão estes dois pontos costuma ser mais útil do que uma tabela genérica de percentagens de frequência cardíaca máxima.
 
 ## Base Científica
 
 Num teste incremental, a ventilação acompanha de início o consumo de oxigénio de forma proporcional. A certa altura começa a subir mais depressa — é o primeiro limiar ventilatório, VT1. Continuando a aumentar a intensidade, há um segundo ponto de inflexão, ainda mais marcado, em que a ventilação dispara: é VT2, e a partir daí o organismo está a compensar uma acidose crescente.
 
-Estes pontos não são arbitrários. Bassett e Howley, ao rever os fatores limitantes do consumo máximo de oxigénio e os determinantes do rendimento em endurance, deixam claro que o VO2max sozinho não explica quem corre mais depressa: a fração do VO2max que consegues sustentar é determinante, e é precisamente isso que VT2 delimita. Joyner e Coyle, ao descreverem a fisiologia dos campeões, chegam ao mesmo lugar por outro caminho — o rendimento em endurance resulta da combinação entre VO2max, a fração sustentável desse máximo e a economia de corrida.
+Estes pontos não são arbitrários. Bassett e Howley, ao rever os fatores limitantes do consumo máximo de oxigénio e os determinantes do rendimento em endurance, deixam claro que o VO2max sozinho não explica quem corre mais depressa: a fração do VO2max que consegues sustentar é determinante, e VT2 é uma das formas práticas de a estimar. Joyner e Coyle, ao descreverem a fisiologia dos campeões, chegam ao mesmo lugar por outro caminho — o rendimento em endurance resulta da combinação entre VO2max, a fração sustentável desse máximo e a economia de corrida.
 
-A boa notícia é que estes limiares são treináveis, e não respondem todos ao mesmo estímulo. Jones e Carter, na revisão sobre o efeito do treino de endurance nos parâmetros da aptidão aeróbia, mostram que o VO2max tende a estabilizar relativamente cedo em atletas treinados, enquanto os limiares continuam a deslocar-se para intensidades mais altas com anos de treino. Traduzindo para o terreno: o teto sobe pouco, mas a altura a que consegues viver debaixo dele sobe muito.
+A boa notícia é que estes limiares são treináveis, e não respondem todos ao mesmo estímulo. Jones e Carter, na revisão sobre o efeito do treino de endurance nos parâmetros da aptidão aeróbia, mostram que o VO2max tende a estabilizar relativamente cedo em atletas treinados, enquanto os limiares continuam a deslocar-se para intensidades mais altas com anos de treino. Traduzindo para o terreno: mesmo quando o teto deixa de subir, ainda podes aprender a viver mais perto dele.
 
 É também por isto que a distribuição da intensidade importa tanto. Seiler, ao documentar a prática dos atletas de endurance, descreve um padrão consistente: a maior parte do volume abaixo de VT1, uma fatia pequena claramente acima de VT2, e pouco tempo na faixa intermédia. O erro clássico do corredor amador é o oposto — quase tudo entre os dois limiares, uma intensidade que cansa o suficiente para comprometer a recuperação mas não é alta o suficiente para forçar as adaptações de topo.
 
 ## Aplicação Prática
 
-Sem laboratório, o teste da fala é surpreendentemente robusto. Abaixo de VT1 consegues manter uma conversa em frases completas; é aqui que deve viver a maior parte dos teus quilómetros. Ao ultrapassar VT1, passas a falar por frases curtas, com uma respiração a interromper-te. Acima de VT2, só consegues palavras soltas — e o tempo que aguentas conta-se em minutos, não em horas.
+Sem laboratório, o teste da fala é uma boa aproximação. Abaixo de VT1 consegues manter uma conversa em frases completas; é aqui que deve viver a maior parte dos teus quilómetros. Ao ultrapassar VT1, passas a falar por frases curtas, com uma respiração a interromper-te. Acima de VT2, só consegues palavras soltas — e o tempo que aguentas conta-se em minutos, não em horas.
 
 Para calibrar melhor, faz uma corrida progressiva de trinta minutos num percurso plano, subindo o ritmo a cada cinco minutos, e marca dois momentos: aquele em que deixas de conseguir dizer uma frase inteira, e aquele em que respirar passa a exigir toda a tua atenção. Regista o ritmo e a frequência cardíaca de ambos. Repete o teste de dois em dois meses; o que interessa não é o valor absoluto, é vê-lo mover-se.
 
@@ -50,6 +50,8 @@ Por fim, tentar treinar os dois limiares ao mesmo tempo, todas as semanas, em to
 Durante seis a oito semanas, mantém cerca de 80% do volume semanal abaixo de VT1 (é uma referência prática inspirada na distribuição descrita por Seiler, não uma regra exata). Do restante, dedica uma sessão por semana a trabalho em torno de VT2 — por exemplo, três blocos de dez minutos com dois minutos de trote entre eles — e, se a fase do plano o justificar, acrescenta uma segunda sessão com intervalos claramente acima de VT2, de três a cinco minutos cada.
 
 Refaz o teste progressivo ao fim do bloco. Se o ritmo correspondente a VT2 subiu com a mesma frequência cardíaca, o bloco funcionou, independentemente do que diga qualquer estimativa de VO2max do teu relógio.
+
+Se preferes trabalhar com lactato, lê [lactato na corrida: o que é e como treinar](/blog/lactato-corrida-o-que-e-como-treinar). Para decidires quanto tempo passar em cada zona, vê [treino polarizado vs limiar](/blog/treino-polarizado-vs-limiar-evidencia).
 
 ## Referências Científicas
 

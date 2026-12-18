@@ -2,67 +2,114 @@
 title: "Treinar no Calor para Maratona de Verão: Protocolo de Aclimatação"
 date: '2026-09-15'
 category: "Treino"
-excerpt: "Treinar no calor para uma maratona de verão exige aclimatação 6 a 8 semanas antes. Vê o protocolo, a hidratação e como ajustar o ritmo."
+excerpt: "Treinar no calor para uma maratona de verão pede 1 a 2 semanas de aclimatação. Vê como a encaixar no plano, hidratar-te e ajustar o ritmo da prova."
 seoTitle: "Treinar no Calor para uma Maratona de Verão"
 keyword: "treinar no calor maratona"
 keywords: ["aclimatação ao calor", "maratona de verão", "correr no calor"]
-readTime: 4
+readTime: 5
 faqs:
-  - q: "Qual a temperatura mínima recomendada para iniciar a acclimatação ao calor?"
-    a: "Recomenda‑se começar a treinar em ambientes com temperatura mínima de 25 °C, aumentando gradualmente se o corpo tolerar."
-  - q: "Quanto tempo devo esperar entre sessões de treino em calor para evitar sobrecarga?"
-    a: "Deve‑se manter pelo menos 48 h de recuperação entre sessões de treino intenso em calor, especialmente se a FC de referência permanecer acima de 80 % FCmáx."
-  - q: "É seguro usar suplementos de eletrólitos durante a acclimatação?"
-    a: "Sim, mas deve‑se limitar a 200–300 mg de sódio por 500 ml de fluido ingerido, para evitar hipernatremia."
+  - q: "Com que antecedência devo começar a aclimatação ao calor?"
+    a: "O consenso internacional recomenda 1 a 2 semanas de exposição quase diária. Para uma maratona, planeia o bloco de modo a acabar 1 a 2 semanas antes da prova e mantém depois uma ou duas sessões no calor por semana."
+  - q: "Quanto devo beber por hora numa maratona com calor?"
+    a: "Depende da tua taxa de suor. Um ponto de partida comum é 0,4 a 0,8 litros por hora, ajustado ao teu corpo e ao dia. Nunca deves acabar mais pesado do que começaste, porque beber a mais pode causar hiponatremia."
+  - q: "Quando devo parar um treino no calor?"
+    a: "Para de imediato se tiveres tonturas, confusão, náuseas, dor de cabeça forte, arrepios ou perda de coordenação. Confusão ou colapso no calor são uma emergência médica: liga 112 e arrefece a pessoa sem esperar."
 ---
 
-Para correr uma maratona de verão com segurança e eficiência, a acclimatação ao calor deve começar 6‑8 semanas antes, combinando treinos diurnos em ambientes controlados, hidratação adequada e progressiva carga de volume.  
-Este protocolo reduz a incidência de desidratação, hipertensão e fadiga precoce, permitindo que o corpo ajuste a termorregulação, a perfusão muscular e a tolerância ao esforço prolongado.  
+Treinar no calor para uma maratona de verão não exige dois meses de sofrimento ao sol. As adaptações principais surgem em **uma a duas semanas** de exposição regular, com corridas fáceis a moderadas. O mais difícil é encaixar esse bloco no plano sem perder qualidade e, no dia da prova, aceitar um ritmo mais lento.
 
-O calor altera a fisiologia do corredor de várias maneiras: aumenta a frequência cardíaca de referência, reduz a capacidade de termorregulação, altera a composição do fluido intravascular e pode acelerar a perda de massa muscular. Estudos mostram que a adaptação térmica, quando bem estruturada, pode melhorar a performance em até 5 % em distâncias de 10 km a 42 km. Assim, um protocolo de acclimatação sistemático torna‑se indispensável para quem pretende competir num verão de altas temperaturas.  
+## O que o calor faz à tua maratona
 
-## Base Científica  
+Quando corres, quase toda a energia que gastas acaba em calor. Num dia quente, o corpo tem de enviar sangue para a pele para arrefecer, ao mesmo tempo que os músculos o pedem para trabalhar. O resultado é conhecido: frequência cardíaca mais alta para o mesmo ritmo, mais suor e maior sensação de esforço.
 
-A acclimatação térmica envolve três processos principais: (1) **Aumento da capacidade de excreção de calor** – via sudor mais diluído e maior volume de sudorese; (2) **Mudanças cardiovasculares** – redução da frequência cardíaca de referência e aumento do volume sanguíneo; (3) **Adaptação metabólica** – melhor utilização de glicogênio e oxigenação muscular.  
-Seiler (2010) demonstra que a distribuição de intensidade e volume influencia a adaptação fisiológica; treinos de 70–80 % da FCmáx em dias quentes permitem que o sistema cardiovascular se ajuste sem sobrecarregar. Laursen (2010) destaca que a qualidade do treino (intensidade) pode ser tão importante quanto o volume, especialmente quando o calor aumenta a carga de trabalho metabólico.  
-Buchheit & Laursen (2013) mostram que intervalos de alta intensidade (HIIT) em ambientes quentes favorecem a tolerância ao calor, enquanto a periodização, conforme Bompa & Buzzichelli (2018), garante que a carga não ultrapasse o limiar de adaptação térmica.  
+Numa maratona, isto acumula-se durante horas. O ritmo que aguentas em março pode ser insustentável em julho, mesmo com a mesma forma.
 
-## Aplicação Prática  
+## O que muda com a aclimatação
 
-1. **Calendário de Acclimatação**  
-   - **Semana 1‑2**: 3 sessões diurnas de 30 min a 70 % FCmáx, 5 °C acima da temperatura média habitual.  
-   - **Semana 3‑4**: Incrementar 10 % de volume semanal, mantendo a intensidade.  
-   - **Semana 5‑6**: Introduzir 1 sessão HIIT (4×4 min a 85–90 % FCmáx, 2 min de recuperação).  
-   - **Semana 7‑8**: Últimos 2 semanas de volume reduzido (taper) em 20 % para consolidar adaptações.
+O consenso internacional sobre treino e competição no calor (Racinais et al., 2015) e a revisão de Périard et al. (2015) descrevem as adaptações principais:
 
-2. **Hidratação**  
-   - Consumir 500 ml de água 2 h antes de cada sessão.  
-   - Durante a corrida, ingerir 150–200 ml a cada 15 min, ajustando à perda de peso de 0,5 % por hora.  
-   - Incluir eletrólitos (sódio 200–300 mg) em cada 500 ml de fluidos.
+- **mais volume de plasma**, o que ajuda o coração a trabalhar com menos batimentos;
+- **suor mais cedo, mais abundante e mais diluído**;
+- **temperatura interna mais baixa** em repouso e em esforço;
+- **menor perceção de esforço** ao mesmo ritmo.
 
-3. **Roupas e Equipamento**  
-   - Camisolas de tecido respirável, chapéu de aba larga, protetor solar SPF 30+.  
-   - Evitar cores escuras que retêm calor; preferir tecidos claros.
+A frequência cardíaca e o plasma melhoram nos primeiros dias. O suor demora um pouco mais. Por isso, dois ou três treinos quentes não chegam.
 
-4. **Monitorização**  
-   - Usar GPS e HR monitor para garantir que a FC não ultrapasse 80 % FCmáx.  
-   - Medir a temperatura corporal (termômetro axilar) 10 min antes e 5 min depois das sessões.  
+## Como encaixar o bloco no plano
 
-## Erros Comuns  
+O consenso recomenda 1 a 2 semanas, com sessões de 60 a 90 minutos. A perda das adaptações é gradual, e por isso convém acabar o bloco perto da prova, mas sem colar o cansaço à semana da maratona.
 
-- **Iniciar a acclimatação demasiado tarde**: Começar a menos de 4 semanas reduz a eficácia das adaptações cardiovasculares.  
-- **Subestimar a hidratação**: Ignorar a perda de peso de 1 % pode levar a hiponatremia e cãibras.  
-- **Excesso de volume sem recuperação**: Aumentar mais de 15 % de volume semanal aumenta o risco de lesões musculares e sobrecarga cardíaca.  
-- **Ignorar sinais de sobrecarga**: Dor persistente, fadiga extrema ou aumento da FC em repouso são sinais de que o corpo não está a adaptar‑se adequadamente.  
+| Quando | O que fazer no calor | O resto do treino |
+|---|---|---|
+| 4 a 3 semanas antes | 10 a 14 dias de exposição quase diária, a começar em 45 minutos fáceis | Reduz a carga total; faz a sessão de qualidade em hora fresca |
+| 2 semanas antes | 2 a 3 corridas fáceis no calor | Começa a redução de volume |
+| Semana da prova | 1 ou 2 corridas curtas | Descansa, dorme e come bem |
 
-## Protocolo/Conclusão  
+É um exemplo para adaptares ao teu plano. O programa dia a dia está em [aclimatação ao calor: o protocolo de 10 dias](/blog/aclimatacao-calor-protocolo-10-dias).
 
-Para correr uma maratona de verão, a acclimatação deve ser tratada como uma fase crítica de preparação, não apenas um “extra” de treino. Seguir um protocolo estruturado de 6‑8 semanas, combinando volume moderado, intensidade controlada, hidratação adequada e monitorização constante, garante que o corredor alcance o pico de performance sem comprometer a saúde.  
+### Regras para cada sessão
 
+1. **Guia-te pelo esforço ou pela frequência cardíaca**, nunca pelo ritmo.
+2. **Começa pelo fim da tarde**, quando ainda está quente mas já não é o pico.
+3. **Corre onde haja água e sombra**, e de preferência acompanhado.
+4. **Não juntes séries duras e calor** nos primeiros dias.
+5. **Não corras no calor em dias de aviso de calor extremo**, nem se estiveres doente, com febre ou desidratado.
 
-## Referências Científicas  
+O longão principal pode ficar para a manhã cedo. Fazer 30 km no pico do calor soma fadiga e risco sem necessidade.
 
-1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291. https://doi.org/10.1123/ijspp.5.3.276  
-2. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? Scandinavian Journal of Medicine & Science in Sports, 20(s2), 1-10. https://doi.org/10.1111/j.1600-0838.2010.01184.x  
-3. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle. Sports Medicine, 43(5), 313-338. https://doi.org/10.1007/s40279-013-0029-x  
-4. Bompa, T. O., & Buzzichelli, C. (2018). Periodization: Theory and Methodology of Training (6th ed.). Human Kinetics.
+## Hidratação: nem a menos nem a mais
+
+O American College of Sports Medicine recomenda um plano individual, com base na tua taxa de suor (Sawka et al., 2007):
+
+- **Pesa-te antes e depois** de treinos de cerca de uma hora em dias quentes. Aprende a fazer as contas em [calcular a taxa de suor](/blog/taxa-de-suor-calcular-plano-hidratacao).
+- **Durante a corrida**, 0,4 a 0,8 litros por hora é um ponto de partida habitual. O objetivo é evitar perdas superiores a cerca de 2% do peso.
+- **Inclui sódio** nas corridas longas e quentes, sobretudo se suas muito.
+
+Beber em excesso é perigoso. O principal fator de risco da **hiponatremia**, a descida do sódio no sangue, é beber mais do que perdes, e o consenso internacional aconselha beber de acordo com a sede (Hew-Butler et al., 2015). Nunca termines uma corrida mais pesado do que a começaste. Lê mais em [hiponatremia na corrida](/blog/hiponatremia-corrida-prevencao).
+
+## No dia da maratona
+
+### Ajusta o objetivo
+
+Não há uma tabela fiável que te diga quantos segundos somar por cada grau. Depende da humidade, do sol, do vento e de ti. Usa os treinos: vê que ritmo consegues manter com calor parecido, a um esforço de maratona, e parte desse valor. Corre os primeiros 10 km com a sensação de que vais devagar demais.
+
+### Arrefece
+
+O consenso descreve estratégias como bebidas frias ou gelo picado antes da partida, e água fria na cabeça e no pescoço durante a prova (Racinais et al., 2015). Testa-as em treino. Espera pela partida à sombra e usa roupa leve e clara.
+
+### Tem um plano B
+
+Define com antecedência a partir de que ponto trocas o tempo pela chegada. Se a organização içar bandeira de calor, encurtar ou cancelar a prova, respeita a decisão.
+
+## Sinais de alarme
+
+Para de imediato se tiveres:
+
+- tonturas, desorientação ou confusão;
+- náuseas intensas ou vómitos;
+- dor de cabeça forte ou arrepios;
+- perda de coordenação.
+
+O **golpe de calor por esforço** é uma emergência. O sinal mais importante é a alteração do estado mental durante o esforço: confusão, comportamento estranho, colapso. A pessoa pode continuar a suar. Liga 112 e arrefece-a logo, idealmente com imersão em água fria, porque o princípio é arrefecer primeiro e transportar depois (Casa et al., 2015).
+
+Fala com o médico antes de treinar no calor se tens doença cardiovascular, renal ou metabólica, se estás grávida, se já tiveste um golpe de calor ou se tomas medicação que afete a temperatura ou os líquidos, como alguns diuréticos e anti-histamínicos.
+
+## Erros comuns
+
+1. **Começar na semana da prova.** Ficas com o cansaço e sem as adaptações.
+2. **Manter o ritmo de inverno** e transformar corridas fáceis em treinos duros.
+3. **Beber por obrigação** em todos os abastecimentos.
+4. **Escolher uma maratona quente para bater o recorde pessoal.** Se o tempo é a prioridade, procura uma prova fresca.
+5. **Ignorar a noite.** Dormir mal com calor também conta como carga.
+
+## Em resumo
+
+Faz um bloco de 10 a 14 dias de calor fácil a moderado, acaba-o 1 a 2 semanas antes da prova e mantém-no com poucas sessões. Conhece a tua taxa de suor, bebe sem exagerar e parte mais devagar. Numa maratona de verão, chegar bem à meta já é um bom resultado.
+
+## Referências Científicas
+
+1. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O., González-Alonso, J., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
+2. Périard, J. D., Racinais, S., & Sawka, M. N. (2015). Adaptations and mechanisms of human heat acclimation: Applications for competitive athletes and sports. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl 1), 20–38. https://doi.org/10.1111/sms.12408
+3. Casa DJ, DeMartini JK, Bergeron MF, et al. (2015). National Athletic Trainers' Association position statement: exertional heat illnesses. *Journal of Athletic Training*, 50(9), 986-1000. https://doi.org/10.4085/1062-6050-50.9.07
+4. Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand: exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
+5. Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., et al. (2015). Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. *Clinical Journal of Sport Medicine*, 25(4), 303–320. https://doi.org/10.1097/JSM.0000000000000221

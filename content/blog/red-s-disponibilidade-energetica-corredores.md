@@ -2,82 +2,106 @@
 title: "RED-S: A Baixa Disponibilidade Energética Que Trava o Corredor"
 date: '2026-09-01'
 category: "Nutrição"
-excerpt: "O RED-S é a baixa disponibilidade energética: comer pouco para o treino que fazes. Vê os sinais no corredor, os riscos e como corrigir."
+excerpt: "O RED-S surge quando comes pouco para o treino que fazes. Conhece os sinais no corredor, os riscos para ossos e hormonas e quando deves procurar ajuda."
 seoTitle: "RED-S: A Baixa Disponibilidade Energética no Corredor"
 keyword: "red-s"
 keywords: ["baixa disponibilidade energética", "défice energético atletas", "red-s corredores"]
 readTime: 5
 faqs:
-  - q: "Qual é o menor déficit calórico que já pode afetar o desempenho de um corredor?"
-    a: "Mesmo um déficit de 30 kcal d⁻¹ pode reduzir a capacidade de trabalho em 2‑5 % nas provas de longa distância."
-  - q: "Como saber se a minha ingestão de hidratos de carbono é suficiente?"
-    a: "Se sentir fadiga antes do fim do treino, ou se o tempo de 10 km não melhorar depois de 2 semanas, é provável que a reposição de glicogênio seja insuficiente; aumente a ingestão para 6‑10 g kg⁻¹ d⁻¹."
-  - q: "É seguro substituir calorias por suplementos de proteína?"
-    a: "Não. Os suplementos de proteína não fornecem energia; é essencial garantir a ingestão calórica total através de alimentos ricos em hidratos de carbono e gorduras."
+  - q: "Só os corredores muito magros têm RED-S?"
+    a: "Não. O consenso do Comité Olímpico Internacional sublinha que pode afetar atletas de ambos os sexos e acontecer mesmo sem perda de peso visível. O que conta é a energia que sobra para o corpo depois do treino."
+  - q: "Perder a menstruação por causa do treino é normal?"
+    a: "Não. A ausência de menstruação associada ao treino é um sinal de alerta de baixa disponibilidade energética, com consequências para os ossos e para as hormonas. Deve ser avaliada por um médico."
+  - q: "Posso continuar a treinar se suspeito de RED-S?"
+    a: "Fala primeiro com um médico, de preferência com experiência em desporto. A carga que podes manter depende da tua avaliação. Com dor óssea localizada, tonturas, desmaios ou palpitações, para e procura ajuda sem esperar."
 ---
 
-A deficiência energética relativa (RED‑S) acontece quando a ingestão calórica diária não cobre as necessidades energéticas do corpo, levando a prejuízos no desempenho e na saúde do corredor.  
-Para corredores de elite, a falta de energia não só reduz a capacidade de treino, mas também compromete a recuperação, o equilíbrio hormonal e a integridade óssea, criando um ciclo de queda de rendimento que pode ser difícil de quebrar.
+O RED-S, ou REDs na sigla atual, é a deficiência energética relativa no desporto: comes, de forma persistente, menos do que o teu corpo precisa para o treino e para se manter saudável. Não é uma questão de força de vontade nem um problema só de atletas de elite. Pode acontecer a quem aumenta os quilómetros sem aumentar a comida, muitas vezes sem dar por isso.
 
-Em contextos de corrida de longa distância, a energia provém principalmente de hidratos de carbono, mas o déficit pode surgir por várias razões: dietas excessivamente restritivas, volume de treino elevado, ou desequilíbrios no timing das refeições. A RED‑S não se limita a atletas com baixo peso; mesmo corredores bem alimentados podem experimentar sintomas se a energia não for distribuída adequadamente ao longo do dia.
+Este artigo ajuda-te a reconhecer os sinais. Não serve para fazeres o teu diagnóstico: isso cabe a um médico.
 
-## Base Científica
+## O que é a disponibilidade energética
 
-A definição clínica de RED‑S, segundo a consensus statement do IOC (Mountjoy et al., 2023), inclui três pilares: (1) disponibilidade energética relativa insuficiente, (2) disfunções fisiológicas (por exemplo, distúrbios hormonais, osteoporose) e (3) redução do desempenho. O componente energético é calculado como a diferença entre energia ingerida (EI) e energia gasta (EE). Quando EI – EE < 0 kcal d⁻¹, o atleta entra em estado de déficit.
+Disponibilidade energética é a energia que resta para as funções básicas do corpo depois de descontares o gasto do exercício, calculada em relação à massa magra (Loucks et al., 2011). É com essa energia que manténs os ossos, as hormonas, a imunidade e a recuperação.
 
-O déficit pode ser medido de forma indireta através de calorimetria indireta ou estimativas de gasto energético basal (EEB) combinadas com o gasto de treino. Um corredor de 70 kg que corre 80 km/semana consome, em média, 4 kcal kg⁻¹ d⁻¹ (≈ 280 kcal d⁻¹) e gasta cerca de 5 kcal kg⁻¹ d⁻¹ (≈ 350 kcal d⁻¹); o déficit seria de 70 kcal d⁻¹, já suficiente para comprometer a recuperação muscular e a função hormonal.
+Repara que isto não é o mesmo que o balanço energético. Podes ter o peso estável e, ainda assim, pouca energia disponível, porque o corpo se adapta e gasta menos. É por isso que a balança é um mau detetor de RED-S.
 
-Os efeitos fisiológicos incluem a diminuição da síntese de proteínas musculares, redução da densidade mineral óssea e alterações no eixo hipotalâmico‑pituitário‑gônadal (HPO), levando a irregularidades menstruais em mulheres e a diminuição da testosterona em homens. A literatura demonstra que mesmo déficits moderados (≈ 30 kcal d⁻¹) podem reduzir a capacidade de trabalho em 2‑5 % nas provas de 10 km a 42 km (Thomas et al., 2016).
+O consenso de 2023 do Comité Olímpico Internacional distingue situações de défice ligeiro, às quais o corpo se adapta, de situações problemáticas, que prejudicam a saúde e o rendimento (Mountjoy et al., 2023). O problema é a falta de energia que se prolonga ou que é grande demais, não um dia em que comeste menos.
 
-## Aplicação Prática
+## O que acontece ao corpo
 
-### Avaliação Inicial
+Quando a energia não chega, o corpo poupa onde pode. Os consensos de 2018 e de 2023 descrevem efeitos em vários sistemas, tanto em mulheres como em homens (Mountjoy et al., 2018; Mountjoy et al., 2023):
 
-1. **Registo de Alimentação**: 3‑dias de diário alimentar (incluindo snacks), anotando horários, tipos de alimentos e quantidades.  
-2. **Cálculo de EI**: Utilizar aplicações de rastreamento calórico com base em tabelas de composição de alimentos.  
-3. **Estimativa de EE**: Calcular o gasto basal (BMR) com a fórmula de Harris‑Benedict e somar o gasto de treino (kcal kg⁻¹ km × distância).  
-4. **Comparação**: EI – EE; se o resultado for negativo, o atleta está em déficit.
+- **Hormonas:** alterações do ciclo menstrual nas mulheres; nos homens, pode haver descida da testosterona.
+- **Ossos:** pior saúde óssea e maior risco de lesões de stress.
+- **Imunidade e recuperação:** mais dificuldade em recuperar entre treinos.
+- **Rendimento:** treinas o mesmo, ou mais, e rendes menos.
 
-### Estratégias de Reforço Energético
+Para quem corre, o osso merece atenção especial. Cada passada provoca microdanos que o osso repara, e a falta de energia trava essa reparação. As lesões ósseas de stress resultam desse desequilíbrio entre carga e reparação (Warden et al., 2014). Vê mais em [fratura de stress do metatarso](/blog/fratura-stress-metatarso-prevencao).
 
-- **Hidratos de carbono**: 6‑10 g kg⁻¹ d⁻¹, distribuídos em 3‑4 refeições principais e 2‑3 snacks. Exemplo: 70 kg → 420‑700 kcal de hidratos de carbono/dia.  
-- **Proteína**: 1,2‑1,6 g kg⁻¹ d⁻¹ para preservar a massa muscular.  
-- **Gordura**: 0,8‑1,2 g kg⁻¹ d⁻¹, mantendo a ingestão total calórica sem exceder 30 % das calorias.  
-- **Timing**: Ingerir 30 min antes de cada sessão de treino uma refeição rica em hidratos de carbono (ex.: 1 tigela de aveia + banana + 2 colheres de chá de mel).  
-- **Reidratação**: 1,5 L de água por cada 10 km corridos; incluir eletrólitos se a perda de suor for > 0,5 % do peso corporal.
+## Como se chega lá
 
-### Protocolos de Treino
+Há três caminhos frequentes:
 
-- **Volume Moderado**: Ajustar a quilometragem semanal para não exceder 10 % acima da média de 3‑4 semanas.  
-- **Intensidade Controlada**: Manter a frequência cardíaca alvo (HR = 70‑80 % FCmáx) em 80 % das sessões.  
-- **Recuperação**: Incluir 1‑2 dias de descanso ativo (caminhada leve ou natação) para reduzir a carga metabólica sem comprometer a adaptação.
+1. **Restrição intencional.** Queres perder peso e cortas na comida numa fase de treino pesado.
+2. **Aumento de carga sem ajuste.** Começas um plano de maratona, sobes o volume e continuas a comer como antes.
+3. **Falta de tempo ou de apetite.** Treinas cedo, saltas o pequeno-almoço, almoças à pressa e só comes a sério à noite.
 
-### Monitorização Contínua
+Evitar hidratos de carbono de forma sistemática também pode pesar. O consenso de 2023 discute a baixa disponibilidade de hidratos como possível fator agravante (Mountjoy et al., 2023).
 
-- **Pesagem Semanal**: Evitar flutuações > 2 % do peso corporal.  
-- **Testes de Força**: 1RM de agachamento e levantamento terra, monitorando a tendência de queda.  
-- **Análise Hormonal**: Se houver sintomas (irregularidades menstruais, fadiga excessiva), solicitar dosagem de cortisol, testosterona e LH/FSH.
+## Sinais que merecem atenção
 
-## Erros Comuns
+Nenhum destes sinais, sozinho, prova que tens RED-S. Vários juntos, ou um que se repete, justificam uma consulta:
 
-| Erro | Impacto | Solução |
-|------|---------|---------|
-| Subestimar a necessidade de hidratos de carbono pós‑treino | Diminuição da reposição de glicogênio | Consumir 0,5‑0,8 g kg⁻¹ em 30 min pós‑treino |
-| Ignorar sinais de fadiga crónica | Aumento do risco de lesões | Introduzir dias de descanso quando a dor persiste > 48 h |
-| Substituir calorias por suplementos de baixa densidade | Deficiência calórica | Priorizar alimentos densos (frutos secos, abacate, azeite) |
-| Focar apenas em proteínas | Perda de massa muscular | Equilibrar macro‑nutrientes conforme protocolo acima |
+- menstruação irregular, muito espaçada ou ausente;
+- fadiga persistente que não passa com uma semana leve;
+- fraturas de stress ou dor óssea que se repetem;
+- quebra de rendimento sem explicação;
+- constipações frequentes ou recuperação mais lenta do que o habitual;
+- perda de desejo sexual;
+- irritabilidade, sono pior ou preocupação constante com comida e peso.
 
-## Protocolo/Conclusão
+Alguns destes sinais aparecem também no excesso de treino, na anemia e noutras doenças. Por isso precisas de uma avaliação e não de um palpite. Vê também [ferro e anemia em corredores](/blog/ferro-anemia-corredores).
 
-A prevenção da RED‑S exige um equilíbrio preciso entre ingestão calórica, distribuição de macronutrientes e carga de treino. Um protocolo de 4‑semanas pode ser estruturado da seguinte forma:
+### Quando não deves esperar
 
-1. **Semana 1–2**: Aumentar EI em 200‑300 kcal/dia, mantendo a distribuição 55 % hidratos de carbono, 25 % proteína, 20 % gordura.  
-2. **Semana 3**: Introduzir treino intervalado de 5 × 3 min a 90 % FCmáx, mantendo a ingestão de hidratos de carbono 1 h antes e 30 min depois.  
-3. **Semana 4**: Avaliar performance (tempo de 10 km) e biomarcadores (cortisol). Se a performance melhorar > 2 %, manter protocolo; caso contrário, reduzir a carga em 10 % e aumentar EI em 150 kcal/dia.
+Procura um médico com rapidez se tiveres **dor localizada num osso**, dor que aparece a andar, em repouso ou à noite, ou se a menstruação desapareceu. Com **desmaio, dor no peito ou palpitações** durante o esforço, para de imediato e pede ajuda médica.
 
-Ao seguir estes passos, o corredor reduz o risco de RED‑S, melhora a recuperação e sustém o rendimento a longo prazo. A chave é a constância: manter a ingestão calórica alinhada ao gasto energético, monitorizar sinais de fadiga e ajustar o plano de treino conforme os dados.
+Se a relação com a comida te causa sofrimento, se tens medo de comer ou se compensas refeições com treino, fala com um médico ou psicólogo. É um problema de saúde, tem tratamento e quanto mais cedo pedires ajuda, melhor.
 
+## O que podes fazer no dia a dia
+
+Isto são hábitos de prevenção, não um tratamento:
+
+- **Ajusta a comida à carga.** Semana com mais quilómetros, semana com mais comida. Parece óbvio, mas é o passo que mais se esquece.
+- **Come à volta dos treinos.** Garante uma refeição ou um lanche com hidratos antes das sessões longas ou intensas e come pouco depois de acabares.
+- **Não treines em jejum por sistema**, sobretudo se já tens sinais de cansaço ou historial de lesões ósseas.
+- **Não juntes dieta e pico de treino.** Se tens um motivo para perder peso, fá-lo com um nutricionista e longe das fases mais exigentes. Lê [composição corporal e performance](/blog/composicao-corporal-performance-corredores).
+- **Regista o que interessa:** sono, energia, lesões, humor e, se for o caso, o ciclo menstrual. Dizem mais do que o peso.
+
+Suplementos de proteína ou vitaminas não resolvem uma falta de energia. A base é comer o suficiente, com variedade.
+
+## Como se trata
+
+O tratamento assenta em repor a energia disponível: comer mais, treinar menos ou as duas coisas. Quanto, como e durante quanto tempo depende de ti, da gravidade e do que os exames mostrarem. O acompanhamento ideal junta médico, nutricionista e, quando faz falta, psicólogo.
+
+Não há um prazo fixo de recuperação. Algumas funções melhoram mais depressa do que outras, e o osso é dos tecidos mais lentos. Se tiveste uma fratura de stress, o [regresso à corrida](/blog/voltar-a-correr-apos-fratura-stress) deve incluir a pergunta «estou a comer o suficiente?».
+
+## Erros comuns
+
+1. **Ler a perda da menstruação como sinal de boa forma.** É um alerta.
+2. **Achar que é um problema só de mulheres.** Os homens também são afetados, e os sinais passam mais despercebidos.
+3. **Confiar só na balança.** Peso estável não exclui o problema.
+4. **Responder à quebra de rendimento com mais treino** ou com uma dieta mais apertada.
+5. **Tratar só a lesão** e nunca perguntar porque apareceu.
+
+## Em resumo
+
+O RED-S instala-se devagar e disfarça-se de cansaço normal. Come de acordo com o que treinas, leva a sério a menstruação irregular, a dor óssea e a quebra de rendimento, e procura avaliação médica cedo. Comer o suficiente faz parte do treino.
 
 ## Referências Científicas
 
-Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+1. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+2. Mountjoy, M., Sundgot-Borgen, J., Burke, L., Ackerman, K. E., Blauwet, C., Constantini, N., et al. (2018). IOC consensus statement on relative energy deficiency in sport (RED-S): 2018 update. *British Journal of Sports Medicine*, 52(11), 687–697. https://doi.org/10.1136/bjsports-2018-099193
+3. Loucks, A. B., Kiens, B., & Wright, H. H. (2011). Energy availability in athletes. *Journal of Sports Sciences, 29*(sup1), S7-S15. https://doi.org/10.1080/02640414.2011.588958
+4. Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749–765. https://doi.org/10.2519/jospt.2014.5334
