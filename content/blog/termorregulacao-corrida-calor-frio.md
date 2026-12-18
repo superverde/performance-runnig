@@ -2,53 +2,105 @@
 title: "Termorregulação: Como o Corpo Gere a Temperatura em Corrida"
 date: '2026-07-15'
 category: "Fisiologia"
-excerpt: "A termorregulação decide como aguentas o calor a correr. Vê como o corpo gere a temperatura, porque o suor não chega e como treinar a adaptação."
+excerpt: "A termorregulação decide como aguentas o calor e o frio a correr. Vê como o corpo arrefece, quando falha e os sinais de alarme que não podes ignorar."
 keyword: "termorregulação"
 keywords: ["temperatura corporal corrida", "calor e corrida", "como o corpo arrefece"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "Porque é que a humidade torna a corrida mais difícil?"
+    a: "Porque o suor só arrefece se evaporar. Com o ar muito húmido, evapora menos e escorre sem te arrefecer. Num estudo a 30 °C, o tempo até à exaustão em bicicleta desceu de cerca de 68 minutos com 24% de humidade para cerca de 46 com 80%."
+  - q: "Quais são os sinais de golpe de calor a correr?"
+    a: "Confusão, comportamento estranho, desorientação, cambalear ou colapso durante um esforço no calor. A pessoa pode continuar a suar. É uma emergência: liga 112 e arrefece-a de imediato, sem esperar pelo transporte."
+  - q: "Posso ter hipotermia a correr em Portugal?"
+    a: "Sim, sobretudo na montanha, com vento, chuva e roupa molhada, quando abrandas ou paras. Tremores fortes, mãos desajeitadas e fala arrastada são sinais precoces. Tremores que param sem teres aquecido, ou confusão, são uma emergência."
 ---
 
-O corpo humano é capaz de realizar uma variedade de atividades físicas, desde caminhar até correr a velocidades extremas. No entanto, ao subir para o nível de corrida, a nossa capacidade de termorregulação é colocada à prova. A termorregulação é o processo pelo qual o corpo regula a sua temperatura interna, mantendo-se dentro de um intervalo saudável de 36,5°C a 37,5°C. Durante a corrida, o corpo precisa trabalhar intensamente para manter a temperatura constante, pois a perda de calor é mais rápida do que durante outras atividades físicas. Neste artigo, vamos explorar como o corpo regula a temperatura em corrida e como isso afeta o desempenho.
+A termorregulação é o conjunto de mecanismos que mantém a temperatura interna do corpo dentro de limites seguros. A correr, o problema quase nunca é produzir calor: a maior parte da energia que gastas transforma-se nele. O desafio é perdê-lo no verão, e não o perder depressa demais no inverno, quando estás molhado, cansado ou parado.
 
-A termorregulação é um processo complexo que envolve vários mecanismos, incluindo a perda de calor pelas glande sudoríparas, a dissipação de calor através da pele e a produção de calor pelo metabolismo. Durante a corrida, o corpo produz calor devido ao metabolismo dos músculos, que é estimulado pela atividade física. Além disso, a perda de calor pelas glande sudoríparas é aumentada para ajudar a manter a temperatura constante. No entanto, se a perda de calor for superior à produção de calor, a temperatura corporal pode cair, levando a problemas como hipotermia.
+## O balanço: calor que entra, calor que sai
 
-A capacidade de termorregulação é afetada por vários fatores, incluindo a intensidade e a duração da corrida, a clima e a vestimenta. Além disso, a condição física e a experiência do atleta também podem influenciar a capacidade de termorregulação. Por exemplo, atletas mais experientes podem ter uma melhor capacidade de termorregulação devido à sua melhor adaptação ao calor e à perda de calor.
+O cérebro, no hipotálamo, funciona como um termóstato. Recebe informação da temperatura interna e da pele e responde com dois comandos principais: mandar mais ou menos sangue para a pele e ligar ou desligar o suor.
 
-## Base Científica
+O corpo troca calor por quatro vias:
 
-A base científica da termorregulação durante a corrida é fundamentada na fisiologia humana. De acordo com a fisiologia, a temperatura corporal é regulada pelo sistema nervoso simpático e pelo sistema nervoso parasimpático. O sistema nervoso simpático é responsável por aumentar a produção de calor pelo metabolismo e pela perda de calor pelas glande sudoríparas, enquanto o sistema nervoso parasimpático é responsável por reduzir a produção de calor e aumentar a perda de calor.
+- **Evaporação** do suor. É a via mais importante no calor, e a única que funciona quando o ar está mais quente do que a pele.
+- **Convecção**: o ar em movimento leva calor. Por isso o vento alivia no verão e castiga no inverno.
+- **Radiação**: perdes calor para o ambiente, mas ganhas do sol e do asfalto quente.
+- **Condução**: contacto direto, por exemplo com água ou roupa encharcada.
 
-Um estudo publicado no Journal of Applied Physiology encontrou que a perda de calor pelas glande sudoríparas é aumentada durante a corrida, especialmente em condições de calor elevado (Saltin e Astrand, 1967). Além disso, um estudo publicado no Medicine & Science in Sports & Exercise encontrou que a produção de calor pelo metabolismo é aumentada durante a corrida, especialmente em condições de intensidade elevada (Bassett e Howley, 2000).
+## Quando está calor
 
-## Aplicação Prática
+Os músculos precisam de sangue para trabalhar e a pele precisa de sangue para arrefecer. Com calor, os dois competem. A frequência cardíaca sobe para o mesmo ritmo e o esforço parece maior. Não é fraqueza, é fisiologia.
 
-A aplicação prática da termorregulação durante a corrida é fundamental para o desempenho. Durante a corrida, é importante monitorar a temperatura corporal e ajustar a intensidade e a duração da corrida de acordo com as necessidades do atleta. Além disso, é importante vestir-se de forma adequada para a temperatura ambiente e evitar a exposição ao sol direto.
+Há um limite físico: **o suor que pinga não arrefece, só o que evapora.** Maughan et al. (2012) mostraram-no em bicicleta, a 30 °C e intensidade constante: o tempo até à exaustão caiu de cerca de 68 minutos com 24% de humidade para cerca de 46 minutos com 80%. Por isso o termómetro sozinho engana. Vê [humidade vs temperatura](/blog/humidade-vs-temperatura-performance).
 
-Um estudo publicado no Sports Medicine encontrou que a temperatura ambiente afeta a perda de calor pelas glande sudoríparas durante a corrida. Em condições de calor elevado, a perda de calor pelas glande sudoríparas é aumentada, enquanto em condições de frio, a perda de calor pelas glande sudoríparas é reduzida (Jones e Carter, 2000).
+### O corpo aprende
 
-## Erros Comuns
+Com 1 a 2 semanas de exposição repetida, em sessões de 60 a 90 minutos, o volume de plasma aumenta, começas a suar mais cedo e em maior quantidade, e a frequência cardíaca e a temperatura interna baixam para o mesmo esforço (Racinais et al., 2015; Périard et al., 2015). Segue um [protocolo de aclimatação](/blog/aclimatacao-calor-protocolo-10-dias) progressivo, com esforço fácil.
 
-Existem varios erros comuns que os atletas podem cometer durante a corrida, incluindo:
+### O que fazer nos dias quentes
 
-- Correr em condições de calor elevado sem se vestir de forma adequada.
-- Não monitorar a temperatura corporal durante a corrida.
-- Não ajustar a intensidade e a duração da corrida de acordo com as necessidades do atleta.
-- Não evitar a exposição ao sol direto durante a corrida.
+1. Corre de manhã cedo ou ao fim do dia e procura sombra.
+2. Regula pelo esforço, não pelo ritmo habitual.
+3. Veste pouco, leve e respirável. Boné e protetor solar.
+4. Molha a cabeça, o pescoço e os braços quando houver água.
+5. Bebe guiado pela sede e pela tua [taxa de suor](/blog/taxa-de-suor-calcular-plano-hidratacao), sem nunca beberes mais do que perdes.
+6. Não treines forte com aviso de calor extremo, com febre ou a recuperar de uma infeção.
 
-## Protocolo/Conclusão
+### Golpe de calor: emergência
 
-Em conclusão, a termorregulação é um processo complexo que é fundamental para o desempenho durante a corrida. É importante monitorar a temperatura corporal e ajustar a intensidade e a duração da corrida de acordo com as necessidades do atleta. Além disso, é importante vestir-se de forma adequada para a temperatura ambiente e evitar a exposição ao sol direto.
+O sinal decisivo é a **alteração do estado mental** durante o esforço: confusão, agressividade ou comportamento estranho, descoordenação, colapso. A pessoa **pode continuar a suar**; não esperes por pele seca.
 
-Para melhorar a termorregulação durante a corrida, os atletas podem seguir os seguintes protocolos:
+- **Liga 112** e pede ajuda à organização.
+- **Arrefece já.** A imersão em água fria é o método mais eficaz; se não houver, usa toda a água que tiveres, na maior área de pele possível, com sombra e vento.
+- O princípio, com assistência no local, é **arrefecer primeiro e transportar depois** (Casa et al., 2015).
+- Não dês de beber a quem está confuso ou inconsciente.
 
-- Monitorar a temperatura corporal durante a corrida.
-- Ajustar a intensidade e a duração da corrida de acordo com as necessidades do atleta.
-- Vestir-se de forma adequada para a temperatura ambiente.
-- Evitar a exposição ao sol direto durante a corrida.
+Tonturas, náuseas, dor de cabeça forte ou arrepios no calor são sinais para parares já, antes de chegares aí.
+
+## Quando está frio
+
+O corpo defende-se de duas formas: fecha os vasos da pele, para guardar calor no centro, e treme, para produzir mais (Castellani & Young, 2016). É por isso que mãos, pés e orelhas arrefecem primeiro.
+
+Enquanto corres bem, geras calor de sobra. O risco aparece quando **abrandas ou paras com a roupa molhada e vento**. A água e o vento aceleram muito a perda de calor, e o exercício exaustivo, somado a outros fatores de stress, pode reduzir a capacidade de tremer e de conservar calor (Castellani & Tipton, 2016). O fim de um trail longo, à chuva, é o cenário clássico.
+
+Os músculos frios também rendem menos em força e potência (Castellani & Tipton, 2016). Aquece com mais calma.
+
+### O que fazer nos dias frios
+
+1. Sai com ligeiro frio. Se estás confortável parado, vais encharcar-te em suor.
+2. Veste por camadas: base que afaste a humidade, isolamento se necessário, corta-vento ou impermeável por fora.
+3. Protege mãos, orelhas e pescoço.
+4. Põe a camada antes de parar, não depois de começares a tremer.
+5. Na montanha, leva sempre roupa seca, impermeável, manta térmica e telemóvel.
+6. Troca a roupa molhada assim que terminas.
+
+### Hipotermia: sinais
+
+**Precoces:** tremores fortes, mãos desajeitadas, fala arrastada, tropeções. Abriga-te, troca a roupa molhada, veste tudo, isola-te do chão, come se estiveres consciente e alerta.
+
+**Graves:** tremores que param sem teres aquecido, sonolência, confusão. Liga 112, mexe na pessoa com cuidado e mantém-na abrigada e isolada do chão. Mais em [frio e altitude no trail](/blog/gestao-frio-altitude-trail-montanha).
+
+## Quem deve ter mais cuidado
+
+Fala com o médico antes de treinares no calor ou no frio intenso se tens doença cardiovascular, renal ou respiratória (incluindo asma), se estás grávida, se já tiveste um golpe de calor ou se tomas medicação que afete a sudação, a circulação ou os líquidos. Crianças e pessoas mais velhas também precisam de margem extra.
+
+## Erros comuns
+
+- **Manter o ritmo do plano a 30 °C.** O plano foi feito para um dia fresco.
+- **Vestir mais roupa para «suar e emagrecer».** Perdes água, não gordura, e sobes o risco.
+- **Confiar no relógio para medir a temperatura interna.** O pulso não a mede de forma direta. Guia-te pelos sintomas.
+- **Pensar que o frio só é perigoso abaixo de zero.** Com chuva e vento, temperaturas positivas bastam.
+
+## Em resumo
+
+No calor, ajuda o suor a evaporar, baixa o ritmo e aclimata-te. No frio, mantém-te seco e não pares exposto. E decora isto: alguém confuso durante uma corrida, com calor ou com frio, é uma emergência médica.
 
 ## Referências Científicas
 
-- Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. Medicine & Science in Sports & Exercise, 32(1), 70-84. https://doi.org/10.1097/00005768-200001000-00012
-- Jones, A. M., & Carter, H. (2000). The effect of endurance training on parameters of aerobic fitness. Sports Medicine, 29(6), 373-386. https://doi.org/10.2165/00007256-200029060-00001
-- Saltin, B., & Astrand, P. O. (1967). Maximal oxygen uptake in athletes. Journal of Applied Physiology, 23(3), 353-358. https://doi.org/10.1152/jappl.1967.23.3.353
-- Midgley, A. W., McNaughton, L. R., & Wilkinson, M. (2006). Is there an optimal training intensity for enhancing the maximal oxygen uptake in distance runners? Sports Medicine, 36(2), 117-132. https://doi.org/10.2165/00007256-200636020-00003
+1. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O., González-Alonso, J., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
+2. Périard, J. D., Racinais, S., & Sawka, M. N. (2015). Adaptations and mechanisms of human heat acclimation: Applications for competitive athletes and sports. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl 1), 20–38. https://doi.org/10.1111/sms.12408
+3. Maughan, R. J., Otani, H., & Watson, P. (2012). Influence of relative humidity on prolonged exercise capacity in a warm environment. *European Journal of Applied Physiology*, 112(6), 2313–2321. https://doi.org/10.1007/s00421-011-2206-7
+4. Casa, D. J., DeMartini, J. K., Bergeron, M. F., et al. (2015). National Athletic Trainers' Association position statement: exertional heat illnesses. *Journal of Athletic Training*, 50(9), 986–1000. https://doi.org/10.4085/1062-6050-50.9.07
+5. Castellani, J. W., & Young, A. J. (2016). Human physiological responses to cold exposure: acute responses and acclimatization to prolonged exposure. *Autonomic Neuroscience*, 196, 63–74. https://doi.org/10.1016/j.autneu.2016.02.009
+6. Castellani, J. W., & Tipton, M. J. (2016). Cold Stress Effects on Exposure Tolerance and Exercise Performance. *Comprehensive Physiology*, 6(1), 443–469. https://doi.org/10.1002/cphy.c140081

@@ -2,69 +2,104 @@
 title: "Sinais de Alerta de uma Lesão Iminente Que Não Deves Ignorar"
 date: '2026-10-05'
 category: "Lesões"
-excerpt: "Descobre os sinais de lesão corrida que não devias ignorar e aprende a prevenir lesões iminentes antes que afetem o teu treino."
-readTime: 4
+excerpt: "Nem toda a dor é lesão, mas há sinais de lesão na corrida que não deves ignorar. Vê como os ler, quando ajustar o treino e quando procurar ajuda."
 keyword: "sinais de lesão corrida"
 keywords: ["sinais de alerta lesão", "dor a correr quando parar", "lesão iminente"]
+readTime: 5
 faqs:
-  - q: "O que significa quando sinto dor a correr, mas quando paro não sinto mais?"
-    a: "Se a dor desaparece ao parar, indica sobrecarga localizada. Contudo, se a dor retorna imediatamente ao retomar a corrida, trata‑se de um sinal de alerta lesão que requer descanso e avaliação."
-  - q: "Quais são os sinais de alerta lesão que devo observar no meu treino?"
-    a: "Dor persistente >4/10, alterações na marcha, fadiga excessiva, incapacidade de manter o ritmo habitual, e dor que aumenta após um determinado volume de corrida."
-  - q: "Como saber se a dor que sinto é uma lesão iminente ou apenas um desconforto normal?"
-    a: "Se a dor aparece de forma súbita, aumenta rapidamente, não alivia com descanso curto, e está associada a um desequilíbrio biomecânico, pode ser uma lesão iminente e requer avaliação profissional."
+  - q: "O que significa a dor que sinto a correr e que passa quando paro?"
+    a: "Pode ser uma sobrecarga ligeira, mas não te tranquilizes só por isso. As lesões ósseas de stress também podem começar com dor que alivia em repouso. Se volta sempre no mesmo ponto, reduz a carga e pede uma avaliação."
+  - q: "Quanto tempo devo esperar antes de ir ao fisioterapeuta?"
+    a: "Se a dor não melhora em uma a duas semanas de treino ajustado, marca consulta. Não esperes se coxeias, se há inchaço, se a dor aparece à noite ou se está num ponto exato do osso."
+  - q: "Dá para prever uma lesão antes de ela aparecer?"
+    a: "Com certeza, não. Nenhum sinal, relógio ou teste o consegue fazer de forma fiável. O que podes fazer é reconhecer padrões de dor e de cansaço e baixar a carga cedo."
 ---
 
-Se perceberes dor persistente, alterações na marcha, fadiga excessiva ou incapacidade de manter o ritmo habitual, esses são sinais de lesão corrida que não devias ignorar. A maioria dos corredores que ignoram esses sinais termina em lesões mais graves, o que pode significar meses de afastamento do percurso.
+Os **sinais de lesão na corrida** raramente chegam com estrondo. Quase sempre começam com uma dor pequena, no mesmo sítio, que vais desculpando. Ninguém consegue prever uma lesão com certeza, mas há padrões que pedem uma decisão hoje e não daqui a três semanas.
 
-A prevenção começa com a compreensão de que a dor não é sempre um alerta de sobrecarga, mas pode indicar um desequilíbrio biomecânico ou falha de recuperação. Ao reconhecer os sinais de alerta lesão cedo, podes ajustar o teu programa de treino, evitar o agravamento e manter a competitividade.
+## Para já: quando deves parar
 
-## Base Científica
+Para de correr e procura avaliação médica ou de um fisioterapeuta se tens:
 
-O estudo de van Gent et al. (2007) revelou que a incidência de lesões nas extremidades inferiores aumenta significativamente quando o volume semanal ultrapassa 10 % do volume anterior. Lopes et al. (2012) destacam que a maioria das lesões está relacionada a desequilíbrios musculares, sobrecarga repetitiva e má mecânica de corrida. Ceyssens et al. (2019) identificam fatores biomecânicos como pronação excessiva, amplitude de movimento anormal e desacordo entre força muscular e carga como preditores de lesão.
+- **dor num ponto exato do osso**, que consegues indicar com um dedo, sobretudo na tíbia, no pé, na anca ou na virilha;
+- **dor à noite ou em repouso**;
+- **dor que te faz coxear** ou mudar a passada;
+- **dor súbita e forte**, tipo «pedrada», na barriga da perna ou na coxa;
+- **inchaço, calor, bloqueio ou falha** de uma articulação;
+- **dormência, formigueiro ou perda de força** numa perna.
 
-Esses dados sublinham a importância de monitorizar não só o volume, mas também a qualidade da técnica e a resposta fisiológica do corpo ao esforço. Quando a dor aparece, o corpo está a comunicar que algo não está a funcionar como deveria.
+Vai a uma urgência se não consegues apoiar o pé, se há deformidade, se uma perna fica inchada, quente e dolorosa sem explicação, ou se perdes força nas pernas, sensibilidade entre as pernas ou controlo da urina ou das fezes. Dor no peito, desmaio ou falta de ar desproporcionada durante o esforço são uma emergência: para e liga 112.
 
-## Aplicação Prática
+## Porque é que o osso merece atenção especial
 
-### 1. Escala de dor e limiares
+Warden et al. (2014) descrevem a lesão óssea de stress como um processo contínuo: começa numa reação do osso, sem fratura visível, e pode chegar a uma fratura se continuares a correr. Nas fases iniciais, a dor pode aliviar quando paras, o que engana muita gente.
 
-Utiliza uma escala de 0‑10. Se a dor superar 4/10 durante o treino, reduz a intensidade em 30 % e descansa 48 h antes de retomar. Se a dor persistir a 6/10, procura avaliação médica.
+Alguns locais, como o colo do fémur, têm maior risco. Por isso, dor profunda na virilha ou na anca, ao apoiar o peso, não é para «ver se passa». Sabe mais em [lesões ósseas de stress](/blog/lesoes-osseas-stress-corredores-prevencao).
 
-### 2. Registo diário
+## Os sinais amarelos
 
-Mantém um diário com tempo, distância, intensidade, sensação de fadiga e qualquer incômodo. Observa padrões: dor que surge após 5 km, por exemplo, pode indicar sobrecarga do tendão de Aquiles.
+Estes não obrigam a parar tudo, mas pedem um ajuste:
 
-### 3. Testa de carga
+1. **A dor repete-se no mesmo sítio** em dois ou três treinos seguidos.
+2. **Aparece cada vez mais cedo**: ao quilómetro 8, depois ao 6, depois ao 4.
+3. **Há rigidez de manhã** num tendão ou no calcanhar, e demora mais a passar do que na semana anterior.
+4. **Só um lado dói.** As dores musculares de um treino duro costumam ser difusas e nos dois lados.
+5. **Já precisas de um truque para correr**: apertar a sapatilha de outra forma, evitar descidas ou tomar um comprimido.
 
-A cada 2 semanas, faz um teste de carga controlada (ex.: 5 km a ritmo de 80 % do teu ritmo de 10 km). Se a dor aumenta em mais de 2 pontos na escala de 0‑10, considera uma redução de volume ou intervenção de fisioterapia.
+O quinto é o mais revelador. Tomar anti-inflamatórios para conseguir treinar esconde a informação de que precisas.
 
-### 4. Exercícios de fortalecimento
+## Os sinais que não são dor
 
-Integra treinos de força com foco em hipercapacidade e estabilidade. O protocolo de Warden et al. (2014) recomenda 3 séries de 8‑12 repetições de exercícios de resistência lenta para prevenir fraturas por stress.
+O corpo também avisa pelo cansaço. Numa revisão sistemática, medidas simples como o humor, a fadiga, o sono e as dores referidas pelo próprio atleta responderam às mudanças de carga de forma mais sensível e consistente do que muitos marcadores objetivos (Saw et al., 2016). Não preveem uma lesão, mas mostram que estás a recuperar mal.
 
-## Erros Comuns
+Nas corredoras, a falta ou a irregularidade da menstruação merece consulta médica. O consenso do Comité Olímpico Internacional liga a baixa disponibilidade de energia, em mulheres e em homens, a problemas de saúde óssea, entre outros (Mountjoy et al., 2023).
 
-1. **Ignorar a dor**: Muitos corredores continuam a treinar apesar da dor, o que aumenta o risco de lesão iminente.
-2. **Aumento de volume abrupto**: Subir o volume em mais de 10 % numa semana pode sobrecarregar tendões e músculos.
-3. **Falta de variedade de terreno**: Correr apenas em superfícies planas aumenta a repetição de padrões de impacto.
-4. **Má técnica**: Uma passada curta e pesada pode transferir carga excessiva ao joelho e quadril.
+## O que aumenta o risco
 
-## Protocolo/Conclusão
+- **Lesão anterior.** É um dos fatores mais consistentes nas revisões sobre corredores (van Gent et al., 2007; Hulme et al., 2017). Se já tiveste uma lesão naquele sítio, reage mais cedo.
+- **Um salto grande numa só corrida.** Num estudo com 5205 corredores, fazer uma corrida mais de 10% acima da mais longa dos 30 dias anteriores associou-se a mais lesões por sobrecarga (Frandsen et al., 2025).
 
-1. **Avaliação inicial**: Se a dor persiste >48 h, consulta um fisioterapeuta especializado em corrida.
-2. **Redução de carga**: Diminue o volume semanal em 20 % e substitui 30 % do treino por atividades de baixo impacto (caminhada, natação).
-3. **Fortalecimento e mobilidade**: Incorpora exercícios de fortalecimento de core, glúteos e perna, com foco em movimentos controlados.
-4. **Reintrodução gradual**: Quando a dor desaparecer, retoma o treino a 80 % do volume anterior e aumenta gradualmente, observando a escala de dor.
-5. **Monitorização contínua**: Usa o diário de treino e revisa os dados a cada 4 semanas para ajustar o plano.
+Repara que não é a velha «regra dos 10% por semana». Neste estudo, a variação entre semanas não mostrou a mesma associação. Explicamos a diferença em [progressão de volume](/blog/progressao-volume-regra-10-porcento).
 
-Seguir este protocolo reduz significativamente o risco de lesões e mantém a tua performance a longo prazo. Lembra‑te: os sinais de lesão corrida são avisos que, se interpretados corretamente, podem salvar anos de carreira.
+## Semáforo para decidir
 
+Esta tabela é uma ferramenta prática, não um teste clínico. Não se aplica à dor óssea localizada: aí, para.
+
+| | O que sentes | O que fazes |
+|---|---|---|
+| Verde | Desconforto ligeiro e difuso, que passa até à manhã seguinte | Manténs o plano |
+| Amarelo | Dor ligeira sempre no mesmo sítio, sem coxear | Tiras séries, descidas e corrida longa; encurtas as fáceis; reavalias a cada treino |
+| Vermelho | Dor que aumenta enquanto corres, que te faz coxear ou qualquer sinal da primeira lista | Paras e marcas avaliação |
+
+Se ficas no amarelo mais de uma a duas semanas, trata-o como vermelho. Para perceberes melhor a escala de dor, lê [correr com dor: quando parar](/blog/correr-com-dor-quando-parar).
+
+## Um registo de 30 segundos
+
+Depois de cada treino e na manhã seguinte, aponta:
+
+- onde dói, com uma palavra;
+- quanto, de 0 a 10;
+- quando apareceu;
+- como dormiste e como está a tua energia, de 1 a 5.
+
+Uma nota isolada diz pouco. Três semanas de notas mostram se o problema está a crescer, e poupam tempo na consulta.
+
+## Erros comuns
+
+- **Esperar pela prova** para tratar do assunto.
+- **Testar a dor todos os dias** com «só uma corridinha».
+- **Voltar ao volume antigo** assim que deixa de doer. O [regresso faz-se por etapas](/blog/retorno-corrida-apos-lesao-progressao).
+- **Procurar um culpado único**, seja a sapatilha, a passada ou o piso. Costumam somar-se vários fatores.
+
+## Em resumo
+
+Dor difusa que passa é treino. Dor que se repete no mesmo sítio é um aviso. Dor óssea, noturna ou que te faz coxear é para parar. Este guia ajuda-te a decidir cedo, mas não substitui a avaliação de um médico ou fisioterapeuta.
 
 ## Referências Científicas
 
-van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners. British Journal of Sports Medicine, 41(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548
-
-Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? Sports Medicine, 42(10), 891-905. https://doi.org/10.1007/BF03262301
-
-Ceyssens, L., Vanelderen, R., Barton, C., Malliaras, P., & Dingenen, B. (2019). Biomechanical risk factors associated with running-related injuries: A systematic review. Sports Medicine, 49(7), 1095-1115. https://doi.org/10.1007/s40279-019-01110-z
+1. Frandsen, J. S. B., Hulme, A., Parner, E. T., et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380
+2. Hulme, A., Nielsen, R. O., Timpka, T., Verhagen, E., & Finch, C. F. (2017). Risk and protective factors for middle- and long-distance running-related injury. *Sports Medicine*, 47(5), 869–886. https://doi.org/10.1007/s40279-016-0636-4
+3. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+4. Saw, A. E., Main, L. C., & Gastin, P. B. (2016). Monitoring the athlete training response: Subjective self-reported measures trump commonly used objective measures: A systematic review. *British Journal of Sports Medicine*, 50(5), 281–291. https://doi.org/10.1136/bjsports-2015-094758
+5. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners: A systematic review. *British Journal of Sports Medicine*, 41(8), 469–480. https://doi.org/10.1136/bjsm.2006.033548
+6. Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749–765. https://doi.org/10.2519/jospt.2014.5334
