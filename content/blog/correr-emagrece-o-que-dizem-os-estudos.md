@@ -1,6 +1,6 @@
 ---
 title: "Correr Emagrece? O Que Dizem os Estudos Sobre Exercício e Peso"
-date: 'PENDENTE'
+date: '2026-12-19'
 category: "Nutrição"
 excerpt: "Correr sem mudar a alimentação emagrece, mas menos do que as contas prometem. Vê o que mostram os ensaios, a dose necessária e o papel da compensação."
 seoTitle: "Correr Emagrece? O Que Dizem os Estudos"

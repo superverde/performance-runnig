@@ -1,6 +1,6 @@
 ---
 title: "Adidas Adizero Adios Pro 4: Para Quem É e Para Que Serve"
-date: 'PENDENTE'
+date: '2026-12-19'
 category: "Equipamento"
 excerpt: "A Adidas Adizero Adios Pro 4 tem hastes de carbono, 6 mm de drop e pesa 193 g no tamanho 42. Vê para quem faz sentido e como a testar antes da prova."
 seoTitle: "Adidas Adizero Adios Pro 4: Para Quem É"
