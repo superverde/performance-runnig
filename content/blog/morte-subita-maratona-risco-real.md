@@ -1,6 +1,6 @@
 ---
 title: "Morte Súbita na Maratona: Qual é o Risco Real de Paragem Cardíaca?"
-date: 'PENDENTE'
+date: '2026-12-20'
 category: "Fisiologia"
 excerpt: "A paragem cardíaca em maratonas e meias maratonas é rara, mas existe. Vê o que mostram os dados, quem está em maior risco e que avaliação fazer antes."
 seoTitle: "Morte Súbita na Maratona: Qual é o Risco Real?"

@@ -1,6 +1,6 @@
 ---
 title: "Polar Verity Sense: Para Quem É o Sensor de Braço"
-date: 'PENDENTE'
+date: '2026-12-20'
 category: "Equipamento"
 excerpt: "O Polar Verity Sense mede a frequência cardíaca no braço, sem banda no peito. Vê a autonomia, os modos de uso e o que um estudo concluiu sobre a precisão."
 seoTitle: "Polar Verity Sense: Para Quem É e Precisão"
