@@ -52,7 +52,7 @@ Quem consome cafeína todos os dias e para de repente pode ter dor de cabeça, c
 
 Em vez de ciclos, usa a cafeína de forma seletiva:
 
-1. **Separa o hábito do uso desportivo.** O café da manhã é rotina. A dose pensada para render fica para provas e poucas sessões-chave.
+1. **Separa o hábito do uso desportivo.** O café do pequeno-almoço é rotina. A dose pensada para render fica para provas e poucas sessões-chave.
 2. **Usa a dose mais baixa que funciona contigo.** A ISSN aponta 3 a 6 mg/kg, e a dose mínima eficaz pode andar perto dos 2 mg/kg. Numa comparação de 48 estudos, cerca de 3 mg/kg em cápsulas teve um efeito semelhante ao de 4–6 mg/kg, com menos efeitos secundários (Xue et al., 2025).
 3. **Não subas a dose para compensar a habituação.** É o erro mais comum: mais cafeína todos os dias, pior sono, mais cansaço, mais cafeína.
 4. **Soma tudo.** Café, chá, colas, géis, pré-treinos e comprimidos contam para o mesmo total.

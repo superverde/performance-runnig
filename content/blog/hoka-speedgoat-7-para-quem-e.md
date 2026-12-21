@@ -34,7 +34,7 @@ Segundo a i-Run, serve corredores de trail do nível regular ao experiente que p
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não do fabricante nem da loja:
+Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se corres sobretudo em estrada.** A página diz que não é para estrada e sugere a Clifton 10.
 2. **Se estás a começar no trail.** Lê [da estrada para o trail: a transição](/blog/da-estrada-para-o-trail-transicao).

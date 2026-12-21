@@ -55,7 +55,7 @@ Pode também agradar a corredores que sentem as pernas muito castigadas nas desc
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não da marca nem da loja:
+Estas notas são nossas, não da marca nem da loja:
 
 1. **Se queres uma sapatilha leve e ágil para provas curtas.** Com cerca de 332 g, segundo a marca, não é uma sapatilha leve.
 2. **Se gostas de sentir bem o terreno.** Uma sola alta reduz essa sensação e pode pedir mais atenção ao tornozelo em trilhos muito irregulares.

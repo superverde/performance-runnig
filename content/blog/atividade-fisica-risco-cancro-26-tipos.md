@@ -55,7 +55,7 @@ Ajustar para o índice de massa corporal atenuou ligeiramente várias associaç�
 
 ## O que podes tirar daqui
 
-Estas ideias são minhas, não do estudo:
+Estas ideias são nossas, não do estudo:
 
 1. **Mais um motivo para manter o hábito.** Se corres, já estás no grupo que os estudos associam a menos risco de várias doenças. O estudo sobre [correr e mortalidade](/blog/correr-viver-mais-tempo-mortalidade) vai no mesmo sentido.
 2. **Não precisas de volumes enormes para começar.** Vê [quanto correr por semana](/blog/quantos-km-por-semana-correr) e sobe devagar.

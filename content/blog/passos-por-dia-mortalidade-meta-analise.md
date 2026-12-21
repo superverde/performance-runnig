@@ -47,7 +47,7 @@ Os autores observaram que o risco desceu progressivamente com mais passos, até 
 
 ## O que podes tirar daqui
 
-Estas ideias são minhas, não do estudo:
+Estas ideias são nossas, não do estudo:
 
 1. **Os 10 000 não são uma fronteira.** Se hoje andas pelos 4000, passar para 6000 já cabe na zona em que os dados mostram descida do risco.
 2. **Passos de corrida contam como passos.** Se corres, o teu total sobe depressa. Para planear volume, vê [quanto correr por semana](/blog/quantos-km-por-semana-correr).

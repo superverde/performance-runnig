@@ -106,7 +106,7 @@ Correr sem mudar a alimentação emagrece, mas em média menos do que as caloria
 
 ## Referências Científicas
 
-1. Donnelly JE, Blair SN, Jakicic JM, Manore MM, Rankin JW, Smith BK. American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults. Med Sci Sports Exerc. 2009;41(2). doi:10.1249/MSS.0b013e3181949333
+1. Donnelly JE, Blair SN, Jakicic JM, Manore MM, Rankin JW, Smith BK. American College of Sports Medicine Position Stand. Appropriate physical activity intervention strategies for weight loss and prevention of weight regain for adults. Med Sci Sports Exerc. 2009;41(2):459–471. doi:10.1249/MSS.0b013e3181949333
 2. Donnelly JE, Honas JJ, Smith BK, Mayo MS, Gibson CA, Sullivan DK, Lee J, Herrmann SD, Lambourne K, Washburn RA. Aerobic exercise alone results in clinically significant weight loss for men and women: Midwest Exercise Trial-2. Obesity (Silver Spring). 2013;21(3):E219–E228. doi:10.1002/oby.20145
 3. Thomas DM, Bouchard C, Church T, Slentz C, Kraus WE, Redman LM, Martin CK, Silva AM, Vossen M, Westerterp K, Heymsfield SB. Why do individuals not lose more weight from an exercise intervention at a defined dose? An energy balance analysis. Obes Rev. 2012;13(10):835–847. doi:10.1111/j.1467-789X.2012.01012.x
 4. Melanson EL, Keadle SK, Donnelly JE, Braun B, King NA. Resistance to exercise-induced weight loss: compensatory behavioral adaptations. Med Sci Sports Exerc. 2013;45(8):1600–1609. doi:10.1249/MSS.0b013e31828ba942

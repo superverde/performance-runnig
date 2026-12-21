@@ -54,7 +54,7 @@ Este resultado é coerente com a meta-análise de Pedisic e colaboradores que an
 
 ## Como usar isto
 
-As ideias que se seguem são minhas, não do estudo:
+As ideias que se seguem são nossas, não do estudo:
 
 1. **Se estás parado, começa pequeno.** Uns minutos de corrida suave, alternados com caminhada, já contam. O plano [do sofá aos 10 km](/blog/do-sofa-aos-10km-principiantes) dá uma progressão realista.
 2. **Aumenta volume aos poucos.** Se quiseres perceber quando faz sentido subir, lê [quantos km por semana deves correr](/blog/quantos-km-por-semana-correr).

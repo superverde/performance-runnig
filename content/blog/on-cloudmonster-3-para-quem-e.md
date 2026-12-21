@@ -35,7 +35,7 @@ Segundo a i-Run, é uma sapatilha de **amortecimento máximo** para corredores d
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não do fabricante nem da loja:
+Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se procuras uma sapatilha de competição.** A própria página diz que não é indicada para competição nem para recordes pessoais.
 2. **Se preferes uma sensação de chão mais próxima.** O amortecimento máximo muda a sensação da passada. Lê o guia sobre [como escolher sapatilhas](/blog/como-escolher-sapatilhas-corrida-guia-pisada).

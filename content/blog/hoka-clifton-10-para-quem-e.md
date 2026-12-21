@@ -53,7 +53,7 @@ As três larguras são um ponto a favor para quem tem o antepé largo e costuma 
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não da marca nem da loja:
+Estas notas são nossas, não da marca nem da loja:
 
 1. **Se gostavas do drop baixo das versões anteriores.** Com mais 3 mm, a sensação muda. Lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
 2. **Se procuras uma sapatilha de competição.** Não é esse o propósito. Para provas rápidas, lê [sapatilhas para 5 km e 10 km](/blog/melhores-sapatilhas-5km-10km-rapidos).

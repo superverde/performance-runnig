@@ -58,7 +58,7 @@ Aqui é preciso ser honesto: **não há ensaios que comparem diretamente o méto
 
 ### Programa mais gradual não reduziu lesões
 
-Buist e colegas (2008) dividiram aleatoriamente 532 corredores principiantes que se preparavam para uma prova de 4 milhas (cerca de 6,7 km) em dois grupos: um programa padrão de 8 semanas e um programa gradual de 13 semanas baseado na regra dos 10%. A taxa de lesões foi praticamente igual: **20,8%** no grupo gradual e **20,3%** no grupo padrão.
+Buist e colegas (2008) dividiram aleatoriamente 532 corredores principiantes que se preparavam para uma prova de 4 milhas (cerca de 6,4 km) em dois grupos: um programa padrão de 8 semanas e um programa gradual de 13 semanas baseado na regra dos 10%. A taxa de lesões foi praticamente igual: **20,8%** no grupo gradual e **20,3%** no grupo padrão.
 
 ### Picos de volume merecem atenção
 

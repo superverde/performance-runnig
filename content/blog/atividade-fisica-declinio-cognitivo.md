@@ -46,7 +46,7 @@ Se estás a recomeçar depois dos 40, vê [correr depois dos 40](/blog/envelheci
 
 ## Sugestões práticas
 
-As ideias seguintes são minhas, não conclusões das meta-análises:
+As ideias seguintes são nossas, não conclusões das meta-análises:
 
 1. **Prioriza a regularidade.** O mais importante é conseguires manter o hábito durante anos.
 2. **Varia o tipo de exercício.** Treino de força e mobilidade complementam a corrida.

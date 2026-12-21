@@ -40,7 +40,7 @@ O ponto de comparação foi o grupo com **menos de 4 horas sentado por dia e o q
 
 ## O que podes tirar daqui
 
-Estas ideias são minhas, não do estudo:
+Estas ideias são nossas, não do estudo:
 
 1. **Ser ativo pesa mais do que contar as horas sentado.** Se tens um emprego de secretária, o treino não é «tempo perdido» a compensar nada: é a parte que os dados associam a mais proteção.
 2. **Atividade moderada conta.** Uma caminhada rápida diária e as saídas de corrida somam para os 60 a 75 minutos por dia que o estudo refere.

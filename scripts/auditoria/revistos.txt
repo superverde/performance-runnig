@@ -3,6 +3,7 @@
 aclimatacao-altitude-trail-competicao
 aclimatacao-calor-protocolo-10-dias
 adaptacoes-cardiacas-ao-treino-de-endurance
+adidas-adizero-adios-pro-4-para-quem-e
 agachamento-corredores-como-fazer
 agasalho-maratona-descarte-estrategia
 alcool-recuperacao-desportiva-impacto
@@ -36,6 +37,7 @@ bebidas-desportivas-concentracao-ideal
 beta-alanina-bicarbonato-corrida
 biomecanica-e-economia-de-corrida
 black-friday-2026-corrida-o-que-comprar
+bochechar-hidratos-carbono-corrida-mouth-rinse
 bolhas-pes-prevencao-ultratrail
 bones-viseiras-corrida-sol-protecao
 brooks-ghost-max-3-para-quem-e
@@ -85,6 +87,7 @@ correr-com-colete-lastro-evidencia
 correr-com-dor-quando-parar
 correr-de-manha-ou-a-noite
 correr-descalco-o-que-a-ciencia-mostra
+correr-emagrece-o-que-dizem-os-estudos
 correr-terreno-tecnico-sem-cair
 correr-todos-os-dias-run-streak
 corrida-ciclo-menstrual-adaptar-treino-fases
@@ -110,6 +113,7 @@ descidas-em-trail-tecnica-medo-e-prevencao-de-lesoes
 desnivel-equivalente-pace-trail
 dia-de-prova-maratona-rotina
 dialogo-interno-corrida-positivo
+dieta-fodmap-corredores-problemas-intestinais
 dieta-low-carb-lchf-corredores-evidencia
 dieta-mediterranea-corrida-portugal
 distribuicao-proteina-ao-longo-do-dia
@@ -152,6 +156,7 @@ fc-repouso-indicador-simples
 ferro-anemia-corredores
 ferro-fontes-alimentares-corredores
 fibras-musculares-tipo-1-2-corrida
+fibrilhacao-auricular-atletas-endurance
 fisioterapia-preventiva-corredores-rotina
 fita-kinesiologia-corredores-como-quando-usar
 flexibilidade-tendao-aquiles-fascia-plantar-corrida
@@ -187,6 +192,8 @@ hiit-aplicacoes-corrida-performance
 hill-sprints-curtos-neuromuscular
 hip-stability-quadril-corrida
 hiponatremia-corrida-prevencao
+hoka-clifton-10-para-quem-e
+hoka-mafate-5-para-quem-e
 hoka-speedgoat-7-para-quem-e
 hrv-ao-acordar-treinar-ou-descansar
 hrv-recuperacao-atletas-endurance
@@ -206,6 +213,7 @@ joelheiras-tornozeleiras-corrida-prevencao-lesoes
 joelho-corredor-condropatia-rotuliana
 joelho-corredor-sindrome-patelofemoral
 jovens-atletas-treino-meio-fundo-fundo
+la-sportiva-bushido-iii-para-quem-e
 lactato-combustivel-nao-so-residuo
 lactato-corrida-o-que-e-como-treinar
 lesoes-recorrentes-porque-voltam-corredores
@@ -287,6 +295,7 @@ melhores-toucas-gorros-corrida-inverno
 melhores-viseiras-bones-corrida-sol
 mental-toughness-trail-running-psicologia
 mesociclo-periodizacao-blocos
+metodo-correr-caminhar-principiantes
 metodos-recuperacao-ranking-meta-analise
 microciclo-treino-estrutura-semanal
 mindfulness-corrida-como-praticar
@@ -294,6 +303,7 @@ mitocondrias-endurance-treino-aerobico
 monitor-cardiaco-treino-zonas-polar-h10
 monitorizar-recuperacao-questionarios-vs-hrv
 monitorizar-treino-sem-complicar
+morte-subita-maratona-risco-real
 motivacao-intrinseca-extrinseca-corredores
 musculacao-corrida-perder-velocidade
 navigacao-trail-mapa-compasso
@@ -332,6 +342,7 @@ plano-treino-maratona-sub4
 plano-treino-meia-maratona
 pliometria-rigidez-tendinea-corrida
 polainas-trail-gaiters-quais-escolher
+polar-verity-sense-para-quem-e
 postura-corrida-tronco-ombros-bracos
 postura-e-inclinacao-do-tronco-na-corrida
 potencia-running-power-garmin
@@ -377,6 +388,7 @@ rotinas-pre-prova-construir
 roupa-corrida-inverno-guia-camadas
 roupa-tecnica-verao-corrida-guia-compra
 sacos-organizadores-transporte-sapatilhas-viagem
+salomon-speedcross-6-para-quem-e
 sapatilhas-controlo-movimento-pronacao-guia
 sapatilhas-corrida-criancas-jovens-atletas-guia
 sapatilhas-corrida-largura-extra-pes-largos
@@ -427,6 +439,7 @@ tempo-limite-vvo2max-tlim
 tempo-run-continuo-vs-fracionado
 tendas-hipoxicas-domesticas-vale-a-pena
 tendinopatia-aquiles-causas-tratamento
+tendinopatia-glutea-dor-lateral-anca-corredores
 termorregulacao-corrida-calor-frio
 teste-vo2max-campo-protocolos
 tolerancia-cafeina-ciclar-corredores

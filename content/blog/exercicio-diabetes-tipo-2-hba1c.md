@@ -53,7 +53,7 @@ Os 24 estudos de aconselhamento de atividade física associaram-se, no conjunto,
 
 ## O que podes tirar daqui
 
-Estas ideias são minhas, não do estudo:
+Estas ideias são nossas, não do estudo:
 
 1. **Estrutura bate boas intenções.** Um plano com dias e durações fixas está mais perto do que foi testado do que «andar mais quando der».
 2. **Podes combinar.** Se já corres, [o treino de força](/blog/treino-forca-corredores-economia-corrida) cabe na mesma semana e os dados não o põem atrás do aeróbio.

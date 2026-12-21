@@ -52,7 +52,7 @@ Não houve associação entre o treino de força e o risco de alguns cancros esp
 
 ## O que podes tirar daqui
 
-Estas ideias são minhas, não do estudo:
+Estas ideias são nossas, não do estudo:
 
 1. **Meia hora a uma hora por semana é uma dose realista.** Cabe em dois treinos curtos, mesmo em semanas de muito volume de corrida.
 2. **Não tem de ser ginásio.** Em [treino de força em casa para corredores](/blog/treino-forca-em-casa-corredores) tens exemplos que dispensam equipamento.

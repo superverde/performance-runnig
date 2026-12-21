@@ -52,7 +52,7 @@ Também pode servir quem já usa sapatilhas de competição com placa e quer uma
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não da marca nem da loja:
+Estas notas são nossas, não da marca nem da loja:
 
 1. **Se procuras uma sapatilha para todos os treinos.** A marca posiciona-a para a prova e para treinos-chave. Para a rodagem diária, vê as [sapatilhas de treino diário](/blog/melhores-sapatilhas-treino-diario-daily-trainers-2026).
 2. **Se tens pé largo.** A Saucony só lista a largura média. Lê o guia de [sapatilhas para pés largos](/blog/sapatilhas-corrida-largura-extra-pes-largos).

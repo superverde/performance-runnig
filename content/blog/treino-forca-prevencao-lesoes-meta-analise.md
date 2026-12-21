@@ -48,7 +48,7 @@ Os mesmos autores atualizaram o tema em 2018, numa revisão só sobre treino de 
 
 ## O que podes fazer
 
-As sugestões que se seguem são minhas, não fazem parte da meta-análise:
+As sugestões que se seguem são nossas, não fazem parte da meta-análise:
 
 1. **Mete força no plano semanal.** Uma ou duas sessões curtas de exercícios básicos já são um começo. Vê o [treino de força em casa para corredores](/blog/treino-forca-em-casa-corredores) e o [agachamento para corredores](/blog/agachamento-corredores-como-fazer).
 2. **Sobe a carga de forma gradual**, tal como no volume de corrida.

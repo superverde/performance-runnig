@@ -100,4 +100,4 @@ Bochechar uma solução de hidratos de carbono e cuspir pode melhorar esforços 
 3. Rollo I, Williams C, Gant N, Nute M. The influence of carbohydrate mouth rinse on self-selected speeds during a 30-min treadmill run. Int J Sport Nutr Exerc Metab. 2008;18(6):585–600.
 4. Fares EJM, Kayser B. Carbohydrate mouth rinse effects on exercise capacity in pre- and postprandial states. J Nutr Metab. 2011;2011:385962. doi:10.1155/2011/385962
 5. Brietzke C, Franco-Alvarenga PE, Coelho-Júnior HJ, Silveira R, Asano RY, Pires FO. Effects of carbohydrate mouth rinse on cycling time trial performance: a systematic review and meta-analysis. Sports Med. 2019;49:57–66. doi:10.1007/s40279-018-1029-7
-6. Ali A, Yoo MJY, Moss C, et al. Carbohydrate mouth rinsing has no effect on power output during cycling in a glycogen-reduced state. J Int Soc Sports Nutr. 2016;13:19. doi:10.1186/s12970-016-0131-1
+6. Ali A, Yoo MJY, Moss C, Breier BH. Carbohydrate mouth rinsing has no effect on power output during cycling in a glycogen-reduced state. J Int Soc Sports Nutr. 2016;13:19. doi:10.1186/s12970-016-0131-1

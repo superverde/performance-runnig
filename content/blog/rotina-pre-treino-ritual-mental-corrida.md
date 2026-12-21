@@ -39,7 +39,7 @@ Se procuras o ritual para o dia da competição, lê [como construir rotinas pr�
 
 ### 1. Escolhe um gatilho que já existe
 
-Liga a corrida a algo que acontece sempre: o café da manhã, o fim do trabalho, deixar os miúdos na escola. «Às 18h30» falha quando a reunião se atrasa; «quando chego a casa e pouso a mochila» acompanha o teu dia.
+Liga a corrida a algo que acontece sempre: o pequeno-almoço, o fim do trabalho, deixar os miúdos na escola. «Às 18h30» falha quando a reunião se atrasa; «quando chego a casa e pouso a mochila» acompanha o teu dia.
 
 ### 2. Escreve uma frase
 

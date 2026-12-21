@@ -13,7 +13,7 @@ faqs:
   - q: "Qual é o peso e o drop da Adios Pro 4?"
     a: "A i-Run mediu 193 g no tamanho 42 e indica 6 mm de drop. O peso muda com o tamanho, por isso o teu par pode pesar um pouco mais ou menos."
   - q: "A Adios Pro 4 serve para principiantes?"
-    a: "A loja dirige-a a corredores experientes, com peso até 75 kg. Se estás a começar, uma sapatilha de treino confortável é mais útil e dura mais treinos."
+    a: "A i-Run indica-a para uso intensivo e competição, em corredores com peso até 75 kg. Se estás a começar, uma sapatilha de treino confortável é mais útil e dura mais treinos."
 ---
 
 A Adizero Adios Pro é a linha de competição em estrada da Adidas, e a Adios Pro 4 é a quarta versão. Em vez de uma placa inteira, usa hastes de carbono dentro da espuma. Aqui reunimos o que está confirmado sobre ela, para perceberes se encaixa no teu objetivo de prova.
@@ -31,7 +31,7 @@ A Adizero Adios Pro é a linha de competição em estrada da Adidas, e a Adios P
 - **Palmilha:** removível.
 - **Piso:** estrada.
 - **Utilização indicada:** intensiva, mais de duas vezes por semana, até à distância da maratona.
-- **Corredor indicado:** experiente, com peso até 75 kg.
+- **Corredor indicado:** peso até 75 kg.
 
 A página da i-Run não indica a altura da sola. Se esse valor é importante para ti, por exemplo por causa das regras da tua prova, confirma-o junto da marca.
 
@@ -76,7 +76,7 @@ O ritmo também conta. Joubert e colegas (2023) mediram uma redução média do 
 
 ## Em resumo
 
-A Adizero Adios Pro 4 é uma sapatilha de competição leve, com 193 g no tamanho 42, 6 mm de drop e hastes de carbono, dirigida a corredores experientes até à maratona. Pode ajudar-te a correr com menos esforço a ritmos rápidos, mas o efeito é individual. Testa-a em treinos a ritmo de prova e decide pelo que sentes, não pela promessa.
+A Adizero Adios Pro 4 é uma sapatilha de competição leve, com 193 g no tamanho 42, 6 mm de drop e hastes de carbono, pensada para competição em estrada até à maratona. Pode ajudar-te a correr com menos esforço a ritmos rápidos, mas o efeito é individual. Testa-a em treinos a ritmo de prova e decide pelo que sentes, não pela promessa.
 
 ## Fontes
 

@@ -55,7 +55,7 @@ A versão Wide dá alternativa a quem acha a forma normal apertada, e a GORE-TEX
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não da marca nem da loja:
+Estas notas são nossas, não da marca nem da loja:
 
 1. **Se a maior parte do teu percurso é estrada ou estradão duro.** Pitões fundos e macios são pensados para piso mole; em superfícies duras, a sensação é diferente. Lê [correr em off-road: diferenças face à estrada](/blog/corrida-off-road-trail-diferencas-estrada).
 2. **Se preferes drop baixo.** Com 10 mm, tem um drop alto.

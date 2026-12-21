@@ -33,7 +33,7 @@ A i-Run descreve-a como uma sapatilha para **treinos diários**, com uma passada
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não do fabricante nem da loja:
+Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se preferes um drop baixo.** Com 10 mm, tem um drop alto. O artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia) explica o que isso muda.
 2. **Se precisas de controlo de movimento.** A página não a apresenta como sapatilha de estabilidade. Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).

@@ -35,7 +35,7 @@ Segundo a i-Run, serve corredores de trail de **todos os níveis**, de iniciante
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não do fabricante nem da loja:
+Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se vais fazer ultra trail.** A página recomenda a Xodus Ultra 4 para isso.
 2. **Se corres sobretudo em estrada.** É uma sapatilha de trail, pensada para terreno variado.

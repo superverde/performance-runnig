@@ -54,7 +54,7 @@ Para o corredor, a leitura prática é que a corrida ajuda e que o treino de for
 
 ## Como usar isto
 
-As sugestões seguintes são minhas, não da meta-análise:
+As sugestões seguintes são nossas, não da meta-análise:
 
 1. **Mede a tua pressão com regularidade**, sobretudo depois dos 40 anos. A frequência cardíaca de repouso também é um indicador útil; vê [FC de repouso](/blog/fc-repouso-indicador-simples).
 2. **Se tens hipertensão ou história familiar,** fala com o teu médico antes de aumentares a intensidade.

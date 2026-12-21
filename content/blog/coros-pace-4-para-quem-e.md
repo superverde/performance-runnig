@@ -48,7 +48,7 @@ A autonomia em GPS chega para uma semana de treinos sem carregar, e para uma mar
 
 ## Para quem pode não ser a melhor escolha
 
-Estas notas são minhas, não da marca nem da loja:
+Estas notas são nossas, não da marca nem da loja:
 
 1. **Se a navegação em montanha é a tua prioridade.** O Pace 4 já tem mapas, mas nem todas as regiões cabem no relógio ao mesmo tempo. Lê o artigo sobre [como seguir um GPX no relógio](/blog/seguir-gpx-no-relogio-guia) e confirma se as funções chegam para o que fazes.
 2. **Se treinas por frequência cardíaca a ritmos muito rápidos.** Aí a banda peitoral continua a ser mais fiável. Vê o guia de [bandas peitorais de frequência cardíaca](/blog/melhores-bandas-peitorais-frequencia-cardiaca).
