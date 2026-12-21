@@ -1,6 +1,6 @@
 ---
 title: "Fibrilhação Auricular em Atletas de Endurance: O Que Diz a Evidência"
-date: 'PENDENTE'
+date: '2026-12-21'
 category: "Fisiologia"
 excerpt: "Os atletas de endurance veteranos têm mais fibrilhação auricular? Vê o que mostram as meta-análises, o papel da dose de treino e quando ir ao médico."
 seoTitle: "Fibrilhação Auricular em Atletas de Endurance"

@@ -1,6 +1,6 @@
 ---
 title: "La Sportiva Bushido III: Para Quem É e Para Que Terreno"
-date: 'PENDENTE'
+date: '2026-12-21'
 category: "Equipamento"
 excerpt: "A La Sportiva Bushido III é uma sapatilha de trail para terreno técnico, com 6 mm de drop e sola FriXion. Vê para quem serve e quando escolher outra."
 seoTitle: "La Sportiva Bushido III: Para Quem É"
