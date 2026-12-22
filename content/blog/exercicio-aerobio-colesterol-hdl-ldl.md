@@ -1,6 +1,6 @@
 ---
 title: "Correr Melhora o Colesterol? O Que Dizem os Estudos Sobre HDL, LDL e Triglicéridos"
-date: 'PENDENTE'
+date: '2026-12-22'
 category: "Fisiologia"
 excerpt: "Correr sobe o HDL, baixa os triglicéridos e melhora as partículas de LDL, mas o efeito depende da dose. Vê o que mostram os ensaios e as recomendações."
 seoTitle: "Correr Melhora o Colesterol? HDL, LDL e Triglicéridos"

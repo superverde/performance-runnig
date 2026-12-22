@@ -1,6 +1,6 @@
 ---
 title: "Maurten Gel 100 ou Gel 160: Qual Escolher Para a Tua Prova"
-date: 'PENDENTE'
+date: '2026-12-22'
 category: "Equipamento"
 excerpt: "O Maurten Gel 100 tem 25 g de hidratos e o Gel 160 tem 40 g. Vê quantos precisas por hora, como os combinar e o que a ciência diz sobre o hidrogel."
 seoTitle: "Maurten Gel 100 ou Gel 160: Qual Escolher"
