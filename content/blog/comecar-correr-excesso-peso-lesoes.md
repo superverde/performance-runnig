@@ -1,6 +1,6 @@
 ---
 title: "Começar a Correr com Excesso de Peso: Risco de Lesão e Como Progredir"
-date: 'PENDENTE'
+date: '2026-12-23'
 category: "Lesões"
 excerpt: "Com excesso de peso podes começar a correr, mas a progressão inicial pesa no risco de lesão. Vê o que mostram os estudos com principiantes e como começar."
 seoTitle: "Começar a Correr com Excesso de Peso Sem Lesões"

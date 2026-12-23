@@ -1,6 +1,6 @@
 ---
 title: "Nike Vomero Plus: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-23'
 category: "Equipamento"
 excerpt: "A Nike Vomero Plus tem espuma ZoomX a todo o comprimento e 10 mm de drop. Vê para que treinos serve, para quem não é ideal e o que dizem os estudos."
 seoTitle: "Nike Vomero Plus: Para Quem É e Para Que Treinos"
