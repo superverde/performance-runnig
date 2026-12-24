@@ -1,6 +1,6 @@
 ---
 title: "Treino de Força Prejudica a Corrida? O Que Dizem as Meta-análises Sobre o Efeito de Interferência"
-date: 'PENDENTE'
+date: '2026-12-24'
 category: "Treino"
 excerpt: "Fazer força e correr ao mesmo tempo estraga as adaptações? Vê o que mostram as meta-análises sobre o efeito de interferência e a economia de corrida."
 seoTitle: "Força Prejudica a Corrida? Efeito de Interferência"

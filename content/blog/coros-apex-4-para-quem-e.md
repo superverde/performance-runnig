@@ -1,6 +1,6 @@
 ---
 title: "COROS Apex 4: Para Quem É Este Relógio de Montanha"
-date: 'PENDENTE'
+date: '2026-12-24'
 category: "Equipamento"
 excerpt: "O COROS Apex 4 de 46 mm chega às 65 horas de GPS e tem mapas e vidro de safira. Vê para quem compensa e quando um relógio mais simples basta."
 seoTitle: "COROS Apex 4: Para Quem É e Autonomia"
