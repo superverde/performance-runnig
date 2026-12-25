@@ -578,5 +578,16 @@ velocidade-aerobia-maxima-vvo2max
 velocidade-critica-modelo-ritmo-sustentavel
 vertical-kilometer-treino-especifico
 visualizacao-mental-corrida-performance
+vitamina-d-corredores-suplementacao
+vitamina-d-performance-atletas
+vo2max-bom-por-idade-tabela
+vo2max-como-melhorar-pratica
+vo2max-e-limiar-anaerobico
+vo2max-genetica-vs-treino
 vo2max-genetico-vs-treinavel-o-que-a-ciencia-diz
+vo2max-relogio-garmin-polar-fiabilidade
 voltar-a-correr-apos-fratura-stress
+volume-plasmatico-adaptacao-calor-altitude
+volume-sistolico-adaptacao-endurance
+volume-vs-intensidade-corrida
+zonas-de-treino-e-periodizacao
