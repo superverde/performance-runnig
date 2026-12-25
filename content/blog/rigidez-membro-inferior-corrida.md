@@ -72,7 +72,7 @@ A qualidade é mais importante do que a quantidade: contactos curtos, aterragem 
 
 ### 2. Treino de força
 
-A revisão sistemática de Blagrove et al. (2018) encontrou boa evidência de que o treino de força melhora a economia de corrida, o desempenho em contrarrelógio e a velocidade de sprint em corredores de meio-fundo e fundo, sem prejudicar a composição corporal. Os autores sugerem duas a três sessões por semana, com uma combinação de diferentes modalidades de treino. Para a «mola» da perna, os gémeos e o sóleo merecem atenção especial: elevações de calcanhares com carga, de pé e sentado. Lê também [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
+A revisão sistemática de Blagrove et al. (2018) concluiu que o treino de força parece melhorar a economia de corrida, o desempenho em contrarrelógio e a velocidade de sprint em corredores de meio-fundo e fundo, embora os resultados não sejam consistentes em todos os estudos, e sem prejudicar a composição corporal. Os autores sugerem duas a três sessões por semana, combinando força pesada, força explosiva e pliometria. Para a «mola» da perna, os gémeos e o sóleo merecem atenção especial: elevações de calcanhares com carga, de pé e sentado. Lê também [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
 
 ### 3. Cadência
 
@@ -99,6 +99,6 @@ A rigidez do membro inferior descreve a forma como a tua perna funciona como mol
 1. Farley, C. T., & González, O. (1996). Leg stiffness and stride frequency in human running. *Journal of Biomechanics*, 29(2), 181–186. https://doi.org/10.1016/0021-9290(95)00029-1
 2. Brughelli, M., & Cronin, J. (2008). Influence of running velocity on vertical, leg and joint stiffness: modelling and recommendations for future research. *Sports Medicine*, 38(8), 647–657. https://doi.org/10.2165/00007256-200838080-00003
 3. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4
-4. Butler, R. J., Crowell, H. P., & Davis, I. M. (2003). Lower extremity stiffness: implications for performance and injury. *Clinical Biomechanics*, 18(6), 511–517. https://doi.org/10.1016/S0268-0033(03)00071-8
+4. Butler, R. J., Crowell, H. P., & Davis, I. M. (2003). Lower extremity stiffness: implications for performance and injury. *Clinical Biomechanics*, 18, 511–517.
 5. Spurrs, R. W., Murphy, A. J., & Watsford, M. L. (2003). The effect of plyometric training on distance running performance. *European Journal of Applied Physiology*, 89(1), 1–7. https://doi.org/10.1007/s00421-002-0741-y
 6. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7

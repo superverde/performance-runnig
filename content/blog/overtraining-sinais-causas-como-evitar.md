@@ -83,7 +83,7 @@ Nem o consenso nem Kreher e Schwartz (2012) apresentam uma estratégia de preven
 
 ## O que fazer se suspeitas de sobretreino
 
-- **Reduz já a carga** — sobretudo a intensidade — e dá-te alguns dias de descanso. Se o rendimento e o humor recuperam em uma a duas semanas, provavelmente era overreaching.
+- **Reduz já a carga** — sobretudo a intensidade — e dá-te alguns dias de descanso. Se o rendimento e o humor recuperam ao fim de uma a duas semanas, provavelmente era overreaching.
 - **Se não recuperas**, procura um médico do desporto para excluir outras causas, com análises adequadas.
 - **Na síndrome confirmada**, o consenso refere que quase não há evidência de tratamento: o repouso e o treino muito leve são as únicas medidas que parecem funcionar, e a recuperação leva tempo. Kreher e Schwartz (2012) sugerem recomeçar com sessões muito curtas e de baixa intensidade, aumentando gradualmente.
 - **Apoio psicológico** pode ser útil, porque a fadiga persistente e o descanso forçado afetam o humor.

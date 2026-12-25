@@ -3,7 +3,7 @@ title: "Pubalgia no Corredor: Sinais e Tratamento"
 date: '2026-10-16'
 category: "Lesões"
 excerpt: "Pubalgia no corredor: vê os sinais da dor na virilha a correr, quando pode ser uma fratura de stress e o que esperar da avaliação e do tratamento."
-readTime: 4
+readTime: 5
 keyword: "pubalgia"
 keywords: ["pubalgia corredor", "dor na virilha a correr", "pubalgia tratamento"]
 faqs:

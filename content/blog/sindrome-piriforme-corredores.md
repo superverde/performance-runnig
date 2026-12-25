@@ -2,88 +2,101 @@
 title: "Síndrome do Piriforme em Corredores"
 date: '2026-10-15'
 category: "Lesões"
-excerpt: "Descobre como a síndrome do piriforme afeta corredores, reconhece sintomas, previne e trata – guia completo para corredores de elite e amadores."
-readTime: 5
+excerpt: "Dor no glúteo a correr pode ser síndrome do piriforme, mas não é a única causa. Vê os sintomas típicos, o que diz a evidência e quando procurar ajuda."
+readTime: 6
 keyword: "síndrome do piriforme"
 keywords: ["piriforme corredor", "dor no glúteo a correr", "ciático corrida"]
 faqs:
-  - q: "O que é a síndrome do piriforme e como reconhecê‑la?"
-    a: "É a compressão do nervo ciático pelo músculo piriforme, manifestando‑se por dor no glúteo que irradia até a barriga da perna, piorando com corrida e subidas."
-  - q: "Qual a relação entre dor no glúteo a correr e a síndrome do piriforme?"
-    a: "A dor no glúteo a correr pode ser um sintoma da síndrome do piriforme, especialmente quando a dor aumenta em subidas e irradia para a barriga da perna."
-  - q: "Como a ciática na corrida pode ser evitada?"
-    a: "Manter a extensão do quadril abaixo de 30 °, fortalecer o glúteo médio, realizar alongamentos diários do piriforme e ajustar a técnica de corrida reduz a compressão do nervo ciático."
+  - q: "O que é a síndrome do piriforme e como a reconheço?"
+    a: "É uma dor na nádega atribuída à irritação do nervo ciático na zona do músculo piriforme. Os sinais mais descritos são dor no glúteo, que piora sentado, sensibilidade ao pressionar a zona funda da nádega e dor nas manobras que esticam ou contraem o piriforme. O diagnóstico é clínico e deve ser feito por um médico ou fisioterapeuta."
+  - q: "Dor no glúteo a correr é sempre síndrome do piriforme?"
+    a: "Não. A causa mais frequente de dor ciática é a coluna lombar, e a dor na nádega também pode vir da inserção dos isquiotibiais, dos tendões glúteos ou da articulação sacroilíaca. Por isso, a avaliação começa por excluir a coluna."
+  - q: "Como posso prevenir a dor ciática na corrida?"
+    a: "Não há um método comprovado para prevenir a síndrome do piriforme. O mais sensato é progredir a carga de forma gradual, manter força na anca e no tronco e não correr através de dor que irradia para a perna. Formigueiro, perda de força ou dor que desce abaixo do joelho justificam consulta."
 ---
 
-A síndrome do piriforme é uma causa comum de dor no glúteo em corredores, surgindo quando o músculo piriforme comprime o nervo ciático. Este fenómeno pode limitar a performance e, se ignorado, levar a compensações que aumentam o risco de outras lesões.
+Dor funda na nádega, que às vezes desce pela parte de trás da coxa e piora quando te sentas: é o quadro que muitos corredores associam à **síndrome do piriforme**. O nome é popular, mas o diagnóstico é mais controverso do que parece. A dor ciática tem várias causas possíveis, e a mais frequente continua a ser a coluna lombar. Este artigo explica o que é, como se distingue de outros problemas e o que faz sentido fazer.
 
-O músculo piriforme, localizado na região do quadril, ajuda a girar a pelve e a estabilizar a articulação do quadril. Quando fica tens, inflamatado ou hipertrofiado, pode irritar o nervo ciático que passa por baixo dele, provocando dor que pode irradiar até a barriga da perna. A dor costuma piorar com a corrida, especialmente em subidas, e pode ser confundida com dores de coxa ou lombares.
+> Este artigo é informativo e não substitui uma consulta. Perda de força na perna, dormência na zona genital ou nas nádegas, alterações no controlo da urina ou dos intestinos, ou dor intensa nas duas pernas são motivo para procurares de imediato uma urgência.
 
-## Base Científica da Síndrome do Piriforme
+## O que é o piriforme
 
-Estudos epidemiológicos revelam que até 10 % dos corredores apresentam sintomas associados ao piriforme. A pesquisa de van Gent et al. (2007) identificou que lesões musculoesqueléticas do tronco e membros inferiores são entre as mais frequentes em corredores de longa distância. A análise sistemática de Ceyssens et al. (2019) destaca fatores biomecânicos, como desequilíbrios de força do glúteo médio, que aumentam a carga sobre o piriforme e favorecem a compressão do ciático.
+O piriforme é um músculo pequeno e profundo da anca. Vai da face anterior do sacro até ao grande trocânter do fémur e participa na rotação externa da anca. O nervo ciático sai da bacia logo por baixo dele (e, em algumas pessoas, atravessa-o). A ideia da síndrome é que o músculo, por tensão, hipertrofia ou variação anatómica, irrite o nervo e cause dor na nádega e, por vezes, ao longo da perna.
 
-A fisiologia do piriforme implica uma relação direta entre a amplitude de movimento do quadril e a pressão sobre o nervo ciático. Quando a extensão do quadril excede 30 °, a distância entre o músculo e o nervo diminui, elevando o risco de irritação. Por isso, a técnica de corrida e a postura corporal são cruciais.
+### Piriforme ou «síndrome glútea profunda»?
 
-## Aplicação Prática: Como Detectar e Tratar
+Martin, Reddy e Gómez-Hoyos (2015) descrevem a **síndrome glútea profunda** como dor na nádega causada por compressão do nervo ciático fora da bacia e sem origem na coluna. Para estes autores, o termo é hoje preferível a «síndrome do piriforme», porque o nervo pode ser comprimido por várias estruturas: o piriforme, mas também bandas fibrosas com vasos sanguíneos, os músculos glúteos e isquiotibiais, o complexo gémeos–obturador interno e alterações vasculares.
 
-### Reconhecer os Sintomas
+## Sintomas típicos
 
-- **Dor localizada** no glúteo, que pode irradiar até a barriga da perna.
-- **Sensação de queimação** ou formigamento na região posterior da coxa.
-- **Aumento da dor** ao subir escadas ou a correr em terreno inclinado.
-- **Disfunção** ao sentar-se por períodos prolongados (hipotermia do piriforme).
+Hopayian et al. (2010) reuniram 55 estudos numa revisão sistemática das características clínicas da síndrome. As mais frequentes foram:
 
-Um teste simples para confirmar a compressão é o “passo de flexão de quadril” (hipercorreção): o atleta flexiona o quadril a 90 ° e mantém a posição por 30 s; se a dor aumentar, há maior probabilidade de síndrome.
+- **dor na nádega**;
+- **sensibilidade ao pressionar** a zona da grande chanfradura ciática, a meio da nádega;
+- **dor que piora sentado**;
+- **dor que aumenta** com manobras que põem o piriforme em tensão.
 
-### Estratégias de Tratamento
+Uma atualização da mesma revisão (Hopayian e Danielyan, 2017) acrescentou a limitação da elevação da perna estendida aos achados frequentes e propôs que a síndrome pode ser definida por um conjunto de quatro sintomas e sinais. Os autores sublinham, no entanto, que a literatura assenta sobretudo em séries de casos e revisões narrativas, de qualidade fraca, e que **não existe um teste de referência** aceite para o diagnóstico.
 
-1. **Alongamento e Mobilização**  
-   - **Alongamento do piriforme**: posição de ponte com a perna contrária cruzada sobre o joelho, esticando a região do glúteo.  
-   - **Mobilização do quadril**: rotação interna e externa controlada, mantendo a extensão do quadril abaixo de 30 °.
+Na corrida, a dor tende a aumentar com o volume, com subidas e com mudanças bruscas de ritmo, mas estes padrões vêm da prática clínica e não de estudos específicos em corredores.
 
-2. **Fortalecimento Proprioceptivo**  
-   - **Exercícios de estabilização do quadril**: abduções laterais, pontes com peso, e exercícios de equilíbrio em plataforma estável.
+## O que mais pode ser
 
-3. **Alteração de Técnica**  
-   - Reduzir a carga de subida e a velocidade de descida.  
-   - Manter a postura ereta, evitando a inclinação para trás que aumenta a extensão do quadril.
+| Problema | Pista habitual |
+|---|---|
+| Hérnia discal ou outra origem lombar | Dor lombar, dor que desce abaixo do joelho, formigueiro ou perda de força num território nervoso definido |
+| Tendinopatia proximal dos isquiotibiais | Dor no osso de sentar (ísquio), pior a acelerar, a subir e sentado em superfícies duras |
+| Tendinopatia glútea | Dor no lado de fora da anca, pior deitado sobre esse lado |
+| Articulação sacroilíaca | Dor junto à covinha da zona lombar baixa |
+| Fratura de stress do colo do fémur ou da bacia | Dor que piora com o impacto e pode doer em repouso: **exige avaliação médica rápida** |
 
-4. **Terapia Manual**  
-   - Massagens miofasciais e liberação miofascial do glúteo e piriforme.
+São pistas, não um autodiagnóstico. Vê também os artigos sobre [nervo ciático e dor na corrida](/blog/nervo-ciatico-dor-corrida-lombalgias), [tendinopatia glútea](/blog/tendinopatia-glutea-dor-lateral-anca-corredores) e [lesões dos isquiotibiais](/blog/isquiotibiais-prevenir-lesao).
 
-5. **Uso de Calor e Frio**  
-   - Aplicar gelo nas primeiras 48 h para reduzir a inflamação, seguido de calor para relaxar o músculo.
+## Como é feito o diagnóstico
 
-### Protocolo de Reabilitação
+Martin et al. (2015) recomendam começar por excluir a coluna lombar. Depois, o diagnóstico baseia-se na história e no exame físico, com testes que esticam ou contraem o piriforme na posição de sentado ou deitado de lado. A ressonância magnética e outros exames servem sobretudo para excluir outras causas. Como não há um teste de referência, o diagnóstico é, em grande parte, de exclusão.
 
-| Fase | Duração | Atividades |
-|------|---------|------------|
-| **Acute** | 1–2 sem | Gelo 15 min a cada 4 h, repouso relativo, alongamento leve. |
-| **Sub-acute** | 3–6 sem | Alongamento diário, fortalecimento de glúteo médio, treino de corrida em terreno plano (20 min). |
-| **Recuperação** | 7–12 sem | Reintrodução gradual de subidas, treino intervalado (4×400 m), avaliação de dor. |
-| **Manutenção** | Contínua | Exercícios de propriocepção 2 x/sem, revisão de técnica de corrida. |
+## Tratamento
 
-### Monitorização
+A evidência sobre tratamentos é limitada e assenta em estudos de baixa qualidade. A abordagem habitual é conservadora e progressiva:
 
-- **Escala de dor**: 0–10, com limiar de 7 para interromper a sessão.  
-- **Amplitude de movimento**: medir a extensão do quadril com goniómetro (evitar goniómetro, usar fita métrica e desenho anatómico).  
-- **Performance**: tempo de 5 km, observar variações de 5 s entre sessões.
+### 1. Ajustar a carga
 
-## Erros Comuns que Agravam a Síndrome
+- Reduz o volume e evita, durante algum tempo, subidas, séries rápidas e o que reproduz a dor.
+- Evita ficar sentado muito tempo seguido; faz pausas frequentes para te levantares e mexeres.
+- Mantém a forma com atividades que não doam, como bicicleta ou natação, se forem toleradas.
 
-1. **Ignorar a dor**: continuar a correr com dor intensa pode levar a compensações musculares, agravando a compressão do ciático.  
-2. **Excesso de volume**: aumento rápido de quilometragem (mais de 20 % em 2 semanas) aumenta a carga sobre o piriforme.  
-3. **Falta de mobilidade**: omissão de alongamentos de quadril e glúteo médio.  
-4. **Postura inadequada**: inclinação para trás, que aumenta a extensão do quadril.  
-5. **Desbalanceamento de força**: negligenciar o fortalecimento do glúteo médio em favor do glúteo máximo.
+### 2. Fisioterapia e exercício
 
-## Protocolo/Conclusão
+Martin et al. (2015) apontam a fisioterapia como primeira linha. Na prática, costuma incluir:
 
-A síndrome do piriforme não é um obstáculo insuperável. A combinação de diagnóstico precoce, alongamento direcionado, fortalecimento proprioceptivo e ajustes de técnica pode reduzir a dor em 60 % nas primeiras 4 semanas de tratamento. A prevenção passa por incluir rotinas de mobilização de quadril nas sessões de treino, evitar aumentos bruscos de volume e manter a técnica de corrida alinhada com a biomecânica individual. Caso a dor persista após 6 semanas de intervenção, recomenda‑se avaliação fisioterapêutica especializada para considerar opções como bloqueio nervoso ou intervenção cirúrgica de última instância.
+- **mobilidade da anca**, incluindo alongamentos suaves do piriforme (por exemplo, deitado de costas, com o tornozelo cruzado sobre o joelho oposto), sem provocar dor que irradie para a perna;
+- **fortalecimento progressivo** dos glúteos e dos músculos da anca: pontes, elevações laterais da perna, *clamshells*, agachamentos e *step-downs* numa perna;
+- **trabalho do tronco** e reintrodução gradual dos gestos da corrida.
 
+Vê [mobilidade da anca](/blog/mobilidade-anca-corredores-limitacoes-comuns) e [fraqueza dos glúteos e lesões](/blog/fraqueza-gluteos-lesoes-corrida) para progressões de exercícios.
+
+### 3. Tratamentos médicos
+
+Quando a dor não melhora, o médico pode considerar medicação ou injeções guiadas por imagem. A cirurgia de descompressão do nervo ciático é reservada para casos raros que não respondem ao tratamento conservador. Estas decisões são sempre médicas.
+
+### 4. Regresso à corrida
+
+Volta primeiro a corrida fácil em plano, intercalada com marcha se for preciso. Aumenta a duração antes da intensidade e reintroduz as subidas e as séries no fim. Um bom critério é a ausência de dor que irradie para a perna durante a corrida e no dia seguinte. Vê [progressão no regresso à corrida](/blog/retorno-corrida-apos-lesao-progressao).
+
+## Erros comuns
+
+- **Assumir que toda a dor na nádega é do piriforme** e não excluir a coluna.
+- **Correr através de dor que desce pela perna**, com formigueiro ou perda de força. Vê [correr com dor: quando parar](/blog/correr-com-dor-quando-parar).
+- **Alongar com força** e de forma repetida uma zona irritada, o que pode agravar os sintomas no nervo.
+- **Voltar ao volume anterior de uma só vez** quando a dor acalma.
+
+## Conclusão
+
+A síndrome do piriforme existe, mas é um diagnóstico controverso, sem teste de referência e com evidência de baixa qualidade. Para um corredor com dor na nádega, o mais importante é uma avaliação que exclua a coluna e outras causas, seguida de um plano progressivo de gestão da carga, mobilidade e força. Se a dor não melhorar em algumas semanas, ou se houver sinais neurológicos, procura um médico.
 
 ## Referências Científicas
 
-1. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma‑Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners. *British Journal of Sports Medicine, 41*(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548  
-2. Ceyssens, L., Vanelderen, R., Barton, C., Malliaras, P., & Dingenen, B. (2019). Biomechanical risk factors associated with running-related injuries: A systematic review. *Sports Medicine, 49*(7), 1095-1115. https://doi.org/10.1007/s40279-019-01110-z
+1. Hopayian, K., Song, F., Riera, R., & Sambandan, S. (2010). The clinical features of the piriformis syndrome: a systematic review. *European Spine Journal*, 19(12), 2095–2109. https://doi.org/10.1007/s00586-010-1504-9
+2. Hopayian, K., & Danielyan, A. (2017). Four symptoms define the piriformis syndrome: an updated systematic review of its clinical features. *European Journal of Orthopaedic Surgery & Traumatology*. https://doi.org/10.1007/s00590-017-2031-8
+3. Martin, H. D., Reddy, M., & Gómez-Hoyos, J. (2015). Deep gluteal syndrome. *Journal of Hip Preservation Surgery*, 2(2), 99–107. https://doi.org/10.1093/jhps/hnv029

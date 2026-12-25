@@ -29,7 +29,7 @@ Uma sessão de séries piramidais organiza as repetições em distâncias (ou du
 
 ### Uma confusão frequente
 
-«Treino piramidal» também é usado para descrever a **distribuição da intensidade** ao longo da semana ou do bloco: muito tempo em intensidade baixa, menos no limiar e ainda menos em intensidade alta. Filipas et al. (2022) compararam distribuições piramidais e polarizadas durante 16 semanas em corredores bem treinados e observaram melhorias de desempenho com ambas as abordagens. Este artigo fala de outra coisa: da estrutura de **uma sessão**. Se o teu interesse é a distribuição semanal, lê o artigo sobre [treino polarizado vs. limiar](/blog/treino-polarizado-vs-limiar-qual-melhor).
+«Treino piramidal» também é usado para descrever a **distribuição da intensidade** ao longo da semana ou do bloco: muito tempo em intensidade baixa, menos no limiar e ainda menos em intensidade alta. Filipas et al. (2022) compararam distribuições piramidais e polarizadas durante 16 semanas em 60 corredores bem treinados: todos os grupos melhoraram, e os maiores ganhos surgiram no grupo que fez 8 semanas de distribuição piramidal seguidas de 8 semanas de polarizada. Este artigo fala de outra coisa: da estrutura de **uma sessão**. Se o teu interesse é a distribuição semanal, lê o artigo sobre [treino polarizado vs. limiar](/blog/treino-polarizado-vs-limiar-qual-melhor).
 
 ## O que a ciência diz sobre treino intervalado
 

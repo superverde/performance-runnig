@@ -2,7 +2,7 @@
 title: "Recuperação no Treino: O Que Dizem o Consenso de Especialistas e as Revisões"
 date: '2026-12-02'
 category: "Recuperação"
-excerpt: "A recuperação no treino consolida as adaptações. Vê o que dizem o consenso de 2018 e as revisões sobre equilíbrio, monitorização e individualização."
+excerpt: "A recuperação no treino consolida as adaptações. Vê o que dizem o consenso de 2018 e as revisões sobre equilíbrio, monitorizar e individualizar."
 keyword: "recuperação no treino"
 keywords: ["equilíbrio entre stress e recuperação", "monitorizar a fadiga", "recuperar entre treinos", "sub-recuperação"]
 readTime: 4

@@ -2,7 +2,7 @@
 title: "Respiração Nasal e Sistema Nervoso: Ferramenta de Recuperação Subestimada"
 date: '2026-11-11'
 category: "Recuperação"
-excerpt: "Respiração nasal e recuperação: o que a ciência diz sobre respiração lenta, sistema parassimpático e HRV, e como usar isto depois de correr sem exageros."
+excerpt: "Respiração nasal e recuperação: o que a ciência diz sobre respiração lenta, sistema parassimpático e HRV, e como a usar depois de correr."
 readTime: 6
 keyword: "respiração nasal"
 keywords: ["respiração nasal recuperação", "respirar pelo nariz a correr", "sistema nervoso parassimpático"]
@@ -80,4 +80,4 @@ A respiração nasal é uma boa forma de manter a corrida fácil realmente fáci
 2. Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B., & Gemignani, A. (2018). How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
 3. Laborde, S., Allen, M. S., Borges, U., Dosseville, F., Hosang, T., Iskra, M., Mosley, E., Salvotti, C., Spolverato, L., Zammit, N., & Javelle, F. (2022). Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis. *Neuroscience & Biobehavioral Reviews*, 138, 104711. https://doi.org/10.1016/j.neubiorev.2022.104711
 4. Lundberg, J. O., & Weitzberg, E. (1999). Nasal nitric oxide in man. *Thorax*, 54(10), 947–952. https://doi.org/10.1136/thx.54.10.947
-5. Recinto, C., Efthemeou, T., Boffelli, P. T., & Navalta, J. W. (2017). Effects of Nasal or Oral Breathing on Anaerobic Power Output and Metabolic Responses. *International Journal of Exercise Science*, 10(4), 506–514.
+5. Recinto, C., Efthemeou, T., Boffelli, P. T., & Navalta, J. W. (2017). Effects of Nasal or Oral Breathing on Anaerobic Power Output and Metabolic Responses. *International Journal of Exercise Science*, 10(4), 506–514. https://doi.org/10.70252/EHDR7442

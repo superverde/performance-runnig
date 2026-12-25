@@ -20,7 +20,7 @@ Estás a meio de uma rodagem, a respirar bem, e de repente uma pontada no lado o
 
 ## Quão comum é?
 
-A revisão de Morton e Callister (2015), a mais completa que encontrámos sobre o tema, reúne os estudos de prevalência. Cerca de 70% dos corredores relataram ter sentido esta dor no último ano. Numa única prova, estima-se que cerca de 1 em cada 5 participantes a sinta, com valores entre 17% e 27% consoante o estudo.
+A revisão de Morton e Callister (2015), uma das mais completas sobre o tema, reúne os estudos de prevalência. Cerca de 70% dos corredores relataram ter sentido esta dor no último ano. Numa única prova, estima-se que cerca de 1 em cada 5 participantes a sinta, com valores entre 17% e 27% consoante o estudo.
 
 Um estudo anterior dos mesmos autores, com 965 praticantes de seis desportos, concluiu que o ponto foi cerca de 10 vezes mais frequente na corrida do que no ciclismo. Segundo a revisão, as pessoas em melhor forma relatam o ponto menos vezes, embora com intensidade semelhante: o treino pode ajudar, mas não o elimina.
 
@@ -67,7 +67,7 @@ O ponto lateral típico passa com o repouso e não deixa sequelas. Se a dor for 
 
 ## Em resumo
 
-O ponto lateral é muito comum na corrida, é mais frequente nos jovens e tende a diminuir com a idade e com o treino regular. A causa não está esclarecida. O que a evidência sugere é evitar refeições e bebidas concentradas nas horas antes de correr, trabalhar a postura e o core, e parar quando a dor aparece. Respirar a ritmo regular ajuda a correr melhor em geral, como vês em [como respirar ao correr](/blog/como-respirar-ao-correr-tecnica), mas não está provado que previna o ponto.
+O ponto lateral é muito comum na corrida, é mais frequente nos jovens e tende a diminuir com a idade e com o treino regular. A causa não está esclarecida. O que a evidência sugere é evitar refeições e bebidas concentradas nas horas antes de correr, trabalhar a postura e o core, e parar quando a dor aparece. Se quiseres trabalhar a respiração, vê [como respirar ao correr](/blog/como-respirar-ao-correr-tecnica), mas não está provado que alguma técnica respiratória previna o ponto.
 
 ## Referências Científicas
 

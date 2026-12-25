@@ -31,7 +31,7 @@ O método tem o nome do fisiologista finlandês Martti Karvonen, que em 1957 pub
 
 Swain e Leutholtz (1997) testaram 63 adultos em esforço incremental e mostraram que a percentagem da FC de reserva corresponde de perto à percentagem da **reserva de VO₂** (a diferença entre o consumo de oxigénio máximo e o de repouso), mas não à percentagem do VO2max. Na prática: 70 % da FCR equivale aproximadamente a 70 % da reserva de VO₂, enquanto 70 % da FCmáx corresponde a uma intensidade metabólica mais baixa do que o número sugere, sobretudo em pessoas menos treinadas.
 
-É por isso que o posicionamento do American College of Sports Medicine (Garber et al., 2011) usa a FC de reserva como uma das formas de classificar a intensidade: cerca de 40–59 % da FCR corresponde a exercício moderado e 60–89 % a exercício vigoroso.
+É por isso que o posicionamento do American College of Sports Medicine (Garber et al., 2011) usa a FC de reserva como uma das formas de classificar a intensidade: cerca de 40–59 % da FCR corresponde a exercício moderado e, a partir de cerca de 60 %, entra-se no exercício vigoroso.
 
 ## Como aplicar, passo a passo
 

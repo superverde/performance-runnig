@@ -5,7 +5,7 @@ category: "Lesões"
 excerpt: "A síndrome de compartimento crónico confunde-se com a canelite. Vê os sinais típicos, o que é uma urgência e como é feito o diagnóstico pelo médico."
 keyword: "síndrome de compartimento crónico"
 keywords: ["dor nas pernas a correr", "síndrome compartimental", "dor na canela"]
-readTime: 4
+readTime: 6
 faqs:
   - q: "Como distinguir a síndrome de compartimento da canelite?"
     a: "Só um médico o pode fazer com segurança. Como pista, a dor de compartimento costuma surgir como aperto, sempre ao fim de um esforço parecido, e aliviar com o repouso. A canelite dói sobretudo ao apalpar o bordo interno da tíbia."
@@ -66,7 +66,9 @@ São pistas e não um autodiagnóstico. Para os dois primeiros casos, vê os art
 
 Começa pela história: quando dói, ao fim de quanto tempo, onde e como passa. Ajuda muito levares um registo de três ou quatro treinos.
 
-Depois, o médico pode pedir exames para excluir outras causas. Uma revisão sistemática recente descreve a **medição da pressão dentro do compartimento**, feita com uma agulha, como um método de diagnóstico frequente nesta síndrome (referência 1). É um exame invasivo, que se faz em consulta especializada.
+Num consenso Delphi com 27 especialistas, Vogels et al. (2022) chegaram a acordo sobre cinco critérios clínicos-chave: praticar uma atividade que usa repetidamente os mesmos músculos, dor durante o esforço, sensação de aperto durante o esforço, ter de parar ou evitar a atividade e sintomas reproduzidos por uma atividade provocatória no exame.
+
+Depois, o médico pode pedir exames para excluir outras causas. A revisão sistemática de Dean et al. (2024), com 29 estudos e 1270 doentes, mostrou que a **medição da pressão dentro do compartimento**, feita com uma agulha, é o método de diagnóstico mais usado nesta síndrome. Ainda assim, o mesmo painel Delphi não chegou a consenso sobre o papel desta medição nem sobre os valores de corte. É um exame invasivo, que se faz em consulta especializada.
 
 Uma radiografia ou uma ressonância em repouso normais **não excluem** o problema.
 
@@ -74,8 +76,8 @@ Uma radiografia ou uma ressonância em repouso normais **não excluem** o proble
 
 A decisão é sempre do médico que te acompanha, e depende dos sintomas, do compartimento afetado e dos teus objetivos.
 
-- **Sem cirurgia:** reduzir a atividade que provoca a dor, trabalho com fisioterapeuta e, em alguns casos, alterar a técnica de corrida. Para esta última, encontrámos sobretudo relatos de casos (referência 3), o que é evidência fraca.
-- **Com cirurgia:** a fasciotomia, em que se abre a fáscia para reduzir a pressão. A mesma revisão indica-a como tratamento frequente (referência 1). Como qualquer cirurgia, tem riscos e não resulta em toda a gente. Pergunta ao cirurgião que resultados espera no teu caso.
+- **Sem cirurgia:** parar as atividades que provocam a dor, trabalho com fisioterapeuta e, em alguns casos, alterar a técnica de corrida. Os especialistas do consenso Delphi consideraram estas duas componentes valiosas, mas a evidência sobre a reeducação da corrida assenta sobretudo em relatos de casos, como o de Allison et al. (2023), o que é evidência fraca.
+- **Com cirurgia:** a fasciotomia, em que se abre a fáscia para reduzir a pressão. Na revisão de Dean et al. (2024) foi o tratamento mais estudado, com taxas de satisfação entre 42 % e 94 % e de regresso ao desporto entre 26 % e 100 %, conforme o estudo. Como qualquer cirurgia, tem riscos e não resulta em toda a gente. Pergunta ao cirurgião que resultados espera no teu caso.
 
 Gelo, massagem e meias de compressão não resolvem a causa. Não compres soluções antes de teres um diagnóstico.
 
@@ -95,6 +97,6 @@ Um aperto na perna que aparece sempre à mesma altura da corrida e passa com o d
 
 ## Referências Científicas
 
-1. Chronic exertional compartment syndrome is frequently diagnosed through static compartment pressure measurements and managed with fasciotomy: A systematic review. PubMed 37778507. https://pubmed.ncbi.nlm.nih.gov/37778507/
-2. Clinical Consensus on Diagnosis and Treatment of Patients with Chronic Exertional Compartment Syndrome of the Leg: A Delphi Analysis. PMC9691483. https://pmc.ncbi.nlm.nih.gov/articles/PMC9691483/
-3. Chronic Exertional Compartment Syndrome Resolved With Running Gait Retraining: A Case Report. PMC11215636. https://pmc.ncbi.nlm.nih.gov/articles/PMC11215636/
+1. Dean, R. S., Farley, K. X., Waterman, B. R., Guettler, J., & Bicos, J. (2024). Chronic exertional compartment syndrome is frequently diagnosed through static compartment pressure measurements and managed with fasciotomy: a systematic review. *Journal of ISAKOS*, 9(1), 71–78. https://doi.org/10.1016/j.jisako.2023.09.005
+2. Vogels, S., Ritchie, E. D., van der Burg, B. L. S. B., Scheltinga, M. R. M., Zimmermann, W. O., & Hoencamp, R. (2022). Clinical Consensus on Diagnosis and Treatment of Patients with Chronic Exertional Compartment Syndrome of the Leg: A Delphi Analysis. *Sports Medicine*, 52(12), 3055–3064. https://doi.org/10.1007/s40279-022-01729-5
+3. Allison, A. K., Ishikawa, K. L., Gerber, J. P., & Dewing, C. (2023). Chronic Exertional Compartment Syndrome Resolved With Running Gait Retraining: A Case Report. *Journal of Athletic Training*, 58(4), 345–348. https://doi.org/10.4085/1062-6050-0085.22

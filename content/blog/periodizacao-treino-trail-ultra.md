@@ -6,79 +6,107 @@ excerpt: "Na periodização para ultra trail, somar quilómetros não chega. Vê
 seoTitle: "Periodização para Ultra Trail: Semanas de 80 a 100 km"
 keyword: "periodização ultra trail"
 keywords: ["treino ultra trail", "semanas de 80 a 100 km", "plano ultra trail"]
-readTime: 10
+readTime: 8
+faqs:
+  - q: "Preciso de correr 80 a 100 km por semana para fazer um ultra trail?"
+    a: "Não necessariamente. Semanas desse volume fazem sentido para atletas experientes, com anos de treino consistente e a preparar provas longas. Muitos corredores terminam ultras com menos quilómetros, desde que treinem com regularidade, incluam desnível e corridas longas e progridam com prudência."
+  - q: "De quanto em quanto tempo devo fazer uma semana de recuperação?"
+    a: "Na prática de treino, o mais comum é aliviar a carga a cada 3 a 4 semanas, reduzindo o volume e mantendo alguma intensidade. Se recuperas mal, tens mais idade ou estás a regressar de lesão, ciclos de 2 semanas de carga e 1 de alívio costumam ser mais fáceis de tolerar."
+  - q: "Quantos hidratos devo comer por hora num ultra trail?"
+    a: "O position stand da ISSN sobre ultramaratonas aponta cerca de 30 a 50 g de hidratos por hora em prova, ajustados à tolerância. Treina essa estratégia nas corridas longas, porque as náuseas e os problemas gastrointestinais são uma causa frequente de desistência."
 ---
 
-## Introdução
+O ultra trail não é uma maratona mais comprida. Junta subidas longas, descidas técnicas, troços de caminhada, noites sem dormir e muitas horas de esforço. Por isso, a periodização para um ultra não se resume a somar quilómetros: é decidir **o que treinar em cada fase**, **quanto tempo passar em cada tipo de terreno** e **quando aliviar**. Este artigo mostra como organizar um ciclo que chega a semanas de 80 a 100 km, para quem já tem base para lá chegar.
 
-O trail ultra — tipicamente definido como qualquer corrida em trilho com distância superior a 42 km — representa um dos desafios fisiológicos mais complexos do endurance. Ao contrário da maratona de estrada, onde o terreno é previsível e o gasto energético relativamente uniforme, o ultra trail combina corrida em subida, descida técnica, caminhada em gradientes extremos, navegação e gestão de recursos ao longo de 10 a 40+ horas de esforço contínuo. Preparar o corpo para estas exigências requer uma abordagem de periodização que vai muito além de simplesmente aumentar o quilometragem semanal.
+## Antes de mais: a quem se aplica
 
-Este artigo aborda como estruturar ciclos de treino de 80 a 100 km semanais de forma periodizada, segura e orientada para o pico de performance na prova-alvo.
+Semanas de 80 a 100 km com vários milhares de metros de desnível positivo são uma carga alta. Fazem sentido para corredores com vários anos de treino regular, sem lesões recentes e a preparar provas longas (por exemplo, 80 a 100 km ou mais). Se estás a preparar o teu primeiro ultra, ou se hoje corres 40 a 50 km por semana, os mesmos princípios aplicam-se com volumes mais baixos. O que importa é a progressão, não o número final.
 
-## Os Fundamentos Fisiológicos do Ultra Trail
+## O que a prova exige
 
-Antes de falar de estrutura de treino, é necessário compreender o que o ultra trail exige do corpo.
+- **Motor aeróbio.** Um ultra decorre quase todo em intensidade baixa a moderada. A base aeróbia, construída com muito volume fácil, é o alicerce.
+- **Resistência às descidas.** A corrida em descida impõe muito trabalho excêntrico aos quadricípites e é uma das principais fontes de dor e fadiga muscular em montanha. Só se prepara descendo, de forma regular e progressiva. Vê [treino de descidas e adaptação excêntrica](/blog/treino-descidas-adaptacao-excentrica).
+- **Subida e caminhada.** Em subidas íngremes, caminhar de forma eficiente faz parte da prova. Treina-o, com ou sem bastões. Vê [caminhada estratégica em subida](/blog/caminhada-estrategica-subida-trail).
+- **Tolerância gastrointestinal.** Num inquérito a 500 participantes em duas provas de 161 km, as náuseas e os vómitos foram o motivo de desistência mais referido (23% dos que não terminaram), e o maior volume de treino associou-se a tempos finais mais rápidos (Hoffman e Fogard, 2011).
 
-A componente predominante é a oxidação de lípidos. Ao contrário de provas de 10 km ou meia maratona, onde os hidratos de carbono fornecem a maior parte da energia, num ultra trail o metabolismo lipídico é fundamental — especialmente nas fases de intensidade moderada-baixa que dominam a prova. Estudos demonstram que atletas de ultra trail treinados oxidam gordura a taxas de 1,2–1,5 g/min em intensidades correspondentes a 60–70% do VO2max (Volek et al., 2016), o que sublinha a importância de extensos volumes de treino em baixa intensidade para optimizar este motor metabólico.
+## Distribuição da intensidade
 
-O dano muscular excêntrico, em particular nas descidas técnicas, é outro factor crítico. A corrida em descida gera forças de impacto 3 a 5 vezes superiores ao peso corporal e provoca microlesões no quadricípite, glúteos e gémeos, comprometendo a função muscular durante horas. A adaptação a este tipo de stress requer exposição regular e progressiva ao treino em descida — não apenas quilómetros horizontais.
+Seiler (2010) descreve que atletas de endurance de nível nacional e internacional fazem cerca de 80% das sessões em intensidade baixa e cerca de 20% com trabalho intenso. Para um ultra, este princípio é ainda mais relevante: a maior parte do tempo deve ser fácil, com uma ou duas sessões de qualidade por semana. O erro mais comum é fazer tudo num ritmo «médio», que cansa sem dar o estímulo de uma sessão intensa nem a recuperação de uma sessão fácil.
 
-O sistema musculoesquelético precisa igualmente de adaptar-se ao que se designa de "tempo em pé" (time on feet): a capacidade de o organismo manter função locomotora eficiente durante múltiplos horas sem colapso postural ou fadiga nervosa central.
+## A estrutura do ciclo
 
-## A Estrutura Macro: Periodização em Blocos
+A periodização em blocos concentra a carga em poucas capacidades de cada vez, em blocos de algumas semanas, de forma sequencial (Issurin, 2010). Para endurance, a revisão sistemática de Mølmen, Øfsteng e Rønnestad (2019) encontrou um efeito pequeno a favor dos blocos face ao modelo tradicional no VO2max, mas com estudos pequenos e de baixa qualidade. Não há, portanto, um modelo comprovadamente superior. O esquema seguinte é uma organização prática, não uma regra científica.
 
-A periodização em blocos é particularmente adequada para ultra trail. Divide a preparação em fases com ênfases distintas, permitindo acumular adaptações específicas de forma sequencial.
+### Fase 1 — Base (8 a 12 semanas)
 
-**Fase 1 — Base Aeróbia (8–12 semanas):** O objectivo é construir o motor aeróbio. Volume moderado (50–70 km/semana), intensidade maioritariamente em Zona 1–2 (abaixo do limiar aeróbio). Esta fase estabelece a densidade capilar, mitocondrial e enzimática que sustentará todo o trabalho posterior. O ganho de volume deve ser gradual: não mais de 10% por semana.
+- Volume a subir de forma gradual, sobretudo em intensidade fácil.
+- Terreno variado desde o início, com desnível moderado.
+- Treino de força 2 vezes por semana.
+- Uma sessão por semana de estímulos curtos (subidas curtas, acelerações) para manter a qualidade da passada.
 
-**Fase 2 — Desenvolvimento Específico (8–12 semanas):** O volume aumenta para 70–90 km/semana, e começam a ser introduzidos elementos específicos: subidas longas, descidas técnicas, back-to-back long runs (dois treinos longos em dias consecutivos), e progressivamente mais desnível acumulado. A intensidade permanece maioritariamente em Zona 1–3, com introdução progressiva de sessões ao limiar.
+### Fase 2 — Desenvolvimento (8 a 10 semanas)
 
-**Fase 3 — Específica e Acumulação (6–8 semanas):** Volume máximo (80–100+ km/semana), com semanas "choque" pontuadas por semanas de recuperação (proporção recomendada: 3:1 ou 2:1). As simulações de prova — treinos em terreno e condições semelhantes à prova-alvo — ganham centralidade. Os back-to-back são agora mais exigentes.
+- O volume continua a subir, com mais desnível acumulado.
+- Entram as subidas longas em esforço controlado e as sessões de limiar.
+- Começam os **back-to-back**: duas corridas longas em dias seguidos, para treinar a capacidade de correr com as pernas já cansadas.
+- Força: mantém 1 a 2 sessões por semana, com trabalho excêntrico.
 
-**Fase 4 — Tapering (2–3 semanas):** Redução progressiva do volume em 30–50%, mantendo algumas intensidades para preservar as adaptações neuromusculares. O volume no pico do tapering deve ser cerca de 40–50% do máximo.
+### Fase 3 — Específica (6 a 8 semanas)
 
-## Estrutura Semanal em Semanas de Alto Volume
+- É aqui que surgem as semanas mais altas (no caso de atletas experientes, 80 a 100 km).
+- Treinos que imitam a prova: terreno, desnível, equipamento, alimentação e, se a prova tem noite, corrida com frontal.
+- Alterna 2 a 3 semanas de carga com 1 de alívio.
 
-Numa semana de 80–100 km de ultra trail, a distribuição de intensidades deve respeitar o modelo polarizado: aproximadamente 80% do volume em Zona 1–2 e 20% em Zona 3–5. Esta distribuição, validada extensamente para atletas de endurance de alto volume (Seiler, 2010), evita o "grind" contínuo de intensidade moderada que não providencia benefícios suficientes de alta intensidade nem permite recuperação completa.
+### Fase 4 — Taper (cerca de 2 semanas)
 
-**Exemplo de semana de 85 km para fase específica:**
+A meta-análise de Bosquet et al. (2007) concluiu que o taper mais eficaz dura cerca de duas semanas, com o volume reduzido em 41 a 60%, **mantendo a intensidade e a frequência**. Esta meta-análise não estudou ultramaratonistas em particular, mas é a melhor referência disponível. Corta volume, mantém alguns estímulos curtos de qualidade e chega à prova fresco. Vê também [taper de duas semanas](/blog/taper-duas-semanas-como-fazer).
 
-- **Segunda-feira:** Descanso ou recuperação activa (30 min de caminhada/mobilidade)
-- **Terça-feira:** Sessão de qualidade — intervalos em subida (8–10 × 2–3 min em Zona 4–5, recuperação em descida jogging) — 12–15 km total
-- **Quarta-feira:** Corrida aeróbia fácil com terreno variado — 16–18 km, Zona 1–2
-- **Quinta-feira:** Sessão ao limiar — 6–10 km contínuos a ritmo de limiar anaeróbio (Zona 3–4) — 15 km total
-- **Sexta-feira:** Recuperação activa — 10 km muito fácil, flat, Zona 1
-- **Sábado:** Long run longo com desnível — 28–32 km com desnível positivo de 1500–2000 m, Zona 1–2 maioritariamente
-- **Domingo:** Back-to-back — 12–15 km nas primeiras 2–3 horas do dia, pernas fatigadas do dia anterior, Zona 1
+## Exemplo de semana de carga (fase específica, cerca de 85 km)
 
-Esta semana soma aproximadamente 85 km com 4000–5000 m de desnível positivo, representando uma carga adequada para um atleta em fase de pico de preparação para um ultra de 100 km.
+| Dia | Sessão |
+|---|---|
+| Segunda | Descanso ou 30–40 min de caminhada e mobilidade |
+| Terça | Subidas: 6–8 × 3 min em esforço forte, recuperação a descer a trote (12–14 km no total) |
+| Quarta | Corrida fácil em terreno variado (14–16 km) |
+| Quinta | Força + 8–10 km fáceis |
+| Sexta | Limiar: 3 × 10 min em esforço «confortavelmente duro» (14–15 km no total) |
+| Sábado | Longa com desnível, fácil, a praticar a alimentação de prova (28–30 km) |
+| Domingo | Back-to-back fácil, com as pernas cansadas (12–15 km) |
 
-## O Papel do Desnível: A Métrica que Separa o Trail da Estrada
+É uma semana para um atleta experiente no pico da preparação. Os valores de distância e desnível são ilustrativos: ajusta-os ao teu historial, ao terreno de que dispões e à forma como recuperas.
 
-Num programa de trail ultra, os quilómetros equivalentes — que incorporam a dificuldade do terreno e o desnível — são frequentemente mais representativos da carga real do que os quilómetros planos. A fórmula de Vert.run e outras abordagens sugerem que 100 m de desnível positivo equivale a aproximadamente 1 km de corrida plana em termos de custo energético.
+## Desnível e tempo, não só quilómetros
 
-Assim, uma semana de 80 km com 4000 m de desnível equivale a cerca de 120 km equivalentes — uma carga já muito elevada que requer periodização cuidadosa.
+Em montanha, 10 km com 800 m de desnível positivo não custam o mesmo que 10 km em plano. Por isso, regista **três números por semana: quilómetros, desnível positivo e horas de treino**. Há várias fórmulas práticas que convertem desnível em «quilómetros-esforço», úteis para comparar semanas, mas são aproximações e não substituem a forma como te sentes. Vê [desnível equivalente e ritmo em trail](/blog/desnivel-equivalente-pace-trail).
 
-A recomendação prática é monitorizar tanto quilómetros como desnível acumulado. Para provas como o UTMB (170 km, 10.000 m D+), a preparação específica deve incluir semanas com 6000–8000 m D+ no pico, com progressão de 4–6 meses.
+Aumenta uma variável de cada vez. Subir o volume, o desnível e a intensidade na mesma semana é a receita clássica para a sobrecarga. Num estudo com 5205 corredores, uma única corrida mais de 10% acima da mais longa dos 30 dias anteriores associou-se a mais lesões por sobrecarga (Frandsen et al., 2025): cuidado com saltos bruscos na corrida longa.
 
-## Erros Comuns na Periodização de Ultra Trail
+## Alimentação nos treinos longos
 
-**Neglicenciar a recuperação:** O erro mais frequente é transformar o treino de ultra trail num acúmulo contínuo sem semanas de descarga. Sem redução planeada de volume a cada 3–4 semanas, o organismo não tem oportunidade de supracompensar e o risco de overreaching aumenta.
+O position stand da ISSN sobre ultramaratonas (Tiller et al., 2019) recomenda cerca de 30 a 50 g de hidratos por hora durante a prova e defende um treino intestinal progressivo para reduzir os sintomas gastrointestinais. Usa as corridas longas para ensaiar exatamente o que vais comer e beber. Vê [nutrição em trail e montanha](/blog/nutricao-trail-running-montanha) e [comer em ultra: sólidos ou líquidos](/blog/comer-em-ultra-solidos-vs-liquidos).
 
-**Volume sem especificidade:** Acumular quilómetros em terreno plano não prepara adequadamente para um ultra em montanha. A especificidade do terreno — subidas, descidas, trilhos técnicos — é fundamental e deve estar presente desde a fase de base.
+## Erros comuns
 
-**Ignorar o treino de força:** A força excêntrica do quadricípite e a estabilidade do core são determinantes na resistência às descidas. Um bloco de treino de força de 2 sessões semanais na pré-temporada, transitando para 1 sessão de manutenção durante o período competitivo, reduz o risco de lesão e melhora a economia de corrida.
+1. **Saltar as semanas de alívio.** O consenso sobre sobretreino aponta a combinação de carga elevada com recuperação insuficiente como o principal fator de risco (Meeusen et al., 2013).
+2. **Volume sem especificidade.** Muitos quilómetros em plano não preparam as descidas nem as subidas longas.
+3. **Esquecer a força.** O treino de força melhora, em geral, a economia de corrida (Blagrove et al., 2018) e ajuda a tolerar as descidas. Vê [força específica para trail](/blog/forca-especifica-trail-running).
+4. **Estrear a alimentação na prova.** Os problemas gastrointestinais estão entre as principais causas de desistência.
+5. **Copiar o volume de outros.** O teu volume certo é o que consegues absorver e repetir semana após semana.
 
-**Subnutrição em treinos longos:** Treinar o intestino a absorver calorias durante o movimento é tão importante quanto o treino físico. Os treinos longos devem replicar a estratégia nutricional de prova — 60–90 g de hidratos de carbono por hora a partir da segunda hora de esforço.
+Se tiveres dor localizada que piora com a corrida, cansaço que não passa com dias fáceis ou sinais de [fadiga acumulada](/blog/sinais-fadiga-acumulada-vigiar), alivia e fala com um médico ou fisioterapeuta.
+
+## Em resumo
+
+Periodizar para um ultra é construir primeiro a base aeróbia, depois acrescentar desnível, subidas longas e back-to-back, chegar às semanas mais altas só na fase específica e terminar com um taper de cerca de duas semanas. Mantém a maior parte do treino fácil, alivia a cada 2 a 4 semanas, controla quilómetros, desnível e horas, e treina a alimentação. Para um plano completo, vê [preparação física para um ultra de 100 km](/blog/preparacao-fisica-ultra-trail-100k).
 
 ## Referências Científicas
 
-Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
-
-Volek, J. S., Freidenreich, D. J., Saenz, C., Kunces, L. J., Creighton, B. C., Bartley, J. M., Davitt, P. M., Munoz, C. X., Anderson, J. M., Maresh, C. M., Lee, E. C., Schuenke, M. D., Aerni, G., Kraemer, W. J., & Phinney, S. D. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65(3), 100–110. https://doi.org/10.1016/j.metabol.2015.10.028
-
-Scheer, V., Tiller, N. B., Doutreleau, S., Khodaee, M., Knechtle, B., Pasternak, A., & Rochus, P. (2022). Potential long-term health problems associated with ultra-endurance running: A narrative review. *Sports Medicine*, 52(4), 725–740. https://doi.org/10.1007/s40279-021-01587-3
-
-Issurin, V. B. (2010). New horizons for the methodology and physiology of training periodization. *Sports Medicine*, 40(3), 189–206. https://doi.org/10.2165/11319770-000000000-00000
-
-Hoffman, M. D., & Fogard, K. (2011). Factors related to successful completion of a 161-km ultramarathon. *International Journal of Sports Physiology and Performance*, 6(1), 25–37. https://doi.org/10.1123/ijspp.6.1.25
+1. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
+2. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
+3. Frandsen, J. S. B., Hulme, A., Parner, E. T., et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380
+4. Hoffman, M. D., & Fogard, K. (2011). Factors related to successful completion of a 161-km ultramarathon. *International Journal of Sports Physiology and Performance*, 6(1), 25–37.
+5. Issurin, V. B. (2010). New horizons for the methodology and physiology of training periodization. *Sports Medicine*, 40(3), 189–206. https://doi.org/10.2165/11319770-000000000-00000
+6. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *European Journal of Sport Science*, 13(1), 1–24. https://doi.org/10.1080/17461391.2012.730061
+7. Mølmen, K. S., Øfsteng, S. J., & Rønnestad, B. R. (2019). Block periodization of endurance training: a systematic review and meta-analysis. *Open Access Journal of Sports Medicine*, 10, 145–160. https://doi.org/10.2147/OAJSM.S180408
+8. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
+9. Tiller, N. B., Roberts, J. D., Beasley, L., et al. (2019). International Society of Sports Nutrition Position Stand: nutritional considerations for single-stage ultra-marathon training and racing. *Journal of the International Society of Sports Nutrition*, 16, 50. https://doi.org/10.1186/s12970-019-0312-9

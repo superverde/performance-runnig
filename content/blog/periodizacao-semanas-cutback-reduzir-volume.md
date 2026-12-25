@@ -3,7 +3,7 @@ title: "Semanas de Cutback: Reduzir Volume Sem Perder Forma"
 date: '2026-11-10'
 category: "Recuperação"
 excerpt: "Descobre como uma semana de cutback reduz o volume de treino sem perderes forma: quando a fazer, quanto cortar e como manter a intensidade."
-readTime: 6
+readTime: 7
 keyword: "semana de cutback"
 keywords: ["semana de descarga corrida", "reduzir volume de treino", "semana de recuperação"]
 faqs:
