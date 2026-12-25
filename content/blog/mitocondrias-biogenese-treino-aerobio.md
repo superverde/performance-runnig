@@ -12,7 +12,7 @@ faqs:
   - q: "Qual é a intensidade ideal para estimular a biogénese mitocondrial?"
     a: "Não há uma única intensidade ideal. A evidência sugere que o volume total de treino pesa mais no aumento da quantidade de mitocôndrias e que a intensidade pesa mais na sua capacidade respiratória. Combinar muito treino fácil com algumas sessões intensas cobre os dois estímulos."
   - q: "Posso usar suplementos para acelerar a biogénese?"
-    a: "Nenhum suplemento demonstrou substituir o treino. Pelo contrário, num estudo com 1 g por dia de vitamina C, a suplementação atenuou algumas adaptações mitocondriais ao treino. Prioriza o treino, a alimentação suficiente e o sono."
+    a: "Nenhum suplemento demonstrou substituir o treino. Pelo contrário, num estudo em ratos e em homens (estes com 1 g por dia), a vitamina C atenuou algumas adaptações ao treino, incluindo sinais de biogénese mitocondrial no modelo animal. Prioriza o treino, a alimentação suficiente e o sono."
 ---
 
 As mitocôndrias são as estruturas das células musculares onde o oxigénio é usado para transformar hidratos de carbono e gordura em energia (ATP). Quanto mais mitocôndrias tens — e quanto melhor funcionam —, mais energia consegues produzir por via aeróbia a um dado ritmo, menos dependes da glicólise e mais tempo sustentas esse ritmo.
@@ -21,7 +21,7 @@ A **biogénese mitocondrial** é o processo pelo qual o músculo constrói novas
 
 ## Uma descoberta com mais de 50 anos
 
-Holloszy (1967) mostrou em ratos que um programa de corrida de resistência aumentava de forma marcada a capacidade de consumo de oxigénio das mitocôndrias musculares e a atividade das enzimas respiratórias. Foi a demonstração clássica de que o músculo esquelético responde ao treino com o aumento da sua maquinaria oxidativa — e desde então o fenómeno foi confirmado repetidamente em humanos.
+Holloszy (1967) mostrou em ratos que um programa de corrida de 12 semanas aumentava de forma marcada a capacidade de consumo de oxigénio das mitocôndrias musculares e a atividade das enzimas respiratórias. Foi a demonstração clássica de que o músculo esquelético responde ao treino com o aumento da sua maquinaria oxidativa — e desde então o fenómeno foi confirmado repetidamente em humanos.
 
 ## Como funciona a biogénese mitocondrial
 
@@ -49,7 +49,7 @@ MacInnis e Gibala (2017) reviram o treino intervalado e mostraram que tanto o tr
 
 ### Um debate em aberto
 
-Bishop et al. (2019) sublinham que a literatura sobre treino de alta intensidade e biogénese mitocondrial é contraditória e que parte das diferenças entre estudos se deve à metodologia — incluindo o marcador escolhido para medir o conteúdo mitocondrial. A conclusão prudente é que **ambos os estímulos funcionam** e que se complementam.
+Bishop et al. (2019) sublinham que a literatura sobre treino de alta intensidade e biogénese mitocondrial é contraditória e que há questões metodológicas por resolver antes de se poder esclarecer essas contradições. A conclusão prudente é que **ambos os estímulos funcionam** e que se complementam.
 
 ## Como se mede (e porque não o podes medir em casa)
 
@@ -77,7 +77,7 @@ As adaptações acontecem entre sessões. Sono suficiente, ingestão energética
 
 ### 5. Cuidado com antioxidantes em dose alta
 
-Gomez-Cabrera et al. (2008) estudaram a suplementação com vitamina C em ratos e em homens em treino (1 g por dia). No modelo animal, a vitamina C atenuou o aumento induzido pelo exercício de fatores ligados à biogénese mitocondrial (PGC-1α, NRF-1, TFAM) e do citocromo C, e prejudicou a melhoria da capacidade de resistência; os autores concluíram que a suplementação reduz a eficiência do treino ao bloquear algumas adaptações celulares. Não significa que fruta e legumes sejam um problema — significa que megadoses de antioxidantes por rotina não são uma boa ideia para quem procura adaptações ao treino.
+Gomez-Cabrera et al. (2008) estudaram a suplementação com vitamina C em ratos e em homens em treino (nestes, 1 g por dia durante 8 semanas). No modelo animal, a vitamina C atenuou o aumento induzido pelo exercício de fatores ligados à biogénese mitocondrial (PGC-1α, NRF-1, TFAM) e do citocromo C, e prejudicou a melhoria da capacidade de resistência; os autores concluíram que a suplementação reduz a eficiência do treino ao bloquear algumas adaptações celulares. Não significa que fruta e legumes sejam um problema — significa que megadoses de antioxidantes por rotina não são uma boa ideia para quem procura adaptações ao treino.
 
 ## Erros comuns
 
@@ -94,8 +94,8 @@ A biogénese mitocondrial é a adaptação que transforma semanas de treino em c
 ## Referências Científicas
 
 1. Bishop, D. J., Botella, J., Genders, A. J., Lee, M. J.-C., Saner, N. J., Kuang, J., Yan, X., & Granata, C. (2019). High-intensity exercise and mitochondrial biogenesis: current controversies and future research directions. *Physiology*, 34(1), 56–70. https://doi.org/10.1152/physiol.00038.2018
-2. Gomez-Cabrera, M. C., Domenech, E., Romagnoli, M., Arduini, A., Borras, C., Pallardo, F. V., Sastre, J., & Viña, J. (2008). Oral administration of vitamin C decreases muscle mitochondrial biogenesis and hampers training-induced adaptations in endurance performance. *The American Journal of Clinical Nutrition*, 87(1), 142–149.
+2. Gomez-Cabrera, M. C., Domenech, E., Romagnoli, M., Arduini, A., Borras, C., Pallardo, F. V., Sastre, J., & Viña, J. (2008). Oral administration of vitamin C decreases muscle mitochondrial biogenesis and hampers training-induced adaptations in endurance performance. *The American Journal of Clinical Nutrition*, 87(1), 142–149. https://doi.org/10.1093/ajcn/87.1.142
 3. Granata, C., Jamnick, N. A., & Bishop, D. J. (2018). Training-induced changes in mitochondrial content and respiratory function in human skeletal muscle. *Sports Medicine*, 48(8), 1809–1828. https://doi.org/10.1007/s40279-018-0936-y
 4. Holloszy, J. O. (1967). Biochemical adaptations in muscle. Effects of exercise on mitochondrial oxygen uptake and respiratory enzyme activity in skeletal muscle. *Journal of Biological Chemistry*, 242(9), 2278–2282.
-5. Larsen, S., Nielsen, J., Nielsen, C. N., Nielsen, L. B., Wibrand, F., Stride, N., Schroder, H. D., Boushel, R., Helge, J. W., Dela, F., & Hey-Mogensen, M. (2012). Biomarkers of mitochondrial content in skeletal muscle of healthy young human subjects. *The Journal of Physiology*, 590(14), 3349–3360. https://doi.org/10.1113/jphysiol.2012.230185
+5. Larsen, S., Nielsen, J., Hansen, C. N., Nielsen, L. B., Wibrand, F., Stride, N., Schroder, H. D., Boushel, R., Helge, J. W., Dela, F., & Hey-Mogensen, M. (2012). Biomarkers of mitochondrial content in skeletal muscle of healthy young human subjects. *The Journal of Physiology*, 590(14), 3349–3360. https://doi.org/10.1113/jphysiol.2012.230185
 6. MacInnis, M. J., & Gibala, M. J. (2017). Physiological adaptations to interval training and the role of exercise intensity. *The Journal of Physiology*, 595(9), 2915–2930. https://doi.org/10.1113/JP273196

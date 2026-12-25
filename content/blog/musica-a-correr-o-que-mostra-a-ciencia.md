@@ -5,7 +5,7 @@ category: "Psicologia"
 excerpt: "Correr com música ajuda? Uma meta-análise com 139 estudos encontrou efeitos no prazer, no esforço percebido e no rendimento. Vê o tamanho real de cada um."
 keyword: "correr com música"
 keywords: ["música e desempenho", "música no treino", "esforço percebido", "ritmo da música corrida"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "A música melhora o rendimento?"
     a: "A meta-análise de Terry e colaboradores (2020) encontrou um efeito positivo pequeno a moderado no desempenho físico (g = 0,31), com efeitos maiores em contextos de exercício do que em contextos desportivos."
@@ -39,7 +39,7 @@ A meta-análise junta atividades e protocolos muito diferentes, e não é um est
 
 ## Como usar no teu treino
 
-O que se segue são sugestões práticas minhas, não resultados do estudo:
+O que se segue são sugestões práticas, não resultados do estudo:
 
 - **Nas rodagens longas e monótonas**, a música pode tornar o tempo mais agradável.
 - **Nas séries**, experimenta faixas mais rápidas e vê se te ajudam, sem deixares que ditem um ritmo acima do planeado.

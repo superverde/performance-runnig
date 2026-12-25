@@ -3,7 +3,7 @@ title: "Configurar o GPS do Relógio para Navegação em Trail"
 date: '2026-11-13'
 category: "Trail Running"
 excerpt: "Como configurar o GPS do relógio para trail: modo de satélites, altímetro, alertas de saída do percurso, ecrãs de navegação e bateria em provas longas."
-readTime: 6
+readTime: 7
 keyword: "gps relógio trail"
 keywords: ["navegação trail relógio", "configurar gps garmin trail", "seguir percurso no relógio"]
 faqs:
@@ -21,7 +21,7 @@ Configurar o GPS do relógio para trail resume-se a cinco decisões: **que modo 
 
 Em estrada, um GPS mal configurado dá-te uma distância errada. Em trail, pode deixar-te sem aviso numa bifurcação ou sem bateria a meio da serra. Há também uma limitação física que nenhuma definição elimina: um estudo de validação com oito relógios desportivos mostrou que a medição da distância é menos precisa em zonas urbanas e de floresta do que numa pista de atletismo (Gilgen-Ammann et al., 2020). Em trail corres precisamente nos ambientes mais difíceis para o sinal — árvores, vales encaixados, paredes de rocha.
 
-Além disso, em montanha o ritmo por quilómetro é um mau indicador de esforço: as subidas custam muito mais energia do que o plano e as descidas impõem cargas musculares elevadas (Vernillo et al., 2017). O relógio serve sobretudo para saberes **onde estás** e **o que falta**, não para cumprires um ritmo.
+Além disso, em montanha o ritmo por quilómetro é um mau indicador de esforço: o custo energético aumenta de forma linear com a inclinação nas subidas, e nas descidas predomina a absorção de energia pelos músculos (Vernillo et al., 2017). O relógio serve sobretudo para saberes **onde estás** e **o que falta**, não para cumprires um ritmo.
 
 ## 1. Escolhe o modo de satélites
 
@@ -66,7 +66,7 @@ Durante a prova vais olhar para o pulso de relance, muitas vezes em terreno téc
 
 ## 5. Tem um plano para voltar e para a bateria
 
-- **Regresso ao início**: a COROS («Back to Start») e a Suunto («Find back») têm funções que te guiam de volta ao ponto de partida pelo caminho já percorrido, sem precisares de um percurso carregado. Aprende onde está esta opção antes de precisares dela.
+- **Regresso ao início**: a COROS («Back to Start») usa os pontos GPS já registados na atividade para te guiar de volta pelo mesmo caminho, sem precisares de um percurso carregado; na Suunto, a função «Find back» guia-te até ao ponto de partida, que o relógio guarda automaticamente quando gravas com GPS. Aprende onde está esta opção antes de precisares dela.
 - **Bateria**: o ecrã sempre ligado, a retroiluminação, a ligação ao telemóvel e os mapas consomem energia. Para provas longas, compara a autonomia oficial do teu modelo no modo que vais usar e vê o guia sobre [relógios com bateria de longa duração](/blog/relogios-corrida-bateria-longa-duracao-ultra).
 
 ## Testa tudo antes da prova
@@ -90,7 +90,7 @@ Um relógio bem configurado para trail usa o modo de satélites adequado ao terr
 
 - Garmin — Forerunner 965, manual: definições de GPS. https://www8.garmin.com/manuals-apac/webhelp/forerunner965/EN-SG/GUID-E664B563-E340-4868-A990-CBBDA487D5FB-6079.html
 - Garmin — série fēnix 8, manual: definições do altímetro e do barómetro. https://www8.garmin.com/manuals-apac/webhelp/fenix8series/EN-SG/GUID-E862EFC0-4516-4B1A-AC26-D4F5BB4078AE-3520.html
-- Garmin — manual: utilizar o ClimbPro. https://www8.garmin.com/manuals/webhelp/GUID-61792F90-CAB8-4B7C-954A-1E1A080A6FB6/EN-US/GUID-1FAB31AF-D372-4E6A-AA6B-61B25333330B.html
+- Garmin — manual do quatix 7: utilizar o ClimbPro. https://www8.garmin.com/manuals/webhelp/GUID-61792F90-CAB8-4B7C-954A-1E1A080A6FB6/EN-US/GUID-1FAB31AF-D372-4E6A-AA6B-61B25333330B.html
 - Garmin — manual: definir alertas de navegação. https://www8.garmin.com/manuals/webhelp/GUID-DA71CC59-DC5F-4E35-BBC3-33D588DADC81/EN-US/GUID-D63C6C77-7AC0-4C5F-AA53-44A8C6B1EB9D.html
 - COROS — funcionalidades de navegação. https://coros.com/stories/latest-news/c/get-more-from-navigation
 - COROS — Back to Start. https://support.coros.com/hc/en-us/articles/360040903771-Back-to-Start-Feature-Explained

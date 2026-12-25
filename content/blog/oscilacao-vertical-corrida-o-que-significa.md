@@ -35,7 +35,7 @@ Como a oscilação depende do comprimento do passo e da velocidade, a Garmin apr
 
 A revisão de Moore (2016) sobre fatores biomecânicos modificáveis da economia de corrida identificou uma **menor oscilação vertical** como um dos fatores que parecem beneficiar a economia — a par de um comprimento de passo próximo do preferido e de maior rigidez da perna. O mesmo autor alerta, porém, que a qualidade metodológica da literatura não permite recomendar uma «técnica económica» única.
 
-Folland et al. (2017) analisaram a técnica de corredores de fundo em detalhe e concluíram que a **oscilação vertical da pelve durante o contacto com o solo** foi uma de três variáveis cinemáticas que, em conjunto, explicaram 39 % da variabilidade do custo energético. Menos movimento vertical da pelve no apoio associou-se a menor custo energético.
+Folland et al. (2017) analisaram a técnica de corredores de fundo em detalhe e concluíram que a **oscilação vertical da pelve durante o contacto com o solo** foi uma de três variáveis cinemáticas que, em conjunto, explicaram cerca de 39 % da variabilidade do custo energético — e foi a que, sozinha, explicou a maior parte (cerca de 28 %). Menos movimento vertical da pelve no apoio associou-se a menor custo energético.
 
 Dois pontos importantes para não sobrevalorizar a métrica:
 
@@ -48,7 +48,7 @@ Heiderscheit et al. (2011) pediram a corredores recreativos que aumentassem a fr
 
 ### Os relógios medem bem?
 
-Adams et al. (2016) compararam um relógio comercial com banda de tronco com um sistema de análise de movimento em laboratório. A oscilação vertical foi a métrica com melhor concordância (coeficiente de correlação intraclasse de 0,963), e a mínima alteração detetável foi de cerca de 0,45 cm. O dispositivo detetou as mudanças quando os corredores aumentaram a cadência ou reduziram de propósito o movimento vertical. Conclusão prática: o sensor é útil para acompanhar **tendências**, mas diferenças de 2 ou 3 milímetros entre treinos estão dentro do ruído de medição. O estudo testou um dispositivo específico; outros sensores podem ter precisão diferente. Vê também o que dizem os estudos sobre [métricas de GPS e treino](/blog/gps-metricas-treino-dados-corredores).
+Adams et al. (2016) compararam um relógio comercial de fitness com um sistema de análise de movimento em laboratório. A oscilação vertical foi a métrica com melhor concordância (coeficiente de correlação intraclasse de 0,963), e a mínima alteração detetável foi de cerca de 0,45 cm. O dispositivo detetou as mudanças quando os corredores aumentaram a cadência ou reduziram de propósito o movimento vertical. Conclusão prática: o sensor é útil para acompanhar **tendências**, mas diferenças de 2 ou 3 milímetros entre treinos estão dentro do ruído de medição. O estudo testou um dispositivo específico; outros sensores podem ter precisão diferente. Vê também o que dizem os estudos sobre [métricas de GPS e treino](/blog/gps-metricas-treino-dados-corredores).
 
 ## Aplicação prática
 
@@ -89,4 +89,4 @@ A oscilação vertical é uma métrica válida e, nos melhores sensores, medida 
 1. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4
 2. Folland, J. P., Allen, S. J., Black, M. I., Handsaker, J. C., & Forrester, S. E. (2017). Running technique is an important component of running economy and performance. *Medicine & Science in Sports & Exercise*, 49(7), 1412–1423. https://doi.org/10.1249/MSS.0000000000001245
 3. Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). Effects of step rate manipulation on joint mechanics during running. *Medicine & Science in Sports & Exercise*, 43(2), 296–302. https://doi.org/10.1249/MSS.0b013e3181ebedf4
-4. Adams, D., Pozzi, F., Carroll, A., Rombach, A., & Zeni, J. (2016). Validity and reliability of a commercial fitness watch for measuring running dynamics. *Journal of Orthopaedic & Sports Physical Therapy*, 46(6), 471–476. https://doi.org/10.2519/jospt.2016.6391
+4. Adams, D., et al. (2016). Validity and reliability of a commercial fitness watch for measuring running dynamics. *Journal of Orthopaedic & Sports Physical Therapy*, 46(6), 471–476. https://doi.org/10.2519/jospt.2016.6391

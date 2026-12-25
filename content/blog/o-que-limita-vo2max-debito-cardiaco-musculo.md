@@ -5,7 +5,7 @@ category: "VO2max"
 excerpt: "O que impede o teu VO2máx de subir mais? Vê o que a fisiologia mostra sobre débito cardíaco, pulmões e músculos, e o que isso muda no teu treino."
 keyword: "VO2máx"
 keywords: ["limites do VO2máx", "débito cardíaco", "consumo máximo de oxigénio", "fatores limitantes"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "O que limita o VO2máx na maioria dos corredores?"
     a: "A literatura aponta o transporte de oxigénio, sobretudo o débito cardíaco máximo, como o fator limitante principal em pessoas saudáveis ao nível do mar. A capacidade dos músculos para extrair e utilizar o oxigénio também é importante, mas o fornecimento parece ser o gargalo dominante."
@@ -23,9 +23,7 @@ Para chegar aos músculos que estão a trabalhar, o oxigénio passa por uma cade
 
 ## O que dizem as revisões
 
-Bassett e Howley (2000) fizeram uma revisão dos fatores que limitam o consumo máximo de oxigénio e o rendimento de resistência. A conclusão central é que, em pessoas saudáveis ao nível do mar, o fornecimento de oxigénio, em particular o débito cardíaco, é o fator limitante principal. A capacidade de extração e utilização no músculo também contribui, mas o sistema de transporte parece ser o elo mais restritivo. Nos atletas de elite muito treinados, a revisão descreve ainda que a troca de gases nos pulmões pode tornar-se limitante, com queda da saturação de oxigénio do sangue durante o esforço máximo.
-
-Já nos anos 60, Saltin e Åstrand (1967) tinham medido o consumo máximo de oxigénio em atletas e mostrado que os atletas de resistência apresentam valores muito superiores aos da população geral, o que ajudou a estabelecer o VO2máx como marcador central da capacidade aeróbia.
+Bassett e Howley (2000) fizeram uma revisão dos fatores que limitam o consumo máximo de oxigénio e o rendimento de resistência. A conclusão central é que, em pessoas saudáveis ao nível do mar, o fornecimento de oxigénio, em particular o débito cardíaco, é o fator limitante principal. A capacidade de extração e utilização no músculo também contribui, mas o sistema de transporte parece ser o elo mais restritivo. Nos atletas de elite muito treinados, a revisão descreve ainda que a troca de gases nos pulmões pode tornar-se limitante, com queda da saturação de oxigénio do sangue durante o esforço máximo. Segundo a mesma revisão, o aumento do VO2máx com o treino deve-se sobretudo à subida do débito cardíaco máximo, e não tanto a uma maior extração de oxigénio pelo músculo.
 
 ## Mas o VO2máx não é tudo
 
@@ -50,5 +48,4 @@ O que limita o teu VO2máx é, em primeiro lugar, a capacidade do coração de b
 ## Referências Científicas
 
 1. Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. *Medicine & Science in Sports & Exercise*, 32(1), 70-84. https://doi.org/10.1097/00005768-200001000-00012
-2. Saltin, B., & Åstrand, P. O. (1967). Maximal oxygen uptake in athletes. *Journal of Applied Physiology*, 23(3), 353-358. https://doi.org/10.1152/jappl.1967.23.3.353
-3. Joyner, M. J., & Coyle, E. F. (2008). Endurance exercise performance: the physiology of champions. *The Journal of Physiology*, 586(1), 35-44. https://doi.org/10.1113/jphysiol.2007.143834
+2. Joyner, M. J., & Coyle, E. F. (2008). Endurance exercise performance: the physiology of champions. *The Journal of Physiology*, 586(1), 35-44. https://doi.org/10.1113/jphysiol.2007.143834

@@ -1,19 +1,26 @@
 ---
 title: 'Nutrição para Corrida de Longa Distância: O Que Comer Antes, Durante e Depois'
-excerpt: "Nutrição para corrida longa: o que comer antes, durante e depois, da carga de glicogénio à recuperação, para aguentar até ao fim."
+excerpt: "Nutrição para corrida longa: o que comer antes, durante e depois, da carga de glicogénio à recuperação, segundo os consensos de nutrição desportiva."
 seoTitle: "Nutrição para Corrida Longa: Antes, Durante e Depois"
 keyword: "nutrição corrida longa"
 keywords: ["o que comer antes de correr", "comer durante a corrida", "nutrição maratona"]
 date: '2026-06-19'
 category: Nutrição
-readTime: 6
+readTime: 8
+faqs:
+  - q: "Quantos hidratos de carbono devo comer por hora numa corrida longa?"
+    a: "Os consensos indicam 30 a 60 g por hora em esforços de 1 a 2,5 horas e até 90 g por hora em provas mais longas, usando misturas de glicose e frutose. Treina o intestino de forma progressiva antes de chegares aos valores mais altos."
+  - q: "Vale a pena fazer carga de hidratos antes de uma maratona?"
+    a: "Sim, para provas de mais de 90 minutos. A recomendação é cerca de 10 a 12 g de hidratos por quilo de peso por dia durante as 36 a 48 horas anteriores, com o treino reduzido. Em provas mais curtas, o benefício é pequeno ou nulo."
+  - q: "Devo beber só quando tenho sede?"
+    a: "A sede é um bom ponto de partida em muitos treinos, mas o ideal é conheceres a tua taxa de suor pesando-te antes e depois. O objetivo é evitar perder mais de 2% do peso e, sobretudo, nunca ganhar peso durante a corrida, sinal de que bebeste demais."
 ---
 
 ## Nutrição para Corrida de Longa Distância: O Que Comer Antes, Durante e Depois
 
 A maioria dos corredores treina com seriedade, mas negligencia um dos pilares mais determinantes da performance: a nutrição. Podes ter a melhor programação de treino do mundo — e ainda assim limitar os teus resultados se o que comes (e quando comes) não estiver alinhado com o esforço que exiges ao teu corpo.
 
-Neste artigo, abordo a nutrição para corridas longas de forma estruturada, com foco em fisiologia aplicada e não em conselhos genéricos de "come bem e hidrata-te".
+Neste artigo, abordo a nutrição para corridas longas de forma estruturada, com base nos consensos de nutrição desportiva e não em conselhos genéricos de «come bem e hidrata-te».
 
 ---
 
@@ -21,112 +28,114 @@ Neste artigo, abordo a nutrição para corridas longas de forma estruturada, com
 
 Antes de falar de alimentos, é essencial perceber o que acontece no teu organismo durante uma corrida longa.
 
-O músculo esquelético usa dois combustíveis principais: **glicogénio** (hidratos de carbono armazenados) e **ácidos gordos livres** (gordura). A proporção depende diretamente da intensidade do esforço. A ritmos moderados (60-70% do VO2max), o organismo consegue oxidar gordura de forma eficiente. À medida que a intensidade sobe (acima de 75-80% VO2max), a dependência do glicogénio aumenta exponencialmente.
+O músculo esquelético usa dois combustíveis principais: **glicogénio** (hidratos de carbono armazenados no músculo e no fígado) e **gordura**. A proporção depende sobretudo da intensidade: a ritmos fáceis, a gordura dá uma contribuição importante; à medida que a intensidade sobe, a dependência dos hidratos de carbono aumenta.
 
-O problema? As reservas de glicogénio muscular e hepático são limitadas — entre **400 e 600 gramas no total**, o que corresponde a aproximadamente 1.600-2.400 kcal. Para um corredor a ritmo de maratona, essas reservas esgotam-se ao fim de 90 a 120 minutos. Conheces o "muro" dos 30km? É exatamente este momento.
+O problema é que as reservas de glicogénio são limitadas. Num esforço longo e exigente, como uma maratona a ritmo de prova, podem baixar a ponto de obrigar a abrandar — é o fenómeno que muitos corredores conhecem como «o muro». Jeukendrup (2011) aponta a desidratação e a depleção de hidratos de carbono como as causas mais prováveis de fadiga nos esforços de resistência, e os problemas gastrointestinais e a hiponatrémia como riscos adicionais nas provas mais longas.
 
 ---
 
 ## Antes da Corrida: Carregar o Sistema
 
-### 48-72h antes de uma corrida longa ou prova
+### 36-48 h antes de uma prova longa
 
-Para corridas superiores a 90 minutos, faz sentido aumentar ligeiramente a ingestão de hidratos de carbono nos dias anteriores — o chamado *carb loading*. O objetivo não é comer em excesso, mas garantir que o glicogénio muscular está no máximo da sua capacidade.
+Para provas com mais de 90 minutos, faz sentido a chamada **carga de hidratos** (*carb loading*). O objetivo não é comer em excesso, mas encher as reservas de glicogénio muscular.
 
 **Protocolo prático:**
-- Aumenta os hidratos de carbono para **8-10 g/kg de peso corporal/dia** nas 48h anteriores
-- Reduz o volume de treino (tapering natural) para permitir que o glicogénio se acumule
-- Evita alimentos ricos em fibra, gordura e especiarias no dia anterior à prova (risco gastrointestinal)
+- A posição conjunta de Thomas, Erdman e Burke (2016) indica **10-12 g de hidratos de carbono por quilo de peso por dia durante as 36-48 h** anteriores à prova.
+- Reduz o volume de treino nesses dias, para que o glicogénio se acumule.
+- Em atletas treinados, não é necessária uma fase prévia de depleção. Segundo Jeukendrup (2011), a supercompensação melhora o rendimento em provas de mais de 90 minutos, com pouco ou nenhum benefício em esforços mais curtos.
+- Prefere alimentos pobres em fibra e gordura no dia anterior, para reduzir o risco de problemas gastrointestinais.
 
-### 3-4 horas antes da corrida
+Para um protocolo detalhado, vê [carga de hidratos em 3 dias](/blog/carga-hidratos-protocolo-3-dias).
 
-A refeição pré-treino tem dois objetivos: completar os depósitos de glicogénio hepático e garantir que o estômago está relativamente vazio no momento da partida.
+### 1-4 horas antes da corrida
+
+A refeição pré-corrida completa as reservas de glicogénio do fígado, que baixam durante a noite. O consenso de 2016 indica **1-4 g de hidratos de carbono por quilo**, consumidos 1 a 4 horas antes: quanto mais perto da partida, menor a quantidade.
 
 **O que comer:**
-- 1-1,5 g de hidratos de carbono/kg de peso corporal
-- Proteína moderada (15-25 g)
-- Gordura mínima (atrasa o esvaziamento gástrico)
+- Hidratos de carbono de fácil digestão (pão, aveia, arroz, banana, mel)
+- Pouca gordura e pouca fibra (atrasam o esvaziamento do estômago)
+- Proteína moderada, se a tolerares bem
 
-**Exemplo real para um atleta de 70 kg:**
-- 70-105 g de hidratos de carbono → 150 g de aveia cozida + 1 banana + 1 colher de mel
-- 20 g de proteína → 2 ovos mexidos ou iogurte grego
+**Exemplo para um atleta de 70 kg, 3 horas antes:**
+- Cerca de 70-140 g de hidratos de carbono (1-2 g/kg): uma taça de aveia com banana e mel, ou pão branco com doce e um sumo
+- Um iogurte, se o costumas tolerar
 
-### 30-60 minutos antes
+### Na última hora
 
-Se a corrida for intensa ou superior a 2 horas, um pequeno snack de hidratos de carbono de absorção rápida pode ser útil:
-- 1 banana madura (27 g de hidratos de carbono)
-- 1 gel energético com água
-- 40-50 g de tâmaras
-
-Atenção: algumas pessoas experienciam **hipoglicémia reativa** com açúcares simples antes do esforço. Testa sempre em treino, nunca em prova.
+Jeukendrup (2011) conclui que não há razão para evitar hidratos de carbono na hora anterior ao exercício: tomá-los 5-15 minutos antes tem efeitos semelhantes aos de os tomar durante o esforço. Uma banana ou um gel com água são opções simples. Algumas pessoas sentem-se mal com açúcar antes de correr — por isso, testa sempre em treino, nunca em prova.
 
 ---
 
 ## Durante a Corrida: Manter o Fornecimento
 
-Para corridas **inferiores a 60 minutos** de intensidade moderada, a nutrição durante o esforço é dispensável — as reservas chegam.
+O consenso de Thomas, Erdman e Burke (2016) organiza as recomendações pela duração:
 
-Para corridas entre **60 e 90 minutos**, considera 30 g de hidratos de carbono/hora.
+| Duração do esforço | Hidratos de carbono durante |
+|---|---|
+| Menos de 45 min | Não necessários |
+| 45-75 min, intensidade alta | Pequenas quantidades, incluindo bochechar |
+| 1-2,5 h | 30-60 g/h |
+| Mais de 2,5-3 h | Até 90 g/h |
 
-Para corridas **superiores a 90 minutos**, a estratégia muda completamente:
+### Porque é que se fala em 90 g/hora
 
-### A regra dos 60-90 g/hora
-
-O intestino tem uma capacidade máxima de absorção de glicose de **~60 g/hora**. No entanto, se combinares diferentes tipos de açúcares (glicose + frutose), consegues atingir **90 g/hora**, porque usam transportadores intestinais diferentes (SGLT1 e GLUT5).
+A absorção intestinal de glicose usa um transportador (SGLT1) que fica saturado perto dos **60 g/hora**. A frutose é absorvida por outro transportador (GLUT5). Por isso, misturas de glicose (ou maltodextrina) com frutose permitem oxidar mais hidratos de carbono por hora do que a glicose sozinha (Jeukendrup, 2011). Os valores altos exigem treino do intestino: vê [treinar o intestino para correr](/blog/gut-training-estomago-corrida-longa).
 
 **Fontes de hidratos de carbono durante a corrida:**
-- Géis energéticos (25-30 g por gel)
-- Bebidas isotónicas (30-60 g por 500 ml, dependendo da concentração)
-- Tâmaras, banana, waffles de arroz (para provas longas com transição mais lenta)
+- Géis energéticos (confirma no rótulo os gramas por unidade)
+- Bebidas desportivas
+- Alimentos simples como banana, tâmaras ou barras, sobretudo a ritmos mais lentos
 
-**Frequência ideal:** come a cada 20-30 minutos, não esperes pela fome. A fome durante a corrida é um sinal de hipoglicémia latente — já chegaste tarde.
+**Frequência:** distribui a ingestão em pequenas doses regulares (por exemplo, a cada 20-30 minutos), em vez de grandes quantidades de uma vez. Não esperes pela fome.
 
 ### Hidratação e eletrólitos
 
-Não confundas sede com necessidade de hidratar. O mecanismo da sede é um indicador fiável — bebe quando tiveres sede, não em excesso.
+A posição do ACSM sobre hidratação (Sawka et al., 2007) recomenda:
 
-O que não podes negligenciar são os **eletrólitos**, especialmente o **sódio**. Perdes entre 500 mg e 1500 mg de sódio por hora de suor (a variação é enorme entre indivíduos). Hidratar apenas com água dilui os eletrólitos plasmáticos e pode provocar **hiponatrémia** — uma condição potencialmente grave que simula sintomas de desidratação.
+- começar o esforço bem hidratado;
+- evitar perder **mais de 2% do peso corporal** em água durante o exercício, porque isso pode prejudicar o rendimento, sobretudo no calor;
+- **individualizar** o plano, porque a taxa de suor e a quantidade de sódio no suor variam muito entre pessoas — pesar-te antes e depois dos treinos ajuda a estimar as tuas perdas;
+- bebidas com eletrólitos e hidratos de carbono podem ser mais vantajosas do que água em algumas situações.
 
-Para corridas superiores a 90 minutos: usa bebidas isotónicas ou comprimidos de eletrólitos com 400-600 mg de sódio por dose.
+Atenção à **hiponatrémia** (sódio baixo no sangue): o principal fator é **beber mais do que se perde em suor** (Shirreffs & Sawka, 2011), e é mais frequente nos corredores mais lentos que bebem grandes quantidades de água ou de bebidas pobres em sódio (Jeukendrup, 2011). Se ganhas peso durante uma corrida longa, estás a beber demais. Aprofunda em [hiponatrémia na corrida](/blog/hiponatremia-corrida-prevencao).
 
 ---
 
-## Depois da Corrida: A Janela de Recuperação
+## Depois da Corrida: Recuperação
 
-As primeiras 30-60 minutos após terminar são críticas para a recuperação. O músculo está metabolicamente ativo, sensível à insulina e pronto para absorver nutrientes com maior eficiência.
+A pressa em recuperar depende do que vem a seguir. Se voltas a treinar no mesmo dia ou na manhã seguinte, a recuperação rápida do glicogénio é importante. Se tens 24-48 horas até à próxima sessão exigente, o total de hidratos e proteína ao longo do dia conta mais do que os minutos exatos.
 
-### O que o teu corpo precisa:
+### O que o teu corpo precisa
 
-**Hidratos de carbono (1-1,2 g/kg):**
-Repõe o glicogénio muscular o mais rápido possível. A velocidade de ressíntese é máxima na primeira hora pós-exercício.
+**Hidratos de carbono:** para uma reposição rápida, o consenso indica **1-1,2 g/kg por hora nas primeiras 4 horas**, voltando depois às necessidades diárias (Thomas et al., 2016).
 
-**Proteína (0,3-0,4 g/kg ou 25-35 g):**
-Ativa a síntese proteica muscular e reduz o dano muscular induzido pelo exercício. A leucina é o aminoácido chave — garante pelo menos 2-3 g por refeição.
+**Proteína:** cerca de **0,3 g/kg** depois das sessões importantes, o que corresponde a 15-25 g para a maioria dos corredores. Ivy et al. (2002) mostraram que juntar proteína aos hidratos de carbono depois de um esforço longo aumentou a reposição de glicogénio nas 4 horas seguintes, em comparação com hidratos sozinhos — um estudo pequeno, com sete participantes em bicicleta, mas coerente com a prática de juntar os dois.
 
 **Exemplo de refeição de recuperação para 70 kg:**
-- 70-85 g de hidratos de carbono + 25 g de proteína
-- Batata-doce assada (200 g) + frango grelhado (150 g) + legumes + azeite
+- 70-85 g de hidratos de carbono + 20-25 g de proteína
+- Arroz ou batata com frango ou peixe, legumes e azeite; ou pão com queijo fresco e fruta
 
-Se não consegues comer uma refeição completa, um batido de proteína com leite e uma banana é uma boa alternativa transitória.
+Se não consegues comer logo uma refeição completa, leite com cereais ou um iogurte com fruta são alternativas práticas.
 
 ### Hidratação pós-corrida
 
-Uma fórmula simples: pesa-te antes e depois da corrida. Cada **quilograma perdido** corresponde a aproximadamente **1 litro de fluido**. Repõe 150% desse valor nas horas seguintes (para compensar as perdas urinárias continuadas).
+Pesa-te antes e depois da corrida. O consenso de 2016 recomenda beber **1,25-1,5 L por cada quilo perdido**, com alimentos ou bebidas que tragam sódio, para compensar as perdas urinárias que continuam depois do esforço.
 
 ---
 
 ## Erros Comuns Que Destroem a Performance
 
-1. **Não testar a nutrição em treino** — comer um gel novo pela primeira vez em prova é uma aposta arriscada
-2. **Depender apenas de água** — em corridas longas, a hiponatrémia é um risco real
-3. **Comer em excesso antes da corrida** — o desconforto gastrointestinal compromete mais atletas do que a falta de energia
-4. **Ignorar a recuperação** — o treino cria o estímulo, a recuperação cria a adaptação
+1. **Não testar a nutrição em treino** — comer um gel novo pela primeira vez em prova é uma aposta arriscada.
+2. **Beber água em excesso** — a hiponatrémia está associada sobretudo a beber mais do que se perde.
+3. **Comer em excesso ou alimentos pesados antes da corrida** — o desconforto gastrointestinal compromete muitos atletas.
+4. **Ignorar a recuperação** — o treino cria o estímulo, a recuperação permite a adaptação.
 
 ---
 
 ## Conclusão
 
-A nutrição para corrida de longa distância não é um detalhe secundário — é parte integrante do treino. Um corredor bem nutrido recupera mais rápido, treina com maior consistência e chega ao dia da prova com o sistema nervoso e muscular prontos para dar o máximo.
+A nutrição para corrida de longa distância não é um detalhe secundário — é parte do treino. Carrega hidratos antes das provas de mais de 90 minutos, ingere 30-60 g por hora (até 90 g nas provas mais longas, com intestino treinado), bebe de forma individualizada sem exageros e repõe hidratos e proteína depois. Testa tudo em treino e ajusta à tua resposta.
 
 ## Referências Científicas
 
@@ -139,3 +148,5 @@ Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of 
 Ivy, J. L., Goforth, H. W., Damon, B. M., McCauley, T. R., Parsons, E. C., & Price, T. B. (2002). Early postexercise muscle glycogen recovery is enhanced with a carbohydrate-protein supplement. *Journal of Applied Physiology*, 93(4), 1337–1344. https://doi.org/10.1152/japplphysiol.00394.2002
 
 Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand: Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
+
+Shirreffs, S. M., & Sawka, M. N. (2011). Fluid and electrolyte needs for training, competition, and recovery. *Journal of Sports Sciences*, 29(Sup1), S39–S46. https://doi.org/10.1080/02640414.2011.614269

@@ -2,44 +2,93 @@
 title: "Estratégia de Abastecimento em Ultra Trail: O Que Comer em Cada Posto"
 date: '2026-08-12'
 category: "Trail Running"
-excerpt: "Abastecimento em ultra trail: vê o que comer em cada posto, quanto por hora e como treinar o estômago para aguentar horas de prova."
+excerpt: "Abastecimento em ultra trail: quanta energia, hidratos, água e sódio por hora, o que comer em cada posto e como treinar o estômago para horas de prova."
 seoTitle: "Abastecimento em Ultra Trail: O Que Comer em Cada Posto"
 keyword: "abastecimento em ultra trail"
 keywords: ["postos de abastecimento", "comer em ultra", "estratégia nutricional ultra"]
-readTime: 4
+readTime: 5
+faqs:
+  - q: "Quantas calorias devo comer por hora num ultra trail?"
+    a: "A posição da ISSN sobre ultramaratonas indica cerca de 150 a 400 kcal por hora, com 30 a 50 g de hidratos de carbono por hora. Em provas longas, deves evitar ficar de forma persistente abaixo de 200 kcal por hora."
+  - q: "Quanto devo beber por hora num ultra?"
+    a: "As recomendações apontam para cerca de 450 a 750 ml por hora, ajustados ao calor e guiados pela sede. Beber muito acima das perdas aumenta o risco de hiponatrémia, por isso não bebas por obrigação."
+  - q: "Porque é que deixo de conseguir comer doces a meio de um ultra?"
+    a: "É muito comum: com o passar das horas, géis e bebidas açucaradas tornam-se pouco apetecíveis e os corredores preferem alimentos salgados. Planeia alternativas salgadas e aproveita a comida dos postos, depois de a testares em treino."
 ---
 
-A corrida de ultra trail é um desporto de resistência em que os atletas precisam lidar com desafios extremos, incluindo distâncias longas, elevações significativas e condições climáticas adversas. Neste contexto, a estratégia de abastecimento é fundamental para garantir o desempenho ótimo durante a corrida. O objetivo é fornecer ao corpo energia suficiente para realizar as atividades físicas intensas, ao mesmo tempo em que evita a ingestão excessiva de líquidos e nutrientes que podem causar problemas de digestão e outros desconfortos.
+Num ultra trail, a nutrição deixa de ser um detalhe e passa a ser uma das principais causas de abandono. Os problemas gastrointestinais são extremamente frequentes: num estudo com 272 corredores da Western States, uma prova de 161 km, 96% relataram sintomas gastrointestinais, e as náuseas foram o sintoma mais referido entre quem desistiu por esse motivo (Stuempfle & Hoffman, 2015). A estratégia de abastecimento serve, por isso, dois objetivos ao mesmo tempo: dar energia suficiente e manter o estômago a funcionar.
 
-Os atletas de ultra trail precisam considerar vários fatores ao planear a sua estratégia de abastecimento. Em primeiro lugar, devem conhecer as suas necessidades calóricas e hidráulicas individuais, que podem variar dependendo da intensidade e duração da corrida. Além disso, é importante escolher os alimentos e bebidas certos para fornecer energia rápida e eficazmente. Por exemplo, os hidratos de carbono simples, como o melaço ou o xarope de milho, podem ser úteis para fornecer energia rápida, enquanto os hidratos de carbono complexos, como o arroz ou a aveia, podem ser mais adequados para fornecer energia mais duradoura.
+Este guia usa como base a posição da International Society of Sports Nutrition (ISSN) sobre a nutrição em ultramaratonas de uma etapa (Tiller et al., 2019).
 
-### Base Científica
+## Quanto por hora: os números de partida
 
-A ingestão de hidratos de carbono durante a corrida de ultra trail é fundamental para manter o nível de glicose no sangue e evitar a hipoglicemia. De acordo com o estudo de Millet et al. (2011), os atletas que consumiram hidratos de carbono durante uma corrida de ultra maratona tiveram uma melhoria significativa no desempenho em comparação com aqueles que não consumiram hidratos de carbono. Além disso, o estudo de Balducci et al. (2017) mostrou que a ingestão de hidratos de carbono durante uma corrida de ultra maratona pode reduzir a perda de massa muscular.
+| O quê | Recomendação ISSN (Tiller et al., 2019) |
+|---|---|
+| Energia | 150–400 kcal/h (cerca de 150–300 kcal/h até ~80 km; 200–400 kcal/h em provas mais longas) |
+| Hidratos de carbono | 30–50 g/h |
+| Proteína | 5–10 g/h, quando possível |
+| Líquidos | 450–750 ml/h (cerca de 150–250 ml a cada 20 minutos) |
+| Sódio | 500–700 mg por litro de líquido; mais no calor |
 
-### Aplicação Prática
+Três notas sobre estes valores:
 
-A estratégia de abastecimento em ultra trail deve ser planeada com antecedência. Aqui estão algumas dicas práticas para ajudar a escolher os alimentos e bebidas certos:
+1. **São pontos de partida**, a ajustar ao teu peso, ritmo, clima e tolerância.
+2. **Os 90 g/h** de hidratos recomendados para esforços longos na estrada são, segundo a mesma posição, muitas vezes irrealistas em provas de mais de 6 horas. Corredores com intestino bem treinado podem ir mais alto, mas não é obrigatório.
+3. **Ficar persistentemente abaixo de 200 kcal/h** em provas longas deve ser evitado.
 
-* **Ingestão de hidratos de carbono**: consumir hidratos de carbono simples, como o melaço ou o xarope de milho, 30-60 minutos antes da corrida para fornecer energia rápida. Além disso, consumir hidratos de carbono complexos, como o arroz ou a aveia, ao longo da corrida para fornecer energia mais duradoura.
-* **Ingestão de líquidos**: consumir líquidos suficientes para evitar a desidratação, mas não exagerar na ingestão de líquidos para evitar problemas de digestão.
-* **Ingestão de proteínas**: consumir proteínas após a corrida para ajudar a reparar os danos musculares.
+## Hidratação: guiada pela sede, sem exageros
 
-### Erros Comuns
+A ISSN considera que **beber de acordo com a sede** é a forma mais adequada de evitar tanto a desidratação como o excesso de líquidos num ultra. Mas há um senão: quem bebe só água pode ficar com pouco sódio. No calor (acima de 25 °C) ou com humidade elevada, a posição aponta para cerca de 300–600 mg de sódio por hora. No frio, a sede diminui e é fácil beber menos do que precisas.
 
-Existem alguns erros comuns que os atletas podem cometer ao planear a sua estratégia de abastecimento em ultra trail:
+A hiponatrémia está associada sobretudo a beber em excesso, não apenas à falta de sódio. Vê o artigo sobre [eletrólitos e hiponatrémia em ultra trail](/blog/eletrolitos-e-hiponatremia-ultra-trail).
 
-* **Ingestão excessiva de líquidos**: consumir líquidos demais pode levar à sobrecarga hidráulica e problemas de digestão.
-* **Falta de ingestão de hidratos de carbono**: não consumir hidratos de carbono suficientes pode levar à hipoglicemia e reduzir o desempenho.
-* **Escolhe de alimentos inadequados**: escolher alimentos que não fornecem energia rápida ou duradoura pode levar a problemas de desempenho.
+## O que comer em cada posto
 
-### Protocolo/Conclusão
+### Primeiras horas: hidratos fáceis
 
-A estratégia de abastecimento em ultra trail é fundamental para garantir o desempenho ótimo durante a corrida. Os atletas devem conhecer as suas necessidades calóricas e hidráulicas individuais, escolher os alimentos e bebidas certos e evitar os erros comuns. Ao seguir essas dicas, os atletas podem planear uma estratégia de abastecimento eficaz e alcançar os seus objetivos em ultra trail.
+No início, o estômago tolera bem produtos doces e concentrados: géis, bebidas desportivas, barras, fruta. Aproveita esta fase para cumprir a meta horária com regularidade, sem esperar pelos postos — leva o essencial contigo e usa o posto para completar.
+
+### A meio da prova: introduz salgados e comida «real»
+
+Com o passar das horas, os alimentos doces tornam-se pouco apetecíveis e os corredores tendem a preferir alimentos salgados e com mais gordura (Tiller et al., 2019). Nos postos, isto traduz-se em escolhas como:
+
+- sopa ou caldo (líquido, sódio e algum calor);
+- batata cozida com sal, arroz, massa;
+- pão com queijo ou fiambre;
+- fruta como banana, laranja ou melancia.
+
+A ISSN recomenda que as organizações publiquem antecipadamente a lista do que existe em cada posto. Consulta-a antes da prova e treina com alimentos semelhantes. Se o que vais encontrar não te serve, leva-o contigo ou num saco de apoio.
+
+### Fase final e noite: cafeína e calor
+
+A posição da ISSN apoia o uso estratégico de **cafeína nas fases finais**, sobretudo quando a privação de sono pode afetar a segurança, em doses repetidas de 1–2 mg/kg (cerca de 70–140 mg para 70 kg). Doses maiores não melhoram necessariamente o rendimento. Uma refeição quente nos postos noturnos ajuda também a manter a temperatura. Vê [dormir em ultra e privação de sono](/blog/dormir-em-ultra-privacao-sono).
+
+## Como gerir o tempo no posto
+
+1. **Chega com um plano.** Sabe o que vais encher, o que vais comer e o que vais levar para o troço seguinte.
+2. **Enche primeiro os frascos**, depois come.
+3. **Leva comida para o caminho** em vez de comer tudo parado, sobretudo se o troço seguinte começa a subir.
+4. **Faz contas ao troço seguinte**: distância, desnível e tempo previsto determinam quanta água e comida precisas. Vê [gerir o ritmo em ultra trail](/blog/gerir-ritmo-ultra-trail-estrategia).
+
+## Treina o estômago
+
+A capacidade de tolerar comida e líquidos durante o esforço pode ser treinada. Jeukendrup (2017) descreve que o conforto gástrico melhora com a prática de ingestões elevadas e que uma alimentação rica em hidratos pode aumentar a capacidade de absorção intestinal — embora reconheça que a evidência em humanos ainda é limitada. A recomendação prática é a mesma da ISSN: **treina a nutrição da prova nos treinos longos**, de forma progressiva. Mais detalhe em [treinar o intestino para correr](/blog/gut-training-estomago-corrida-longa) e em [sólidos vs líquidos em ultra](/blog/comer-em-ultra-solidos-vs-liquidos).
+
+## Erros comuns
+
+- **Comer pouco nas primeiras horas** porque «ainda falta muito» — o défice acumula-se.
+- **Beber muito para lá da sede**, sobretudo água sem sódio.
+- **Depender só de géis** durante toda a prova.
+- **Experimentar no dia da prova** a comida do posto que nunca testaste.
+- **Ficar demasiado tempo parado** nos postos sem um plano.
+- **Tomar anti-inflamatórios por iniciativa própria para aguentar** — vê os [riscos dos anti-inflamatórios em corredores](/blog/anti-inflamatorios-recuperacao-corredores-riscos) e fala com o teu médico.
+
+## Conclusão
+
+Num ultra trail, aponta para 150–400 kcal e 30–50 g de hidratos por hora, bebe guiado pela sede (cerca de 450–750 ml/h) com sódio adequado, e passa gradualmente dos doces para alimentos salgados à medida que as horas passam. Estuda a lista dos postos, treina o estômago nos longos e entra em cada posto com um plano. É assim que se evita que a nutrição decida a prova por ti.
 
 ## Referências Científicas
 
-* Balducci, P., Clémençon, M., Trama, R., Blache, Y., & Hautier, C. (2017). Performance factors in a mountain ultramarathon. International Journal of Sports Medicine, 38(11), 819-825. https://doi.org/10.1055/s-0043-112339
-* Millet, G. Y., Tomazin, K., Verges, S., et al. (2011). Neuromuscular consequences of an extreme mountain ultra-marathon. PLoS ONE, 6(2), e17059. https://doi.org/10.1371/journal.pone.0017059
-* Scheer, V., Basset, P., Giovanelli, N., Vernillo, G., Millet, G. P., & Costa, R. J. S. (2020). Defining off-road running: a position statement. Sports Medicine, 50(3), 1-13. https://doi.org/10.1007/s40279-019-01237-0
-* Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J. B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. Sports Medicine, 47(4), 615-629. https://doi.org/10.1007/s40279-016-0605-y
+1. Tiller, N. B., Roberts, J. D., Beasley, L., Chapman, S., Pinto, J. M., Smith, L., et al. (2019). International Society of Sports Nutrition Position Stand: nutritional considerations for single-stage ultra-marathon training and racing. *Journal of the International Society of Sports Nutrition*, 16, 50. https://doi.org/10.1186/s12970-019-0312-9
+2. Stuempfle, K. J., & Hoffman, M. D. (2015). Gastrointestinal distress is common during a 161-km ultramarathon. *Journal of Sports Sciences*, 33(17), 1814–1821. https://doi.org/10.1080/02640414.2015.1012104
+3. Jeukendrup, A. E. (2017). Training the gut for athletes. *Sports Medicine*, 47(Suppl 1), 101–110. https://doi.org/10.1007/s40279-017-0690-6

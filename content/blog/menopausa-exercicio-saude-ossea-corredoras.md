@@ -6,7 +6,7 @@ excerpt: "Depois da menopausa, o osso pede estímulo. Vê o que mostram as meta-
 seoTitle: "Menopausa e Corrida: Exercício e Saúde Óssea"
 keyword: "menopausa e corrida"
 keywords: ["exercício pós-menopausa", "densidade óssea e exercício", "correr na menopausa", "treino de força menopausa", "osteoporose e corrida"]
-readTime: 6
+readTime: 4
 faqs:
   - q: "O exercício melhora a densidade óssea depois da menopausa?"
     a: "Sim, de forma modesta. Na meta-análise de Mohebbi e colegas (2023), com 80 estudos e 5581 participantes, o exercício melhorou a densidade mineral óssea na coluna lombar, no colo do fémur e na anca total em mulheres pós-menopáusicas."
@@ -72,6 +72,6 @@ O exercício melhora a densidade óssea em mulheres pós-menopáusicas, de forma
 
 ## Referências Científicas
 
-1. Mohebbi R, et al. Exercise training and bone mineral density in postmenopausal women: an updated systematic review and meta-analysis of intervention studies with emphasis on potential moderators. Osteoporos Int. 2023;34(7):1145–1178. doi:10.1007/s00198-023-06682-1
-2. Shojaa M, et al. Effect of exercise training on bone mineral density in post-menopausal women: a systematic review and meta-analysis of intervention studies. Front Physiol. 2020;11:652. doi:10.3389/fphys.2020.00652
-3. Hsu HH, et al. Effects of exercise on bone density and physical performance in postmenopausal women: a systematic review and meta-analysis. PM R. 2024;16(12):1358–1383. doi:10.1002/pmrj.13206
+1. Mohebbi, R., et al. (2023). Exercise training and bone mineral density in postmenopausal women: an updated systematic review and meta-analysis of intervention studies with emphasis on potential moderators. *Osteoporosis International*, 34(7), 1145–1178. https://doi.org/10.1007/s00198-023-06682-1
+2. Shojaa, M., et al. (2020). Effect of exercise training on bone mineral density in post-menopausal women: a systematic review and meta-analysis of intervention studies. *Frontiers in Physiology*, 11, 652. https://doi.org/10.3389/fphys.2020.00652
+3. Hsu, H. H., Chiu, C. Y., Chen, W. C., Yang, Y. R., & Wang, R. Y. (2024). Effects of exercise on bone density and physical performance in postmenopausal women: a systematic review and meta-analysis. *PM&R*, 16(12), 1358–1383. https://doi.org/10.1002/pmrj.13206

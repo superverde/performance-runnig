@@ -107,7 +107,7 @@ A anca rígida é comum em corredores, sobretudo em quem passa o dia sentado, ma
 
 ## Referências Científicas
 
-1. Schache, A. G., Blanch, P. D., & Murphy, A. T. (2000). Relation of anterior pelvic tilt during running to clinical and kinematic measures of hip extension. *British Journal of Sports Medicine*, 34(4), 279–283.
+1. Schache, A. G., Blanch, P. D., & Murphy, A. T. (2000). Relation of anterior pelvic tilt during running to clinical and kinematic measures of hip extension. *British Journal of Sports Medicine*, 34(4), 279–283. https://doi.org/10.1136/bjsm.34.4.279
 2. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 3. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11. https://doi.org/10.1139/apnm-2015-0235
 4. Afonso, J., Ramirez-Campillo, R., Moscão, J., Rocha, T., Zacca, R., Martins, A., Milheiro, A. A., Ferreira, J., Sarmento, H., & Clemente, F. M. (2021). Strength Training versus Stretching for Improving Range of Motion: A Systematic Review and Meta-Analysis. *Healthcare*, 9(4), 427. https://doi.org/10.3390/healthcare9040427

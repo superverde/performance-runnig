@@ -6,7 +6,7 @@ excerpt: "Ómega-3 em corredores: o que a evidência diz sobre inflamação, dor
 seoTitle: "Ómega-3 em Corredores: Inflamação e Dose Eficaz"
 keyword: "ómega-3 corredores"
 keywords: ["ómega 3 desporto", "ómega-3 inflamação", "dose de ómega-3"]
-readTime: 8
+readTime: 9
 faqs:
   - q: "O ómega-3 melhora o rendimento na corrida?"
     a: "Não de forma consistente. As revisões mostram efeitos pouco claros no VO2max e no tempo de prova. O benefício mais plausível está na redução das dores musculares e de alguns marcadores de dano muscular depois de esforços exigentes."
@@ -33,9 +33,11 @@ Depois de um treino duro, a inflamação local não é um inimigo: faz parte do 
 
 O ómega-3 atua de outra forma. Ao alterar a composição das membranas, desloca parte do ácido araquidónico (um ómega-6) e favorece a produção de mediadores com menor potencial inflamatório e de moléculas que ajudam a resolver a inflamação. Na prática, o efeito é modulador e lento, não imediato.
 
-### O que mostram as meta-análises
+### O que mostram os estudos
 
-A meta-análise de Kyriakidou et al. (2021), que reuniu ensaios em que o dano muscular foi provocado sobretudo com exercício excêntrico, concluiu que a suplementação com ómega-3 reduziu as dores musculares de início tardio (DOMS) e alguns marcadores sanguíneos de dano muscular, com efeitos menos claros na recuperação da força. Xin e Eshaghi (2021) chegaram a uma conclusão semelhante para marcadores indiretos de dano muscular, como a creatina cinase.
+A meta-análise de Xin e Eshaghi (2021), que reuniu ensaios aleatorizados com doses entre cerca de 0,8 e 3 g por dia, concluiu que a suplementação com ómega-3 reduziu marcadores sanguíneos indiretos de dano muscular, como a creatina cinase, a lactato desidrogenase e a mioglobina.
+
+Um exemplo próximo da corrida é o ensaio de Kyriakidou et al. (2021): 14 homens tomaram 3 g por dia de ómega-3 ou placebo durante quatro semanas e fizeram depois uma corrida de 60 minutos em descida. O grupo do ómega-3 teve menos dores musculares 24 horas depois, mas não houve diferenças significativas na creatina cinase, nos marcadores inflamatórios nem na perda de força. Os autores concluíram que o ómega-3 pode atenuar aspetos menores do dano muscular, como a dor, sem melhorar o rendimento.
 
 Há limitações importantes:
 
@@ -47,9 +49,9 @@ Se queres o enquadramento geral do que reduz as dores tardias, vê o artigo sobr
 
 ## E no rendimento?
 
-A revisão de Philpott, Witard e Galloway (2019) analisou as aplicações do ómega-3 no desporto: recuperação de dano muscular, função muscular, saúde cardiovascular, função cognitiva e imunidade. Os resultados no rendimento de resistência propriamente dito são inconsistentes: alguns estudos encontram pequenas alterações na frequência cardíaca ou no consumo de oxigénio a intensidades submáximas, outros não encontram nada.
+A revisão de Philpott, Witard e Galloway (2019) analisou o papel do ómega-3 na adaptação muscular, no metabolismo energético, na recuperação e na prevenção de lesões. Encontrou alguma evidência de que pode melhorar a capacidade de resistência ao reduzir o custo de oxigénio do exercício, e vários estudos a sugerir benefícios na recuperação após exercício excêntrico — mas concluiu que é preciso mais investigação antes de recomendações firmes.
 
-Thielecke e Blannin (2020), numa revisão narrativa que comparou atletas e praticantes amadores, chegaram a uma conclusão prudente: os possíveis benefícios estão mais ligados à recuperação, à proteção contra os efeitos do treino intenso e à saúde geral do que a ganhos diretos de velocidade. Sublinharam ainda que muitos atletas avaliados apresentam um estatuto de ómega-3 baixo, o que pode influenciar quem beneficia mais.
+Thielecke e Blannin (2020), numa revisão narrativa que comparou atletas e praticantes amadores, notaram que a maioria dos estudos foi feita com amadores e que a redução das dores musculares é o resultado mais consistente; os efeitos nos marcadores de inflamação e no rendimento são mistos. Referem também que muitos atletas não cumprem as metas de ingestão de EPA e DHA — num estudo com 404 jogadores universitários de futebol americano, nenhum tinha um Índice Ómega-3 associado a baixo risco. O consenso do Comité Olímpico Internacional (Maughan et al., 2018) classifica igualmente como limitado o suporte para o ómega-3 atenuar a inflamação e as alterações funcionais após exercício que causa dano muscular.
 
 A mensagem é simples: **não esperes que o ómega-3 te tire minutos à maratona**. Se te ajudar, será sobretudo a tolerar melhor blocos de treino exigentes.
 
@@ -90,7 +92,7 @@ O que conta não é a quantidade de "óleo de peixe" por cápsula, mas a quantid
 ## Um protocolo prático para corredores
 
 - **Base, todo o ano:** peixe gordo uma a duas vezes por semana (ou mais).
-- **Se quiseres suplementar para a recuperação:** cerca de 1 a 2 g por dia de EPA + DHA, às refeições, durante pelo menos 6 a 8 semanas antes de avaliares se notas diferença.
+- **Se quiseres suplementar para a recuperação:** cerca de 1 a 2 g por dia de EPA + DHA, às refeições, durante pelo menos quatro semanas (a duração usada em vários ensaios) antes de avaliares se notas diferença.
 - **Avalia com honestidade:** regista no teu diário de treino as dores musculares 24 a 48 horas depois dos treinos mais duros. Se, ao fim de dois meses, não notas nada, não há razão para continuar a pagar.
 - **Não substituas o essencial:** sono, energia suficiente, hidratos de carbono e proteína depois do treino têm muito mais impacto na recuperação do que qualquer suplemento. Para veres onde o ómega-3 se encaixa entre os suplementos com evidência, lê o guia de [suplementos com evidência real](/blog/suplementos-com-evidencia-real).
 
@@ -108,10 +110,10 @@ O ómega-3 é um dos poucos suplementos com uma base biológica sólida para a r
 
 ## Referências Científicas
 
-1. Kyriakidou, Y., Wood, C., Ferrier, C., Dolci, A., & Elliott, B. (2021). The effect of Omega-3 polyunsaturated fatty acid supplementation on exercise-induced muscle damage. *Journal of the International Society of Sports Nutrition*, 18.
-2. Xin, G., & Eshaghi, H. (2021). Effect of omega-3 fatty acids supplementation on indirect blood markers of exercise-induced muscle damage: Systematic review and meta-analysis of randomized controlled trials. *Food Science & Nutrition*.
-3. Philpott, J. D., Witard, O. C., & Galloway, S. D. R. (2019). Applications of omega-3 polyunsaturated fatty acid supplementation for sport performance. *Research in Sports Medicine*. https://doi.org/10.1080/15438627.2018.1550401
+1. Kyriakidou, Y., Wood, C., Ferrier, C., Dolci, A., & Elliott, B. (2021). The effect of Omega-3 polyunsaturated fatty acid supplementation on exercise-induced muscle damage. *Journal of the International Society of Sports Nutrition*, 18. https://doi.org/10.1186/s12970-020-00405-1
+2. Xin, G., & Eshaghi, H. (2021). Effect of omega-3 fatty acids supplementation on indirect blood markers of exercise-induced muscle damage: Systematic review and meta-analysis of randomized controlled trials. *Food Science & Nutrition*, 9(11), 6429–6442. https://doi.org/10.1002/fsn3.2598
+3. Philpott, J. D., Witard, O. C., & Galloway, S. D. R. (2019). Applications of omega-3 polyunsaturated fatty acid supplementation for sport performance. *Research in Sports Medicine*, 27(2), 219–237. https://doi.org/10.1080/15438627.2018.1550401
 4. Thielecke, F., & Blannin, A. (2020). Omega-3 Fatty Acids for Sport Performance—Are They Equally Beneficial for Athletes and Amateurs? A Narrative Review. *Nutrients*, 12(12), 3712. https://doi.org/10.3390/nu12123712
-5. Maughan, R. J., Burke, L. M., Dvorak, J., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7).
-6. EFSA Panel on Dietetic Products, Nutrition and Allergies (2012). Scientific Opinion on the Tolerable Upper Intake Level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). *EFSA Journal*, 10(7), 2815.
+5. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027
+6. EFSA Panel on Dietetic Products, Nutrition and Allergies (2012). Scientific Opinion on the Tolerable Upper Intake Level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). *EFSA Journal*, 10(7), 2815. https://doi.org/10.2903/j.efsa.2012.2815
 7. EFSA Panel on Dietetic Products, Nutrition and Allergies (2010). Scientific Opinion on Dietary Reference Values for fats, including saturated fatty acids, polyunsaturated fatty acids, monounsaturated fatty acids, trans fatty acids, and cholesterol. *EFSA Journal*, 8(3), 1461. https://doi.org/10.2903/j.efsa.2010.1461

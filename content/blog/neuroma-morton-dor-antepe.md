@@ -2,60 +2,97 @@
 title: "Neuroma de Morton: Dor no Antepé"
 date: '2026-10-08'
 category: "Lesões"
-excerpt: "Descubra o que causa a dor no antepé em corredores e como diagnosticar, tratar e prevenir o neuroma de morton com estratégias baseadas em ciência."
-readTime: 4
+excerpt: "Neuroma de Morton em corredores: o que é, como se distingue de outras dores no antepé e que tratamentos têm evidência, do calçado à infiltração."
+readTime: 6
 keyword: "neuroma de morton"
 keywords: ["dor no antepé", "dor na planta do pé", "neuroma corrida"]
 faqs:
-  - q: "O que é neuroma de morton e como se manifesta em corredores?"
-    a: "O neuroma de morton é um espessamento do tecido nervoso entre dois dedos, geralmente o terceiro e quarto. Em corredores manifesta-se com dor no antepé que piora com a carga e pode irradiar para a planta do pé."
-  - q: "Qual a relação entre dor no antepé e neuroma de morton?"
-    a: "A dor no antepé é o sintoma clássico do neuroma, ocorrendo quando o nervo intermetatarsal fica comprimido. Se não for tratado, a dor pode avançar para a planta do pé, tornando a dor mais difusa."
-  - q: "Como prevenir o neuroma de morton na prática de corrida?"
-    a: "Evite aumentos bruscos de quilometragem, use calçado adequado com largura suficiente no antepé, e inclua exercícios de fortalecimento do tornozelo e liberação miofascial na rotina."
+  - q: "O que é o neuroma de Morton e como se manifesta em corredores?"
+    a: "É uma neuropatia compressiva do nervo digital plantar comum, sobretudo no espaço entre o terceiro e o quarto dedos. Manifesta-se com ardor, dor ou sensação anormal na planta do antepé, por vezes a irradiar para os dedos, que tende a piorar com a carga e com calçado apertado."
+  - q: "Toda a dor no antepé é neuroma de Morton?"
+    a: "Não. A dor no antepé pode ter várias causas, como fraturas de stress dos metatarsos, sobrecarga das articulações metatarsofalângicas ou bursites. O diagnóstico deve ser feito por um médico ou fisioterapeuta, com exame clínico e, se necessário, ecografia."
+  - q: "Posso continuar a correr com neuroma de Morton?"
+    a: "Muitas vezes sim, ajustando o calçado e a carga, desde que a dor não aumente durante e depois do treino. Se os sintomas persistirem ou piorarem, procura avaliação clínica: existem tratamentos conservadores e, nos casos resistentes, opções como a infiltração ou a cirurgia."
 ---
 
-Neuroma de morton é a causa mais comum de dor no antepé em corredores. O estreitamento do espaço entre dois dedos, geralmente o terceiro e o quarto, leva à compressão do nervo intermetatarsal, resultando em dor e desconforto.  
+O neuroma de Morton é uma das causas de dor no antepé que mais confunde os corredores: arde, formiga, parece que tens uma pedra dentro da sapatilha e, ao descalçares, alivia. Apesar do nome, não é um tumor nem, em rigor, um «neuroma» verdadeiro. É uma **neuropatia compressiva do nervo digital plantar comum**, o nervo que passa entre as cabeças dos metatarsos em direção aos dedos (Matthews et al., 2019).
 
-A dor costuma surgir de forma gradual, muitas vezes entre os 3 e 6 meses de treino, quando a carga semanal ultrapassa 50 km. Estudos mostram que corredores que aumentam a distância em mais de 10 % por semana têm maior risco de desenvolver lesões nos pés, incluindo o neuroma de morton.  
+Este artigo explica o que se sabe sobre o problema, como distingui-lo de outras dores no antepé e o que a evidência diz sobre o tratamento.
 
-Além da carga, fatores biomecânicos – como pronação excessiva, salto curto e calçado inadequado – contribuem para a formação do neuroma. A biomecânica alterada faz com que o tecido nervoso seja submetido a compressões repetitivas, promovendo inflamação e espessamento.  
+## O que é, afinal, o neuroma de Morton
 
-## Base Científica  
+O nervo digital plantar comum passa num espaço estreito entre as cabeças de dois metatarsos, por baixo do ligamento que os une. Quando esse espaço é comprimido de forma repetida, o nervo irrita-se e os tecidos à volta espessam. A revisão sistemática de Matthews et al. (2019) sublinha que não há evidência histológica de um neuroma verdadeiro: o termo mantém-se por tradição.
 
-O neuroma de morton se caracteriza por um espessamento fibroso do tecido que envolve o nervo intermetatarsal, causado por microtraumas repetidos. A dor, inicialmente localizada entre os dedos, pode irradiar para a planta do pé, sobretudo quando a compressão aumenta. A literatura destaca que a prevalência em corredores é de cerca de 8 % entre atletas que treinam mais de 40 km por semana [1].  
+Alguns dados de enquadramento, segundo a mesma revisão:
 
-Além disso, a análise biomecânica aponta que a pronação excessiva aumenta a pressão nos metatarsais, elevando a carga sobre o nervo [6]. Este fator de risco é frequentemente associado a calçado com amortecimento insuficiente ou com salto curto, que não permitem a absorção adequada dos impactos.  
+- O espaço mais afetado é o **terceiro** (entre o terceiro e o quarto dedos), seguido do segundo e, mais raramente, do quarto.
+- É a neuropatia compressiva mais comum depois da síndrome do túnel cárpico.
+- Nos cuidados de saúde primários do Reino Unido, a incidência registada foi mais alta nas mulheres (88 por 100 000) do que nos homens (50 por 100 000).
 
-## Aplicação Prática  
+Não há dados sólidos sobre a frequência específica em corredores. O que se sabe é que a corrida carrega o antepé de forma repetida, sobretudo na fase de impulsão, e que o calçado apertado nessa zona pode agravar a compressão.
 
-Para diagnosticar o neuroma de morton, o clínico deve procurar um padrão de dor que piora com a carga, melhora com o repouso e é acompanhada de sensibilidade na região intermetatarsal. O exame físico inclui a “teste de compressão de Morton”: pressão aplicada entre os dedos três e quatro, que reproduz a dor em 80 % dos casos.  
+## Sintomas típicos
 
-### Protocolos de Tratamento  
+- **Ardor, dor ou sensação estranha na planta do antepé**, muitas vezes descrita como «andar em cima de uma pedra» ou de uma meia dobrada.
+- Dor que pode **irradiar para os dois dedos** do espaço afetado, por vezes com formigueiro ou dormência.
+- Agravamento com a carga (correr, saltar, estar muito tempo de pé) e com **sapatos estreitos ou de salto**.
+- Alívio ao descalçar e massajar o antepé.
 
-1. **Redução de carga** – diminua a quilometragem semanal em 15 % durante 4 semanas.  
-2. **Terapia manual** – massagens de liberação miofascial e mobilizações dos metatarsais.  
-3. **Fortalecimento** – exercícios de dorsiflexão e inversão do tornozelo, 3 vezes por semana, 2 séries de 15 repetições.  
-4. **Calçado adequado** – escolher modelos com largura suficiente no antepé, amortecimento moderado e salto curto.  
-5. **Uso de órteses** – palmilhas com suporte de metatarso, reduzindo a pressão sobre o nervo.  
+A revisão de Matthews et al. (2019) refere que a dor limita a escolha de calçado e as atividades com carga — o que, num corredor, se traduz diretamente em treinos interrompidos.
 
-Em casos refratários, a infiltração de corticoide pode ser considerada, mas apenas após avaliação ortopédica.  
+## Diagnóstico: não te autodiagnostiques
 
-## Erros Comuns  
+A dor no antepé tem várias causas possíveis, e algumas exigem uma abordagem muito diferente:
 
-- **Ignorar a dor inicial** – muitos corredores continuam a treinar apesar de desconforto, agravando a inflamação.  
-- **Trocar de calçado sem orientação** – o uso de sapatos com salto alto ou com sola rígida pode aumentar a pressão intermetatarsal.  
-- **Não ajustar o volume de treino** – aumentos bruscos de carga, superiores a 10 % por semana, elevam o risco de neuroma.  
+- **Fratura de stress de um metatarso** — dor localizada no osso, que piora progressivamente com a carga. Vê o artigo sobre [fraturas de stress no metatarso](/blog/fratura-stress-metatarso-prevencao).
+- Sobrecarga das articulações metatarsofalângicas ou bursites entre os metatarsos.
+- Dor referida de origem lombar ou outras neuropatias.
 
-## Protocolo/Conclusão  
+O diagnóstico do neuroma de Morton faz-se sobretudo pela história e pelo exame clínico, com testes de compressão do antepé e do espaço entre os metatarsos. A ecografia é uma forma precisa e de custo moderado de confirmar o diagnóstico quando o quadro não é claro, mas os autores alertam que, isolada, pode levar a falsos diagnósticos, porque há pessoas com espessamento do nervo sem sintomas (Matthews et al., 2019). Por isso, a imagem deve complementar o exame, não substituí-lo.
 
-A prevenção começa com a avaliação biomecânica ao iniciar um programa de corrida. Corridores que apresentam pronação excessiva devem receber orientação sobre calçado e fortalecimento do tornozelo. O monitorização da carga semanal e a adoção de pausas estratégicas são essenciais para evitar o desenvolvimento do neuroma de morton.  
+## O que diz a evidência sobre o tratamento
 
-Implementar o protocolo de redução de carga, terapia manual e fortalecimento pode reduzir a dor em até 70 % nos primeiros 6 semanas. Se a dor persistir, procure um fisioterapeuta especializado em medicina do desporto.  
+A revisão Cochrane de Thomson, Gibson e Martin (2004) concluiu que não havia evidência suficiente de ensaios aleatorizados para avaliar a eficácia dos tratamentos, cirúrgicos ou não. Quinze anos depois, a meta-análise de Matthews et al. (2019), com 25 estudos (7 ensaios aleatorizados), chegou a uma conclusão semelhante: **não existe um tratamento de referência**. Ainda assim, aponta o seguinte:
 
+- **Infiltração com corticoide**: a intervenção com mais evidência para reduzir a dor. Numa meta-análise de dois ensaios, reduziu mais a dor do que o controlo, e foi superior às alterações de calçado e almofadas.
+- **Manipulação e mobilização do pé**: um ensaio aleatorizado mostrou melhoria da dor face ao controlo.
+- **Ondas de choque**: o efeito face ao controlo não foi estatisticamente significativo.
+- **Injeções esclerosantes, toxina botulínica, radiofrequência e crioneurólise**: só há séries de casos, de qualidade limitada.
 
-## Referências Científicas  
+Quando o tratamento conservador falha, a cirurgia é uma opção a discutir com um ortopedista.
 
-1. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma‑Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners. British Journal of Sports Medicine, 41(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548  
+## Aplicação prática para corredores
 
-6. Ceyssens, L., Vanelderen, R., Barton, C., Malliaras, P., & Dingenen, B. (2019). Biomechanical risk factors associated with running‑related injuries: A systematic review. Sports Medicine, 49(7), 1095-1115. https://doi.org/10.1007/s40279-019-01110-z
+O que se segue são medidas de bom senso, de baixo risco, que costumam ser o primeiro passo e devem ser acompanhadas por um profissional de saúde.
+
+### 1. Dá espaço ao antepé
+
+Escolhe sapatilhas com a caixa dos dedos mais larga e evita apertar demasiado os atacadores na zona dos metatarsos. Fora da corrida, evita sapatos estreitos e de salto alto. Para escolher melhor, vê o [guia para escolher sapatilhas](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
+
+### 2. Almofada ou palmilha metatarsal
+
+Uma almofada colocada imediatamente atrás das cabeças dos metatarsos procura afastá-las e reduzir a compressão do nervo. Na meta-análise, foi menos eficaz do que a infiltração, mas é simples, barata e reversível. Pede ajuda a um podologista ou fisioterapeuta para a posicionar.
+
+### 3. Ajusta a carga, não pares por pânico
+
+Reduz temporariamente o volume e sobretudo o trabalho que mais carrega o antepé — subidas, séries rápidas, saltos — e observa a resposta. Se a dor se mantém estável e baixa durante e depois do treino, podes manter a corrida enquanto investigas a causa. Se aumenta de sessão para sessão, para e procura avaliação. Para gerir a progressão, vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
+
+### 4. Procura avaliação se não melhorar
+
+Se, ao fim de algumas semanas de ajustes, a dor persistir, um médico ou fisioterapeuta pode confirmar o diagnóstico e discutir a mobilização, a infiltração ou, em último caso, a cirurgia.
+
+## Erros comuns
+
+- **Assumir que toda a dor no antepé é neuroma** e ignorar uma possível fratura de stress.
+- **Correr com sapatilhas apertadas no antepé** ou apertar muito os atacadores nessa zona.
+- **Esperar meses** com dor crescente antes de pedir avaliação.
+- **Confiar só na ecografia** sem exame clínico, ou num exame clínico apressado sem considerar outras causas.
+
+## Conclusão
+
+O neuroma de Morton é uma compressão do nervo entre os metatarsos, mais frequente no terceiro espaço, que provoca ardor e dor no antepé agravados pelo calçado estreito e pela carga. Começa por dar espaço ao pé, usar uma almofada metatarsal e ajustar o treino. A infiltração com corticoide é a opção com mais evidência quando isso não chega, mas a ciência ainda não identificou um tratamento de referência — por isso, a decisão deve ser tomada com um profissional de saúde.
+
+## Referências Científicas
+
+1. Matthews, B. G., Hurn, S. E., Harding, M. P., Henry, R. A., & Ware, R. S. (2019). The effectiveness of non-surgical interventions for common plantar digital compressive neuropathy (Morton's neuroma): a systematic review and meta-analysis. *Journal of Foot and Ankle Research*, 12, 12. https://doi.org/10.1186/s13047-019-0320-7
+2. Thomson, C. E., Gibson, J. N. A., & Martin, D. (2004). Interventions for the treatment of Morton's neuroma. *Cochrane Database of Systematic Reviews*, CD003118. https://doi.org/10.1002/14651858.CD003118.pub2
