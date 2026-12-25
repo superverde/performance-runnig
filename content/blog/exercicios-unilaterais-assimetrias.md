@@ -3,7 +3,7 @@ title: "Exercícios Unilaterais: Corrigir Assimetrias"
 date: '2026-11-24'
 category: "Treino"
 excerpt: "Exercícios unilaterais para corredores: o que a ciência diz sobre assimetrias, como as avaliar e um plano de força unilateral com progressão segura."
-readTime: 5
+readTime: 7
 keyword: "exercícios unilaterais"
 keywords: ["corrigir assimetrias", "agachamento búlgaro corredores", "força unilateral"]
 faqs:
@@ -41,7 +41,7 @@ Atenção: estes estudos testaram programas de força em geral, não especificam
 
 ### Unilateral vs bilateral
 
-Speirs et al. (2016) compararam, em 18 jovens jogadores de râguebi, 5 semanas de agachamento búlgaro com 5 semanas de agachamento clássico. Ambos os grupos melhoraram a força máxima nos dois exercícios, o sprint de 40 m e a agilidade, sem diferenças entre programas. A mensagem é prática: o trabalho unilateral desenvolve força tão bem como o bilateral, com cargas absolutas mais baixas na coluna.
+Speirs et al. (2016) compararam, em 18 jovens jogadores de râguebi, 5 semanas de agachamento búlgaro com 5 semanas de agachamento clássico. Ambos os grupos melhoraram a força máxima nos dois exercícios, o sprint de 40 m e a agilidade, sem diferenças entre programas. A mensagem é prática: neste estudo, o trabalho unilateral desenvolveu força e velocidade tão bem como o bilateral.
 
 ## Como avaliar as tuas diferenças entre lados
 
@@ -67,7 +67,7 @@ Regista os resultados e repete a cada 6–8 semanas. O valor está na tendência
 
 - **Frequência**: 2 sessões de força por semana, em dias de corrida fácil ou de descanso, longe das sessões de qualidade.
 - **Seleção**: 2–3 exercícios unilaterais por sessão, mais um exercício bilateral pesado (agachamento ou peso morto) se tiveres experiência.
-- **Séries e repetições**: 2–4 séries de 6–12 repetições por lado. Quando dominares a técnica, aumenta a carga e reduz para 5–8 repetições — os ganhos de economia associam-se sobretudo a cargas pesadas (Blagrove et al., 2018).
+- **Séries e repetições**: 2–4 séries de 6–12 repetições por lado. Quando dominares a técnica, aumenta a carga e reduz para 5–8 repetições. A revisão de Blagrove et al. (2018) incluiu programas com cargas pesadas, trabalho explosivo e pliometria, e concluiu que 2–3 sessões semanais de força variada são provavelmente benéficas para corredores de meio-fundo e fundo.
 - **Descanso**: 1,5–3 minutos entre séries; mais tempo nas séries pesadas.
 - **Ordem**: começa pelo lado mais fraco e faz o mesmo número de repetições com o lado mais forte. Não acrescentes sistematicamente séries extra ao lado fraco sem orientação: o objetivo é que ambos progridam.
 - **Progressão**: peso corporal → halteres leves → cargas mais pesadas, só com execução limpa. Em fases de competição, reduz o volume e mantém a intensidade.
@@ -99,6 +99,6 @@ Helme, M., Tee, J., Emmonds, S., & Low, C. (2021). Does lower-limb asymmetry inc
 
 Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 
-Speirs, D. E., Bennett, M. A., Finn, C. V., & Turner, A. P. (2016). Unilateral vs. bilateral squat training for strength, sprints, and agility in academy rugby players. *Journal of Strength and Conditioning Research*, 30(2), 386–392.
+Speirs, D. E., Bennett, M. A., Finn, C. V., & Turner, A. P. (2016). Unilateral vs. bilateral squat training for strength, sprints, and agility in academy rugby players. *Journal of Strength and Conditioning Research*, 30(2), 386–392. https://doi.org/10.1519/JSC.0000000000001096
 
 Zanini, M., Folland, J. P., Wu, H., & Blagrove, R. C. (2025). Strength training improves running economy durability and fatigued high-intensity performance in well-trained male runners: a randomized control trial. *Medicine & Science in Sports & Exercise*, 57(7), 1546–1558. https://doi.org/10.1249/MSS.0000000000003685

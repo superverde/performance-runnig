@@ -3,12 +3,12 @@ title: "Economia de Corrida: Os 6 Fatores Que Mandam"
 date: '2026-11-24'
 category: "Fisiologia"
 excerpt: "Fisiologia, técnica, rigidez, massa, treino de força e calçado: os 6 fatores que determinam a economia de corrida e o que podes treinar em cada um."
-readTime: 5
+readTime: 6
 keyword: "economia de corrida"
 keywords: ["running economy", "melhorar a economia de corrida", "eficiência de corrida"]
 faqs:
   - q: "Como posso melhorar a economia de corrida sem aumentar o volume de treino?"
-    a: "O método com melhor evidência é juntar treino de força e pliometria 2–3 vezes por semana durante pelo menos 8–12 semanas. As revisões sistemáticas mostram melhorias de economia, em regra entre 2 e 8 %, sem alterar o VO2max."
+    a: "O método com melhor evidência é juntar treino de força e pliometria 2–3 vezes por semana durante 8 a 12 semanas ou mais. As revisões sistemáticas mostram melhorias de economia, em regra entre 2 e 8 %, sem alterar o VO2max."
   - q: "Mudar a técnica de corrida melhora a economia?"
     a: "Pode melhorar, mas com cautela. A maioria dos corredores escolhe espontaneamente uma passada perto da mais económica, e não existe uma técnica ideal igual para todos. Mudanças grandes e bruscas tendem a piorar a eficiência a curto prazo."
   - q: "As sapatilhas com placa de carbono melhoram mesmo a economia?"
@@ -17,7 +17,7 @@ faqs:
 
 A economia de corrida é a quantidade de energia (ou de oxigénio) que gastas para correr a uma determinada velocidade submáxima. Dois corredores com o mesmo VO2max podem ter rendimentos muito diferentes porque um deles gasta menos oxigénio a cada quilómetro. Joyner e Coyle (2008) descrevem a economia como um dos três pilares do rendimento em resistência, ao lado do VO2max e do limiar de lactato — vê também [os três pilares da performance](/blog/tres-pilares-performance-vo2max-limiar-economia).
 
-A boa notícia é que a economia é treinável. A má é que depende de muitos fatores e que nem todos se mudam da mesma forma. As grandes revisões (Saunders et al., 2004; Barnes & Kilding, 2015) agrupam os determinantes em fatores metabólicos, cardiorrespiratórios, biomecânicos e neuromusculares. Na prática, para quem treina, há seis alavancas que importam.
+A boa notícia é que a economia é treinável. A má é que depende de muitos fatores e que nem todos se mudam da mesma forma. As grandes revisões sobre os fatores que afetam a economia (Saunders et al., 2004; Barnes & Kilding, 2015) mostram que não há uma causa única, e Barnes e Kilding agrupam os determinantes em fatores metabólicos, cardiorrespiratórios, biomecânicos e neuromusculares. Na prática, para quem treina, há seis alavancas que importam.
 
 ## Como se mede a economia
 
@@ -27,7 +27,7 @@ Em laboratório, corres em passadeira a várias velocidades abaixo do limiar e m
 
 ### 1. Fisiologia muscular e metabolismo
 
-A composição das fibras musculares, a densidade mitocondrial e a eficiência com que o músculo usa o oxigénio influenciam o custo energético. As revisões indicam associações com o tipo de fibra, embora os resultados sejam inconsistentes (Barnes & Kilding, 2015). Estas características mudam devagar, com anos de treino aeróbio consistente — uma das razões pelas quais corredores com mais anos de treino tendem a ser mais económicos (Saunders et al., 2004).
+A composição das fibras musculares, a densidade mitocondrial e a eficiência com que o músculo usa o oxigénio influenciam o custo energético. As revisões indicam associações com o tipo de fibra, embora os resultados sejam inconsistentes (Barnes & Kilding, 2015). Estas características tendem a mudar devagar, ao longo de anos de treino aeróbio consistente.
 
 ### 2. Técnica e biomecânica
 
@@ -61,7 +61,7 @@ O calçado altera a economia de forma mensurável. Moore (2016) refere que sapat
 ## Erros comuns
 
 - **Procurar a técnica perfeita copiada de atletas de elite**: não existe um padrão único ideal para todos (Barnes & Kilding, 2015).
-- **Fazer força leve e sem progressão**: os ganhos de economia aparecem sobretudo com cargas pesadas e/ou pliometria, mantidas durante semanas.
+- **Fazer força leve e sem progressão**: os ganhos de economia aparecem com programas estruturados — força pesada, força explosiva e/ou pliometria — mantidos durante semanas (Blagrove et al., 2018).
 - **Interpretar métricas do relógio como «economia»**: são estimativas, não medições de consumo de oxigénio.
 - **Perder peso a qualquer custo**: a restrição energética crónica prejudica a saúde óssea, hormonal e o rendimento.
 

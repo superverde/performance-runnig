@@ -19,11 +19,11 @@ A fadiga mental é um estado de cansaço provocado por um esforço cognitivo pro
 
 ## O que diz a evidência sobre a fadiga mental
 
-O estudo mais citado é o de Marcora, Staiano e Manning (2009). Os participantes realizaram durante 90 minutos uma tarefa informática exigente (um teste de Stroop, que obriga a inibir respostas automáticas) ou viram um documentário sem exigência cognitiva. A seguir, pedalaram a uma intensidade fixa até à exaustão. Quem tinha cansado a cabeça aguentou menos tempo, na ordem dos 15 %, e relatou esforço percebido mais elevado desde o início. As respostas cardíacas, respiratórias e metabólicas, porém, foram semelhantes nos dois grupos.
+O estudo mais citado é o de Marcora, Staiano e Manning (2009). Dezasseis participantes realizaram, em dias diferentes, 90 minutos de uma tarefa informática exigente de atenção e memória de trabalho (a AX-CPT) ou 90 minutos de documentários sem exigência cognitiva. A seguir, pedalaram a 80 % da potência máxima até à exaustão. Depois da tarefa mentalmente cansativa aguentaram menos tempo, na ordem dos 15 %, e relataram esforço percebido mais elevado durante o exercício. O débito cardíaco, o consumo de oxigénio e o lactato durante o exercício, porém, não diferiram de forma significativa entre as duas condições.
 
 Este detalhe é a chave: a fadiga mental não pareceu reduzir a capacidade fisiológica, mas sim aumentar o custo percebido do esforço. O corpo estava pronto; o cérebro achou o mesmo trabalho mais difícil.
 
-Smith e colaboradores (2016) observaram um efeito comparável em futebolistas: depois de uma tarefa mentalmente cansativa, o desempenho físico e técnico em esforços intermitentes piorou. Embora seja outro desporto, sugere que o efeito não se limitaria à bicicleta.
+Smith e colaboradores (2016) observaram um efeito comparável em futebolistas: depois de 30 minutos de uma tarefa de Stroop, a distância percorrida num teste de corrida intermitente (Yo-Yo IR1) diminuiu, com maior esforço percebido e a mesma frequência cardíaca, e a velocidade e a precisão do remate pioraram. Embora seja outro desporto, sugere que o efeito não se limitaria à bicicleta.
 
 ## Um efeito mais frágil do que parecia
 
@@ -59,5 +59,5 @@ A fadiga mental não "gasta" as tuas pernas, mas pode fazer o mesmo esforço par
 2. Smith, M. R., Coutts, A. J., Merlini, M., Deprez, D., Lenoir, M., & Marcora, S. M. (2016). Mental fatigue impairs soccer-specific physical and technical performance. *Medicine & Science in Sports & Exercise*, 48(2), 267-276. https://doi.org/10.1249/MSS.0000000000000762
 3. McCormick, A., Meijen, C., & Marcora, S. (2015). Psychological determinants of whole-body endurance performance. *Sports Medicine*, 45(7), 997-1015. https://doi.org/10.1007/s40279-015-0319-6
 4. Noakes, T. D. (2012). Fatigue is a brain-derived emotion that regulates the exercise behavior to ensure the protection of whole body homeostasis. *Frontiers in Physiology*, 3, 82. https://doi.org/10.3389/fphys.2012.00082
-5. Holgado, D., Sanabria, D., Perales, J. C., & Vadillo, M. A. (2020). Mental fatigue might be not so bad for exercise performance after all: a systematic review and bias-sensitive meta-analysis. *Journal of Cognition*, 3(1), 38.
+5. Holgado, D., Sanabria, D., Perales, J. C., & Vadillo, M. A. (2020). Mental fatigue might be not so bad for exercise performance after all: a systematic review and bias-sensitive meta-analysis. *Journal of Cognition*, 3(1), 38. https://doi.org/10.5334/joc.126
 6. Blanchfield, A. W., Hardy, J., de Morree, H. M., Staiano, W., & Marcora, S. M. (2014). Talking yourself out of exhaustion: the effects of self-talk on endurance performance. *Medicine & Science in Sports & Exercise*, 46(5), 998-1007. https://doi.org/10.1249/MSS.0000000000000184

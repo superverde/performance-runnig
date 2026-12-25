@@ -44,7 +44,7 @@ Para um corredor, a mensagem prática é que sessões contínuas mais longas, ma
 
 O STRRIDE testou diretamente esta questão. Kraus e colegas (2002) distribuíram **111 adultos sedentários com excesso de peso e dislipidemia ligeira a moderada** por um grupo de controlo ou por três grupos de exercício, durante cerca de 8 meses:
 
-| Grupo | Exercício semanal | Intensidade |
+| Grupo | Exercício semanal (equivalente calórico) | Intensidade |
 |---|---|---|
 | Quantidade alta, intensidade alta | ~32 km a correr | 65–80% do VO₂pico |
 | Quantidade baixa, intensidade alta | ~19 km a correr | 65–80% do VO₂pico |
@@ -76,7 +76,7 @@ As recomendações de cardiologia do desporto da Sociedade Europeia de Cardiolog
 - pode reduzir o **LDL** até 5% e deslocar as partículas de LDL pequenas e densas para partículas maiores, de forma dependente da dose;
 - estes efeitos são alcançáveis com **3,5 a 7 horas por semana** de atividade física moderada a vigorosa.
 
-E há uma ressalva essencial: em pessoas com **hipercolesterolemia**, o exercício regular **raramente baixa o LDL para valores normais** ou perto disso, pelo que devem ser seguidas as recomendações de tratamento farmacológico.
+E há uma ressalva essencial: em atletas com **hipercolesterolemia**, o exercício regular **raramente baixa o LDL para valores normais** ou perto disso, pelo que devem ser seguidas as recomendações de tratamento farmacológico.
 
 ## O que isto significa para ti
 

@@ -35,7 +35,7 @@ Os autores observaram ainda que quanto mais o custo energético aumentou, maior 
 
 Vernillo e colaboradores (2016) olharam para a mesma pergunta numa prova muito mais longa: 330 km com 24 000 metros de desnível positivo. Antes e depois, 19 atletas fizeram três ensaios submáximos de cinco minutos em tapete rolante inclinado: marcha a 5 km/h com 20% de inclinação e duas condições de corrida em subida (6 km/h a 15% e 8 km/h a 10%).
 
-Em contramão do que seria de esperar, o custo energético diminuiu depois da prova: cerca de 11,5% na marcha e cerca de 7% nas duas condições de corrida, com redução semelhante da frequência cardíaca. Os autores concluem que, mesmo fatigados, os atletas mantiveram a locomoção em subida e levantam a hipótese de que a repetição prolongada de marcha e corrida em subida possa ter levado a uma melhoria genérica da eficiência mecânica.
+Ao contrário do que seria de esperar, o custo energético diminuiu depois da prova: cerca de 11,5% na marcha e cerca de 7% nas duas condições de corrida, com redução semelhante da frequência cardíaca. Os autores concluem que, mesmo fatigados, os atletas mantiveram a locomoção em subida e levantam a hipótese de que a repetição prolongada de marcha e corrida em subida possa ter levado a uma melhoria genérica da eficiência mecânica.
 
 ## Porque é que os resultados divergem
 

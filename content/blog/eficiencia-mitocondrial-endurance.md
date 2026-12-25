@@ -47,7 +47,7 @@ Se o volume é determinante para o conteúdo mitocondrial (Granata et al., 2018)
 
 ### 2. Intervalos intensos: o estímulo de qualidade
 
-O treino intervalado de alta intensidade é um estímulo potente de biogénese mitocondrial e pode produzir adaptações semelhantes às do treino contínuo com muito menos tempo de exercício, embora não seja um substituto completo do volume (MacInnis & Gibala, 2017). Bishop et al. (2019) sublinham que ainda há controvérsia sobre qual a intensidade «ideal» e que o volume total de treino continua a ser importante. Exemplos práticos:
+O treino intervalado de alta intensidade é um estímulo potente de biogénese mitocondrial e pode produzir aumentos do conteúdo mitocondrial semelhantes aos do treino contínuo moderado com muito menos volume de exercício (MacInnis & Gibala, 2017); os mesmos autores notam, porém, que a interação entre intensidade, duração e frequência ainda está mal estudada. Bishop et al. (2019) sublinham que ainda há controvérsia sobre qual a intensidade «ideal» e que o volume total de treino continua a ser importante. Exemplos práticos:
 
 - 4–6 × 4 min a intensidade alta (perto do ritmo de 3–5 km), com 2–3 min de recuperação a trote;
 - 8–10 × 2 min a ritmo de 3 km, com recuperação igual;
@@ -63,7 +63,7 @@ A adaptação acontece entre sessões. Uma carga excessiva sem recuperação pio
 
 - **Energia suficiente**: défice energético crónico compromete as adaptações e a saúde.
 - **Proteína**: as recomendações para atletas situam-se em cerca de 1,2–2,0 g/kg/dia, ajustadas ao volume de treino (Thomas et al., 2016).
-- **Antioxidantes em altas doses**: num estudo, suplementação com vitamina C reduziu a biogénese mitocondrial induzida pelo treino (Gomez-Cabrera et al., 2008). Prefere obter vitaminas a partir da alimentação.
+- **Antioxidantes em altas doses**: num estudo com ratos e humanos, a suplementação com 1 g/dia de vitamina C reduziu, nos ratos, a expressão dos marcadores de biogénese mitocondrial induzida pelo treino e prejudicou a melhoria da resistência (Gomez-Cabrera et al., 2008). Prefere obter vitaminas a partir da alimentação.
 
 Para aprofundar o lado molecular, lê [biogénese mitocondrial](/blog/mitocondrias-biogenese-treino-aerobio) e [capilarização muscular](/blog/capilarizacao-muscular-treino-endurance) — os capilares são a outra metade da equação, porque levam o oxigénio até às mitocôndrias.
 
@@ -88,4 +88,4 @@ A «eficiência mitocondrial» do corredor é, acima de tudo, capacidade oxidati
 6. Holloszy, J. O., & Coyle, E. F. (1984). Adaptations of skeletal muscle to endurance exercise and their metabolic consequences. *Journal of Applied Physiology*, 56(4), 831–838.
 7. Joyner, M. J., & Coyle, E. F. (2008). Endurance exercise performance: the physiology of champions. *The Journal of Physiology*, 586(1), 35–44. https://doi.org/10.1113/jphysiol.2007.143834
 8. MacInnis, M. J., & Gibala, M. J. (2017). Physiological adaptations to interval training and the role of exercise intensity. *The Journal of Physiology*, 595(9), 2915–2930. https://doi.org/10.1113/JP273196
-9. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
+9. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: Nutrition and Athletic Performance. *Journal of the Academy of Nutrition and Dietetics*, 116(3), 501–528. https://doi.org/10.1016/j.jand.2015.12.006

@@ -8,7 +8,7 @@ keywords: ["lesões em corredores", "joelho do corredor", "incidência de lesõe
 readTime: 5
 faqs:
   - q: "Qual é a lesão mais comum nos corredores?"
-    a: "Depende de quem se estuda. Numa análise de cerca de duas mil consultas numa clínica de medicina desportiva, a síndrome de dor patelofemoral foi a lesão mais frequente. Numa revisão sistemática com corredores de outros contextos, a síndrome de stress tibial medial, a tendinopatia de Aquiles e a fascite plantar surgiram como as principais lesões gerais. O joelho é a região mais referida em várias fontes."
+    a: "Depende de quem se estuda. Numa análise de cerca de duas mil lesões observadas numa clínica de medicina desportiva, a síndrome de dor patelofemoral foi a lesão mais frequente. Numa revisão sistemática com corredores de outros contextos, a síndrome de stress tibial medial, a tendinopatia de Aquiles e a fascite plantar surgiram como as principais lesões gerais. O joelho é a região mais referida em várias fontes."
   - q: "Correr mais quilómetros por semana aumenta sempre o risco de lesão?"
     a: "Uma revisão sistemática encontrou evidência forte de que uma distância semanal elevada em homens é fator de risco, mas também reportou que o aumento da distância semanal surgiu associado a menos lesões no joelho. Estes resultados são observacionais e devem ser lidos com cautela. O mais prudente é aumentar a carga de forma gradual."
   - q: "Se já tive uma lesão, tenho mais risco de voltar a lesionar-me?"
@@ -25,7 +25,7 @@ Uma variação tão grande não significa que alguns estudos estejam errados. Os
 
 ## As lesões mais comuns numa clínica de medicina desportiva
 
-Taunton e colaboradores (2002) analisaram, de forma retrospetiva, 2002 pessoas com lesões relacionadas com a corrida observadas numa clínica de medicina desportiva ao longo de dois anos; 54% eram mulheres. A lesão mais frequente foi a síndrome de dor patelofemoral, seguida da síndrome da banda iliotibial, da fascite plantar, das lesões do menisco e da síndrome de stress tibial. O joelho foi a região mais afetada.
+Taunton e colaboradores (2002) analisaram, de forma retrospetiva, 2002 lesões relacionadas com a corrida registadas numa clínica de medicina desportiva ao longo de dois anos; 54% dos doentes eram mulheres. A lesão mais frequente foi a síndrome de dor patelofemoral, seguida da síndrome da banda iliotibial, da fascite plantar, das lesões do menisco e da síndrome de stress tibial. Três destas cinco lesões são do joelho.
 
 Este tipo de dados é útil, mas tem um viés evidente: só entram pessoas que procuraram uma clínica. Quem tem uma queixa ligeira que passa sozinha, ou que consulta o médico de família ou o fisioterapeuta, fica de fora.
 
@@ -50,7 +50,7 @@ Na revisão de van Gent e colaboradores (2007), havia evidência forte de que um
 
 Taunton e colaboradores (2002) reportaram associações específicas, que valem como pistas e não como prova de causa:
 
-- ter menos de 34 anos associou-se à síndrome patelofemoral nos dois sexos;
+- ter menos de 34 anos associou-se à síndrome patelofemoral nos dois sexos e, nos homens, também à síndrome da banda iliotibial, à tendinopatia rotuliana e à síndrome de stress tibial;
 - ter menos de 8,5 anos de atividade associou-se à síndrome de stress tibial nos dois sexos;
 - as mulheres com índice de massa corporal inferior a 21 kg/m² tiveram maior risco de fraturas de stress da tíbia e de lesões da coluna.
 
@@ -74,5 +74,5 @@ Não há uma lista única de lesões mais comuns nos corredores, mas o padrão r
 ## Referências Científicas
 
 1. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners: a systematic review. *British Journal of Sports Medicine*, 41(8), 469-480. https://doi.org/10.1136/bjsm.2006.033548
-2. Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? *Sports Medicine*, 42(10), 891-905. https://doi.org/10.1007/BF03262301
+2. Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? *Sports Medicine*, 42, 891-905. https://doi.org/10.1007/BF03262301
 3. Taunton, J. E., Ryan, M. B., Clement, D. B., McKenzie, D. C., Lloyd-Smith, D. R., & Zumbo, B. D. (2002). A retrospective case-control analysis of 2002 running injuries. *British Journal of Sports Medicine*, 36(2), 95-101. https://doi.org/10.1136/bjsm.36.2.95

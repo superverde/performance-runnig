@@ -2,7 +2,7 @@
 title: "Corrida e Imunidade: Infeções Respiratórias no Inverno"
 date: '2026-12-04'
 category: "Recuperação"
-excerpt: "O exercício moderado associa-se a menos infeções respiratórias, mas cargas muito altas pedem cuidado. Vê o que diz a ciência e como gerir o treino no inverno."
+excerpt: "O exercício moderado associa-se a menos infeções respiratórias, mas cargas altas pedem cuidado. Vê o que diz a ciência e como gerir o treino no inverno."
 keyword: "corrida e imunidade"
 keywords: ["infeções respiratórias corredores", "treinar no inverno", "sistema imunitário e exercício", "constipação e treino"]
 readTime: 3
@@ -45,7 +45,7 @@ Nieman e Wentz referem que ingerir cerca de 30 a 60 g de hidratos de carbono por
 
 ## No teu inverno
 
-Estas são sugestões práticas minhas:
+Sugestões práticas, que decorrem do bom senso e dos princípios acima e não de ensaios específicos:
 
 - **Não compenses de uma vez** os treinos perdidos por doença. Retoma com corrida fácil.
 - **Protege o sono**, sobretudo nas semanas de maior carga. Vê [higiene do sono para corredores](/blog/higiene-do-sono-corredores-recomendacoes).

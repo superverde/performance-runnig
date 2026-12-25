@@ -29,7 +29,7 @@ Pela geometria, numa superfície inclinada para o lado, a perna que apoia na par
 
 A investigação específica sobre corrida em inclinação lateral é escassa, mas os dois estudos mais diretos apontam no mesmo sentido.
 
-**Willwacher et al. (2013)** puseram 19 corredores a correr a 3,5 m/s sobre uma pista de testes que podia ser inclinada lateralmente a 3° e 6°, com plataforma de forças e captura de movimento 3D. Encontraram:
+**Willwacher et al. (2013)** puseram 19 corredores do sexo masculino a correr a 3,5 m/s sobre uma pista de testes que podia ser inclinada lateralmente a 3° e 6°, com plataforma de forças e captura de movimento 3D. Encontraram:
 
 - deslocamento do ponto de aplicação da força de cerca de 1 a 1,5 cm para o bordo externo ou interno do pé, consoante o sentido da inclinação;
 - os maiores efeitos no plano frontal, no tornozelo, joelho e anca;
@@ -42,7 +42,7 @@ Os autores sugerem que a inclinação lateral seja tida em conta na escolha da s
 
 - **sem alteração do consumo de oxigénio, da frequência cardíaca ou da ventilação** — o camber não tornou a corrida menos económica a esta velocidade;
 - **mais tempo de contacto com o solo e menos tempo de voo** a 2,29° e a 6°;
-- **assimetria no retropé**: o ângulo do retropé aumentou na perna de cima e diminuiu na perna de baixo, com diferenças entre pernas a partir de 2,29°;
+- **assimetria no retropé**: o ângulo do retropé aumentou na perna de cima (a 2,29° e a 6°) e diminuiu na perna de baixo (a 6°);
 - **mais flexão do joelho no contacto** na perna de cima a 6°;
 - **sem alterações na ativação** dos músculos vasto lateral, bicípite femoral, gémeo e tibial anterior.
 

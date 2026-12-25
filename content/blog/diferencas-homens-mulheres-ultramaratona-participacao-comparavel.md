@@ -57,4 +57,4 @@ Comparar homens e mulheres só faz sentido com participações semelhantes, e ne
 
 ## Referências Científicas
 
-1. Tiller, N. B., & Illidi, C. R. (2024). Sex differences in ultramarathon performance in races with comparable numbers of males and females. *Applied Physiology, Nutrition, and Metabolism*, 49(8). PMID: 38684111.
+1. Tiller, N. B., & Illidi, C. R. (2024). Sex differences in ultramarathon performance in races with comparable numbers of males and females. *Applied Physiology, Nutrition, and Metabolism*. PMID: 38684111.

@@ -27,7 +27,7 @@ Num dos estudos de referência sobre o tema, Gottschall e Kram (2005) puseram de
 
 ### Passada diferente
 
-A revisão de Vernillo et al. (2017) descreve o padrão típico da descida: fase aérea mais longa, frequência de passos mais baixa, menos tempo em contacto com o solo e tendência para aterrar com o calcanhar. Mecanicamente, a descida é dominada pela absorção de energia — os músculos trabalham mais a travar do que a propulsionar.
+A revisão de Vernillo et al. (2017) descreve o padrão típico da descida: fase aérea mais longa, frequência de passos mais baixa, menor fração de cada ciclo em contacto com o solo e tendência para aterrar com o calcanhar. Mecanicamente, a descida é dominada pela absorção de energia — os músculos trabalham mais a travar do que a propulsionar.
 
 ### O custo energético não é linear
 
@@ -65,7 +65,7 @@ O treino de força melhora a economia de corrida e o desempenho em corredores de
 - **Afundos e agachamento búlgaro**, com descida controlada.
 - **Extensões nórdicas invertidas** ou exercícios equivalentes para quadríceps, se já tiveres base.
 
-Bontemps et al. (2020) referem estudos em que um pré-condicionamento excêntrico ou isométrico de duas semanas reduziu o dano provocado por uma sessão posterior de descida. Para um plano completo, vê [força específica para trail](/blog/forca-especifica-trail-running).
+Bontemps et al. (2020) referem estudos em que um pré-condicionamento com contrações excêntricas (duas semanas antes) ou isométricas máximas (dois dias antes) dos extensores do joelho reduziu o dano provocado por uma sessão posterior de descida. Para um plano completo, vê [força específica para trail](/blog/forca-especifica-trail-running).
 
 ## Técnica: o que fazer na descida
 
