@@ -1,6 +1,6 @@
 ---
 title: "Nike Alphafly 3: Para Quem É e Quando a Usar"
-date: 'PENDENTE'
+date: '2026-12-25'
 category: "Equipamento"
 excerpt: "A Nike Alphafly 3 junta placa de carbono e unidades Air Zoom para a meia e a maratona. Vê para quem compensa, a que ritmos e como a testar antes da prova."
 seoTitle: "Nike Alphafly 3: Para Quem É e Quando a Usar"

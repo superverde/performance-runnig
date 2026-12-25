@@ -1,6 +1,6 @@
 ---
 title: "Menopausa e Corrida: O Que a Ciência Diz Sobre Exercício e Saúde Óssea"
-date: 'PENDENTE'
+date: '2026-12-25'
 category: "Fisiologia"
 excerpt: "Depois da menopausa, o osso pede estímulo. Vê o que mostram as meta-análises sobre exercício e densidade óssea e como incluir a corrida e a força no treino."
 seoTitle: "Menopausa e Corrida: Exercício e Saúde Óssea"
