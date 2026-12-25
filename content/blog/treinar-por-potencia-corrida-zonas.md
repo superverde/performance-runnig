@@ -10,7 +10,7 @@ faqs:
   - q: "Como defino as minhas zonas de potência na corrida?"
     a: "Começa por estimar a tua potência crítica (ou limiar) com esforços máximos de duração diferente, por exemplo 3 e 12 minutos, ou com os dados acumulados de provas e treinos duros. As zonas são depois definidas em percentagem desse valor. Não uses um sprint de 30 segundos como referência para zonas aeróbias."
   - q: "Como funcionam as zonas no Stryd?"
-    a: "O Stryd estima automaticamente a potência crítica a partir de cerca de 90 dias de corridas, sobretudo esforços máximos de várias durações, e divide o treino em cinco zonas: Easy, Moderate, Threshold, Interval e Repetition. As duas últimas ficam acima da potência crítica."
+    a: "O Stryd pode estimar automaticamente a potência crítica a partir dos últimos três meses de corridas, desde que incluam esforços rápidos de várias durações, e divide o treino em cinco zonas: Easy, Moderate, Threshold, Interval e Repetition. As duas últimas ficam acima da potência crítica."
   - q: "A potência substitui a frequência cardíaca e o ritmo?"
     a: "Não. A potência reage de imediato às mudanças de esforço e é útil em subidas e com vento, mas é uma estimativa feita por algoritmos e não mede diretamente o custo metabólico. Usa-a em conjunto com o ritmo, a frequência cardíaca e a perceção de esforço."
 ---
@@ -43,12 +43,12 @@ As zonas de treino aeróbio devem ancorar num marcador de limiar, não na potên
 
 Formas práticas de a estimar:
 
-- **Automaticamente**: o Stryd usa cerca de 90 dias de corridas e recomenda incluir esforços máximos de várias durações (por exemplo, 3–5 min, 10–20 min e 40–60 min para quem prepara meia maratona ou maratona).
+- **Automaticamente**: o Stryd analisa os últimos três meses de corridas (com um mínimo de 12 corridas, pelo menos uma com mais de 50 minutos) e recomenda incluir regularmente esforços curtos de 10–30 s, corridas rápidas de 10–20 min e, ocasionalmente, esforços de 3–5 min, além de corridas longas e fáceis.
 - **Com testes**: dois ou mais esforços máximos de duração diferente (por exemplo, 3 e 12 minutos) num percurso plano, com recuperação completa entre eles — a relação potência–tempo permite estimar a CP.
 
 ### 2. Divide em zonas
 
-O Stryd define cinco zonas em percentagem da CP: **Easy, Moderate, Threshold** (abaixo da CP) e **Interval, Repetition** (acima). No exemplo do fabricante, para uma CP de 245 W, a zona Easy vai de 159 a 196 W, ou seja, cerca de 65–80% da CP. Se usas outra plataforma, segue as percentagens do teu próprio sistema — não mistures modelos.
+O Stryd define cinco zonas em percentagem da CP: **Easy, Moderate, Threshold** (abaixo da CP) e **Interval, Repetition** (acima). Num exemplo de uma plataforma parceira, para uma CP de 252 W, a zona 1 vai de 164 a 202 W, ou seja, cerca de 65–80% da CP. Se usas outra plataforma, segue as percentagens do teu próprio sistema — não mistures modelos.
 
 Uma forma simples de traduzir isto para o treino:
 
@@ -79,8 +79,9 @@ Para mais contexto sobre a métrica, lê [running power: a métrica que vai subs
 
 ## Fontes
 
-- Stryd — Critical Power: https://intercom.help/stryd/en/articles/6879345-critical-power
+- Stryd — Introducing Auto-Calculated Critical Power: https://blog.stryd.com/2019/07/09/introducing-auto-calculated-critical-power/
 - Stryd — Train in Your Zones: https://blog.stryd.com/2021/08/04/train-in-your-zones/
+- Paceheads — Stryd Power Zones: https://help.paceheads.com/hc/de/articles/360018779877-Stryd-Power-Zones
 - Garmin — Manual do Forerunner 265, secção «Running Power»: https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-US/GUID-D74FC870-3A94-4376-81D5-C9484545EAD9.html
 
 ## Referências Científicas

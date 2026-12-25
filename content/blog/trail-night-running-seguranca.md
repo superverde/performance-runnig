@@ -6,45 +6,92 @@ excerpt: "Correr trail à noite é mais do que levar um frontal. Vê o equipamen
 seoTitle: "Trail Noturno: Segurança, Equipamento e Preparação"
 keyword: "trail noturno"
 keywords: ["night running", "correr à noite em trail", "frontal trail"]
-readTime: 4
+readTime: 6
+faqs:
+  - q: "Quantos lúmenes deve ter um frontal para trail noturno?"
+    a: "Não há um valor único validado pela ciência, porque depende do terreno, da velocidade e do nevoeiro. Como referência, o regulamento do Andorra by UTMB recomenda 200 lúmenes ou mais para o frontal principal. Mais importante do que o máximo é a autonomia no modo que vais usar de facto."
+  - q: "É seguro correr sozinho em trail à noite?"
+    a: "Aumenta o risco, porque qualquer queda ou desorientação demora mais a ser resolvida. Se o fizeres, escolhe um percurso que conheças, deixa o plano e a hora prevista de regresso a alguém, leva o telemóvel carregado, apito, manta térmica e uma camada de abrigo."
+  - q: "Como me preparo para a noite de um ultra trail?"
+    a: "Treina à noite antes da prova, com o mesmo frontal e a mesma mochila. Chega à noite bem alimentado e hidratado, abranda nas descidas técnicas e conta com a sonolência: a privação de sono reduz o tempo de reação e as funções executivas."
 ---
 
-## Night Running em Trail: Segurança, Equipamento e Preparação Mental
+Correr em trail à noite muda quase tudo: o terreno parece diferente, as distâncias enganam, a temperatura desce e o cansaço pesa mais. Para quem prepara um ultra, a noite é inevitável; para quem treina depois do trabalho no inverno, é muitas vezes a única opção. A boa notícia é que se treina, como as subidas ou as descidas. Este guia junta o que a evidência e os regulamentos de prova dizem sobre segurança, equipamento e preparação mental.
 
-Ao contrário do que muitos pensam, a corrida à noite não é apenas uma questão de iluminação. Além de proporcionar uma experiência desportiva única, a Night Running também apresenta desafios específicos que devem ser considerados para garantir a segurança e o sucesso do atleta. No contexto do trail running, a corrida à noite pode ser ainda mais desafiadora devido ao terreno acidentado e às condições climáticas variáveis. Neste artigo, vamos explorar a base científica e a aplicação prática da Night Running em trail, destacando os equipamentos e estratégias necessários para superar os desafios desta modalidade.
+## O que muda quando corres às escuras
 
-Ao contrário do que muitos pensam, a luz é apenas uma das variáveis importantes a considerar quando se trata de Night Running. A visão humana é limitada à faixa de visão que está entre os 10 e os 90 graus em relação à linha reta. À medida que a velocidade aumenta, a faixa de visão diminui, tornando mais difícil detectar obstáculos e outros corredores. Além disso, a iluminação inadequada pode causar uma redução da velocidade de reação, tornando mais difícil evitar acidentes. Portanto, é fundamental escolher equipamentos de iluminação que sejam adequados para a velocidade e o tipo de terreno.
+### A visão
 
-## Base Científica
+Com pouca luz, a visão perde contraste, cor e perceção de profundidade, e o campo útil reduz-se ao feixe do frontal. Um frontal na testa ilumina de frente e «achata» o terreno: as pedras e os buracos fazem pouca sombra e parecem menos salientes do que são. Por isso, muitos corredores combinam o frontal com uma luz de mão ou de cintura, mais baixa, que cria sombras e realça o relevo.
 
-A corrida à noite apresenta uma série de desafios específicos que devem ser considerados para garantir a segurança e o sucesso do atleta. A visão humana é limitada à faixa de visão que está entre os 10 e os 90 graus em relação à linha reta, tornando mais difícil detectar obstáculos e outros corredores. Além disso, a iluminação inadequada pode causar uma redução da velocidade de reação, tornando mais difícil evitar acidentes. A literatura científica destaca a importância da iluminação adequada para a corrida à noite, mostrando que a luz intensa pode reduzir a frequência de acidentes e melhorar a performance desportiva (Millet et al., 2011).
+Na prática, isto significa que lês o terreno mais tarde e com menos detalhe. A compensação é simples: abrandar, sobretudo nas descidas técnicas, encurtar a passada e levantar mais os pés.
 
-Outro fator importante a considerar é a temperatura corporal. Ao correr à noite, o corpo tende a perder calor mais rapidamente devido à ausência da radiação solar. Isso pode levar a uma redução da capacidade física e aumentar o risco de lesões. A literatura científica destaca a importância de manter a temperatura corporal dentro de um intervalo seguro para evitar lesões e melhorar a performance desportiva (Vernillo et al., 2017).
+### O frio
 
-## Aplicação Prática
+Sem radiação solar, a temperatura do ar desce e, na montanha, pode descer muito. O risco de hipotermia aumenta com a chuva, o vento, a roupa molhada de suor e a fadiga, que reduz a produção de calor quando o ritmo cai. O consenso do American College of Sports Medicine sobre lesões pelo frio dá destaque à roupa por camadas e à proteção contra o vento e a humidade (Castellani et al., 2006). Na prática, a fase mais crítica é quando a intensidade baixa, por exemplo ao caminhar numa subida longa ou numa paragem prolongada.
 
-Ao considerar a base científica da Night Running, podemos aplicar as seguintes estratégias para garantir a segurança e o sucesso do atleta:
+### O sono e a atenção
 
-* **Escolhe equipamentos de iluminação adequados**: Escolhe uma lâmpada de LED com uma intensidade de iluminação de pelo menos 300 lux e uma faixa de visão de pelo menos 120 graus.
-* **Ajusta a velocidade**: Ajusta a velocidade de acordo com as condições climáticas e o terreno. Correr a velocidade certa pode ajudar a evitar acidentes e melhorar a performance desportiva.
-* **Manter a temperatura corporal**: Mantém a temperatura corporal dentro de um intervalo seguro para evitar lesões e melhorar a performance desportiva.
-* **Prepare-se mentalmente**: Prepare-se mentalmente para a corrida à noite, lembrando-se de manter a calma e a atenção.
+Num ultra, a noite soma-se a muitas horas de esforço. Num estudo na Suffolk Back Yard Ultra, com 11 corredores que correram pelo menos 16 horas sem dormir, o tempo de reação e as funções executivas pioraram depois da prova. Oito dos 15 corredores inscritos relataram eventos adversos, incluindo quedas, alucinações e perda de coordenação (Benchetrit et al., 2024). A amostra era pequena, mas o padrão é claro: a sonolência tira atenção precisamente quando o terreno a exige.
 
-## Erros Comuns
+## Equipamento essencial
 
-Ao praticar a Night Running, é comum cometer erros que podem comprometer a segurança e o sucesso do atleta. Algumas das principais armadilhas incluem:
+### Iluminação
 
-* **Ajusta de velocidade inadequado**: Ajustar a velocidade de acordo com as condições climáticas e o terreno é fundamental para evitar acidentes e melhorar a performance desportiva.
-* **Iluminação inadequada**: Escolher equipamentos de iluminação inadequados pode causar uma redução da velocidade de reação, tornando mais difícil evitar acidentes.
-* **Falta de preparação mental**: Falta de preparação mental pode levar a uma redução da capacidade física e aumentar o risco de lesões.
+- **Frontal principal** com autonomia suficiente para toda a noite no modo que vais realmente usar. Os valores de lúmenes anunciados no modo máximo raramente se mantêm durante horas.
+- **Segunda fonte de luz** e baterias de reserva. O regulamento do Andorra by UTMB, por exemplo, exige dois frontais funcionais com pilhas ou baterias suplentes para cada um e recomenda 200 lúmenes ou mais para o principal.
+- **Luz de mão ou de cintura**, opcional, para criar sombras e ver melhor o relevo.
 
-## Protocolo/Conclusão
+Para escolher um modelo, vê o nosso guia de [frontais e lanternas para trail noturno](/blog/frontais-lanternas-trail-noturno-guia-compra).
 
-Ao considerar a base científica e a aplicação prática da Night Running, é fundamental lembrar que a segurança e o sucesso do atleta dependem de uma combinação de fatores, incluindo a escolha de equipamentos de iluminação adequados, ajuste de velocidade, manutenção da temperatura corporal e preparação mental. Ao seguir essas estratégias e evitar os erros comuns, os atletas podem superar os desafios da Night Running e alcançar seus objetivos desportivos.
+### Segurança e abrigo
+
+- Telemóvel carregado, com os números de emergência guardados. Em prova, o mesmo regulamento obriga a manter o telemóvel ligado e contactável.
+- Apito e manta térmica (ou saco de sobrevivência). Lê o nosso artigo sobre [mantas térmicas e kit de segurança](/blog/mantas-termicas-emergencia-kit-seguranca-trail).
+- Casaco impermeável e uma camada térmica extra, mesmo que o fim da tarde esteja ameno.
+- Elementos refletores, sobretudo se o percurso cruzar estradas.
+- Água e comida para mais tempo do que o previsto: à noite, tudo demora mais.
+
+A lista completa para provas está no nosso [checklist de material obrigatório para ultra trail](/blog/equipamento-obrigatorio-ultra-trail-checklist).
+
+## Regras de segurança nos treinos
+
+1. **Começa num percurso que conheças** de dia. A primeira noite não é altura para explorar trilhos novos.
+2. **Deixa o plano a alguém**: percurso, hora de saída e hora prevista de regresso.
+3. **Vai acompanhado**, pelo menos nas primeiras vezes e em terreno de montanha.
+4. **Leva a navegação preparada**: o track no relógio ou no telemóvel e, em montanha, mapa. À noite, as marcações e os cruzamentos veem-se pior. Vê o guia de [navegação com mapa e bússola](/blog/navigacao-trail-mapa-compasso).
+5. **Consulta a meteorologia** e define um ponto de retorno se as condições piorarem, sobretudo com nevoeiro, que reflete a luz do frontal e reduz muito a visibilidade.
+6. **Ajusta o ritmo pelo terreno, não pelo relógio**: o mesmo percurso à noite vai ser mais lento, e isso é normal.
+
+## Preparação mental
+
+A noite amplifica a perceção de esforço, o medo de cair e a solidão. Algumas estratégias úteis:
+
+- **Exposição progressiva**: começa com treinos curtos ao anoitecer e vai alargando a duração e a dificuldade técnica.
+- **Foco no próximo troço**: com a visão limitada ao feixe da luz, divide a noite em segmentos (até ao próximo abastecimento, ao próximo cume).
+- **Rotinas automáticas**: comer e beber a horas fixas, verificar a bateria do frontal em cada abastecimento, vestir a camada extra antes de ter frio.
+- **Contar com a sonolência**: em ultras longos, planeia o sono antes da prova e conhece os sinais de alerta (micro-sonos, tropeções repetidos, confusão). Uma sesta curta num posto de abastecimento pode ser mais segura do que continuar. Lê também [dormir num ultra e privação de sono](/blog/dormir-em-ultra-privacao-sono).
+
+Para mais estratégias psicológicas, vê o artigo sobre [preparação mental para ultra trail](/blog/preparacao-mental-para-ultra-trail-do-medo-ao-flow-state).
+
+## Erros comuns
+
+- **Testar o frontal só no dia da prova**: o ajuste à cabeça, o peso, o modo de iluminação e a autonomia devem ser conhecidos.
+- **Confiar numa única fonte de luz**: uma bateria que falha a meio de uma descida técnica é um problema sério.
+- **Vestir pouco**: a temperatura cai e o ritmo também; o calor gerado diminui.
+- **Manter o ritmo do dia nas descidas**: a leitura do terreno é mais lenta e as quedas ficam mais prováveis.
+- **Deixar de comer e beber**: à noite, a vontade diminui e é fácil esquecer.
+
+## Conclusão
+
+Correr trail à noite é uma competência específica. Treina-a com exposição progressiva, equipamento testado e redundância na iluminação, protege-te do frio e respeita a fadiga e o sono. Se preparas um ultra, inclui várias sessões noturnas no teu plano: na prova, a noite deixa de ser uma surpresa e passa a ser só mais uma parte do percurso. Para riscos e benefícios de correr à noite em geral, lê [correr à noite: benefícios e riscos](/blog/corrida-noite-beneficios-riscos).
+
+## Fontes
+
+- Andorra by UTMB — Mandatory equipment 2024, Trail 80K: https://res.cloudinary.com/utmb-world/image/upload/v1714834336/andorra/MANDATORY%20GEAR/ENG/Mandatory_equipment_2024_ENG_Trail80_K_2688e174f0.pdf.pdf
 
 ## Referências Científicas
 
-1. Millet, G. Y., Tomazin, K., Verges, S., et al. (2011). Neuromuscular consequences of an extreme mountain ultra-marathon. PLoS ONE, 6(2), e17059. https://doi.org/10.1371/journal.pone.0017059
-2. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J. B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. Sports Medicine, 47(4), 615-629. https://doi.org/10.1007/s40279-016-0605-y
-3. Scheer, V., Basset, P., Giovanelli, N., Vernillo, G., Millet, G. P., & Costa, R. J. S. (2020). Defining off-road running: a position statement. Sports Medicine, 50(3), 1-13. https://doi.org/10.1007/s40279-019-01237-0
-4. Balducci, P., Clémençon, M., Trama, R., Blache, Y., & Hautier, C. (2017). Performance factors in a mountain ultramarathon. International Journal of Sports Medicine, 38(11), 819-825. https://doi.org/10.1055/s-0043-112339
+Benchetrit, S., Badariotti, J. I., Corbett, J., & Costello, J. T. (2024). The effects of sleep deprivation and extreme exertion on cognitive performance at the world-record breaking Suffolk Back Yard Ultra-marathon. *PLoS ONE*, 19(3), e0299475. https://doi.org/10.1371/journal.pone.0299475
+
+Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: Prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029. https://doi.org/10.1249/01.mss.0000241641.75101.64

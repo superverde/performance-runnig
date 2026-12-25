@@ -3,7 +3,7 @@ title: "Suplementos de Magnésio para Cãibras: Vale a Pena e Como Decidir"
 date: '2026-10-01'
 category: "Nutrição"
 excerpt: "Os suplementos de magnésio previnem cãibras? Vê o que se sabe, que efeitos adversos esperar e o que verificar antes de comprar qualquer suplemento."
-readTime: 6
+readTime: 5
 keyword: "suplementos de magnésio"
 keywords: ["magnésio para cãibras", "tomar magnésio", "efeitos adversos do magnésio", "suplementação desportiva"]
 faqs:

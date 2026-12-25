@@ -6,61 +6,89 @@ keywords: ["subir em trail", "descer em trail", "fisiologia do trail"]
 date: '2025-06-27'
 category: Trail Running
 readTime: 5
+faqs:
+  - q: "Quando devo caminhar em vez de correr numa subida?"
+    a: "Em subidas muito íngremes, caminhar rápido é muitas vezes mais económico do que correr. No estudo de Giovanelli et al. (2016), à mesma velocidade vertical, caminhar gastou menos energia do que correr em todas as inclinações entre cerca de 16 e 39 graus. Na prática, se não consegues manter a corrida sem subir muito o esforço, caminha com passada ativa."
+  - q: "Os bastões ajudam a subir?"
+    a: "Ajudam pouco na energia, mas ajudam na perceção de esforço. Em Giovanelli et al. (2019), a marcha com bastões em subidas muito íngremes reduziu o custo energético em cerca de 2 a 3% e baixou o esforço percebido, o que pode atrasar a fadiga em provas longas."
+  - q: "Porque é que as descidas deixam as pernas tão doridas?"
+    a: "Porque em descida os quadricípites trabalham sobretudo em contração excêntrica, travando o corpo enquanto alongam. Este tipo de trabalho provoca mais dano muscular e dores tardias do que a subida, e é por isso que as descidas precisam de ser treinadas de forma progressiva."
 ---
 
-Num trail de montanha, a corrida em plano é muitas vezes a parte mais fácil. As subidas destroem a capacidade aeróbica. As descidas destroem os músculos. Perceber a fisiologia de cada uma muda completamente a abordagem ao treino e à prova.
+Num trail de montanha, a corrida em plano é muitas vezes a parte mais fácil. As subidas puxam pelo sistema cardiovascular e pela força. As descidas castigam os músculos. Perceber a fisiologia de cada uma muda a forma como treinas e como geres a prova.
 
-## A fisiologia da subida: o problema aeróbico
+## A fisiologia da subida
 
-Um estudo publicado no *PMC* analisou o custo energético da corrida em plano, subida e descida em corredores de trail treinados. A conclusão: a subida eleva os níveis de lactato muito acima dos valores em plano ao mesmo pace percebido.
+Na revisão de Vernillo et al. (2017), o custo energético da corrida aumenta de forma linear com a inclinação. Em subida, a passada torna-se mais curta e mais frequente, o tempo de voo diminui, o pé tende a apoiar mais à frente e a potência exigida às articulações aumenta, sobretudo à anca.
 
-Em termos práticos, isto significa que a subida **pode levar-te muito rapidamente acima do limiar anaeróbico** sem perceberes — e pagar-se depois.
-
-**O erro mais comum em subida**: ir demasiado rápido cedo. Ao tentar "correr" subidas íngremes no mesmo esforço cardiovascular da descida, muitos corredores acumulam dívida de lactato que compromete o restante da prova.
+A consequência prática é simples: numa subida, o mesmo ritmo «percebido» pode levar-te muito depressa para intensidades que não consegues manter. Se sobes acima do teu limiar no início da prova, pagas mais tarde.
 
 ## Correr ou caminhar as subidas?
 
-A investigação sobre ultratrail mostra que, acima de certo declive (tipicamente >20-25%), **caminhar rápido é mais eficiente do que correr**. O custo energético da corrida em declive acentuado supera o benefício do tempo ganho.
+A partir de certa inclinação, correr deixa de compensar. No estudo de Giovanelli et al. (2016), à mesma velocidade vertical, **caminhar foi mais económico do que correr em todas as inclinações entre cerca de 16° e 39°**; a 30°, o custo foi cerca de 9% menor a caminhar. Ortiz et al. (2017) confirmaram que, a 30°, caminhar foi mais económico às velocidades mais lentas, e que a diferença desaparecia à medida que a velocidade aumentava.
 
-Os corredores de elite em ultratrails usam esta estratégia conscientemente: caminham as subidas muito íngremes com passadas largas e ritmo cardíaco controlado, conservam energia para correr as partes mais planas e as descidas.
+Na prática, nas subidas íngremes e longas de um trail, a marcha rápida é muitas vezes a estratégia mais eficiente. Mais detalhe em [caminhada estratégica em subida](/blog/caminhada-estrategica-subida-trail) e [custo energético da corrida e da caminhada](/blog/custo-energetico-corrida-vs-caminhada).
 
-**Regra prática**: se precisas de inclinar muito o tronco para a frente e não consegues manter um ritmo cardiovascular confortável, caminha. Não há vergonha — é a estratégia certa.
+**Regra prática**: se precisas de inclinar muito o tronco e o esforço sobe sem que consigas manter a corrida, caminha. Não é desistir, é gerir energia.
 
 ## Técnica de subida eficiente
 
-- **Encurta a passada**: passadas mais curtas e frequentes são mais eficientes em subida do que passadas longas
-- **Inclina o tronco para a frente**: 5-10 graus, não exageradamente
-- **Usa os braços**: cotovelos a 90 graus, movimentos ativos para cima ajudam na propulsão
-- **Olha para baixo** (2-3 metros à frente): permite escolher a linha mais eficiente
-- **Bastões**: em subidas muito longas, reduzem significativamente o esforço dos membros inferiores
+- **Encurta a passada** e mantém uma cadência alta e regular.
+- **Inclina o corpo a partir dos tornozelos**, e não só da cintura, para manter a anca por baixo do tronco.
+- **Usa os braços** de forma ativa; em marcha muito íngreme, empurrar as coxas com as mãos ajuda.
+- **Olha alguns metros à frente** para escolher a linha mais regular.
+- **Bastões**: em Giovanelli et al. (2019), a marcha com bastões em subidas muito íngremes reduziu o custo energético em cerca de 2 a 3% e baixou o esforço percebido. A poupança é pequena, mas em provas longas pode atrasar a fadiga. Vê [bastões de trail: quando usar](/blog/bastoes-trail-running-quando-usar-quais-escolher).
 
-## A fisiologia da descida: o problema muscular
+## A fisiologia da descida
 
-As descidas são contração muscular **excêntrica** intensa — os músculos do quadricípite trabalham enquanto se alongam para controlar a velocidade e o impacto. Este tipo de trabalho causa muito mais dano muscular do que a contração concêntrica (como em subida).
+Em descida, os músculos dissipam energia: os quadricípites e os gémeos trabalham sobretudo em **contração excêntrica**, travando o corpo enquanto alongam. Vernillo et al. (2017) descrevem passadas com mais tempo de voo, menor frequência e apoio mais atrás no pé.
 
-É por isso que as dores musculares após um trail (DOMS) são muito mais intensas nas coxas do que nas barrigas das pernas — e que a descida compromete a performance nos quilómetros seguintes.
+Do ponto de vista energético, a descida é mais barata. No estudo de Minetti et al. (2002), o custo da corrida foi mínimo perto dos −20% de inclinação e voltou a subir em descidas mais íngremes. Mas o custo muscular é outro: o trabalho excêntrico provoca mais dano muscular e mais dores tardias do que o trabalho concêntrico da subida. É por isso que, depois de um trail com muito desnível negativo, as coxas doem mais do que os gémeos, e que as descidas comprometem o rendimento nos quilómetros seguintes.
 
 ## Técnica de descida eficiente e segura
 
-- **Cadência alta**: mais passos curtos, menos impacto por passada
-- **Pé ativo**: aterragem com o antepé ou médio-pé, não com o calcanhar
-- **Joelhos ligeiramente fletidos**: nunca desces com joelhos bloqueados
-- **Centro de gravidade baixo**: abaixa ligeiramente o centro de massa para melhor controlo
-- **Olha para longe**: 5-10 metros à frente para antecipar o terreno
-- **Braços afastados do corpo**: para equilíbrio em terreno irregular
+- **Passos curtos e rápidos**: reduzem a carga por passada e dão-te mais pontos de correção.
+- **Joelhos ligeiramente fletidos**: nunca desças com as pernas bloqueadas.
+- **Tronco ligeiramente à frente, não para trás**: travar com o corpo inclinado para trás aumenta o impacto e o risco de escorregar.
+- **Olha à frente**, a alguns metros, para antecipar o terreno e escolher os apoios.
+- **Braços afastados do corpo** para equilíbrio em terreno irregular.
+- **Ajusta a velocidade ao terreno**: em pedra solta ou molhada, prioriza o controlo.
 
-## Treino específico para descidas
+Mais detalhe em [descidas em trail: técnica, medo e prevenção de lesões](/blog/descidas-em-trail-tecnica-medo-e-prevencao-de-lesoes).
 
-A maioria dos corredores treina muito menos descidas do que subidas. É um erro — a capacidade de descer bem é altamente específica e requer adaptação muscular progressiva.
+## Treino específico
 
-Inclui **descidas longas e controladas** no treino semanal, especialmente nas 8-12 semanas antes de uma prova com muito desnível negativo. Começa com 30 minutos e progride gradualmente.
+### Subidas
+
+- **Repetições em subida** de 1 a 4 minutos, a correr, para a potência aeróbia.
+- **Subidas longas** em marcha rápida e corrida alternada, para a especificidade da prova.
+- **Força**: step-ups, afundos e trabalho de gémeos. Vê [força específica para trail](/blog/forca-especifica-trail-running).
+
+### Descidas
+
+A maioria dos corredores treina menos as descidas do que as subidas. O músculo adapta-se ao trabalho excêntrico com exposição repetida, e as sessões seguintes de descida provocam menos dano. Por isso:
+
+- inclui **descidas controladas** no treino semanal, sobretudo nos dois a três meses antes de uma prova com muito desnível negativo;
+- começa com volumes pequenos e aumenta de forma gradual, ao longo de semanas;
+- complementa com **força excêntrica** para os quadricípites.
+
+Se não tens montanha perto, vê [corrida em descida: técnica e treino](/blog/corrida-em-descida-downhill-training-tecnica).
+
+## Erros comuns
+
+1. **Correr subidas íngremes a qualquer custo** e chegar ao topo sem pernas para o resto da prova.
+2. **Não treinar descidas** e descobrir na prova o que é o dano muscular excêntrico.
+3. **Travar com o corpo para trás** nas descidas.
+4. **Aumentar de repente o volume de descida** em vésperas de prova.
+
+## Conclusão
+
+Subir e descer são dois desafios fisiológicos diferentes. Na subida, gere o esforço e aceita caminhar quando a inclinação o justifica. Na descida, treina a técnica e prepara os músculos com exposição progressiva. Quem domina as duas ganha tempo sem gastar mais energia.
 
 ## Referências Científicas
 
-Giandolini, M., et al. (2025). Metabolic energy expenditure during level, uphill, and downhill running. *PubMed*, *41057734*. https://pubmed.ncbi.nlm.nih.gov/41057734/
-
-Vernillo, G., et al. (2017). The energetic costs of uphill locomotion in trail running. *PMC*, *9787284*. https://pmc.ncbi.nlm.nih.gov/articles/PMC9787284/
-
-Minetti, A. E., et al. (2002). Energy cost of walking and running at extreme uphill and downhill slopes. *Journal of Applied Physiology*, *93*(3), 1039–1046. https://doi.org/10.1152/jappl.2002.93.3.1039
-
-Degache, F., et al. (2013). Mechanical determinants of 4-km mountain running performance. *Journal of Sports Medicine and Physical Fitness*, *53*(5), 478–484.
+1. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J. B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. *Sports Medicine*, 47, 615–629. https://doi.org/10.1007/s40279-016-0605-y
+2. Minetti, A. E., Moia, C., Roi, G. S., Susta, D., & Ferretti, G. (2002). Energy cost of walking and running at extreme uphill and downhill slopes. *Journal of Applied Physiology*, 93(3), 1039–1046. https://doi.org/10.1152/japplphysiol.01177.2001
+3. Giovanelli, N., Ortiz, A. L. R., Henninger, K., & Kram, R. (2016). Energetics of vertical kilometer foot races; is steeper cheaper? *Journal of Applied Physiology*, 120(3), 370–375. https://doi.org/10.1152/japplphysiol.00546.2015
+4. Ortiz, A. L. R., Giovanelli, N., & Kram, R. (2017). The metabolic costs of walking and running up a 30-degree incline: implications for vertical kilometer foot races. *European Journal of Applied Physiology*, 117(9), 1869–1876. https://doi.org/10.1007/s00421-017-3677-y
+5. Giovanelli, N., Sulli, M., Kram, R., et al. (2019). Do poles save energy during steep uphill walking? *European Journal of Applied Physiology*, 119(7), 1557–1563. https://doi.org/10.1007/s00421-019-04145-2

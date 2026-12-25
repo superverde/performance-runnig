@@ -1,63 +1,77 @@
 ---
 title: "Sono e Corrida: Porque Dormir Mal Destrói a Tua Performance"
-excerpt: "Estudos de 2025 com corredores de endurance confirmam que dormir mal reduz o rendimento e aumenta o risco de lesão. Vê como o sono afeta a tua corrida."
+excerpt: "Dormir pouco reduz o rendimento em resistência e afeta a recuperação. Vê o que mostram as revisões científicas e como proteger o teu sono a treinar."
 keyword: "sono e corrida"
 keywords: ["dormir mal e performance", "qualidade do sono", "sono corredores"]
 date: '2025-06-13'
 category: Recuperação
-readTime: 5
+readTime: 4
+faqs:
+  - q: "Quantas horas devo dormir para correr bem?"
+    a: "Não há um número igual para todos. O consenso de especialistas de 2021 publicado no British Journal of Sports Medicine desaconselha metas rígidas como 7 a 9 horas e recomenda partir das necessidades que o próprio atleta sente, ajustadas à carga de treino."
+  - q: "Uma noite mal dormida estraga a prova do dia seguinte?"
+    a: "Pode prejudicar, mas o efeito varia. Na meta-análise de Craven et al. (2022), a perda aguda de sono reduziu o rendimento em média cerca de 7,6%, e o efeito foi maior quando o sono foi cortado no fim da noite do que quando o deitar foi adiado."
+  - q: "As sestas ajudam os corredores?"
+    a: "Podem ser úteis para compensar noites curtas em períodos de muita carga, mas o consenso de 2021 refere que ainda é preciso mais investigação sobre o benefício das sestas e da extensão do sono. Não substituem o sono noturno."
 ---
 
-Podes ter o melhor plano de treino do mundo. Se dormires mal, não funciona. A investigação de 2025 com corredores de endurance e ultra deixa isso muito claro.
+Podes ter o melhor plano de treino do mundo, mas se dormires mal de forma repetida vais treinar pior, recuperar pior e perceber o esforço como mais duro. O sono é a altura em que o corpo consolida grande parte do que o treino provocou. Tratá-lo como opcional é desperdiçar treino.
 
-## O que diz a ciência em 2025?
+## O que diz a ciência
 
-Um estudo publicado em 2025 no *PMC* analisou padrões de sono em corredores de endurance e ultra-endurance durante as competições La Misión Brasil de 2023 e 2024. Os dados foram recolhidos através de clustering hierárquico — o que permite identificar perfis reais de atletas, não apenas médias.
+A meta-análise de Craven et al. (2022), publicada na *Sports Medicine*, juntou os estudos sobre perda aguda de sono (privação total ou restrição parcial de uma noite) e rendimento físico. Os resultados mais relevantes para quem corre:
 
-Os resultados mostram que a qualidade do sono é um **preditor independente do rendimento e da recuperação**, e que existem **diferenças significativas entre homens e mulheres** na forma como o sono afeta a performance.
+- em média, a perda de sono **reduziu o rendimento em cerca de 7,6%**, com grande variação entre estudos;
+- o rendimento em **resistência baixou cerca de 5,5%**, e as tarefas de alta intensidade intermitente cerca de 6%;
+- o rendimento caiu cerca de **0,4% por cada hora acordado** antes do exercício;
+- cortar o sono **no fim da noite** (acordar mais cedo do que o habitual) teve um efeito claro, ao passo que **adiar o deitar** não teve um efeito significativo no conjunto dos estudos.
 
-Uma revisão de 2025 publicada no *PMC* reforça: a privação de sono reduz força explosiva, velocidade, e capacidade de endurance, ao mesmo tempo que compromete a função cognitiva — o que em corrida de montanha e trail pode ser crítico para a segurança.
+A revisão de Fullagar et al. (2015) chegou a conclusões semelhantes: a perda de sono tende a reduzir o rendimento desportivo e a função cognitiva (reações mais lentas e menos precisas), e pode perturbar o sistema nervoso autónomo e a resposta inflamatória. Os autores sublinham que os resultados não são uniformes e que alguns esforços máximos curtos parecem resistir melhor.
 
-## O que acontece concretamente quando dormes mal?
+Há também sinais de ligação entre sono e lesões. Num estudo com 112 atletas adolescentes, Milewski et al. (2014) identificaram as horas de sono por noite como um dos melhores preditores independentes de lesão. É um estudo observacional e em jovens, por isso não prova causa e efeito, mas aponta no mesmo sentido.
 
-- **Força e potência**: redução imediata após uma noite de mau sono
-- **Economia de corrida**: piora — gastas mais oxigénio à mesma velocidade
-- **Recuperação muscular**: a síntese proteica nocturna é comprometida
-- **Risco de lesão**: a fadiga cognitiva aumenta os erros de pisada e postura
-- **Regulação do esforço**: a perceção de esforço (RPE) sobe — tudo parece mais difícil
+## O que acontece quando dormes mal
+
+- **O esforço parece mais duro.** O mesmo ritmo custa mais em termos de perceção.
+- **A qualidade dos treinos exigentes baixa.** Intervalos e séries de limiar são os mais afetados, sobretudo à tarde.
+- **A atenção e a coordenação pioram.** No trail e na montanha, isto conta para a segurança em descidas técnicas.
+- **A recuperação entre sessões fica comprometida.** Noites curtas repetidas somam-se à carga do treino.
 
 ## Quanto sono é suficiente?
 
-A recomendação para atletas de endurance é **8-9 horas por noite**, com **consistência horária** (deitar e acordar à mesma hora). A maioria dos estudos mostra que atletas que dormem menos de 7 horas apresentam défices mensuráveis de performance.
+O consenso de especialistas de Walsh et al. (2021) desaconselha metas iguais para todos, como «7 a 9 horas», e recomenda uma abordagem individual baseada nas necessidades de sono que o atleta sente. Na prática:
 
-Para corredores em períodos de grande carga de treino, a evidência apoia também o uso de **sestas curtas** (20-30 minutos) como complemento — sem substituir o sono nocturno.
+- repara em quantas horas dormes quando não usas despertador, por exemplo nas férias;
+- se precisas sempre do despertador e te sentes cansado durante o dia, provavelmente dormes menos do que precisas;
+- em blocos de treino mais pesados, é natural precisares de mais sono.
 
-## Dicas práticas baseadas em evidência
+Sobre as sestas e a extensão do sono antes de provas, o mesmo consenso diz que ainda falta investigação. Podem ajudar a compensar noites curtas, mas não substituem o sono noturno. Vê [sestas para corredores](/blog/sesta-power-nap-corredores) e [extensão do sono e rendimento](/blog/extensao-sono-performance-evidencia).
 
-**O que ajuda:**
-- Temperatura do quarto entre 16-19°C
-- Escuridão total (ou máscara de sono)
-- Consistência horária mesmo ao fim de semana
-- Evitar treinos intensos nas 3 horas antes de dormir
-- Limitar cafeína após as 14h
+## Dicas práticas
 
-**O que piora:**
-- Ecrãs nas horas antes de dormir (luz azul suprime melatonina)
-- Álcool — melhora o adormecer mas fragmenta o sono profundo
-- Treino de alta intensidade tardio
+O consenso de 2021 propõe uma «caixa de ferramentas» com educação sobre o sono e rastreio de problemas. Aplicado a um corredor amador:
+
+- **Mantém horários regulares** de deitar e acordar, também ao fim de semana.
+- **Quarto escuro, silencioso e fresco.**
+- **Cuidado com a cafeína ao fim do dia.** O efeito dura várias horas; vê [dose e timing da cafeína](/blog/cafeina-dose-timing-corrida).
+- **Atenção ao álcool**, que perturba a qualidade do sono.
+- **Ecrãs e trabalho até tarde** atrasam o adormecer; cria uma rotina de desaceleração.
+- **Treinos muito tardios e intensos** podem dificultar o adormecer em algumas pessoas; se te acontece, desloca-os para mais cedo.
+- **Treinos matinais muito cedo** também cortam o sono no fim da noite, que é precisamente o tipo de restrição com efeito mais claro.
+
+Mais detalhe em [higiene do sono para corredores](/blog/higiene-do-sono-corredores-recomendacoes).
+
+## Quando procurar ajuda
+
+Se ressonas muito, acordas sem descansar, tens insónia persistente ou sonolência diurna marcada, fala com o teu médico. Distúrbios do sono não se resolvem com dicas de higiene e merecem avaliação.
 
 ## O sono é treino
 
-Esta é a ideia mais importante: o sono não é o que acontece quando acabas de treinar — é **parte do treino**. As adaptações ao exercício (síntese proteica, reparação muscular, consolidação de padrões motores) acontecem maioritariamente durante o sono.
-
-Corredores que privilegiam a quantidade de treino em detrimento do sono estão, literalmente, a treinar para não melhorar.
+O sono não é o que acontece quando acabas de treinar: é parte do processo que transforma o treino em adaptação. Se tens de escolher entre acordar uma hora mais cedo para somar quilómetros ou dormir essa hora, muitas vezes a segunda opção é a que mais te faz evoluir.
 
 ## Referências Científicas
 
-Alves, F., et al. (2025). Influence of sleep quality on recovery and performance in endurance and ultra-endurance runners: Sex differences identified through hierarchical clustering. *PMC*, *11988666*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11988666/
-
-Vitale, K. C., Owens, R., Hopkins, S. R., & Malhotra, A. (2025). Sleep and athletic performance: A multidimensional review of physiological and molecular mechanisms. *PMC*, *12610528*. https://pmc.ncbi.nlm.nih.gov/articles/PMC12610528/
-
-Sargent, C., et al. (2025). A narrative review of the impact of sleep on athletes: Sleep restriction causes and consequences, monitoring, and interventions. *PMC*, *11779686*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11779686/
-
-Koser, J. P., et al. (2025). Effects of sleep deprivation on sports performance and perceived exertion in athletes and non-athletes: A systematic review and meta-analysis. *PMC*, *11996801*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11996801/
+1. Craven, J., McCartney, D., Desbrow, B., Sabapathy, S., Bellinger, P., Roberts, L., & Irwin, C. (2022). Effects of acute sleep loss on physical performance: a systematic and meta-analytical review. *Sports Medicine*, 52(11), 2669–2690. https://doi.org/10.1007/s40279-022-01706-y
+2. Fullagar, H. H. K., Skorski, S., Duffield, R., Hammes, D., Coutts, A. J., & Meyer, T. (2015). Sleep and athletic performance: the effects of sleep loss on exercise performance, and physiological and cognitive responses to exercise. *Sports Medicine*, 45(2), 161–186. https://doi.org/10.1007/s40279-014-0260-0
+3. Walsh, N. P., Halson, S. L., Sargent, C., Roach, G. D., Nédélec, M., Gupta, L., et al. (2021). Sleep and the athlete: narrative review and 2021 expert consensus recommendations. *British Journal of Sports Medicine*, 55(7), 356–368. https://doi.org/10.1136/bjsports-2020-102025
+4. Milewski, M. D., Skaggs, D. L., Bishop, G. A., Pace, J. L., Ibrahim, D. A., Wren, T. A. L., & Barzdukas, A. (2014). Chronic lack of sleep is associated with increased sports injuries in adolescent athletes. *Journal of Pediatric Orthopaedics*, 34(2), 129–133. https://doi.org/10.1097/BPO.0000000000000151
