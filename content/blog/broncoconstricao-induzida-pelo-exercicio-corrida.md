@@ -5,7 +5,7 @@ category: "Fisiologia"
 excerpt: "Tosse, pieira ou aperto no peito ao correr? Percebe o que é a broncoconstrição induzida pelo exercício, como se diagnostica e o que ajuda segundo a ATS."
 keyword: "broncoconstrição induzida pelo exercício"
 keywords: ["asma de esforço", "correr com asma", "falta de ar ao correr", "aquecimento e asma"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "A broncoconstrição de esforço só acontece a quem tem asma?"
     a: "Não. A diretriz da American Thoracic Society (Parsons e colaboradores, 2013) refere que ocorre em muitas pessoas com asma, mas também pode surgir em pessoas sem asma conhecida."
@@ -25,7 +25,7 @@ Entre os fatores ambientais associados a maior frequência, em certos contextos 
 
 ## Como se diagnostica
 
-Os sintomas, sozinhos, não chegam: podem enganar nos dois sentidos. O diagnóstico faz-se medindo a função pulmonar, em particular o volume expirado no primeiro segundo (FEV1), antes e várias vezes depois de uma prova de esforço ou de um teste equivalente. Uma queda superior a 10% em relação ao valor inicial, nos 30 minutos seguintes, confirma o diagnóstico.
+Os sintomas, sozinhos, não chegam: podem enganar nos dois sentidos. O diagnóstico faz-se medindo a função pulmonar, em particular o volume expirado no primeiro segundo (FEV1), antes e várias vezes depois de uma prova de esforço ou de um teste equivalente. Segundo a diretriz, uma queda superior a 10% em relação ao valor inicial, nos 30 minutos seguintes, é o critério de diagnóstico; alguns laboratórios usam mais de 15% para maior especificidade.
 
 Na prática: se suspeitas que é o teu caso, não te automediques com o inalador de um colega. Marca consulta e pede avaliação.
 
@@ -39,9 +39,9 @@ Se competes em provas federadas, confirma as regras antidopagem aplicáveis aos 
 
 ### Aquecimento
 
-É uma das medidas com recomendação forte. Um aquecimento de cerca de 10 a 15 minutos, com atividade moderadamente vigorosa, pode induzir um período refratário de cerca de duas horas, em que a resposta das vias aéreas tende a ser menor. A diretriz recomenda um aquecimento intervalado ou combinado.
+É uma das medidas com recomendação forte. Um aquecimento de cerca de 10 a 15 minutos, com atividade moderadamente vigorosa, pode induzir um período refratário de cerca de duas horas, em que a resposta das vias aéreas tende a ser menor. Esse efeito não acontece em todos os atletas. A diretriz recomenda um aquecimento intervalado ou combinado.
 
-Um exemplo meu, não retirado da diretriz: começa com corrida fácil, acrescenta algumas acelerações curtas com recuperação a trote e só depois entra no treino principal. Vê também o [protocolo de aquecimento antes da prova](/blog/aquecimento-corrida-antes-prova-protocolo).
+Um exemplo nosso, não retirado da diretriz: começa com corrida fácil, acrescenta algumas acelerações curtas com recuperação a trote e só depois entra no treino principal. Vê também o [protocolo de aquecimento antes da prova](/blog/aquecimento-corrida-antes-prova-protocolo).
 
 ### Dias frios
 
@@ -53,7 +53,7 @@ Falta de ar intensa, dificuldade em falar, lábios azulados, dor no peito ou sin
 
 ## Continuar a correr
 
-Ter este diagnóstico não significa deixar de treinar. A própria diretriz considera prudente melhorar a condição física. O objetivo é controlar o problema para poderes treinar com segurança. Nos dias de ar muito poluído, adapta o plano: explicamos como no artigo sobre [correr com poluição](/blog/correr-com-poluicao-do-ar).
+Ter este diagnóstico não significa deixar de treinar. A própria diretriz considera prudente melhorar a condição física, que pode atenuar o problema de forma indireta, porque baixa a ventilação necessária para cada esforço. O objetivo é controlar o problema para poderes treinar com segurança. Nos dias de ar muito poluído, adapta o plano: explicamos como no artigo sobre [correr com poluição](/blog/correr-com-poluicao-do-ar).
 
 ## Em resumo
 

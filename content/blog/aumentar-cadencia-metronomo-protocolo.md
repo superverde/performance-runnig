@@ -3,7 +3,7 @@ title: "Aumentar a Cadência com Metrónomo"
 date: '2026-11-24'
 category: "Treino"
 excerpt: "Como aumentar a cadência 5–10 % com metrónomo: o que a ciência diz sobre carga no joelho e na anca e um protocolo progressivo de 6 semanas."
-readTime: 5
+readTime: 7
 keyword: "aumentar a cadência"
 keywords: ["cadência de corrida", "metrónomo corrida", "passos por minuto"]
 faqs:
@@ -31,11 +31,11 @@ A revisão sistemática de Schubert, Kempf e Heiderscheit (2014) concluiu que au
 
 ### Funciona fora do laboratório
 
-Willy et al. (2016) testaram um retreino da passada em contexto real, com corredores que tinham padrões biomecânicos associados à fratura de stress da tíbia. O alvo era +7,5 %, e os participantes aumentaram a cadência em média 8,6 %. As taxas de carga vertical diminuíram cerca de 18 % e as alterações mantiveram-se 30 dias depois do fim da intervenção. Isto mostra que um ajuste moderado, treinado com feedback, pode tornar-se permanente.
+Willy et al. (2016) testaram um retreino da passada em contexto real, num ensaio com 30 corredores saudáveis com forças de impacto elevadas, um padrão biomecânico associado à fratura de stress da tíbia. O alvo era +7,5 %, e os participantes aumentaram a cadência em média 8,6 %. As taxas de carga vertical diminuíram cerca de 18 % e as alterações mantiveram-se 30 dias depois do fim da intervenção. Isto mostra que um ajuste moderado, treinado com feedback, pode manter-se pelo menos durante o primeiro mês, embora faltem seguimentos mais longos.
 
 ### E a economia de corrida?
 
-Aqui a evidência é mais cautelosa. A revisão de Moore (2016) indica que os corredores tendem a escolher espontaneamente um comprimento de passo próximo do mais económico, e que encurtar o passo até cerca de 3 % abaixo do preferido não parece prejudicar a [economia de corrida](/blog/economia-corrida-fatores-determinantes). Ou seja: pequenos aumentos de cadência são, em regra, neutros do ponto de vista energético. Aumentos grandes e bruscos podem até piorar a eficiência no início. Não deves esperar ficar mais rápido só porque aumentaste a cadência.
+Aqui a evidência é mais cautelosa. A revisão de Moore (2016) indica que os corredores tendem a escolher espontaneamente um comprimento de passo próximo do mais económico, e que encurtar o passo até cerca de 3 % abaixo do preferido não parece prejudicar a [economia de corrida](/blog/economia-corrida-fatores-determinantes) (em corredores treinados, pode até ser ligeiramente favorável); desvios maiores, acima de cerca de 6 %, já a pioram. Ou seja: pequenos aumentos de cadência são, em regra, neutros do ponto de vista energético. Aumentos grandes e bruscos podem até piorar a eficiência no início. Não deves esperar ficar mais rápido só porque aumentaste a cadência.
 
 ## Quem deve aumentar a cadência
 
@@ -94,6 +94,6 @@ Lenhart, R. L., Thelen, D. G., Wille, C. M., Chumanov, E. S., & Heiderscheit, B.
 
 Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4
 
-Schubert, A. G., Kempf, J., & Heiderscheit, B. C. (2014). Influence of stride frequency and length on running mechanics: a systematic review. *Sports Health*, 6(3), 210–217.
+Schubert, A. G., Kempf, J., & Heiderscheit, B. C. (2014). Influence of stride frequency and length on running mechanics: a systematic review. *Sports Health*, 6(3), 210–217. https://doi.org/10.1177/1941738113508544
 
 Willy, R. W., Buchenic, L., Rogacki, K., Ackerman, J., Schmidt, A., & Willson, J. D. (2016). In-field gait retraining and mobile monitoring to address running biomechanics associated with tibial stress fracture. *Scandinavian Journal of Medicine & Science in Sports*, 26(2), 197–205. https://doi.org/10.1111/sms.12413

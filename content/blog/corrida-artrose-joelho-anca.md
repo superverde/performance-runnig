@@ -5,7 +5,7 @@ category: "Recuperação"
 excerpt: "A corrida recreativa não aparece associada a mais artrose do joelho ou da anca. Vê o que mostram duas meta-análises e o que isto não permite concluir."
 keyword: "corrida e artrose"
 keywords: ["correr faz mal aos joelhos", "artrose do joelho", "artrose da anca", "corrida recreativa"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Correr gasta os joelhos?"
     a: "As revisões disponíveis não mostram que a corrida recreativa esteja associada a mais artrose. A qualidade da evidência é limitada e não permite garantias individuais."

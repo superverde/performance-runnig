@@ -6,7 +6,7 @@ excerpt: "O Maurten Gel 100 tem 25 g de hidratos e o Gel 160 tem 40 g. Vê quant
 seoTitle: "Maurten Gel 100 ou Gel 160: Qual Escolher"
 keyword: "Maurten Gel 160"
 keywords: ["Maurten Gel 100 ou 160", "Maurten Gel 100 hidratos", "gel hidrogel corrida", "quantos géis Maurten maratona"]
-readTime: 6
+readTime: 5
 faqs:
   - q: "Qual é a diferença entre o Maurten Gel 100 e o Gel 160?"
     a: "A quantidade por saqueta. O Gel 100 tem 25 g de hidratos de carbono e cerca de 100 kcal; o Gel 160 tem 40 g e cerca de 160 kcal. A mistura de glicose e frutose é a mesma, na proporção de 1:0,8."

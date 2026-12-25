@@ -6,7 +6,7 @@ excerpt: "O COROS Apex 4 de 46 mm chega às 65 horas de GPS e tem mapas e vidro 
 seoTitle: "COROS Apex 4: Para Quem É e Autonomia"
 keyword: "COROS Apex 4"
 keywords: ["COROS Apex 4 review", "COROS Apex 4 bateria", "relógio GPS trail", "COROS Apex 4 mapas"]
-readTime: 6
+readTime: 5
 faqs:
   - q: "Quanto dura a bateria do COROS Apex 4?"
     a: "No modelo de 46 mm, a i-Run indica até 65 horas no modo de maior autonomia, 53 horas com todos os satélites e 41 horas em dupla frequência. No de 42 mm, até 41 horas no modo de maior autonomia."
@@ -49,7 +49,7 @@ Repara na diferença entre modos. **As 65 horas não são com a melhor precisão
 Estas notas são nossas, não da marca nem da loja:
 
 1. **Se corres só em estrada.** Não vais usar metade do relógio. O [COROS Pace 4](/blog/coros-pace-4-para-quem-e) é muito mais leve e chega bem para a maratona.
-2. **Se te incomoda peso no pulso.** Com a bracelete de silicone são 64 g, contra 40 g do Pace 4.
+2. **Se te incomoda peso no pulso.** Com a bracelete de nylon são 51 g, contra 32 g do Pace 4 com a mesma bracelete, segundo a COROS.
 3. **Se ainda estás a comparar marcas.** Lê [Garmin, COROS ou Suunto para trail](/blog/garmin-vs-coros-vs-suunto-relogio-trail-2026).
 
 Para a decisão dentro da marca, vê [COROS Pace ou Apex](/blog/coros-pace-vs-apex-qual-escolher).
@@ -79,6 +79,8 @@ O COROS Apex 4 é um relógio para quem passa muitas horas em montanha: até 65 
 
 1. i-Run. COROS Apex 4 46 mm (página do produto: peso, dimensões, ecrã, autonomia por modo, mapas, sensores). https://www.i-run.com/sports-electronics/watches/coros/Apex-4_fiche_145805.html
 2. COROS. APEX 4 Technical Specifications (65 horas de GPS, mapas globais, microfone e altifalante, dupla frequência, titânio). https://coros.com/apex4/specs
+3. COROS. COROS Unveils PACE 4 (peso do Pace 4 com bracelete de nylon). https://coros.com/stories/press-release/c/coros-unveils-pace-4
+4. the5krunner. COROS APEX 4 specs (autonomia por modo nas versões de 42 e 46 mm, peso, dimensões, ecrã, sensores). https://the5krunner.com/specs/coros/apex-4/
 
 ## Referências Científicas
 

@@ -5,7 +5,7 @@ category: "Biomecânica"
 excerpt: "Será que deves mudar o teu padrão de aterragem? Vê o que dizem os estudos sobre calcanhar, antepé, forças de impacto, lesões e economia de corrida."
 keyword: "padrão de aterragem"
 keywords: ["aterragem no calcanhar", "aterragem no antepé", "forças de impacto", "técnica de corrida"]
-readTime: 4
+readTime: 5
 faqs:
   - q: "Devo mudar o meu padrão de aterragem?"
     a: "Em geral, não há evidência suficiente para recomendar a mudança a todos os corredores. Se não tens lesões recorrentes e corres confortavelmente, mudar de forma abrupta pode apenas deslocar a carga para outras estruturas. Se estás a considerar mudar, fá-lo de forma gradual e com acompanhamento."
@@ -27,11 +27,11 @@ Na corrida, o primeiro contacto com o solo pode ser feito pelo calcanhar (rearfo
 
 **Lesões.** Daoud e colaboradores (2012) analisaram retrospetivamente corredores de uma equipa universitária de fundo e associaram a aterragem no calcanhar a taxas mais elevadas de lesões por sobrecarga do que a aterragem no antepé. É um dado interessante, mas tem limitações claras: o desenho é retrospetivo, a amostra é específica e a associação não prova que mudar o padrão reduziria as lesões. Encontrar mais lesões num grupo que aterra de determinada forma não significa que mudar de padrão resolva o problema.
 
-**Economia de corrida.** Moore (2016) reviu os fatores biomecânicos modificáveis que afetam a economia de corrida. A principal mensagem é que os corredores tendem a escolher por si próprios um padrão e uma passada próximos do mais económico para o seu corpo, e que forçar uma técnica "teórica" pode não trazer benefício. O padrão de aterragem, por si só, não é uma forma garantida de correr com menos custo energético.
+**Economia de corrida.** Moore (2016) reviu os fatores biomecânicos modificáveis que afetam a economia de corrida. A principal mensagem é que os corredores tendem a escolher por si próprios uma passada próxima da mais económica para o seu corpo. Sobre o padrão de aterragem, a revisão conclui que o efeito na economia é desprezável, com uma exceção: quem aterra habitualmente com o calcanhar pode ficar menos económico se for obrigado a aterrar no antepé, a velocidades lentas e moderadas.
 
 ## Mudar não é grátis
 
-Quando se muda o padrão de aterragem, a carga não desaparece, desloca-se. A revisão sistemática com meta-análise de Almeida, Davis e Lopes (2015) mostra que aterrar no antepé tende a aumentar a exigência sobre o tornozelo, a musculatura da barriga da perna e o tendão de Aquiles, enquanto aterrar com o calcanhar tende a carregar mais o joelho. Por isso, uma transição abrupta pode trocar um problema por outro. Se queres ver outro fator de técnica com mais evidência prática, lê o artigo sobre [overstriding e lesão](/blog/passada-corrida-overstriding-lesao), onde o ponto-chave é onde o pé aterra relativamente ao corpo, não apenas que parte do pé toca primeiro.
+Quando se muda o padrão de aterragem, a carga não desaparece, desloca-se. A revisão sistemática com meta-análise de Almeida, Davis e Lopes (2015) confirmou que os padrões diferem na posição do tornozelo e do joelho no contacto com o solo, e que quem aterra com o calcanhar tem taxas de carga vertical mais altas. Kulmala e colaboradores (2013) compararam 19 atletas que aterravam no antepé com 19 que aterravam com o calcanhar: as primeiras tinham menos força e tensão na articulação patelofemoral (joelho), mas mais força no tendão de Aquiles e um momento maior dos músculos da barriga da perna. Os autores sugerem que aterrar no antepé pode reduzir o risco no joelho e aumentá-lo no tornozelo e no pé. Por isso, uma transição abrupta pode trocar um problema por outro. Se queres ver outro fator de técnica com mais evidência prática, lê o artigo sobre [overstriding e lesão](/blog/passada-corrida-overstriding-lesao), onde o ponto-chave é onde o pé aterra relativamente ao corpo, não apenas que parte do pé toca primeiro.
 
 ## O que podes fazer na prática
 
@@ -51,4 +51,5 @@ Os estudos mostram diferenças reais nas forças de colisão e associações com
 2. Daoud, A. I., Geissler, G. J., Wang, F., Saretsky, J., Daoud, Y. A., & Lieberman, D. E. (2012). Foot strike and injury rates in endurance runners: a retrospective study. *Medicine & Science in Sports & Exercise*, 44(7), 1325-1334. https://doi.org/10.1249/MSS.0b013e3182465115
 3. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793-807. https://doi.org/10.1007/s40279-016-0474-4
 4. Almeida, M. O., Davis, I. S., & Lopes, A. D. (2015). Biomechanical differences of foot-strike patterns during running: a systematic review with meta-analysis. *Journal of Orthopaedic & Sports Physical Therapy*, 45(10), 738-755.
+6. Kulmala, J.-P., Avela, J., Pasanen, K., & Parkkari, J. (2013). Forefoot strikers exhibit lower running-induced knee loading than rearfoot strikers. *Medicine & Science in Sports & Exercise*, 45(12), 2306-2313. https://doi.org/10.1249/MSS.0b013e31829efcf7
 5. Novacheck, T. F. (1998). The biomechanics of running. *Gait & Posture*, 7(1), 77-95. https://doi.org/10.1016/S0966-6362(97)00038-6

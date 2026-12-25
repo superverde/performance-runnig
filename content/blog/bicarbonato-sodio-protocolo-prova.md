@@ -35,12 +35,12 @@ A posição da ISSN (Grgic et al., 2021) resume a literatura em pontos práticos
 - benefícios mais claros em tarefas de alta intensidade com cerca de **30 s a 12 min**;
 - doses entre **0,2 e 0,5 g/kg**, sendo **0,3 g/kg** a mais usada e aparentemente a mais adequada;
 - toma **60 a 180 minutos** antes do exercício;
-- possibilidade de protocolos de vários dias, em que a dose diária é dividida em tomas pequenas ao longo do dia, nos dias que antecedem a prova;
+- possibilidade de protocolos de vários dias (3 a 7 dias), em que a dose diária é dividida em tomas pequenas às refeições, nos dias que antecedem a prova;
 - efeitos secundários gastrointestinais como principal limitação, que podem ser reduzidos com tomas fracionadas, ingestão com uma refeição rica em hidratos de carbono ou cápsulas.
 
 ### Revisão guarda-chuva (2021)
 
-Uma revisão guarda-chuva, que agregou meta-análises anteriores (Grgic et al., 2021), confirmou efeitos positivos, de pequena magnitude, em resistência e capacidade musculares e em esforços de alta intensidade. Em termos práticos: o efeito existe, mas é pequeno, varia muito de pessoa para pessoa e pode ser anulado se o estômago reagir mal.
+Uma revisão guarda-chuva, que agregou meta-análises anteriores (Grgic et al., 2021), confirmou efeitos agudos positivos na potência e na capacidade anaeróbias, na resistência muscular, em provas de resistência de cerca de 45 s a 8 min e em corrida intermitente de alta intensidade. Os efeitos foram sobretudo pequenos a moderados (por exemplo, cerca de 0,4 desvios-padrão nas provas de resistência), não houve benefício claro na força nem na capacidade de repetir sprints, e a qualidade da evidência foi classificada como baixa a moderada, com amostras sobretudo masculinas. Em termos práticos: o efeito existe, mas é pequeno, varia muito de pessoa para pessoa e pode ser anulado se o estômago reagir mal.
 
 ### E nas provas de estrada?
 
@@ -94,7 +94,7 @@ Faz o teste antes de uma sessão intensa que simule a prova. Regista a dose, o m
 1. **Usar em provas que não beneficiam.** Maratona, trail e ultra estão fora da janela de evidência.
 2. **Estrear no dia da prova.** A tolerância intestinal é muito individual.
 3. **Tomar a dose toda de uma vez e em jejum.** É a forma mais rápida de ter problemas intestinais.
-4. **Exagerar na dose.** Acima de 0,3 g/kg o benefício adicional é incerto e os efeitos secundários aumentam.
+4. **Exagerar na dose.** Segundo a ISSN, numa toma única, 0,4 ou 0,5 g/kg não trazem benefício adicional face a 0,3 g/kg e causam efeitos secundários mais frequentes e mais intensos.
 5. **Esperar milagres.** O efeito é real mas pequeno; o treino continua a ser o que define o teu rendimento. Para veres onde o bicarbonato se encaixa, lê o guia de [suplementos com evidência real](/blog/suplementos-com-evidencia-real).
 
 ## Conclusão
@@ -103,6 +103,6 @@ O bicarbonato de sódio é uma ferramenta específica para esforços muito inten
 
 ## Referências Científicas
 
-1. Grgic, J., Pedisic, Z., Saunders, B., Artioli, G. G., Schoenfeld, B. J., McKenna, M. J., et al. (2021). International Society of Sports Nutrition position stand: sodium bicarbonate and exercise performance. *Journal of the International Society of Sports Nutrition*, 18(1). https://doi.org/10.1186/s12970-021-00458-w
-2. Grgic, J., Grgic, I., Del Coso, J., Schoenfeld, B. J., & Pedisic, Z. (2021). Effects of sodium bicarbonate supplementation on exercise performance: an umbrella review. *Journal of the International Society of Sports Nutrition*, 18(1). https://doi.org/10.1186/s12970-021-00469-7
-3. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7).
+1. Grgic, J., Pedisic, Z., Saunders, B., Artioli, G. G., Schoenfeld, B. J., McKenna, M. J., et al. (2021). International Society of Sports Nutrition position stand: sodium bicarbonate and exercise performance. *Journal of the International Society of Sports Nutrition*, 18, 61. https://doi.org/10.1186/s12970-021-00458-w
+2. Grgic, J., Grgic, I., Del Coso, J., Schoenfeld, B. J., & Pedisic, Z. (2021). Effects of sodium bicarbonate supplementation on exercise performance: an umbrella review. *Journal of the International Society of Sports Nutrition*, 18, 71. https://doi.org/10.1186/s12970-021-00469-7
+3. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027

@@ -5,7 +5,7 @@ category: "Fisiologia"
 excerpt: "Uma meta-análise com mais de 232 mil pessoas associou a corrida a menor mortalidade. Percebe os números, a questão da dose e os limites destes estudos."
 keyword: "correr e longevidade"
 keywords: ["benefícios da corrida", "mortalidade e corrida", "quanto correr por semana", "saúde cardiovascular"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Quem corre vive mais?"
     a: "Na meta-análise de Pedisic e colaboradores, correr associou-se a um risco 27% menor de mortalidade por todas as causas, comparando com não correr. É uma associação observada, não uma prova de causa."

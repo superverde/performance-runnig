@@ -6,19 +6,19 @@ excerpt: "A Nike Alphafly 3 junta placa de carbono e unidades Air Zoom para a me
 seoTitle: "Nike Alphafly 3: Para Quem É e Quando a Usar"
 keyword: "Nike Alphafly 3"
 keywords: ["Nike Alphafly 3 review", "Alphafly 3 maratona", "Alphafly 3 drop", "sapatilhas de competição Nike"]
-readTime: 6
+readTime: 5
 faqs:
   - q: "A Nike Alphafly 3 é boa para principiantes?"
     a: "A i-Run diz expressamente que não é adequada a iniciados. Dirige-a a atletas avançados e de elite que correm provas de estrada longas."
   - q: "Qual é o drop e o peso da Alphafly 3?"
-    a: "A i-Run indica 8 mm de drop e mediu 181 g no tamanho 40 do modelo de mulher. O modelo de homem, em tamanhos maiores, pesa naturalmente mais; confirma na ficha do teu tamanho."
+    a: "A Nike e a i-Run indicam 8 mm de drop. A i-Run mediu 181 g no tamanho 40 do modelo de mulher e a Nike indica cerca de 218 g no tamanho 10 americano de homem."
   - q: "Vale a pena usar a Alphafly 3 se corro a 6:00/km?"
     a: "O ganho esperado é pequeno. Num estudo com outra sapatilha da Nike, a poupança de energia a 10 km/h foi de 0,9% em média e não teve significado estatístico."
 ---
 
 A Alphafly é uma sapatilha de competição da Nike que junta muita espuma, placa de carbono e unidades de ar no antepé. É também um modelo muito especializado. Antes de pensares nela, vale a pena saber para quem foi feita e que benefício podes esperar ao teu ritmo.
 
-**Nota:** a i-Run é parceira do Performance Running. Se comprares através dos nossos links, podemos receber uma comissão, sem custo extra para ti. Não falamos de preços neste artigo porque mudam com frequência. As características vêm da página do modelo de mulher na i-Run; não testámos a sapatilha.
+**Nota:** a i-Run é parceira do Performance Running. Se comprares através dos nossos links, podemos receber uma comissão, sem custo extra para ti. Não falamos de preços neste artigo porque mudam com frequência. As características vêm da página do modelo de mulher na i-Run e da página oficial da Nike; não testámos a sapatilha.
 
 ## Ficha técnica segundo a i-Run (modelo de mulher)
 
@@ -33,7 +33,7 @@ A Alphafly é uma sapatilha de competição da Nike que junta muita espuma, plac
 - **Nível:** avançado a elite. A loja diz que não é adequada a iniciados.
 - **Peso da corredora:** até 65 kg neste modelo.
 
-A página não indica a altura da sola. Se usas palmilhas próprias, repara que a de origem **não se tira**.
+A página da Nike confirma os 8 mm de drop, a espuma ZoomX ligada do calcanhar à ponta, as duas unidades Air Zoom no antepé e a placa de carbono a todo o comprimento, e indica cerca de 218 g no tamanho 10 americano de homem. A página da i-Run não indica a altura da sola. Se usas palmilhas próprias, repara que a de origem **não se tira**.
 
 ## Para quem serve
 
@@ -85,6 +85,7 @@ A Nike Alphafly 3 é uma sapatilha de competição para meia maratona e maratona
 ## Fontes
 
 1. i-Run. Nike Air Zoom Alphafly Next% 3 (página do produto, modelo de mulher: peso, drop, entressola, placa, sola, utilização e nível). https://www.i-run.com/woman/shoes/running/nike/Air-Zoom-Alphafly-Next--3_fiche_141710.html
+2. Nike. Nike Alphafly 3 Men's Road Racing Shoes (drop, peso no tamanho 10 americano, ZoomX, Air Zoom, placa de carbono, Atomknit). https://www.nike.com/t/alphafly-3-mens-road-racing-shoes-N6DC8J
 
 ## Referências Científicas
 

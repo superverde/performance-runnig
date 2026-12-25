@@ -26,7 +26,7 @@ Os resultados, em tamanho de efeito (uma medida de quão grande é a diferença;
 
 - **Depressão:** efeito mediano de −0,43;
 - **Ansiedade:** efeito mediano de −0,42;
-- **Mal-estar psicológico:** efeito de −0,60.
+- **Mal-estar psicológico:** efeito de −0,60 (com base numa única revisão, pelo que é a estimativa menos sólida).
 
 O sinal negativo quer dizer que os sintomas diminuíram. São efeitos médios, de tamanho moderado, observados em várias populações, incluindo pessoas com depressão, grávidas e mulheres no pós-parto, e pessoas saudáveis.
 

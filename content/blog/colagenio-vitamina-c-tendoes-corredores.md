@@ -3,7 +3,7 @@ title: "Colagénio e Vitamina C: A Combinação Que Protege os Teus Tendões"
 date: '2026-11-09'
 category: "Nutrição"
 excerpt: "Colagénio para tendões com vitamina C: o que mostram os estudos, que dose e timing usar e porque a carga de treino continua a ser o mais importante."
-readTime: 7
+readTime: 8
 keyword: "colagénio para tendões"
 keywords: ["colagénio e vitamina c", "colagénio corredores", "proteger tendões"]
 faqs:
@@ -37,7 +37,7 @@ O estudo de referência é o de Shaw et al. (2017), um ensaio pequeno em homens 
 
 A lógica do protocolo é simples: os aminoácidos típicos do colagénio (glicina, prolina, hidroxiprolina) atingem o pico no sangue cerca de uma hora depois da toma, e uma sessão curta de carga estimula as células do tendão nesse momento.
 
-Lis e Baar (2019) compararam diferentes derivados de colagénio com vitamina C e observaram que a forma do produto influencia a quantidade de aminoácidos que chega ao sangue, o que pode explicar parte da variabilidade entre estudos.
+Lis e Baar (2019) compararam, num pequeno ensaio cruzado com 10 homens ativos, 15 g de gelatina, de colagénio hidrolisado ou de uma goma com ambos (todos com vitamina C) com placebo, uma hora antes de 6 minutos de saltos à corda. Os três produtos aumentaram os aminoácidos no sangue de forma semelhante; o marcador de síntese de colagénio subiu cerca de 20% com a gelatina e com o colagénio hidrolisado, mas não com a goma nem com o placebo. A variabilidade entre participantes foi grande e as diferenças não atingiram significância estatística, o que ilustra bem como a evidência ainda é frágil.
 
 ### Ensaios em tendinopatia
 
@@ -45,7 +45,7 @@ Num pequeno ensaio piloto com pacientes com tendinopatia de Aquiles crónica, Pr
 
 ### O que dizem as revisões
 
-A revisão sistemática de Khatri et al. (2021) concluiu que a suplementação com peptídeos de colagénio pode ter efeitos positivos na síntese de colagénio e na recuperação de lesões articulares e do exercício, mas sublinhou que os estudos são poucos, pequenos e heterogéneos. O consenso do Comité Olímpico Internacional sobre suplementos (Maughan et al., 2018) inclui a gelatina e o colagénio com vitamina C entre as estratégias com evidência ainda emergente para apoiar o tecido conjuntivo.
+A revisão sistemática de Khatri et al. (2021) concluiu que a suplementação com peptídeos de colagénio pode ter efeitos positivos na síntese de colagénio e na recuperação de lesões articulares e do exercício, mas sublinhou que os estudos são poucos, pequenos e heterogéneos. O consenso do Comité Olímpico Internacional sobre suplementos (Maughan et al., 2018) inclui a gelatina e o colagénio com vitamina C (5 a 15 g de gelatina com 50 mg de vitamina C) entre os suplementos que podem apoiar a gestão de lesões, mas classifica a evidência como escassa: considera-os de baixo risco e admite um aumento da produção de colagénio e menos dor, mas afirma que os benefícios funcionais, a recuperação de lesões e os efeitos em atletas de elite não são conhecidos.
 
 **Resumo honesto:** o mecanismo é plausível e os marcadores respondem; o efeito em lesões e no rendimento de corredores ainda não está provado.
 
@@ -85,7 +85,7 @@ A gelatina pode também ser obtida através de alimentos (caldos de ossos, gelat
 
 ## Erros comuns
 
-- **Megadoses de vitamina C.** Paulsen et al. (2014) observaram que a suplementação diária com 1000 mg de vitamina C e vitamina E atenuou algumas adaptações celulares ao treino de resistência aeróbia. Doses muito altas também podem causar desconforto intestinal. Os 50 mg usados nos estudos chegam.
+- **Megadoses de vitamina C.** Paulsen et al. (2014) observaram que a suplementação diária com 1000 mg de vitamina C e 235 mg de vitamina E, durante 11 semanas, atenuou o aumento de marcadores de biogénese mitocondrial com o treino de resistência aeróbia (o VO₂máx melhorou de forma semelhante nos dois grupos). Doses muito altas também podem causar desconforto intestinal. Os 50 mg usados nos estudos chegam.
 - **Esperar um efeito sem carga.** O colagénio só faz sentido associado a um estímulo mecânico no tendão.
 - **Usar o suplemento para compensar erros de treino.** Aumentos bruscos de volume, de séries de subidas ou de velocidade continuam a ser a principal causa de problemas nos tendões.
 - **Ignorar a certificação.** Se competes com controlo antidopagem, escolhe produtos com análise de lotes; vê o guia de [suplementos com evidência real](/blog/suplementos-com-evidencia-real).
@@ -97,9 +97,9 @@ O colagénio com vitamina C é uma estratégia barata, segura para a maioria das
 ## Referências Científicas
 
 1. Shaw, G., Lee-Barthel, A., Ross, M. L., Wang, B., & Baar, K. (2017). Vitamin C–enriched gelatin supplementation before intermittent activity augments collagen synthesis. *The American Journal of Clinical Nutrition*, 105(1), 136–143. https://doi.org/10.3945/ajcn.116.138594
-2. Lis, D. M., & Baar, K. (2019). Effects of different vitamin C–enriched collagen derivatives on collagen synthesis. *International Journal of Sport Nutrition and Exercise Metabolism*, 29.
-3. Praet, S. F. E., Purdam, C. R., Welvaert, M., Vlahovich, N., Lovell, G., Burke, L. M., et al. (2019). Oral supplementation of specific collagen peptides combined with calf-strengthening exercises enhances function and reduces pain in Achilles tendinopathy patients. *Nutrients*, 11(1), 76.
-4. Khatri, M., Naughton, R. J., Clifford, T., Harper, L. D., & Corr, L. (2021). The effects of collagen peptide supplementation on body composition, collagen synthesis, and recovery from joint injury and exercise: a systematic review. *Amino Acids*, 53.
-5. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7).
-6. Paulsen, G., Cumming, K. T., Holden, G., Hallén, J., Rønnestad, B. R., Sveen, O., et al. (2014). Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans: a double-blind, randomised, controlled trial. *The Journal of Physiology*, 592(8).
+2. Lis, D. M., & Baar, K. (2019). Effects of different vitamin C–enriched collagen derivatives on collagen synthesis. *International Journal of Sport Nutrition and Exercise Metabolism*, 29(5), 526–531.
+3. Praet, S. F. E., Purdam, C. R., Welvaert, M., Vlahovich, N., Lovell, G., Burke, L. M., et al. (2019). Oral supplementation of specific collagen peptides combined with calf-strengthening exercises enhances function and reduces pain in Achilles tendinopathy patients. *Nutrients*, 11(1), 76. https://doi.org/10.3390/nu11010076
+4. Khatri, M., Naughton, R. J., Clifford, T., Harper, L. D., & Corr, L. (2021). The effects of collagen peptide supplementation on body composition, collagen synthesis, and recovery from joint injury and exercise: a systematic review. *Amino Acids*, 53(10), 1493–1506. https://doi.org/10.1007/s00726-021-03072-x
+5. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027
+6. Paulsen, G., Cumming, K. T., Holden, G., Hallén, J., Rønnestad, B. R., Sveen, O., et al. (2014). Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans: a double-blind, randomised, controlled trial. *The Journal of Physiology*, 592(8), 1887–1901. https://doi.org/10.1113/jphysiol.2013.267419
 7. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852

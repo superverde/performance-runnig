@@ -9,7 +9,7 @@ keywords: ["correr com excesso de peso", "IMC e lesões corrida", "correr obesid
 readTime: 7
 faqs:
   - q: "Ter um IMC alto aumenta o risco de lesão a correr?"
-    a: "Os estudos com principiantes sugerem que sim, embora a relação não seja igual para todos. Em Buist e colegas (2010), cada ponto a mais de IMC associou-se a mais risco de lesão nos homens, mas não nas mulheres. Num estudo dinamarquês com 930 principiantes, um IMC acima de 30 associou-se a mais risco."
+    a: "Os estudos com principiantes sugerem que sim, embora a relação não seja igual para todos. Em Buist e colegas (2010), cada ponto a mais de IMC associou-se a mais risco de lesão nos homens, mas não nas mulheres. Num estudo dinamarquês com 930 principiantes, o grupo com IMC acima de 30 teve o risco mais alto, mas sem significância estatística."
   - q: "Quanto devo correr na primeira semana se tenho obesidade?"
     a: "Num estudo de Nielsen e colegas (2014), principiantes com IMC acima de 30 que correram mais de 3 km na primeira semana tiveram mais lesões do que o grupo de referência. Os autores sugerem começar abaixo de 3 km nessa semana, mas pedem estudos maiores para confirmar."
   - q: "Preciso de sapatilhas especiais para corrigir a pronação?"
@@ -32,7 +32,7 @@ Este estudo holandês seguiu **532 principiantes** (226 homens e 306 mulheres) d
 
 - **21%** sofreram pelo menos uma lesão relacionada com a corrida.
 - Nos **homens**, três fatores previram lesão: um **IMC mais alto** (cada ponto a mais associou-se a cerca de 15% mais risco), uma lesão no ano anterior e a prática anterior de desportos sem carga axial (sem impacto do peso do corpo, como a natação ou o ciclismo).
-- Nas **mulheres**, o IMC não se destacou; o único fator significativo foi a queda do navicular, uma medida da postura do pé.
+- Nas **mulheres**, o IMC não se destacou; o único fator significativo foi a queda do navicular, uma medida da postura do pé, e, ao contrário do que muitos esperariam, uma queda maior associou-se a um risco ligeiramente menor.
 
 Os autores concluíram que homens e mulheres têm perfis de risco diferentes.
 
@@ -40,11 +40,11 @@ Os autores concluíram que homens e mulheres têm perfis de risco diferentes.
 
 Na Dinamarca, **930 principiantes** foram seguidos durante um ano, com a distância registada por GPS. Houve 254 lesões.
 
-- A associação global entre grupos de IMC e risco de lesão ficou no limiar da significância estatística.
-- Os autores concluíram que um **IMC acima de 30** se associou a mais risco de lesão e que um IMC abaixo de 20 pareceu proteger.
-- Também se associaram a mais risco a idade entre os 45 e os 65 anos e lesões anteriores fora da corrida.
+- O risco de lesão tendeu a subir com o IMC, mas essa tendência ficou no limiar da significância estatística.
+- O grupo com **IMC acima de 30** teve o risco mais alto e o grupo com IMC abaixo de 20 o mais baixo, embora, isoladamente, nenhuma destas diferenças face ao IMC normal tenha sido estatisticamente significativa.
+- A idade entre os 45 e os 65 anos e lesões anteriores fora da corrida também apontaram para mais risco, igualmente no limiar da significância.
 
-Os próprios autores sublinham que o papel causal destes fatores **continua por esclarecer**. Ou seja: o IMC é um sinal a ter em conta, não uma sentença.
+Os próprios autores descrevem o estudo como exploratório e sublinham que o papel causal destes fatores **continua por esclarecer**. Ou seja: o IMC é um sinal a ter em conta, não uma sentença.
 
 ## O erro mais comum: começar com demasiados quilómetros
 
@@ -52,7 +52,7 @@ Os próprios autores sublinham que o papel causal destes fatores **continua por 
 
 Nielsen e colegas (2014) seguiram **749 principiantes** durante as primeiras 3 semanas e dividiram-nos pelo IMC (até 30 ou acima de 30) e pela distância corrida na primeira semana (menos de 3 km, 3 a 6 km, mais de 6 km).
 
-- Em comparação com o grupo de referência (IMC até 30 e menos de 3 km na primeira semana), os principiantes com **IMC acima de 30** tiveram mais risco de lesão quando correram **3 a 6 km** (mais 14,3 pontos percentuais de risco) e **mais de 6 km** (mais 16,2 pontos percentuais) nessa semana.
+- Em comparação com o grupo de referência (IMC até 30 e menos de 3 km na primeira semana), os principiantes com **IMC acima de 30** tiveram mais risco de lesão quando correram **3 a 6 km** (mais 14,3 pontos percentuais de risco) e **mais de 6 km** (mais 16,2 pontos percentuais) nessa semana, medido ao fim de 20 km de corrida acumulada.
 - Os autores sugerem que quem tem IMC acima de 30 pode beneficiar de correr **menos de 3 km na primeira semana**, mas pedem ensaios maiores para confirmar.
 
 ### Porque é que isto acontece
@@ -113,4 +113,4 @@ Com excesso de peso podes começar a correr, mas a forma como começas pesa mais
 2. Nielsen RO, Buist I, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S. Predictors of running-related injuries among 930 novice runners: a 1-year prospective follow-up study. Orthop J Sports Med. 2013;1(1):2325967113487316. doi:10.1177/2325967113487316
 3. Nielsen RO, Bertelsen ML, Parner ET, Sørensen H, Lind M, Rasmussen S. Running more than three kilometers during the first week of a running regimen may be associated with increased risk of injury in obese novice runners. Int J Sports Phys Ther. 2014;9(3):338–345.
 4. Bertelsen ML, Hansen M, Rasmussen S, Nielsen RO. How do novice runners with different body mass indexes begin a self-chosen running regime? J Orthop Sports Phys Ther. 2018;48(11):873–877. doi:10.2519/jospt.2018.8169
-5. Nielsen RO, Buist I, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S. Foot pronation is not associated with increased injury risk in novice runners wearing a neutral shoe: a 1-year prospective cohort study. Br J Sports Med. 2014;48(6):440. doi:10.1136/bjsports-2013-092202
+5. Nielsen RO, Buist I, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S. Foot pronation is not associated with increased injury risk in novice runners wearing a neutral shoe: a 1-year prospective cohort study. Br J Sports Med. 2014;48(6):440–447. doi:10.1136/bjsports-2013-092202

@@ -5,7 +5,7 @@ category: "Treino"
 excerpt: "A poluição não anula, na maioria dos casos, os benefícios do exercício. Vê o que mostra a evidência e como podes reduzir a exposição quando corres na cidade."
 keyword: "correr com poluição"
 keywords: ["poluição do ar e exercício", "correr na cidade", "partículas PM2.5", "qualidade do ar corrida"]
-readTime: 4
+readTime: 3
 faqs:
   - q: "Faz mal correr numa cidade com poluição?"
     a: "Há riscos associados à poluição, mas o modelo de Tainio e colaboradores (2016) concluiu que os benefícios da atividade física em deslocações a pé e de bicicleta superam os danos em quase todas as concentrações, exceto nas mais extremas. O estudo não avaliou a corrida de treino."

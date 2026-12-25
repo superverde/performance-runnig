@@ -110,6 +110,6 @@ Os banhos de contraste têm evidência de que reduzem as dores musculares e ajud
 ## Referências Científicas
 
 1. Bieuzen, F., Bleakley, C. M., & Costello, J. T. (2013). Contrast water therapy and exercise induced muscle damage: a systematic review and meta-analysis. *PLoS ONE*, 8(4), e62356. https://doi.org/10.1371/journal.pone.0062356
-2. Versey, N. G., Halson, S. L., & Dawson, B. T. (2013). Water immersion recovery for athletes: effect on exercise performance and practical recommendations. *Sports Medicine*, 43, 1101–1130. https://doi.org/10.1007/s40279-013-0063-8
+2. Versey, N. G., Halson, S. L., & Dawson, B. T. (2013). Water immersion recovery for athletes: effect on exercise performance and practical recommendations. *Sports Medicine*, 43(11), 1101–1130. https://doi.org/10.1007/s40279-013-0063-8
 3. Dupuy, O., Douzi, W., Theurot, D., Bosquet, L., & Dugué, B. (2018). An evidence-based approach for choosing post-exercise recovery techniques to reduce markers of muscle damage, soreness, fatigue, and inflammation: a systematic review with meta-analysis. *Frontiers in Physiology*, 9, 403. https://doi.org/10.3389/fphys.2018.00403
 4. Roberts, L. A., Raastad, T., Markworth, J. F., et al. (2015). Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training. *The Journal of Physiology*, 593(18), 4285–4301. https://doi.org/10.1113/JP270570

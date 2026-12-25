@@ -6,12 +6,12 @@ excerpt: "A Nike Vomero Plus tem espuma ZoomX a todo o comprimento e 10 mm de dr
 seoTitle: "Nike Vomero Plus: Para Quem É e Para Que Treinos"
 keyword: "Nike Vomero Plus"
 keywords: ["Nike Vomero Plus review", "sapatilhas amortecimento Nike", "Vomero Plus peso e drop", "sapatilhas treinos longos"]
-readTime: 5
+readTime: 4
 faqs:
   - q: "Para que treinos serve a Nike Vomero Plus?"
     a: "A Nike indica-a para os quilómetros diários, as corridas longas e os dias de recuperação. A i-Run descreve-a como adequada a corridas fáceis, sem objetivo de tempo, e não a provas."
   - q: "Quanto pesa a Nike Vomero Plus?"
-    a: "A Nike indica cerca de 292 g no tamanho 9 americano de homem. A i-Run mediu 272 g no tamanho 42. Os valores diferem, por isso encara-os como aproximados."
+    a: "A Nike indica cerca de 292 g no tamanho 10 americano de homem. A i-Run mediu 272 g no tamanho 42. Os valores diferem, por isso encara-os como aproximados."
   - q: "Qual é o drop da Nike Vomero Plus?"
     a: "É de 10 mm, segundo a Nike e a i-Run. É um valor alto, próximo do de muitas sapatilhas de treino tradicionais."
 ---
@@ -24,7 +24,7 @@ A Vomero é a linha de amortecimento da Nike, e a Vomero Plus é a versão que l
 
 - **Entressola:** espuma ZoomX a todo o comprimento, que a Nike apresenta como a espuma com maior retorno de energia da marca.
 - **Drop:** 10 mm.
-- **Peso:** cerca de 292 g no tamanho 9 americano de homem, segundo a Nike; 272 g no tamanho 42, medidos pela i-Run.
+- **Peso:** cerca de 292 g no tamanho 10 americano de homem, segundo a Nike; 272 g no tamanho 42, medidos pela i-Run.
 - **Sola exterior:** borracha de alta resistência à abrasão.
 - **Parte superior:** malha respirável, com passadores em fita que permitem ajustar o aperto.
 - **Palmilha:** removível, segundo a i-Run.
@@ -37,7 +37,7 @@ A Nike não indica a altura da sola em milímetros na página que consultámos, 
 
 É uma candidata para quem quer **uma sapatilha macia para a maior parte dos treinos**: a rodagem da semana, o longo de domingo e o dia a seguir às séries. Também faz sentido como par confortável numa rotação, ao lado de uma sapatilha mais leve para os treinos rápidos.
 
-O drop de 10 mm é familiar para quem vem de sapatilhas clássicas. Em geral, quanto mais alto o drop, menos se pede ao tornozelo e ao tendão de Aquiles, e mais ao joelho. Se tens queixas num destes sítios, lê primeiro sobre [drop e lesões](/blog/drop-calcado-corrida-lesoes).
+O drop de 10 mm é familiar para quem vem de sapatilhas clássicas. Em termos biomecânicos, um drop mais alto tende a aliviar ligeiramente o tendão de Aquiles e a barriga da perna e a pedir um pouco mais ao joelho, mas isso não se traduz de forma clara em mais ou menos lesões. Se tens queixas num destes sítios, lê primeiro sobre [drop e lesões](/blog/drop-calcado-corrida-lesoes).
 
 ## Para quem pode não ser a melhor escolha
 
@@ -71,7 +71,7 @@ A Nike Vomero Plus é uma sapatilha de estrada macia, com ZoomX a todo o comprim
 
 ## Fontes
 
-1. Nike. Nike Vomero Plus Men's Road Running Shoes (espuma, drop, peso, sola, parte superior, uso). https://www.nike.com/lu/en/t/vomero-plus-mens-road-running-shoes-ZaR7ZyEh/HV8150-003
+1. Nike. Nike Vomero Plus Men's Road Running Shoes (espuma, drop, peso, sola, parte superior, uso). https://www.nike.com/t/vomero-plus-mens-road-running-shoes-553LD1
 2. i-Run. Nike Vomero Plus (página do produto: peso no tamanho 42, drop, palmilha, utilização). https://www.i-run.com/man/shoes/running/nike/Vomero-Plus_fiche_145032.html
 
 ## Referências Científicas
