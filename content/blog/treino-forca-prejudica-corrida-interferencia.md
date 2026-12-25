@@ -6,7 +6,7 @@ excerpt: "Fazer força e correr ao mesmo tempo estraga as adaptações? Vê o qu
 seoTitle: "Força Prejudica a Corrida? Efeito de Interferência"
 keyword: "treino de força e corrida interferência"
 keywords: ["treino concorrente corrida", "efeito de interferência", "força e resistência no mesmo treino", "treino de força corredores", "economia de corrida força"]
-readTime: 6
+readTime: 5
 faqs:
   - q: "Treinar força faz-me perder rendimento na corrida?"
     a: "A evidência disponível aponta no sentido contrário. A meta-análise de Denadai e colegas (2017), com atletas de endurance, mostrou que o treino explosivo e o treino de carga elevada melhoraram a economia de corrida, com um efeito pequeno. O que se discute na literatura é o efeito inverso: se a corrida atrapalha os ganhos de força."
