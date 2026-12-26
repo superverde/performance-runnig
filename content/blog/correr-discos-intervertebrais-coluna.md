@@ -1,6 +1,6 @@
 ---
 title: "Correr Faz Mal à Coluna? O Que os Estudos Dizem Sobre os Discos Intervertebrais"
-date: 'PENDENTE'
+date: '2026-12-26'
 category: "Lesões"
 excerpt: "Correr comprime os discos durante o treino, mas quem corre há anos tende a ter discos mais saudáveis. Vê o que mostram os estudos de ressonância magnética."
 seoTitle: "Correr Faz Mal à Coluna? Discos Intervertebrais"

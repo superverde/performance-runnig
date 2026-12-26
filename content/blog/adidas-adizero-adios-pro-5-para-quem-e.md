@@ -1,6 +1,6 @@
 ---
 title: "Adidas Adizero Adios Pro 5: Para Quem É e Para Que Serve"
-date: 'PENDENTE'
+date: '2026-12-26'
 category: "Equipamento"
 excerpt: "A Adidas Adizero Adios Pro 5 pesa 170 g no tamanho 42 e tem 4 mm de drop, segundo a i-Run. Vê o que muda face à Pro 4 e para quem faz sentido."
 seoTitle: "Adidas Adizero Adios Pro 5: Para Quem É"
