@@ -1,6 +1,6 @@
 ---
 title: "Correr Ajuda na Enxaqueca? O Que Dizem os Estudos Sobre Exercício Aeróbio"
-date: 'PENDENTE'
+date: '2026-12-27'
 category: "Fisiologia"
 excerpt: "O exercício aeróbio reduziu um pouco os dias de enxaqueca por mês nos estudos e, num ensaio, rendeu tanto como o topiramato. Vê o que se sabe e os limites."
 seoTitle: "Correr Ajuda na Enxaqueca? Exercício Aeróbio"

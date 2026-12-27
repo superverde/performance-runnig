@@ -1,6 +1,6 @@
 ---
 title: "Adidas Adizero Boston 13: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-27'
 category: "Equipamento"
 excerpt: "A Adidas Adizero Boston 13 tem hastes EnergyRods e 6 mm de drop. Vê para que treinos serve, como se compara à Adios Pro e o que dizem os estudos."
 seoTitle: "Adidas Adizero Boston 13: Para Quem É"
