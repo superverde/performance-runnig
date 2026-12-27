@@ -3,19 +3,19 @@
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
-import { IRUN_LOJA_LINK, NATAL_IRUN, SEM_PUBLICIDADE, natalIrunAtivo } from '@/lib/irun-config'
+import { IRUN_LOJA_LINK, CAMPANHA_IRUN, SEM_PUBLICIDADE, campanhaIrunAtiva } from '@/lib/irun-config'
 import { trackedLink } from '@/lib/tracking'
 
-const CHAVE_VISTO = 'natal-2026-popup-visto'
+const CHAVE_VISTO = 'fim-ano-2026-popup-visto'
 /** Espera antes de abrir, para não tapar a página à chegada (regra do Google sobre interstitials). */
 const ATRASO_MS = 8000
 /** Ou abre mais cedo se o visitante já fez scroll de 35% da página. */
 const SCROLL_MINIMO = 0.35
 
 /**
- * Pop-up de Natal com o banner da campanha da i-Run (até -25% numa seleção de
- * calçado e roupa), a substituir o da Black Friday a 2026-12-02. Regras:
- * - só durante NATAL_IRUN (hora de Lisboa) e nunca em SEM_PUBLICIDADE;
+ * Pop-up de fim de ano com o banner da campanha da i-Run (até -25% numa seleção de
+ * artigos de desporto), a substituir o da Black Friday a 2026-12-02. Regras:
+ * - só durante CAMPANHA_IRUN (hora de Lisboa) e nunca em SEM_PUBLICIDADE;
  * - abre uma vez por sessão, depois de 8 s ou de 35% de scroll;
  * - fecha com o X, com Esc ou a clicar fora; botão com tracking e
  *   rel="sponsored", identificado como parceiro.
@@ -31,7 +31,7 @@ export function BlackFridayPopup() {
   const fechar = useCallback(() => setAberto(false), [])
 
   useEffect(() => {
-    if (bloqueada || !natalIrunAtivo()) return
+    if (bloqueada || !campanhaIrunAtiva()) return
     try {
       if (sessionStorage.getItem(CHAVE_VISTO) === '1') return
     } catch {
@@ -88,8 +88,8 @@ export function BlackFridayPopup() {
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Natal na i-Run: até -25%"
-        className="relative w-full max-w-[680px] overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl"
+        aria-label="Fim de ano na i-Run: até -25%"
+        className="relative w-full max-w-[420px] overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -102,16 +102,16 @@ export function BlackFridayPopup() {
         </button>
         {/* eslint-disable-next-line @next/next/no-img-element -- imagem estática em /public */}
         <img
-          src={NATAL_IRUN.imagem}
-          alt="i-Run: até -25% numa seleção de calçado e roupa"
-          width={1370}
-          height={293}
+          src={CAMPANHA_IRUN.imagem}
+          alt="i-Run: até -25% numa seleção de artigos de desporto"
+          width={600}
+          height={600}
           className="block h-auto w-full"
         />
         <div className="flex flex-col items-center gap-2 bg-[#d9fa85] px-4 py-6">
           <a
             ref={botaoRef}
-            href={trackedLink('i-run-natal-popup', IRUN_LOJA_LINK)}
+            href={trackedLink('i-run-fim-ano-popup', IRUN_LOJA_LINK)}
             target="_blank"
             rel="noopener noreferrer sponsored"
             onClick={fechar}
@@ -119,7 +119,7 @@ export function BlackFridayPopup() {
           >
             Ver promoção até -25%
           </a>
-          <p className="text-[10px] text-black/55">Parceiro i-Run · link de afiliado · até -25% numa seleção de calçado e roupa, ver condições na i-Run</p>
+          <p className="text-[10px] text-black/55">Parceiro i-Run · link de afiliado · até -25% numa seleção de artigos de desporto, ver condições na i-Run</p>
         </div>
       </div>
     </div>

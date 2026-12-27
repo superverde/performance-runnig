@@ -50,23 +50,30 @@ export function blackFridayAtiva(agora: Date = new Date()): boolean {
 }
 
 /**
- * Campanha de Natal da i-Run: até -25% numa seleção de calçado e roupa (com
- * condições, indicadas na i-Run). Pop-up com o banner oficial da i-Run.
- * 2026-12-02: o Pedro pediu para pôr o pop-up que está no site da i-Run.
- * Fim a 23/12: data da newsletter da i-Run de 2026-12-11.
- * 2026-12-12: passou de -20% para "até -25%" (banner do i-run.pt visto pelo Pedro).
+ * Campanha de fim de ano da i-Run: até -25% numa seleção de artigos, de
+ * 24/12/2026 a 05/01/2027 inclusive (newsletter da i-Run de 24/12, «Sofia»).
+ * Substitui a de Natal, que terminou a 23/12.
  */
-export const NATAL_IRUN = {
-  inicio: '2026-12-02',
-  fim: '2026-12-23',
-  /** Banner oficial da i-Run (1370x293), servido pelo CDN deles. */
-  imagem: 'https://media.i-run.com/International/offers/2026/21-Xmas/Slides/PT-noel-1370x293.jpeg',
+export const CAMPANHA_IRUN = {
+  inicio: '2026-12-24',
+  fim: '2027-01-05',
+  /** Banner oficial da newsletter (600x600), servido pelo CDN da i-Run. */
+  imagem: 'https://media.i-run.com/Newsletter/2026/16.VP/24.12.26/Header/PT-nl-600x600--1-.jpeg',
 }
 
-/** true entre NATAL_IRUN.inicio e NATAL_IRUN.fim (inclusive), hora de Lisboa. */
-export function natalIrunAtivo(agora: Date = new Date()): boolean {
+/** true entre CAMPANHA_IRUN.inicio e .fim (inclusive), hora de Lisboa. */
+export function campanhaIrunAtiva(agora: Date = new Date()): boolean {
   const hoje = hojeLisboa(agora)
-  return hoje >= NATAL_IRUN.inicio && hoje <= NATAL_IRUN.fim
+  return hoje >= CAMPANHA_IRUN.inicio && hoje <= CAMPANHA_IRUN.fim
+}
+
+/**
+ * Saudação de Ano Novo na homepage (pedido do Pedro, 2026-12-27): da véspera
+ * até três dias depois do dia 1, e sai sozinha.
+ */
+export function anoNovoAtivo(agora: Date = new Date()): boolean {
+  const hoje = hojeLisboa(agora)
+  return hoje >= '2026-12-31' && hoje <= '2027-01-03'
 }
 
 /** Páginas onde nunca mostramos blocos de parceiro. */

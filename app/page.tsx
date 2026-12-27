@@ -9,6 +9,7 @@ import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { ArrowRight, ArrowUpRight, Zap, Play } from 'lucide-react'
 import { IrunDestaques } from '@/components/IrunDestaques'
 import { BlackFridayDestaque } from '@/components/BlackFridayDestaque'
+import { anoNovoAtivo } from '@/lib/irun-config'
 import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
 import type { Metadata } from 'next'
 
@@ -100,6 +101,18 @@ export default async function HomePage() {
         <div className="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-brand-green/25 to-transparent hidden lg:block" />
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 pb-24 w-full">
+          {anoNovoAtivo() && (
+            <p className="mb-5 max-w-xl text-lg sm:text-2xl font-black text-white">
+              {{
+                pt: '🎆 Bom Ano 2027! Que seja um ano de muitos quilómetros, com saúde.',
+                en: '🎆 Happy New Year 2027! Here’s to many healthy miles.',
+                es: '🎆 ¡Feliz Año 2027! Que sea un año de muchos kilómetros, con salud.',
+                fr: '🎆 Bonne année 2027 ! Beaucoup de kilomètres et une bonne santé.',
+                de: '🎆 Frohes neues Jahr 2027! Viele gesunde Kilometer.',
+                zh: '🎆 2027新年快乐！祝你健康地跑过每一公里。',
+              }[locale] ?? '🎆 Happy New Year 2027!'}
+            </p>
+          )}
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-brand-green/20 bg-brand-green/8 mb-10 animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-green animate-pulse-dot" />
             <span className="text-brand-green text-[10px] font-mono font-bold tracking-[0.2em] uppercase">
