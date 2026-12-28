@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Mail, Zap, ShieldCheck, ClipboardCheck } from 'lucide-react'
+import { Zap, ShieldCheck, ClipboardCheck } from 'lucide-react'
 import { marcarNewsletterSubscrita } from '@/lib/newsletter-popup'
 
 interface Props {
@@ -70,78 +70,69 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
     }
   }
 
-  // ─── HERO variant (homepage, secção grande) ───────────────────────────────
+  // ─── HERO variant (homepage) — igual à pré-visualização aprovada:
+  // cartão gradiente escuro, texto à esquerda, formulário à direita.
   if (variant === 'hero') {
     return (
-      <div className="relative w-full max-w-2xl mx-auto">
-        {/* glow decorativo atrás do cartão */}
-        <div className="absolute -inset-x-10 -inset-y-6 bg-brand-green/8 rounded-full blur-[90px] pointer-events-none" />
-
-        <div className="relative rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-10 sm:p-16 text-center overflow-hidden">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-40 bg-brand-green/10 rounded-full blur-[60px] pointer-events-none" />
-
-          <div className="relative inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-green/10 border border-brand-green/20 mb-6">
-            <Mail size={26} className="text-brand-green" />
-          </div>
-
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-brand-green mb-4">
-            Newsletter Gratuita
+      <div className="grid items-center gap-9 rounded-[28px] bg-[linear-gradient(135deg,#0b2a1e,#06110c)] p-7 text-white sm:p-14 lg:grid-cols-[1.2fr_1fr]">
+        <div>
+          <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-brand-green">
+            Newsletter gratuita · uma vez por semana
           </p>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter mb-4 leading-none">
-            TREINA COM CIÊNCIA.
+          <h2 className="font-display leading-[0.95]" style={{ fontSize: 'clamp(2.4rem, 5vw, 3.8rem)' }}>
+            Treina com <span className="text-brand-green">ciência.</span>
           </h2>
-          <p className="text-white/50 text-base sm:text-lg mb-10 max-w-md mx-auto">
-            Os melhores artigos sobre fisiologia, periodização e performance — direto para o teu email. Sem spam, para sempre grátis.
+          <p className="mt-3.5 max-w-[56ch] text-[1.08rem] leading-[1.65] text-[#cfe3d8]">
+            Os melhores artigos da semana no teu email, todos os domingos. Sem spam — a newsletter vive aqui, uma só vez.
           </p>
-
-          {/* Benefícios */}
-          <ul className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 mb-10">
-            {benefits.map(({ icon: Icon, text }) => (
-              <li key={text} className="flex items-center gap-2.5 text-white/65 text-sm font-medium">
-                <Icon size={18} className="text-brand-green shrink-0" />
+          <ul className="mt-5 grid gap-2.5">
+            {benefits.map(({ text }) => (
+              <li key={text} className="flex items-center gap-2.5 text-[#dcebe2]">
+                <span className="font-extrabold text-brand-green">✓</span>
                 <span>{text}</span>
               </li>
             ))}
           </ul>
-
+        </div>
+        <div className="rounded-[20px] border border-white/[0.16] bg-white/[0.07] p-6">
           {status === 'success' ? (
-            <div className="flex items-center justify-center gap-2 text-brand-green font-bold text-sm">
+            <div className="flex items-center gap-2 font-bold text-brand-green">
               <span>✓</span> Subscrito! <LinkChecklist />
             </div>
           ) : (
             <>
-              <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2 max-w-md mx-auto">
+              <form onSubmit={handleSubmit}>
+                <label htmlFor="newsletter-email" className="mb-2 block font-bold">O teu email</label>
                 <input
+                  id="newsletter-email"
                   type="email"
                   placeholder="o.teu@email.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
-                  className="flex-1 bg-white/5 border border-white/10 rounded-lg px-5 py-4 text-base text-white placeholder-white/25 focus:outline-none focus:border-brand-green/50 transition-colors"
+                  className="mb-3 min-h-[52px] w-full rounded-xl border border-white/30 bg-white p-[15px] text-base text-[#14201a] placeholder-[#71837a] focus:border-brand-green focus:outline-none"
                 />
                 <button
                   type="submit"
                   disabled={status === 'loading'}
-                  className="bg-brand-green text-black font-black text-sm tracking-widest px-7 py-4 rounded-lg hover:bg-white transition-colors disabled:opacity-50 whitespace-nowrap"
+                  className="flex min-h-[52px] w-full items-center justify-center rounded-full bg-brand-green px-6 py-[15px] font-extrabold text-[#04241a] shadow-[0_10px_34px_rgba(46,230,168,0.35)] transition-colors hover:bg-[#5ff0bc] disabled:opacity-50"
                 >
-                  {status === 'loading' ? '...' : 'QUERO RECEBER'}
+                  {status === 'loading' ? '...' : 'Quero receber o checklist'}
                 </button>
               </form>
-              <p className="text-white/35 text-sm mt-4">
-                Grátis para sempre. Cancela quando quiseres, num clique.
+              <p className="mt-3 text-[0.85rem] leading-[1.5] text-[#9fc4b2]">
+                Grátis e sem spam. Cancela quando quiseres, num clique.
               </p>
             </>
           )}
-
           {status === 'duplicate' && (
-            <p className="text-white/40 text-xs mt-3">Já estás na lista. Obrigado!</p>
+            <p className="mt-3 text-sm text-[#cfe3d8]">Já estás na lista. Obrigado!</p>
           )}
           {status === 'error' && (
-            <p className="text-red-400 text-xs mt-3">Erro. Tenta novamente.</p>
+            <p className="mt-3 text-sm text-red-300">Erro. Tenta novamente.</p>
           )}
-
           {subscriberCount !== null && status !== 'success' && (
-            <p className="text-white/30 text-[11px] mt-5 font-mono">
+            <p className="mt-4 text-[11px] text-[#9fc4b2]">
               Junta-te a {subscriberCount.toLocaleString('pt-PT')}+ corredores que já treinam com ciência
             </p>
           )}
@@ -153,7 +144,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
   // ─── INLINE variant (fim de artigos) ─────────────────────────────────────
   if (variant === 'inline') {
     return (
-      <div className="border border-white/8 rounded-xl p-6 sm:p-8 bg-white/2">
+      <div className="rounded-[20px] border border-[#dde6df] bg-white p-6 text-[#14201a] sm:p-8">
         <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green mb-2">
           Newsletter
         </p>

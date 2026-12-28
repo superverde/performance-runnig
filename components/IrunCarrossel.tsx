@@ -62,8 +62,8 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
       onBlurCapture={() => setPausado(false)}
     >
       <div className="mb-5 flex items-end justify-between gap-4">
-        <h2 className="font-display text-3xl italic leading-none text-white sm:text-4xl">{titulo}</h2>
-        <span className="shrink-0 rounded-full border border-white/10 px-2 py-0.5 text-[10px] uppercase tracking-widest text-white/35">Parceiro · i-Run</span>
+        <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{titulo}</h2>
+        <span className="shrink-0 text-[0.75rem] font-extrabold uppercase tracking-[0.1em] text-[#0a7a55]">Parceiro · i-Run</span>
       </div>
 
       <div className="relative">
@@ -71,7 +71,7 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
           type="button"
           aria-label="Anterior"
           onClick={() => { setParado(true); passo(-1) }}
-          className="absolute -left-3 top-[38%] z-10 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#142c3a] text-[#c8e100] shadow-lg transition-transform hover:scale-110 sm:flex"
+          className="absolute -left-3 top-[38%] z-10 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#06110c] text-brand-green shadow-lg transition-transform hover:scale-110 sm:flex"
         >
           <ChevronLeft size={22} strokeWidth={3} />
         </button>
@@ -79,7 +79,7 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
           type="button"
           aria-label="Seguinte"
           onClick={() => { setParado(true); passo(1) }}
-          className="absolute -right-3 top-[38%] z-10 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#142c3a] text-[#c8e100] shadow-lg transition-transform hover:scale-110 sm:flex"
+          className="absolute -right-3 top-[38%] z-10 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#06110c] text-brand-green shadow-lg transition-transform hover:scale-110 sm:flex"
         >
           <ChevronRight size={22} strokeWidth={3} />
         </button>
@@ -97,7 +97,7 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
                 target="_blank"
                 rel="noopener noreferrer sponsored"
                 aria-label={`${p.name} — ${p.preco} na i-Run`}
-                className="group flex h-full flex-col overflow-hidden rounded-xl bg-white transition-shadow hover:shadow-[0_10px_30px_rgba(200,225,0,0.25)]"
+                className="group flex h-full flex-col overflow-hidden rounded-[18px] border border-[#dde6df] bg-white transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]"
               >
                 <div className="relative flex aspect-square items-center justify-center bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element -- imagens externas da i-Run, lazy */}

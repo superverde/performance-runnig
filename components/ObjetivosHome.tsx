@@ -25,6 +25,7 @@ export interface TextosObjetivos {
 }
 
 interface Bloco {
+  numero: string
   titulo: string
   desc: string
   href: string
@@ -34,6 +35,7 @@ interface Bloco {
 export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<string> }) {
   const blocos: Bloco[] = [
     {
+      numero: '5K',
       titulo: t.beginner,
       desc: t.beginnerDesc,
       href: '/blog/do-sofa-aos-10km-principiantes',
@@ -44,6 +46,7 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
       ],
     },
     {
+      numero: '10K',
       titulo: t.short,
       desc: t.shortDesc,
       href: '/modalidades/10km',
@@ -54,6 +57,7 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
       ],
     },
     {
+      numero: '21K',
       titulo: t.half,
       desc: t.halfDesc,
       href: '/modalidades/meia-maratona',
@@ -64,6 +68,7 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
       ],
     },
     {
+      numero: '42K',
       titulo: t.marathon,
       desc: t.marathonDesc,
       href: '/modalidades/maratona',
@@ -74,6 +79,7 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
       ],
     },
     {
+      numero: 'Trail',
       titulo: t.trail,
       desc: t.trailDesc,
       href: '/modalidades/trail-running',
@@ -86,25 +92,26 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
   ]
 
   return (
-    <section aria-labelledby="objetivos-titulo" className="relative py-16 sm:py-20 border-t border-white/5 bg-black">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand-green mb-3 font-mono">{t.label}</p>
-        <h2 id="objetivos-titulo" className="font-display text-white leading-none mb-10" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+    <section aria-labelledby="objetivos-titulo" className="relative bg-[#f6f8f5] py-[72px]">
+      <div className="mx-auto max-w-[1180px] px-5">
+        <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t.label}</p>
+        <h2 id="objetivos-titulo" className="font-display mb-[30px] leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>
           {t.title}
         </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
           {blocos.map((b) => (
-            <div key={b.titulo} className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-5 hover:border-brand-green/40 transition-colors">
+            <div key={b.titulo} className="flex flex-col overflow-hidden rounded-[20px] bg-[#0b1d15] px-[18px] py-6 text-white transition-all hover:outline hover:outline-2 hover:outline-brand-green">
               <Link href={b.href} className="group">
-                <h3 className="text-white font-black text-lg mb-1 group-hover:text-brand-green transition-colors inline-flex items-center gap-1.5">
+                <span className="font-display block text-[2.4rem] leading-none text-brand-green">{b.numero}</span>
+                <h3 className="mt-2 inline-flex items-center gap-1.5 font-bold text-white group-hover:text-brand-green transition-colors">
                   {b.titulo} <ArrowRight size={14} aria-hidden="true" className="group-hover:translate-x-0.5 transition-transform" />
                 </h3>
               </Link>
-              <p className="text-white/45 text-xs leading-relaxed mb-4">{b.desc}</p>
+              <p className="mb-4 mt-1.5 text-[0.86rem] leading-[1.45] text-[#b9d4c6]">{b.desc}</p>
               <ul className="mt-auto space-y-1.5">
                 {b.artigos.filter((a) => slugs.has(a.slug)).map((a) => (
                   <li key={a.slug}>
-                    <Link href={`/blog/${a.slug}`} className="text-white/70 text-sm hover:text-brand-green transition-colors">
+                    <Link href={`/blog/${a.slug}`} className="text-sm text-[#dcebe2] hover:text-brand-green transition-colors">
                       {a.texto}
                     </Link>
                   </li>

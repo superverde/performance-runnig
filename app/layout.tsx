@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, JetBrains_Mono, Barlow_Condensed } from 'next/font/google'
+import { Archivo, JetBrains_Mono, Barlow_Condensed } from 'next/font/google'
 import './globals.css'
 import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'
@@ -15,7 +15,7 @@ import { GoogleAnalytics } from '@next/third-parties/google'
 import { LocaleProvider } from '@/components/LocaleProvider'
 import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
 
-const inter = Inter({ variable: '--font-geist-sans', subsets: ['latin'] })
+const inter = Archivo({ variable: '--font-geist-sans', subsets: ['latin'] })
 const jetbrainsMono = JetBrains_Mono({ variable: '--font-geist-mono', subsets: ['latin'] })
 const barlowCondensed = Barlow_Condensed({
   variable: '--font-display',
@@ -148,7 +148,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     // As variáveis das fontes têm de estar no <html>: é aí que o Tailwind aplica
     // font-family. No <body>, o <html> não as via e o texto caía em Times New Roman.
     <html lang={locale} className={`dark ${inter.variable} ${jetbrainsMono.variable} ${barlowCondensed.variable}`}>
-      <body className="antialiased bg-brand-dark text-white">
+      <body className="antialiased bg-[#06110c] text-white">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }} />
         <LocaleProvider locale={locale} messages={messages}>

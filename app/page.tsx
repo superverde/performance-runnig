@@ -6,7 +6,6 @@ import Image from 'next/image'
 import { getLatestArticles, getAllArticles, getTodayArticles, getVideoArticles } from '@/lib/articles'
 import { ArticleCard } from '@/components/ArticleCard'
 import { NewsletterSignup } from '@/components/NewsletterSignup'
-import { NewsletterPopup } from '@/components/NewsletterPopup'
 import { ObjetivosHome } from '@/components/ObjetivosHome'
 import { FerramentasMaisLidos } from '@/components/FerramentasMaisLidos'
 import { getMaisLidos } from '@/lib/mais-lidos'
@@ -76,9 +75,6 @@ export default async function HomePage() {
     shoesGuide: t('hp', 'tool_shoes_guide'), shoesGuideDesc: t('hp', 'tool_shoes_guide_desc'),
   }
 
-  const [featured, ...rest] = articles
-  const sideArticles = rest.slice(0, 2)
-  const moreArticles = rest.slice(2, 6)
 
   const categories = categoryNames.map((name) => ({
     name,
@@ -100,8 +96,7 @@ export default async function HomePage() {
   const topics = tl.topics.map((name, i) => ({ name, tag: tl.tags[i], num: String(i + 1).padStart(2, '0'), img: topicImages[i] }))
 
   return (
-    <>
-      <NewsletterPopup />
+    <div className="bg-[#f6f8f5] text-[#14201a]">
 
       {/* HERO — backgroundColor garante que nunca aparece branco enquanto a imagem carrega.
           Imagem trocada de "corredor em estrada" para corredor de trail em
@@ -109,7 +104,7 @@ export default async function HomePage() {
           hidratação, trilho rochoso, pico nevado ao fundo) — o site cobre
           estrada, trail e montanha com o mesmo peso, mas a primeira impressão só
           mostrava estrada. */}
-      <section className="relative min-h-screen flex flex-col justify-center overflow-hidden" style={{ backgroundColor: '#0a0a0a' }}>
+      <section className="relative overflow-hidden text-white" style={{ backgroundColor: '#06110c' }}>
         {/* Antes era backgroundImage em CSS — sem alt (mau para
             acessibilidade/SEO de imagem) e sem otimização automática do
             Next (sem srcset responsivo, sempre a 1920px mesmo em telemóvel).
@@ -122,12 +117,12 @@ export default async function HomePage() {
           sizes="100vw"
           style={{ objectFit: 'cover', objectPosition: 'center 30%' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/95 via-black/75 to-black/30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(90deg, rgba(6,17,12,.94) 0%, rgba(6,17,12,.72) 52%, rgba(6,17,12,.18) 100%)' }} />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(0deg, #06110c, transparent 45%)' }} />
         <div className="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-brand-green/5 rounded-full blur-[120px] pointer-events-none" />
         <div className="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-brand-green/25 to-transparent hidden lg:block" />
 
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 pb-24 w-full">
+        <div className="relative z-[2] mx-auto w-full max-w-[1180px] px-5 pb-16 pt-[144px]">
           {anoNovoAtivo() && (
             <p className="mb-5 max-w-xl text-lg sm:text-2xl font-black text-white">
               {{
@@ -148,34 +143,34 @@ export default async function HomePage() {
           </div>
 
           <h1 className="font-display text-white mb-8 animate-fade-up delay-100" style={{ opacity: 0 }}>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none">{t('hp', 'headline1')}</span>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none" style={{ WebkitTextStroke: '1px #00C896', color: 'transparent' }}>{t('hp', 'headline2')}</span>
-            <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none text-brand-green">{t('hp', 'headline3')}</span>
+            <span className="block text-[clamp(3.2rem,9vw,6.8rem)] leading-none">{t('hp', 'headline1')}</span>
+            <span className="block text-[clamp(3.2rem,9vw,6.8rem)] leading-none text-brand-green">{t('hp', 'headline2')}</span>
+            <span className="block text-[clamp(3.2rem,9vw,6.8rem)] leading-none">{t('hp', 'headline3')}</span>
           </h1>
 
-          <p className="text-white/75 text-base sm:text-lg leading-relaxed max-w-lg mb-10 animate-fade-up delay-200" style={{ opacity: 0 }}>
+          <p className="mb-[30px] max-w-[56ch] text-[1.15rem] leading-[1.65] text-[#dcebe2] animate-fade-up delay-200" style={{ opacity: 0 }}>
             {t('hp', 'subtitle')}
           </p>
 
           <div className="flex flex-wrap items-center gap-4 animate-fade-up delay-300" style={{ opacity: 0 }}>
-            <Link href="/blog" className="group inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black text-sm font-black rounded-full shadow-[0_8px_32px_rgba(0,255,135,0.25)] transition-all hover:-translate-y-0.5 hover:bg-white hover:gap-3">
+            <Link href="/blog" className="group inline-flex items-center gap-2 rounded-full bg-brand-green px-[26px] py-[15px] font-extrabold text-[#04241a] shadow-[0_10px_34px_rgba(46,230,168,0.35)] transition-all hover:bg-[#5ff0bc]">
               {t('hp', 'cta_today')} <ArrowRight size={15} />
             </Link>
-            <Link href="/modalidades" className="inline-flex items-center gap-2 px-7 py-3.5 border border-white/25 bg-white/5 text-white/85 text-sm font-semibold rounded-full backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/10 hover:text-white">
+            <Link href="/modalidades" className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/[0.08] px-[26px] py-[15px] font-extrabold text-white backdrop-blur-md transition-all hover:border-white/50 hover:bg-white/[0.14]">
               {t('hp', 'cta_methodologies')}
             </Link>
           </div>
 
-          <div className="mt-20 pt-8 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-8 animate-fade-up delay-400" style={{ opacity: 0 }}>
+          <div className="mt-14 grid grid-cols-2 gap-3 lg:grid-cols-4 animate-fade-up delay-400" style={{ opacity: 0 }}>
             {[
               { value: `${totalArticles}`, label: t('hp', 'stat_articles') },
               { value: t('hp', 'stat_publish_value'), label: t('hp', 'stat_publish') },
               { value: '9', label: t('hp', 'stat_categories') },
               { value: '100%', label: t('hp', 'stat_free') },
             ].map((s) => (
-              <div key={s.label}>
-                <div className="font-display text-brand-green leading-none mb-1" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}>{s.value}</div>
-                <div className="text-[11px] text-white/55 uppercase tracking-[0.15em] font-mono">{s.label}</div>
+              <div key={s.label} className="rounded-2xl border border-white/[0.16] bg-white/[0.07] p-[18px] backdrop-blur-[10px]">
+                <div className="font-display leading-none text-brand-green" style={{ fontSize: '2.2rem' }}>{s.value}</div>
+                <div className="mt-1 text-[0.88rem] font-semibold text-[#cfe3d8]">{s.label}</div>
               </div>
             ))}
           </div>
@@ -189,48 +184,10 @@ export default async function HomePage() {
       <BlackFridayDestaque variante="home" />
       <NatalDestaque className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8" />
 
-      {/* VÍDEO — apresentação em vídeo (gerado com Synthesia) da filosofia de
-          treino, logo a seguir ao hero para reforçar a credibilidade antes
-          da newsletter. Vídeo servido diretamente do CDN da Synthesia (o
-          mesmo ficheiro usado no og:video da página de partilha). */}
-      <section className="relative py-14 sm:py-20 border-t border-white/5 bg-[#0a0a0a] overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-brand-green/5 rounded-full blur-[140px] pointer-events-none" />
-        <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10" data-reveal>
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'video_label')}</p>
-            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}>{t('hp', 'video_title')}</h2>
-            <p className="text-white/70 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed">{t('hp', 'video_desc')}</p>
-          </div>
-          <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl" data-reveal style={{ aspectRatio: '16 / 9' }}>
-            <video
-              controls
-              playsInline
-              preload="metadata"
-              poster="https://69jr5v75rc.execute-api.eu-west-1.amazonaws.com/prod/e410220a-6b09-44d4-a8f1-5d092a173b4a/thumbnail.jpg"
-              className="absolute inset-0 w-full h-full object-cover bg-black"
-            >
-              <source src="https://synthesia-ttv-data.s3-eu-west-1.amazonaws.com/video_data/e410220a-6b09-44d4-a8f1-5d092a173b4a/transfers/rendered_video.mp4" type="video/mp4" />
-            </video>
-          </div>
-        </div>
-      </section>
-
-      {/* NEWSLETTER — movida para logo a seguir ao hero, antes do resto do
-          conteúdo, para captar subscritores enquanto a atenção ainda está
-          alta (pedido do Pedro: "devia estar logo na 1ª página"). */}
-      <section className="py-14 sm:py-20 border-t border-white/5 bg-[#0a0a0a]">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <NewsletterSignup variant="hero" />
-        </div>
-      </section>
-
       {/* PUBLICADOS HOJE */}
       {todayArticles.length > 0 && (
-        <section className="relative py-16 sm:py-20 border-t border-white/5 overflow-hidden"
-          style={{ backgroundColor: '#0a0a0a', backgroundImage: 'url(https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center 40%' }}>
-          <div className="absolute inset-0 bg-black/95" />
-          <div className="absolute inset-0 bg-brand-green/[0.02]" />
-          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <section className="relative overflow-hidden bg-[#f6f8f5] py-[72px]">
+          <div className="relative mx-auto max-w-[1180px] px-5">
             <div className="flex items-center justify-between mb-10" data-reveal>
               <div className="flex items-center gap-4">
                 <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-green/10 border border-brand-green/20">
@@ -238,22 +195,22 @@ export default async function HomePage() {
                   <Zap size={10} className="text-brand-green" />
                 </div>
                 <div>
-                  <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}>{t('hp', 'today_section')}</h2>
-                  <p className="text-white/55 text-[11px] font-mono mt-0.5 capitalize">{todayLabel}</p>
+                  <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'today_section')}</h2>
+                  <p className="mt-1 text-sm font-semibold capitalize text-[#71837a]">{todayLabel}</p>
                 </div>
               </div>
             </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {todayArticles.map((article, i) => (
                 <Link key={article.slug} href={`/blog/${article.slug}`} data-reveal data-delay={String(i * 80)}
-                  className="group relative flex flex-col gap-3 p-5 rounded-2xl border border-white/10 bg-white/[0.06] hover:border-brand-green/40 hover:bg-white/[0.09] transition-all">
+                  className="group relative flex flex-col gap-2.5 rounded-[20px] border border-[#dde6df] bg-white p-5 transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]">
                   <div className="flex items-center justify-between">
-                    <span className="inline-block px-2 py-0.5 rounded-full text-[9px] font-bold uppercase tracking-wider text-brand-green border border-brand-green/30 bg-brand-green/10">{article.category}</span>
-                    <span className="text-[10px] font-mono text-white/50">{article.readTime} min</span>
+                    <span className="inline-block rounded-full bg-[#e2f7ee] px-2.5 py-1 text-[0.72rem] font-extrabold uppercase tracking-[0.1em] text-[#0a7a55]">{article.category}</span>
+                    <span className="text-[0.85rem] font-semibold text-[#71837a]">{article.readTime} min</span>
                   </div>
-                  <h3 className="text-sm font-black text-white group-hover:text-brand-green transition-colors leading-snug line-clamp-2">{article.title}</h3>
-                  <p className="text-[13px] text-white/75 leading-relaxed line-clamp-2 flex-1">{article.excerpt}</p>
-                  <div className="flex items-center gap-1 text-[10px] font-bold text-white/45 group-hover:text-brand-green transition-colors uppercase tracking-widest mt-1">
+                  <h3 className="line-clamp-2 text-[1.55rem] font-bold leading-[1.25] text-[#14201a] transition-colors group-hover:text-[#0a7a55]">{article.title}</h3>
+                  <p className="line-clamp-3 flex-1 text-[0.95rem] leading-[1.55] text-[#4c5d54]">{article.excerpt}</p>
+                  <div className="mt-1 flex items-center gap-1 text-[0.85rem] font-semibold text-[#71837a] transition-colors group-hover:text-[#0a7a55]">
                     {t('hp', 'read_article')} <ArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
                   </div>
                 </Link>
@@ -272,19 +229,19 @@ export default async function HomePage() {
           visibilidade a estes artigos e ajudar no tempo de permanência
           (baixo, ~11s, segundo o GA4). */}
       {videoArticles.length > 0 && (
-        <section className="relative py-16 sm:py-20 border-t border-white/5 overflow-hidden bg-[#0a0a0a]">
+        <section className="relative overflow-hidden bg-[#f6f8f5] py-[72px]">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-brand-green/[0.04] rounded-full blur-[120px] pointer-events-none" />
-          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="relative mx-auto max-w-[1180px] px-5">
             <div className="flex items-center gap-3 mb-10" data-reveal>
               <div className="flex items-center justify-center w-9 h-9 rounded-full bg-brand-green/10 border border-brand-green/25">
                 <Play size={14} className="text-brand-green ml-0.5" fill="currentColor" />
               </div>
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">{t('hp', 'video_articles_label')}</p>
-                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(1.8rem, 4vw, 3rem)' }}>{t('hp', 'video_articles_section')}</h2>
+                <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t('hp', 'video_articles_label')}</p>
+                <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'video_articles_section')}</h2>
               </div>
             </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {videoArticles.map((article, i) => (
                 <div key={article.slug} data-reveal data-delay={String(i * 80)}>
                   <ArticleCard article={article} />
@@ -295,43 +252,28 @@ export default async function HomePage() {
         </section>
       )}
 
-      {/* ÚLTIMOS ARTIGOS */}
+      {/* ÚLTIMOS ARTIGOS — grelha de cartões brancos igual à pré-visualização */}
       {articles.length > 0 && (
-        <section className="relative py-16 sm:py-24 overflow-hidden"
-          style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center 20%', backgroundAttachment: 'scroll' }}>
-          <div className="absolute inset-0 bg-gradient-to-b from-black/98 via-black/93 to-black/98" />
-          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex items-end justify-between mb-12" data-reveal>
+        <section className="bg-[#f6f8f5] py-[72px]">
+          <div className="mx-auto max-w-[1180px] px-5">
+            <div className="mb-[30px] flex flex-wrap items-end justify-between gap-5" data-reveal>
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'recent_label')}</p>
-                <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>{t('hp', 'recent_section')}</h2>
+                <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t('hp', 'recent_label')}</p>
+                <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'recent_section')}</h2>
               </div>
-              <Link href="/blog" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/60 hover:text-brand-green transition-colors uppercase tracking-widest">
-                {t('hp', 'see_archive')} <ArrowUpRight size={12} />
+              <Link href="/blog" className="hidden items-center gap-1.5 font-bold text-[#0a7a55] transition-colors hover:text-[#14201a] sm:inline-flex">
+                {t('hp', 'see_archive')} <ArrowUpRight size={14} />
               </Link>
             </div>
-
-            {featured && (
-              <div className="grid lg:grid-cols-[3fr_2fr] gap-4 mb-4">
-                <div data-reveal><ArticleCard article={featured} featured /></div>
-                <div className="flex flex-col gap-4">
-                  {sideArticles.map((a, i) => (
-                    <div key={a.slug} data-reveal data-delay={String((i + 1) * 100)}><ArticleCard article={a} /></div>
-                  ))}
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {articles.slice(0, 6).map((a, i) => (
+                <div key={a.slug} data-reveal data-delay={String(Math.min(i * 80, 400))}>
+                  <ArticleCard article={a} />
                 </div>
-              </div>
-            )}
-
-            {moreArticles.length > 0 && (
-              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
-                {moreArticles.map((a, i) => (
-                  <div key={a.slug} data-reveal data-delay={String((i + 3) * 100)}><ArticleCard article={a} /></div>
-                ))}
-              </div>
-            )}
-
+              ))}
+            </div>
             <div className="mt-10 text-center" data-reveal>
-              <Link href="/blog" className="inline-flex items-center gap-2 px-8 py-3.5 border border-white/10 text-white/55 text-sm font-bold rounded-full hover:border-brand-green/40 hover:text-white transition-all">
+              <Link href="/blog" className="inline-flex items-center gap-2 rounded-full bg-[#06110c] px-[26px] py-[15px] font-extrabold text-white transition-all hover:bg-[#0b1d15]">
                 {t('hp', 'see_all').replace('{n}', String(totalArticles))} <ArrowRight size={14} />
               </Link>
             </div>
@@ -343,45 +285,69 @@ export default async function HomePage() {
       <IrunDestaques />
 
       {/* CATEGORIAS */}
-      <section className="relative py-14 border-t border-white/5 overflow-hidden"
-        style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1461897104016-0b3b00cc81ee?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
-        <div className="absolute inset-0 bg-gradient-to-br from-black/96 via-black/90 to-black/95" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-[#f6f8f5] py-[72px]">
+        <div className="relative mx-auto max-w-[1180px] px-5">
           <div className="mb-10" data-reveal>
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'categories_label')}</p>
-            <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}>{t('hp', 'categories_section')}</h2>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t('hp', 'categories_label')}</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'categories_section')}</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div className="flex flex-wrap gap-2.5">
             {categories.map((c, i) => (
               <Link key={c.name} href={`/blog?category=${encodeURIComponent(c.name)}`} data-reveal data-delay={String(Math.min(i * 50, 400))}
-                className="group relative flex items-center justify-between p-4 rounded-xl border border-white/5 hover:border-brand-green/25 bg-white/[0.015] hover:bg-brand-green/5 transition-all">
-                <span className="text-sm font-bold text-white/65 group-hover:text-white transition-colors">{c.name}</span>
-                <span className="text-xs font-mono text-white/20 group-hover:text-brand-green transition-colors">{c.count}</span>
+                className="group inline-flex items-center gap-2 rounded-full border border-[#dde6df] bg-white px-[18px] py-[11px] font-bold text-[#14201a] transition-all hover:border-[#0a7a55] hover:text-[#0a7a55]">
+                <span>{c.name}</span>
+                <span className="text-sm font-semibold text-[#71837a]">{c.count}</span>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
+      {/* VÍDEO — apresentação em vídeo (gerado com Synthesia) da filosofia de
+          treino, logo a seguir ao hero para reforçar a credibilidade antes
+          da newsletter. Vídeo servido diretamente do CDN da Synthesia (o
+          mesmo ficheiro usado no og:video da página de partilha). */}
+      <section className="relative overflow-hidden bg-[#f6f8f5] py-[72px]">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-brand-green/5 rounded-full blur-[140px] pointer-events-none" />
+        <div className="relative mx-auto max-w-[1180px] px-5">
+          <div className="text-center mb-10" data-reveal>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t('hp', 'video_label')}</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'video_title')}</h2>
+            <p className="mx-auto mt-4 max-w-xl text-[1.08rem] leading-[1.65] text-[#4c5d54]">{t('hp', 'video_desc')}</p>
+          </div>
+          <div className="relative overflow-hidden rounded-[20px] border border-[#dde6df] shadow-[0_16px_40px_rgba(6,17,12,0.10)]" data-reveal style={{ aspectRatio: '16 / 9' }}>
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster="https://69jr5v75rc.execute-api.eu-west-1.amazonaws.com/prod/e410220a-6b09-44d4-a8f1-5d092a173b4a/thumbnail.jpg"
+              className="absolute inset-0 w-full h-full object-cover bg-black"
+            >
+              <source src="https://synthesia-ttv-data.s3-eu-west-1.amazonaws.com/video_data/e410220a-6b09-44d4-a8f1-5d092a173b4a/transfers/rendered_video.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+
       {/* MODALIDADES */}
-      <section className="py-16 sm:py-24 bg-[#0a0a0a] border-t border-white/5">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#f6f8f5] py-[72px]">
+        <div className="mx-auto max-w-[1180px] px-5">
           <div className="flex items-end justify-between mb-12" data-reveal>
             <div>
-              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'methods_label')}</p>
-              <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>
+              <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">{t('hp', 'methods_label')}</p>
+              <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>
                 {t('hp', 'methods_section')}<br />
-                <span className="text-white/25">{t('hp', 'methods_sub')}</span>
+                <span className="text-[#71837a]">{t('hp', 'methods_sub')}</span>
               </h2>
             </div>
-            <Link href="/metodologias" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/60 hover:text-brand-green transition-colors uppercase tracking-widest">
+            <Link href="/metodologias" className="hidden items-center gap-1.5 font-bold text-[#0a7a55] transition-colors hover:text-[#14201a] sm:inline-flex">
               {t('hp', 'see_all_methods')} <ArrowUpRight size={12} />
             </Link>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {topics.map((m, i) => (
               <Link key={m.name} href="/metodologias" data-reveal data-delay={String(Math.min(i * 50, 400))}
-                className="group relative rounded-2xl overflow-hidden border border-white/5 hover:border-white/15 transition-all card-hover" style={{ aspectRatio: '3/4' }}>
+                className="group relative overflow-hidden rounded-[20px] border border-[#dde6df] transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]" style={{ aspectRatio: '3/4' }}>
                 <Image src={m.img} alt={`Metodologia de treino: ${m.name}`} fill sizes="(max-width: 640px) 50vw, 25vw" className="photo-card-img object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10" />
                 <div className="absolute inset-0 bg-brand-green/0 group-hover:bg-brand-green/8 transition-colors duration-500" />
@@ -401,13 +367,22 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* NEWSLETTER — uma só vez, no fim, igual à pré-visualização aprovada (sem pop-up). */}
+          conteúdo, para captar subscritores enquanto a atenção ainda está
+          alta (pedido do Pedro: "devia estar logo na 1ª página"). */}
+      <section className="bg-[#f6f8f5] py-[72px]">
+        <div className="mx-auto max-w-[1180px] px-5">
+          <NewsletterSignup variant="hero" />
+        </div>
+      </section>
+
       {/* CTA FINAL — a foto anterior (photo-1590012314607) era, confirmado
           visualmente, uma cerimónia de formatura académica — não tinha
           nenhuma relação com corrida. Substituída por corredores ao
           pôr do sol, também confirmada visualmente. */}
-      <section className="py-16 sm:py-24 border-t border-white/5">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="relative rounded-3xl overflow-hidden border border-white/5 p-10 sm:p-16 lg:p-20"
+      <section className="bg-[#f6f8f5] py-[72px]">
+        <div className="mx-auto max-w-[1180px] px-5">
+          <div className="relative overflow-hidden rounded-[28px] p-10 text-white sm:p-14"
             style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=1600&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }}
             data-reveal>
             <div className="absolute inset-0 bg-gradient-to-br from-black/95 via-black/88 to-black/85" />
@@ -431,6 +406,6 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   )
 }

@@ -10,13 +10,13 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          green: '#00C896',
+          green: '#2EE6A8',
           blue: '#0066FF',
-          dark: '#0A0A0A',
-          gray: '#111111',
-          muted: '#1A1A1A',
-          border: '#222222',
-          text: '#A0A0A0',
+          dark: '#06110C',
+          gray: '#0B1D15',
+          muted: '#0B1D15',
+          border: '#DDE6DF',
+          text: '#4C5D54',
         },
       },
       fontFamily: {
@@ -29,9 +29,9 @@ const config: Config = {
           css: {
             '--tw-prose-body': '#d4d4d4',
             '--tw-prose-headings': '#ffffff',
-            '--tw-prose-links': '#00C896',
+            '--tw-prose-links': '#0A7A55',
             '--tw-prose-bold': '#ffffff',
-            '--tw-prose-code': '#00C896',
+            '--tw-prose-code': '#0A7A55',
             '--tw-prose-pre-bg': '#111111',
           },
         },
