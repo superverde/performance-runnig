@@ -368,6 +368,8 @@ export default async function HomePage() {
       </section>
 
       {/* NEWSLETTER — uma só vez, no fim, igual à pré-visualização aprovada (sem pop-up). */}
+          conteúdo, para captar subscritores enquanto a atenção ainda está
+          alta (pedido do Pedro: "devia estar logo na 1ª página"). */}
       <section className="bg-[#f6f8f5] py-[72px]">
         <div className="mx-auto max-w-[1180px] px-5">
           <NewsletterSignup variant="hero" />
