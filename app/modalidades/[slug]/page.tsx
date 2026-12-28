@@ -364,7 +364,7 @@ export default function ModalidadePage({ params }: Props) {
   }
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* ── HERO ── */}
@@ -378,8 +378,8 @@ export default function ModalidadePage({ params }: Props) {
           className="object-cover"
           style={{ objectPosition: 'center 30%' }}
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/95 via-black/85 to-black/50" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06110c]/95 via-[#06110c]/85 to-[#06110c]/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06110c] via-transparent to-transparent" />
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <Link href="/modalidades" className="inline-flex items-center gap-1.5 text-[11px] text-white/35 hover:text-brand-green transition-colors mb-8 font-mono uppercase tracking-widest">
             <ArrowLeft size={11} /> Todas as Modalidades
@@ -400,12 +400,12 @@ export default function ModalidadePage({ params }: Props) {
 
         {/* Introdução */}
         <section>
-          <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Visão Geral</p>
-          <p className="text-white/65 leading-relaxed text-base">{m.intro}</p>
+          <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Visão Geral</p>
+          <p className="text-[#4c5d54] leading-relaxed text-base">{m.intro}</p>
         </section>
 
         {/* Fisiologia */}
-        <section className="relative rounded-2xl overflow-hidden border border-white/8">
+        <section className="bg-[#f6f8f5] relative rounded-[20px] overflow-hidden border border-[#dde6df]">
           <Image
             src={heroImgSrc}
             alt=""
@@ -413,21 +413,21 @@ export default function ModalidadePage({ params }: Props) {
             sizes="(max-width: 1024px) 100vw, 896px"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-black/88" />
+          <div className="absolute inset-0 bg-[#f6f8f5]" />
           <div className="relative p-8">
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">Fisiologia</p>
-            <h2 className="font-display text-white text-3xl leading-none mb-4">BASE CIENTÍFICA</h2>
-            <p className="text-white/60 leading-relaxed">{m.physiology}</p>
+            <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">Fisiologia</p>
+            <h2 className="font-display text-[#14201a] text-3xl leading-none mb-4">BASE CIENTÍFICA</h2>
+            <p className="text-[#4c5d54] leading-relaxed">{m.physiology}</p>
           </div>
         </section>
 
         {/* Grid: zonas + treinos */}
         <div className="grid sm:grid-cols-2 gap-5">
-          <section className="p-6 rounded-xl border border-white/8 bg-white/[0.02]">
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Zonas de Intensidade</p>
+          <section className="bg-[#f6f8f5] p-6 rounded-[20px] border border-[#dde6df] bg-white">
+            <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Zonas de Intensidade</p>
             <ul className="space-y-3">
               {m.zones.map((z) => (
-                <li key={z} className="flex items-start gap-2.5 text-sm text-white/60">
+                <li key={z} className="flex items-start gap-2.5 text-sm text-[#4c5d54]">
                   <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-green shrink-0" />
                   {z}
                 </li>
@@ -435,27 +435,27 @@ export default function ModalidadePage({ params }: Props) {
             </ul>
           </section>
 
-          <section className="p-6 rounded-xl border border-white/8 bg-white/[0.02]">
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Tipos de Treino</p>
+          <section className="bg-[#f6f8f5] p-6 rounded-[20px] border border-[#dde6df] bg-white">
+            <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Tipos de Treino</p>
             <ul className="space-y-3">
               {m.trainings.map((t) => (
-                <li key={t} className="flex items-start gap-2.5 text-sm text-white/60">
+                <li key={t} className="flex items-start gap-2.5 text-sm text-[#4c5d54]">
                   <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-green shrink-0" />
                   {t}
                 </li>
               ))}
             </ul>
-            <div className="mt-5 pt-4 border-t border-white/5 text-xs text-white/40">
-              <span className="text-white/60 font-semibold">Volume: </span>{m.volume}
+            <div className="mt-5 pt-4 border-t border-[#dde6df] text-xs text-[#4c5d54]">
+              <span className="text-[#4c5d54] font-semibold">Volume: </span>{m.volume}
             </div>
           </section>
 
           {/* Erros comuns */}
-          <section className="p-6 rounded-xl border border-red-500/10 bg-red-500/[0.02] sm:col-span-2">
+          <section className="bg-[#f6f8f5] p-6 rounded-[20px] border border-red-500/10 bg-red-500/[0.02] sm:col-span-2">
             <p className="text-red-400 text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-4">Erros Comuns</p>
             <div className="grid sm:grid-cols-2 gap-3">
               {m.errors.map((e) => (
-                <div key={e} className="flex items-start gap-2.5 text-sm text-white/55">
+                <div key={e} className="flex items-start gap-2.5 text-sm text-[#4c5d54]">
                   <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-red-400 shrink-0" />
                   {e}
                 </div>
@@ -467,12 +467,12 @@ export default function ModalidadePage({ params }: Props) {
         {/* FAQ */}
         {m.faq.length > 0 && (
           <section>
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-6">Perguntas Frequentes</p>
+            <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-6">Perguntas Frequentes</p>
             <div className="space-y-4">
               {m.faq.map((f) => (
-                <div key={f.q} className="p-6 rounded-xl border border-white/8 bg-white/[0.015]">
-                  <h3 className="text-white font-bold text-sm mb-3">{f.q}</h3>
-                  <p className="text-white/50 text-sm leading-relaxed">{f.a}</p>
+                <div key={f.q} className="p-6 rounded-[20px] border border-[#dde6df] bg-white">
+                  <h3 className="text-[#14201a] font-bold text-sm mb-3">{f.q}</h3>
+                  <p className="text-[#4c5d54] text-sm leading-relaxed">{f.a}</p>
                 </div>
               ))}
             </div>
@@ -484,25 +484,25 @@ export default function ModalidadePage({ params }: Props) {
           <section>
             <div className="flex items-center justify-between mb-6">
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">Aprofunda o Conhecimento</p>
-                <h2 className="font-display text-white text-3xl leading-none">ARTIGOS RELACIONADOS</h2>
+                <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">Aprofunda o Conhecimento</p>
+                <h2 className="font-display text-[#14201a] text-3xl leading-none">ARTIGOS RELACIONADOS</h2>
               </div>
-              <Link href="/blog" className="hidden sm:inline-flex items-center gap-1 text-[10px] font-bold text-white/30 hover:text-brand-green transition-colors uppercase tracking-widest">
+              <Link href="/blog" className="hidden sm:inline-flex items-center gap-1 text-[10px] font-bold text-[#71837a] hover:text-[#0a7a55] transition-colors uppercase tracking-widest">
                 Ver todos <ArrowRight size={10} />
               </Link>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               {related.map((a) => (
                 <Link key={a.slug} href={`/blog/${a.slug}`}
-                  className="group flex items-start gap-4 p-4 rounded-xl border border-white/5 hover:border-brand-green/20 bg-white/[0.01] hover:bg-brand-green/[0.03] transition-all"
+                  className="group flex items-start gap-4 p-4 rounded-[20px] border border-[#dde6df] hover:border-[#0a7a55]/20 bg-white hover:bg-brand-green/[0.03] transition-all"
                 >
                   <div className="flex-1 min-w-0">
-                    <span className="text-[9px] font-mono text-brand-green/60 uppercase tracking-wider block mb-1">
+                    <span className="text-[9px] font-mono text-[#0a7a55] uppercase tracking-wider block mb-1">
                       {a.category} · {a.readTime} min
                     </span>
-                    <h3 className="text-sm font-bold text-white/70 group-hover:text-white transition-colors leading-snug line-clamp-2">{a.title}</h3>
+                    <h3 className="text-sm font-bold text-[#4c5d54] group-hover:text-[#0a7a55] transition-colors leading-snug line-clamp-2">{a.title}</h3>
                   </div>
-                  <ArrowRight size={13} className="text-white/20 group-hover:text-brand-green transition-colors shrink-0 mt-0.5" />
+                  <ArrowRight size={13} className="text-[#71837a] group-hover:text-[#0a7a55] transition-colors shrink-0 mt-0.5" />
                 </Link>
               ))}
             </div>
@@ -510,8 +510,8 @@ export default function ModalidadePage({ params }: Props) {
         )}
 
         {/* Nav para outras modalidades */}
-        <section className="pt-8 border-t border-white/5">
-          <Link href="/modalidades" className="inline-flex items-center gap-2 text-sm text-white/35 hover:text-brand-green transition-colors font-medium">
+        <section className="bg-[#f6f8f5] pt-8 border-t border-[#dde6df]">
+          <Link href="/modalidades" className="inline-flex items-center gap-2 text-sm text-[#71837a] hover:text-[#0a7a55] transition-colors font-medium">
             <ArrowLeft size={13} /> Ver todas as modalidades
           </Link>
         </section>

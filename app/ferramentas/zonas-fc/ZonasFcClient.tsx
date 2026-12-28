@@ -51,55 +51,55 @@ export function ZonasFcClient() {
   }
 
   return (
-    <section className="min-h-screen pt-24 pb-20">
+    <section className="bg-[#f6f8f5] min-h-screen bg-[#f6f8f5] text-[#14201a] pt-24 pb-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
 
         <div className="mb-10">
-          <Link href="/ferramentas" className="text-xs uppercase tracking-[0.25em] text-brand-green font-bold mb-3 inline-block hover:text-white transition-colors">
+          <Link href="/ferramentas" className="text-xs uppercase tracking-[0.25em] text-[#0a7a55] font-bold mb-3 inline-block hover:text-[#0a7a55] transition-colors">
             ← Ferramentas
           </Link>
-          <h1 className="text-4xl sm:text-5xl font-display font-black text-white tracking-tight mb-4" style={{ fontStyle: 'italic' }}>
+          <h1 className="text-4xl sm:text-5xl font-display font-black text-[#14201a] tracking-tight mb-4" style={{ fontStyle: 'italic' }}>
             ZONAS DE FREQUÊNCIA CARDÍACA
           </h1>
-          <p className="text-white/50 text-base max-w-xl">
+          <p className="text-[#4c5d54] text-base max-w-xl">
             Calcula as tuas 5 zonas de treino por percentagem da FC máxima e — se souberes a tua FC de repouso — pelo método de Karvonen (FC de reserva), mais individualizado.
           </p>
         </div>
 
-        <div className="bg-white/[0.02] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6">
+        <div className="bg-white border border-[#dde6df] rounded-[20px] p-6 sm:p-8 space-y-6">
           <div className="flex flex-wrap gap-4 items-end">
             <div>
-              <label className="text-xs uppercase tracking-widest text-white/60 font-bold block mb-2">Idade</label>
+              <label className="text-xs uppercase tracking-widest text-[#4c5d54] font-bold block mb-2">Idade</label>
               <input type="number" value={idade} onChange={e => setIdade(e.target.value)} min={10} max={100}
-                className="w-20 text-center bg-white/5 border border-white/10 rounded-lg px-2 py-2.5 text-white text-sm font-mono focus:outline-none focus:border-brand-green transition-colors" />
+                className="w-20 text-center bg-white border border-[#dde6df] rounded-lg px-2 py-2.5 text-[#14201a] text-sm font-mono focus:outline-none focus:border-[#0a7a55] transition-colors" />
             </div>
             <div>
-              <label className="text-xs uppercase tracking-widest text-white/60 font-bold block mb-2">FC máx real <span className="text-white/45 normal-case">(opcional)</span></label>
+              <label className="text-xs uppercase tracking-widest text-[#4c5d54] font-bold block mb-2">FC máx real <span className="text-[#4c5d54] normal-case">(opcional)</span></label>
               <input type="number" value={fcMax} onChange={e => setFcMax(e.target.value)} placeholder="ex: 188" min={120} max={230}
-                className="w-24 text-center bg-white/5 border border-white/10 rounded-lg px-2 py-2.5 text-white text-sm font-mono placeholder-white/20 focus:outline-none focus:border-brand-green transition-colors" />
+                className="w-24 text-center bg-white border border-[#dde6df] rounded-lg px-2 py-2.5 text-[#14201a] text-sm font-mono placeholder-[#71837a] focus:outline-none focus:border-[#0a7a55] transition-colors" />
             </div>
             <div>
-              <label className="text-xs uppercase tracking-widest text-white/60 font-bold block mb-2">FC repouso <span className="text-white/45 normal-case">(opcional)</span></label>
+              <label className="text-xs uppercase tracking-widest text-[#4c5d54] font-bold block mb-2">FC repouso <span className="text-[#4c5d54] normal-case">(opcional)</span></label>
               <input type="number" value={fcRep} onChange={e => setFcRep(e.target.value)} placeholder="ex: 55" min={30} max={100}
-                className="w-24 text-center bg-white/5 border border-white/10 rounded-lg px-2 py-2.5 text-white text-sm font-mono placeholder-white/20 focus:outline-none focus:border-brand-green transition-colors" />
+                className="w-24 text-center bg-white border border-[#dde6df] rounded-lg px-2 py-2.5 text-[#14201a] text-sm font-mono placeholder-[#71837a] focus:outline-none focus:border-[#0a7a55] transition-colors" />
             </div>
             <button onClick={() => calcular(idade, fcMax, fcRep)}
-              className="px-6 py-2.5 bg-brand-green text-black text-sm font-black rounded-lg hover:bg-white transition-colors">
+              className="px-6 py-2.5 bg-brand-green text-black text-sm font-black rounded-lg hover:bg-[#e2f7ee] transition-colors">
               CALCULAR
             </button>
           </div>
 
           {result && (
             <div className="space-y-5 animate-fade-in">
-              <div className="flex flex-wrap gap-6 p-5 rounded-xl border border-brand-green/20 bg-brand-green/5">
+              <div className="flex flex-wrap gap-6 p-5 rounded-[20px] border border-[#0a7a55]/20 bg-brand-green/5">
                 <div>
-                  <div className="text-xs uppercase tracking-widest text-brand-green/70 font-bold mb-1">FC Máxima {result.estimada ? '(estimada — Tanaka)' : '(medida)'}</div>
-                  <div className="font-display text-4xl text-brand-green leading-none">{result.max} <span className="text-sm text-white/60">bpm</span></div>
+                  <div className="text-xs uppercase tracking-widest text-[#0a7a55] font-bold mb-1">FC Máxima {result.estimada ? '(estimada — Tanaka)' : '(medida)'}</div>
+                  <div className="font-display text-4xl text-[#0a7a55] leading-none">{result.max} <span className="text-sm text-[#4c5d54]">bpm</span></div>
                 </div>
                 {result.rep && (
                   <div>
-                    <div className="text-xs uppercase tracking-widest text-brand-green/70 font-bold mb-1">FC de Reserva</div>
-                    <div className="font-display text-4xl text-white leading-none">{result.max - result.rep} <span className="text-sm text-white/60">bpm</span></div>
+                    <div className="text-xs uppercase tracking-widest text-[#0a7a55] font-bold mb-1">FC de Reserva</div>
+                    <div className="font-display text-4xl text-[#14201a] leading-none">{result.max - result.rep} <span className="text-sm text-[#4c5d54]">bpm</span></div>
                   </div>
                 )}
               </div>
@@ -107,7 +107,7 @@ export function ZonasFcClient() {
               <div className="overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
-                    <tr className="text-xs uppercase tracking-widest text-white/60 border-b border-white/10">
+                    <tr className="text-xs uppercase tracking-widest text-[#4c5d54] border-b border-[#dde6df]">
                       <th className="text-left py-3 pr-4">Zona</th>
                       <th className="text-left py-3 pr-4">% FCmáx</th>
                       {result.rep && <th className="text-left py-3 pr-4">Karvonen (FCR)</th>}
@@ -121,14 +121,14 @@ export function ZonasFcClient() {
                       const kLo = result.rep ? Math.round(result.rep + zn.pctLo * (result.max - result.rep)) : null
                       const kHi = result.rep ? Math.round(result.rep + zn.pctHi * (result.max - result.rep)) : null
                       return (
-                        <tr key={zn.z} className="border-b border-white/5">
+                        <tr key={zn.z} className="border-b border-[#dde6df]">
                           <td className="py-3 pr-4">
-                            <span className="font-black text-brand-green">{zn.z}</span>
-                            <span className="text-white/60 ml-2">{zn.nome}</span>
+                            <span className="font-black text-[#0a7a55]">{zn.z}</span>
+                            <span className="text-[#4c5d54] ml-2">{zn.nome}</span>
                           </td>
-                          <td className="py-3 pr-4 font-mono text-white/80">{lo}–{hi} bpm</td>
-                          {result.rep && <td className="py-3 pr-4 font-mono text-brand-green">{kLo}–{kHi} bpm</td>}
-                          <td className="py-3 text-white/60 text-xs hidden sm:table-cell">{zn.desc}</td>
+                          <td className="py-3 pr-4 font-mono text-[#4c5d54]">{lo}–{hi} bpm</td>
+                          {result.rep && <td className="py-3 pr-4 font-mono text-[#0a7a55]">{kLo}–{kHi} bpm</td>}
+                          <td className="py-3 text-[#4c5d54] text-xs hidden sm:table-cell">{zn.desc}</td>
                         </tr>
                       )
                     })}
@@ -144,7 +144,7 @@ export function ZonasFcClient() {
                 }}
               />
 
-              <p className="text-white/55 text-sm leading-relaxed">
+              <p className="text-[#4c5d54] text-sm leading-relaxed">
                 A FC máxima estimada usa a fórmula de Tanaka (208 − 0,7 × idade), mais precisa que a clássica 220 − idade. O método de Karvonen calcula cada zona sobre a FC de reserva (FCmáx − FC repouso), refletindo melhor a tua condição física atual. Para valores exatos, mede a FCmáx num teste de terreno ou de laboratório.
               </p>
             </div>
@@ -152,10 +152,10 @@ export function ZonasFcClient() {
         </div>
 
         <div className="mt-10 flex flex-wrap gap-2">
-          <Link href="/ferramentas" className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/60 hover:border-brand-green/40 hover:text-brand-green transition-all">Calculadora VDOT</Link>
-          <Link href="/ferramentas/splits" className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/60 hover:border-brand-green/40 hover:text-brand-green transition-all">Tabela de Passagens</Link>
-          <Link href="/blog/frequencia-cardiaca-maxima-calcular" className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/60 hover:border-brand-green/40 hover:text-brand-green transition-all">Artigo: FC Máxima</Link>
-          <Link href="/blog/treino-base-aerobia-importancia" className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/60 hover:border-brand-green/40 hover:text-brand-green transition-all">Artigo: Base Aeróbia</Link>
+          <Link href="/ferramentas" className="text-xs px-3 py-1.5 rounded-full border border-[#dde6df] text-[#4c5d54] hover:border-[#0a7a55]/40 hover:text-[#0a7a55] transition-all">Calculadora VDOT</Link>
+          <Link href="/ferramentas/splits" className="text-xs px-3 py-1.5 rounded-full border border-[#dde6df] text-[#4c5d54] hover:border-[#0a7a55]/40 hover:text-[#0a7a55] transition-all">Tabela de Passagens</Link>
+          <Link href="/blog/frequencia-cardiaca-maxima-calcular" className="text-xs px-3 py-1.5 rounded-full border border-[#dde6df] text-[#4c5d54] hover:border-[#0a7a55]/40 hover:text-[#0a7a55] transition-all">Artigo: FC Máxima</Link>
+          <Link href="/blog/treino-base-aerobia-importancia" className="text-xs px-3 py-1.5 rounded-full border border-[#dde6df] text-[#4c5d54] hover:border-[#0a7a55]/40 hover:text-[#0a7a55] transition-all">Artigo: Base Aeróbia</Link>
         </div>
       </div>
     </section>

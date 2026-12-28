@@ -78,10 +78,10 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
           backgroundImage: `url(${heroBg})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-        } : { background: '#080808' }}
+        } : { background: '#06110c' }}
       >
-        {heroBg && <div className="absolute inset-0 bg-gradient-to-r from-black/96 via-black/88 to-black/60" />}
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {heroBg && <div className="absolute inset-0 bg-gradient-to-r from-[#06110c]/96 via-[#06110c]/88 to-[#06110c]/60" />}
+        <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             {isHoje ? (
               <>
@@ -148,8 +148,8 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
       </section>
 
       {/* ── CATEGORIAS + HOJE ── */}
-      <div className="border-b border-white/5 overflow-x-auto bg-[#0A0A0A] sticky top-16 z-40">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="border-b border-[#dde6df] overflow-x-auto bg-[#0A0A0A] sticky top-16 z-40">
+        <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="flex gap-1.5 py-3">
             {/* Separador HOJE — destaque com pulso */}
             <button
@@ -157,7 +157,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
               className={`whitespace-nowrap px-4 py-1.5 text-xs rounded-full transition-all font-bold flex items-center gap-1.5 ${
                 isHoje
                   ? 'bg-brand-green text-black'
-                  : 'text-brand-green border border-brand-green/40 hover:border-brand-green hover:bg-brand-green/10'
+                  : 'text-[#0a7a55] border border-[#0a7a55]/40 hover:border-[#0a7a55] hover:bg-brand-green/10'
               }`}
             >
               <span className={`w-1.5 h-1.5 rounded-full bg-current ${!isHoje ? 'animate-pulse' : ''}`} />
@@ -165,7 +165,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
             </button>
 
             {/* Divisor visual */}
-            <div className="w-px bg-white/10 my-1 mx-0.5" />
+            <div className="w-px bg-white my-1 mx-0.5" />
 
             {ALL_CATEGORIES.map((c) => (
               <button
@@ -174,7 +174,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                 className={`whitespace-nowrap px-4 py-1.5 text-xs rounded-full transition-all font-bold ${
                   category === c
                     ? 'bg-brand-green text-black'
-                    : 'text-white/40 hover:text-white border border-white/5 hover:border-white/20'
+                    : 'text-[#4c5d54] hover:text-[#0a7a55] border border-[#dde6df] hover:border-[#dde6df]'
                 }`}
               >
                 {c}
@@ -185,11 +185,11 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
       </div>
 
       {/* ── ARTIGOS ── */}
-      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+      <main className="bg-[#f6f8f5] mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8 py-12">
         {faixa ? <div className="mb-8">{faixa}</div> : null}
         {/* Info / limpar */}
         <div className="flex items-center justify-between mb-8">
-          <p className="text-white/30 text-xs font-mono">
+          <p className="text-[#71837a] text-xs font-mono">
             {filtered.length === 0
               ? isHoje ? 'Nenhum artigo publicado hoje ainda' : 'Nenhum artigo encontrado'
               : `${filtered.length} artigo${filtered.length !== 1 ? 's' : ''}`}
@@ -198,7 +198,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
             {search && ` · "${search}"`}
           </p>
           {(search || category !== 'Todos') && (
-            <button onClick={clearAll} className="text-xs text-brand-green hover:underline">
+            <button onClick={clearAll} className="text-xs text-[#0a7a55] hover:underline">
               Limpar filtros
             </button>
           )}
@@ -207,15 +207,15 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
         {paginated.length === 0 ? (
           <div className="text-center py-32">
             <div className="text-5xl mb-4">{isHoje ? '⏰' : '🔍'}</div>
-            <p className="text-white font-bold mb-2">
+            <p className="text-[#14201a] font-bold mb-2">
               {isHoje ? 'Ainda sem artigos hoje' : 'Nenhum artigo encontrado'}
             </p>
-            <p className="text-white/40 text-sm mb-6">
+            <p className="text-[#4c5d54] text-sm mb-6">
               {isHoje
                 ? 'Os artigos de hoje ainda não foram publicados. Volta mais tarde!'
                 : 'Tenta pesquisar com outras palavras.'}
             </p>
-            <button onClick={clearAll} className="text-brand-green text-sm font-bold hover:underline">
+            <button onClick={clearAll} className="text-[#0a7a55] text-sm font-bold hover:underline">
               Ver todos os artigos
             </button>
           </div>
@@ -223,13 +223,13 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
           <>
             {/* Header "Hoje" com data destacada */}
             {isHoje && (
-              <div className="flex items-center gap-3 mb-8 pb-6 border-b border-white/5">
+              <div className="flex items-center gap-3 mb-8 pb-6 border-b border-[#dde6df]">
                 <div className="w-1 h-10 bg-brand-green rounded-full" />
                 <div>
-                  <p className="text-brand-green text-[10px] font-mono font-bold tracking-widest uppercase">
+                  <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-widest uppercase">
                     Publicados hoje
                   </p>
-                  <p className="text-white/60 text-sm font-medium">{formatDatePT(todayISO())}</p>
+                  <p className="text-[#4c5d54] text-sm font-medium">{formatDatePT(todayISO())}</p>
                 </div>
               </div>
             )}
@@ -246,7 +246,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                 <button
                   onClick={() => setPage((p) => Math.max(1, p - 1))}
                   disabled={page === 1}
-                  className="px-4 py-2 rounded-full text-xs font-bold border border-white/10 text-white/40 hover:border-white/20 hover:text-white disabled:opacity-20 disabled:cursor-not-allowed transition-all"
+                  className="px-4 py-2 rounded-full text-xs font-bold border border-[#dde6df] text-[#4c5d54] hover:border-[#dde6df] hover:text-[#0a7a55] disabled:opacity-20 disabled:cursor-not-allowed transition-all"
                 >
                   ← Anterior
                 </button>
@@ -265,7 +265,7 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                         className={`w-8 h-8 rounded-full text-xs font-bold transition-all ${
                           pageNum === page
                             ? 'bg-brand-green text-black'
-                            : 'text-white/40 hover:text-white border border-white/5 hover:border-white/20'
+                            : 'text-[#4c5d54] hover:text-[#0a7a55] border border-[#dde6df] hover:border-[#dde6df]'
                         }`}
                       >
                         {pageNum}
@@ -277,14 +277,14 @@ export function BlogClient({ articles, initialCategory = 'Todos', heroTitle, her
                 <button
                   onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
                   disabled={page === totalPages}
-                  className="px-4 py-2 rounded-full text-xs font-bold border border-white/10 text-white/40 hover:border-white/20 hover:text-white disabled:opacity-20 disabled:cursor-not-allowed transition-all"
+                  className="px-4 py-2 rounded-full text-xs font-bold border border-[#dde6df] text-[#4c5d54] hover:border-[#dde6df] hover:text-[#0a7a55] disabled:opacity-20 disabled:cursor-not-allowed transition-all"
                 >
                   Próxima →
                 </button>
               </div>
             )}
 
-            <p className="text-center text-white/20 text-xs font-mono mt-6">
+            <p className="text-center text-[#71837a] text-xs font-mono mt-6">
               Página {page} de {totalPages} · {articles.length} artigos no total
             </p>
           </>

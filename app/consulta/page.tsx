@@ -92,7 +92,7 @@ export default function ConsultaPage() {
     <>
       {/* ── Hero ── */}
       <div
-        className="relative pt-28 pb-16 overflow-hidden bg-black"
+        className="relative pt-28 pb-16 overflow-hidden bg-[#06110c]"
         style={{
           backgroundImage: 'url(https://images.unsplash.com/photo-1571008887538-b36bb32f4571?w=1920&q=80)',
           backgroundSize: 'cover',
@@ -134,13 +134,13 @@ export default function ConsultaPage() {
       </div>
 
       {/* ── Chat ── */}
-      <main className="bg-black min-h-screen pb-36">
+      <main className="bg-[#f6f8f5] min-h-screen bg-[#f6f8f5] text-[#14201a] pb-36">
         <div className="max-w-3xl mx-auto px-4 pt-10">
 
           {/* Sugestões — só antes de começar */}
           {!started && messages.length === 1 && (
             <div className="mb-8">
-              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-white/30 font-mono mb-4 text-center">
+              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#71837a] font-mono mb-4 text-center">
                 Perguntas frequentes
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -148,7 +148,7 @@ export default function ConsultaPage() {
                   <button
                     key={s}
                     onClick={() => sendMessage(s)}
-                    className="text-left px-4 py-3 rounded-xl border border-white/8 bg-white/[0.02] text-white/55 text-sm hover:border-brand-green/40 hover:text-white/80 hover:bg-brand-green/5 transition-all"
+                    className="text-left px-4 py-3 rounded-[20px] border border-[#dde6df] bg-white text-[#4c5d54] text-sm hover:border-[#0a7a55]/40 hover:text-[#0a7a55] hover:bg-brand-green/5 transition-all"
                   >
                     {s}
                   </button>
@@ -169,7 +169,7 @@ export default function ConsultaPage() {
                   className={`w-8 h-8 rounded-full flex items-center justify-center text-[11px] font-black shrink-0 mt-0.5 ${
                     msg.role === 'model'
                       ? 'bg-brand-green text-black'
-                      : 'bg-white/10 text-white/60 border border-white/10'
+                      : 'bg-white text-[#4c5d54] border border-[#dde6df]'
                   }`}
                 >
                   {msg.role === 'model' ? 'PR' : '🏃'}
@@ -177,10 +177,10 @@ export default function ConsultaPage() {
 
                 {/* Bubble */}
                 <div
-                  className={`max-w-[80%] px-4 py-3 rounded-2xl text-sm leading-relaxed whitespace-pre-wrap ${
+                  className={`max-w-[80%] px-4 py-3 rounded-[20px] text-sm leading-relaxed whitespace-pre-wrap ${
                     msg.role === 'user'
-                      ? 'bg-white/8 border border-white/10 text-white/80 rounded-tr-sm'
-                      : 'bg-[#0a1f18] border border-brand-green/20 text-white/85 rounded-tl-sm'
+                      ? 'bg-white border border-[#dde6df] text-[#4c5d54] rounded-tr-sm'
+                      : 'bg-white border border-[#0a7a55]/20 text-[#4c5d54] rounded-tl-sm'
                   }`}
                 >
                   {msg.content}
@@ -194,7 +194,7 @@ export default function ConsultaPage() {
                 <div className="w-8 h-8 rounded-full bg-brand-green flex items-center justify-center text-[11px] font-black text-black shrink-0">
                   PR
                 </div>
-                <div className="px-4 py-3 rounded-2xl rounded-tl-sm bg-[#0a1f18] border border-brand-green/20">
+                <div className="px-4 py-3 rounded-[20px] rounded-tl-sm bg-white border border-[#0a7a55]/20">
                   <div className="flex gap-1.5 items-center h-5">
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-green/60 animate-bounce" style={{ animationDelay: '0ms' }} />
                     <span className="w-1.5 h-1.5 rounded-full bg-brand-green/60 animate-bounce" style={{ animationDelay: '150ms' }} />
@@ -210,7 +210,7 @@ export default function ConsultaPage() {
       </main>
 
       {/* ── Input fixo ── */}
-      <div className="fixed bottom-0 left-0 right-0 bg-black/95 backdrop-blur-xl border-t border-white/8 px-4 py-3 z-50">
+      <div className="fixed bottom-0 left-0 right-0 bg-white backdrop-blur-xl border-t border-[#dde6df] px-4 py-3 z-50">
         <div className="max-w-3xl mx-auto flex gap-3 items-end">
           <textarea
             ref={textareaRef}
@@ -220,18 +220,18 @@ export default function ConsultaPage() {
             onInput={handleInput}
             placeholder="Faz a tua pergunta... (Enter para enviar)"
             rows={1}
-            className="flex-1 bg-white/5 border border-white/10 rounded-xl text-white/85 placeholder-white/25 px-4 py-3 text-sm resize-none outline-none transition-colors focus:border-brand-green/40 font-sans leading-relaxed"
+            className="flex-1 bg-white border border-[#dde6df] rounded-[20px] text-[#4c5d54] placeholder-[#71837a] px-4 py-3 text-sm resize-none outline-none transition-colors focus:border-[#0a7a55]/40 font-sans leading-relaxed"
             style={{ maxHeight: '120px', overflowY: 'auto' }}
           />
           <button
             onClick={() => sendMessage()}
             disabled={loading || !input.trim()}
-            className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-all disabled:opacity-30 disabled:cursor-not-allowed bg-brand-green hover:bg-white text-black"
+            className="w-10 h-10 rounded-[20px] flex items-center justify-center shrink-0 transition-all disabled:opacity-30 disabled:cursor-not-allowed bg-brand-green hover:bg-[#e2f7ee] text-black"
           >
             <ArrowUp size={16} strokeWidth={2.5} />
           </button>
         </div>
-        <p className="text-center text-white/15 text-[10px] mt-2">
+        <p className="text-center text-[#71837a] text-[10px] mt-2">
           IA pode cometer erros · Para questões médicas consulta um profissional de saúde
         </p>
       </div>

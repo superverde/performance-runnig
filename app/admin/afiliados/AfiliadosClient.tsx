@@ -16,7 +16,7 @@ export function AfiliadosClient({ data }: { data: AffiliateStats }) {
   const maxDay = Math.max(...data.daily.map((d) => d.clicks), 1)
 
   return (
-    <div style={{ fontFamily: 'system-ui, sans-serif', background: '#0a0a0a', minHeight: '100vh', color: '#fff', padding: '2rem' }}>
+    <div style={{ fontFamily: 'system-ui, sans-serif', background: '#f6f8f5', minHeight: '100vh', color: '#14201a', padding: '2rem' }}>
       {/* Header */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '2rem' }}>
         <div>
@@ -30,7 +30,7 @@ export function AfiliadosClient({ data }: { data: AffiliateStats }) {
         <button
           onClick={() => router.refresh()}
           style={{
-            background: '#00ff87', color: '#000', border: 'none', borderRadius: '6px',
+            background: '#2ee6a8', color: '#04241a', border: 'none', borderRadius: '6px',
             padding: '0.5rem 1.2rem', cursor: 'pointer', fontWeight: 700, fontSize: '0.85rem',
           }}
         >
@@ -42,7 +42,7 @@ export function AfiliadosClient({ data }: { data: AffiliateStats }) {
           {/* KPI Cards */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { label: 'Total Histórico', value: totalAll, color: '#00ff87' },
+              { label: 'Total Histórico', value: totalAll, color: '#0a7a55' },
               { label: 'Hoje', value: totalToday, color: '#4af' },
               { label: 'Produtos Ativos', value: data.ranking.length, color: '#f4a' },
               { label: 'Dias com Dados', value: data.daily.filter((d) => d.clicks > 0).length, color: '#fa4' },
@@ -71,11 +71,11 @@ export function AfiliadosClient({ data }: { data: AffiliateStats }) {
                     <div style={{ fontSize: '0.7rem', color: '#888' }}>{d.clicks}</div>
                     <div style={{
                       width: '100%', height: `${Math.max(height, d.clicks > 0 ? 4 : 2)}%`,
-                      background: isToday ? '#00ff87' : '#2a6',
+                      background: isToday ? '#0a7a55' : '#2a6',
                       borderRadius: '4px 4px 0 0', minHeight: d.clicks > 0 ? '6px' : '2px',
                       transition: 'height 0.3s',
                     }} />
-                    <div style={{ fontSize: '0.65rem', color: isToday ? '#00ff87' : '#555', fontWeight: isToday ? 700 : 400 }}>
+                    <div style={{ fontSize: '0.65rem', color: isToday ? '#0a7a55' : '#555', fontWeight: isToday ? 700 : 400 }}>
                       {d.date.slice(5)}
                     </div>
                   </div>
@@ -103,12 +103,12 @@ export function AfiliadosClient({ data }: { data: AffiliateStats }) {
                           <span style={{ color: '#555', marginRight: '0.4rem' }}>#{i + 1}</span>
                           {r.product}
                         </span>
-                        <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#00ff87' }}>
+                        <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0a7a55' }}>
                           {r.total} <span style={{ color: '#555', fontWeight: 400 }}>({pct}%)</span>
                         </span>
                       </div>
                       <div style={{ height: '3px', background: '#222', borderRadius: '2px' }}>
-                        <div style={{ height: '100%', width: `${pct}%`, background: '#00ff87', borderRadius: '2px' }} />
+                        <div style={{ height: '100%', width: `${pct}%`, background: '#0a7a55', borderRadius: '2px' }} />
                       </div>
                     </div>
                   )

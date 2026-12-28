@@ -21,9 +21,9 @@ export default function AutorPage() {
           backgroundPosition: 'center 30%',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-black/97 via-black/90 to-black/65" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06110c]/97 via-[#06110c]/90 to-[#06110c]/65" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06110c] via-transparent to-transparent" />
+        <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-5">
               Quem Escreve
@@ -43,22 +43,22 @@ export default function AutorPage() {
       </section>
 
       {/* Credenciais */}
-      <section className="relative py-24 bg-[#0a0a0a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#f6f8f5] relative py-24 bg-[#f6f8f5]">
+        <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div>
             <div className="max-w-3xl">
-              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
+              <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
                 Formação
               </p>
               <h2
-                className="font-display text-white leading-none mb-8"
+                className="font-display text-[#14201a] leading-none mb-8"
                 style={{ fontSize: 'clamp(2.2rem, 5vw, 3.5rem)' }}
               >
-                PROFESSOR,<br /><span className="text-white/35">NÃO SÓ CORREDOR.</span>
+                PROFESSOR,<br /><span className="text-[#71837a]">NÃO SÓ CORREDOR.</span>
               </h2>
-              <div className="space-y-6 text-white/70 leading-relaxed">
+              <div className="space-y-6 text-[#4c5d54] leading-relaxed">
                 <div className="flex gap-4">
-                  <GraduationCap className="w-5 h-5 text-brand-green shrink-0 mt-1" />
+                  <GraduationCap className="w-5 h-5 text-[#0a7a55] shrink-0 mt-1" />
                   <p>
                     Professor de Educação Física, atualmente a concluir o mestrado em Ensino de Educação Física.
                     É essa formação — ler estudos, avaliar metodologia, distinguir evidência forte de moda passageira — que aplico à triagem
@@ -66,17 +66,17 @@ export default function AutorPage() {
                   </p>
                 </div>
                 <div className="flex gap-4">
-                  <Timer className="w-5 h-5 text-brand-green shrink-0 mt-1" />
+                  <Timer className="w-5 h-5 text-[#0a7a55] shrink-0 mt-1" />
                   <p>
                     Corro há 7 anos, sem interrupção de época longa. Não é o mesmo que ter décadas de treino de alta competição,
                     e não finjo o contrário — mas é tempo suficiente para ter passado por lesões, planos mal feitos, e planos que finalmente resultaram.
                   </p>
                 </div>
                 <div className="flex gap-4">
-                  <Flag className="w-5 h-5 text-brand-green shrink-0 mt-1" />
+                  <Flag className="w-5 h-5 text-[#0a7a55] shrink-0 mt-1" />
                   <p>
-                    Maratona do Porto: <strong className="text-white">3:27:02</strong>{' '}
-                    <span className="text-white/50">(tempo registado no Strava)</span>.
+                    Maratona do Porto: <strong className="text-[#14201a]">3:27:02</strong>{' '}
+                    <span className="text-[#4c5d54]">(tempo registado no Strava)</span>.
                   </p>
                 </div>
               </div>
@@ -95,19 +95,19 @@ export default function AutorPage() {
           backgroundAttachment: 'scroll',
         }}
       >
-        <div className="absolute inset-0 bg-black/94" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="absolute inset-0 bg-[#f6f8f5]" />
+        <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
+            <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
               Como Trabalho
             </p>
             <h2
-              className="font-display text-white leading-none mb-8"
+              className="font-display text-[#14201a] leading-none mb-8"
               style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}
             >
-              CIÊNCIA PRIMEIRO,<br /><span className="text-white/35">OPINIÃO DEPOIS.</span>
+              CIÊNCIA PRIMEIRO,<br /><span className="text-[#71837a]">OPINIÃO DEPOIS.</span>
             </h2>
-            <div className="space-y-5 text-white/70 text-base leading-relaxed">
+            <div className="space-y-5 text-[#4c5d54] text-base leading-relaxed">
               <p>
                 O Performance Running publica vários artigos por dia, o que só é possível com apoio de geração assistida por IA.
                 Isso não substitui a supervisão editorial: as referências científicas usadas são verificadas, a estrutura e as
