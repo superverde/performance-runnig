@@ -2,7 +2,8 @@
 title: "Melhores Palmilhas para Corredores: Guia de Escolha"
 date: '2026-09-04'
 category: "Equipamento"
-excerpt: "Palmilhas para corredores: quando ajudam, quando não servem e como escolher entre palmilhas de série, pré-formadas ou feitas por medida."
+excerpt: "Palmilhas previnem lesões ou é mito? O que diz a ciência, quando usar pré-formadas ou por medida e 4 opções para escolheres sem gastar à toa."
+seoTitle: "Palmilhas para Corredores: Valem a Pena? Guia 2026"
 keyword: "palmilhas para corredores"
 keywords: ["palmilhas de corrida", "palmilhas ortopédicas corrida", "escolher palmilhas"]
 readTime: 5

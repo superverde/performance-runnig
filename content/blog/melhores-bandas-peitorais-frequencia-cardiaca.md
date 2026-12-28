@@ -2,7 +2,8 @@
 title: "Melhores Bandas Peitorais de FC"
 date: '2026-10-17'
 category: "Equipamento"
-excerpt: "Banda peitoral de frequência cardíaca: porque é mais fiável do que o sensor de pulso e quais os modelos de Polar, Garmin e Wahoo que valem a pena."
+excerpt: "Polar H10, Garmin HRM ou Wahoo TRACKR? Compara 5 bandas peitorais por precisão, bateria e preço e escolhe a cinta certa para treinares por zonas."
+seoTitle: "Melhores Bandas Peitorais 2026: 5 Cintas de FC Precisas"
 readTime: 5
 keyword: "banda peitoral frequência cardíaca"
 keywords: ["cinta cardíaca", "polar h10", "monitor de frequência cardíaca"]

@@ -2,8 +2,8 @@
 title: "Melhores Relógios de Corrida Económicos para Começar"
 date: '2026-09-16'
 category: "Equipamento"
-excerpt: "Um relógio de corrida de entrada já mede ritmo, distância e frequência cardíaca. Vê o que importa, quatro modelos atuais e o que diz a ciência."
-seoTitle: "Relógio de Corrida Barato: 4 Modelos para Começar"
+excerpt: "Forerunner 165, Coros Pace 3, Polar Pacer ou Suunto Run? Compara 4 relógios de corrida baratos por GPS, bateria e ecrã antes de gastares o primeiro euro."
+seoTitle: "Relógios de Corrida Baratos 2026: 4 para Começar Bem"
 keyword: "relógio de corrida barato"
 keywords: ["relógio gps barato", "primeiro relógio de corrida", "relógio de corrida económico"]
 readTime: 5

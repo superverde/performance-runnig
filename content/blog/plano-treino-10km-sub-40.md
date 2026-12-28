@@ -2,8 +2,8 @@
 title: "10km Sub-40: O Plano e os Treinos Chave"
 date: '2026-10-22'
 category: "Treino"
-excerpt: "Correr 10km sub 40 exige 4:00/km durante toda a prova. Vê os treinos chave, os ritmos certos e um plano de 10 semanas para ficares abaixo dos 40 minutos."
-seoTitle: "10km Sub 40: Plano de 10 Semanas e Treinos Chave"
+excerpt: "Plano de 10 semanas para o sub-40 aos 10 km: ritmos exatos, treinos chave, semana tipo e estratégia de prova. Para quem já corre 41–43 minutos."
+seoTitle: "10 km em Menos de 40 Minutos: Plano de 10 Semanas"
 keyword: "10km sub 40"
 keywords: ["10km em menos de 40 minutos", "plano 10km sub 40", "treinos chave 10 km"]
 readTime: 7
