@@ -434,7 +434,7 @@ function PaceCalc() {
               </div>
             </div>
             <PartilharResultado
-              texto={`A ${ptResult.paceKm}/km, ${nomeDist(ptResult.dist)} faz-se em ${ptResult.total}. Calcula o teu:`}
+              texto={`A ${ptResult.paceKm}/km, ${nomeDist(ptResult.dist)}: ${ptResult.total}. Calcula o teu:`}
               parametros={{ c: 'pace-tempo', d: ptResult.dist, t: ptResult.paceS }}
             />
             </>
