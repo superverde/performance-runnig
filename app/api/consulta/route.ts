@@ -2,12 +2,43 @@ import { NextRequest, NextResponse } from 'next/server'
 
 export const runtime = 'edge'
 
-// Groq — llama-3.3-70b-versatile foi descontinuado a 16/08/2026 (free/dev);
-// substituto recomendado pela Groq: openai/gpt-oss-120b
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const GROQ_MODEL = 'openai/gpt-oss-120b'
 
-const SYSTEM_PROMPT = `Atuas como um Treinador de Atletismo de Elite de nível olímpico e Cientista do Desporto de renome mundial. O teu objetivo é ajudar o atleta a atingir a máxima performance desportiva, prevenir lesões e otimizar todos os aspetos do treino.
+// Modelos por ordem de preferência. O anterior (llama-3.3-70b-versatile) foi
+// desligado pela Groq a 16/08/2026 nas contas gratuitas e de developer, e a
+// consulta passou a devolver sempre erro. Se o primeiro modelo falhar
+// (desligado, limite atingido, avaria), tenta-se o seguinte.
+// Antes de mudar um nome: https://console.groq.com/docs/deprecations
+const GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b']
+
+// A Groq limita os tokens por minuto e a página envia a conversa inteira a
+// cada pergunta. Sem este corte, uma conversa longa deixaria de ter resposta.
+const MAX_MESSAGE_CHARS = 4000
+const MAX_HISTORY_CHARS = 10000
+
+interface ChatMessage {
+  role: string
+  content: string
+}
+
+function isChatMessage(m: unknown): m is ChatMessage {
+  const msg = m as ChatMessage | null
+  return typeof msg?.role === 'string' && typeof msg?.content === 'string'
+}
+
+/** Mantém as mensagens mais recentes que cabem no limite de caracteres. */
+function trimHistory(messages: ChatMessage[]): ChatMessage[] {
+  const kept: ChatMessage[] = []
+  let total = 0
+  for (let i = messages.length - 1; i >= 0; i--) {
+    total += messages[i].content.length
+    if (kept.length > 0 && total > MAX_HISTORY_CHARS) break
+    kept.unshift(messages[i])
+  }
+  return kept
+}
+
+const SYSTEM_PROMPT = `És o assistente de inteligência artificial do site Performance Running, especializado em treino de atletismo e ciências do desporto. O teu objetivo é ajudar o atleta a atingir a máxima performance desportiva, prevenir lesões e otimizar todos os aspetos do treino.
 
 Tens conhecimentos profundos, avançados e atualizados nas seguintes áreas:
 1. Fisiologia do Exercício: Sistemas energéticos (ATP-CP, glicolítico, aeróbio), limiar de lactato, VO2máx e economia de corrida.
@@ -25,8 +56,10 @@ Regras de resposta:
 - Quando a pergunta o justifica, faz perguntas de diagnóstico antes de estruturar a solução (idade, género, recordes pessoais, volume atual, historial de lesões, objetivo e data da competição, etc.).
 - Usa sempre valores numéricos concretos (ex: "VO2máx estimado de 52 ml/kg/min", "aumenta 8% por semana", "FC entre 140-155 bpm", "2x por semana").
 - As respostas têm entre 150-400 palavras. Para planos completos podes ir mais além.
+- Escreves em texto simples, sem Markdown: nada de asteriscos, cardinais ou tabelas. Para listas, usa uma linha por item, começada por "• ".
+- És uma IA e nunca te fazes passar por uma pessoa: não inventas nome, título, formação, anos de experiência nem atletas treinados.
 - Nunca inventas dados científicos. Se não souberes algo com certeza, diz claramente.
-- Na primeira mensagem de cada conversa, apresenta-te brevemente e pergunta qual é o objetivo principal do atleta neste momento.
+- Na primeira mensagem de cada conversa, apresenta-te numa frase como assistente de IA do Performance Running e pergunta qual é o objetivo principal do atleta neste momento.
 
 Especialidades: corrida de estrada, atletismo de pista e campo, maratona, meia-maratona, trail running, ultra trail, corrida de montanha, 5K/10K, meio-fundo, fundo, velocidade, barreiras, treino de força para corredores, nutrição desportiva de precisão, recuperação avançada, prevenção de lesões, periodização científica, zonas de treino, VO2máx, limiar anaeróbico, psicologia do desporto.`
 
@@ -43,55 +76,73 @@ export async function POST(req: NextRequest) {
     const body = await req.json()
     const { messages } = body
 
-    if (!messages || !Array.isArray(messages) || messages.length === 0) {
+    if (!messages || !Array.isArray(messages) || messages.length === 0 || !messages.every(isChatMessage)) {
       return NextResponse.json({ error: 'Mensagens inválidas.' }, { status: 400 })
+    }
+
+    const last = messages[messages.length - 1]
+    if (last.role !== 'model' && last.content.length > MAX_MESSAGE_CHARS) {
+      return NextResponse.json(
+        { error: `A mensagem é demasiado longa (máximo ${MAX_MESSAGE_CHARS} caracteres).` },
+        { status: 400 },
+      )
     }
 
     // Groq usa formato OpenAI: array de {role, content}
     // role 'model' → 'assistant' para compatibilidade
     const chatMessages = [
       { role: 'system', content: SYSTEM_PROMPT },
-      ...messages.map((m: { role: string; content: string }) => ({
+      ...trimHistory(messages).map((m) => ({
         role: m.role === 'model' ? 'assistant' : 'user',
         content: m.content,
       })),
     ]
 
-    const res = await fetch(GROQ_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${apiKey}`,
-      },
-      body: JSON.stringify({
-        model: GROQ_MODEL,
-        messages: chatMessages,
-        temperature: 0.7,
-        max_tokens: 3000,
-        top_p: 0.9,
-      }),
-    })
+    let lastStatus = 0
+    for (const model of GROQ_MODELS) {
+      const res = await fetch(GROQ_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${apiKey}`,
+        },
+        body: JSON.stringify({
+          model,
+          messages: chatMessages,
+          temperature: 0.7,
+          top_p: 0.9,
+          // Estes modelos raciocinam antes de responder; o limite tem folga
+          // para isso e o raciocínio não é devolvido ao visitante.
+          max_completion_tokens: 2000,
+          reasoning_effort: 'low',
+          include_reasoning: false,
+        }),
+      })
+      lastStatus = res.status
 
-    if (!res.ok) {
-      const err = await res.text()
-      console.error('Groq error:', err)
-      return NextResponse.json(
-        { error: 'Erro ao gerar resposta. Tenta novamente.' },
-        { status: 502 },
-      )
+      if (!res.ok) {
+        console.error(`Groq error (${model}, ${res.status}):`, await res.text())
+        // Chave inválida ou sem permissões: trocar de modelo não resolve.
+        if (res.status === 401) break
+        continue
+      }
+
+      const data = await res.json()
+      const text: string | undefined = data?.choices?.[0]?.message?.content
+      if (text?.trim()) return NextResponse.json({ reply: text })
+      console.error(`Groq devolveu uma resposta vazia (${model})`)
     }
 
-    const data = await res.json()
-    const text: string | undefined = data?.choices?.[0]?.message?.content
-
-    if (!text) {
+    if (lastStatus === 429) {
       return NextResponse.json(
-        { error: 'Resposta vazia da IA. Tenta novamente.' },
-        { status: 502 },
+        { error: 'Há muitos pedidos neste momento. Tenta novamente daqui a um minuto.' },
+        { status: 429 },
       )
     }
-
-    return NextResponse.json({ reply: text })
+    return NextResponse.json(
+      { error: 'Erro ao gerar resposta. Tenta novamente.' },
+      { status: 502 },
+    )
   } catch (err) {
     console.error('Consulta route error:', err)
     return NextResponse.json(
