@@ -11,6 +11,8 @@
  * por equivalentes da i-Run, confirmados no feed de produtos da Kwanko.
  * 2026-11-28 (Black Friday): os 53 preços i-Run voltaram a ser confirmados na
  * ficha; mudaram Speedcross 6, Mafate 5, Speedgoat 7 e Peregrine 16.
+ * 2026-12-28: preços das 20 sapatilhas relidos na ficha (modelo que abre por
+ * defeito). Sem `desconto`/`pvp` quando esse modelo não está em promoção.
  * Os preços mudam (promoções, stock): voltar a confirmar na i-Run antes de
  * mudar `preco`, nunca estimar.
  */
@@ -35,7 +37,6 @@ export interface SapatoProduto {
   /** Preço de venda recomendado pela marca, em €, tal como aparece na ficha da i-Run (2026-11-18). */
   pvp?: number
   loja: string
-  bestseller?: boolean
   /**
    * Marca este sapato como elegível para o bloco "Novidade do Dia" da
    * página /equipamento — lançamentos ou modelos em forte tendência em
@@ -64,7 +65,6 @@ export interface RelogioProduto {
   /** Preço de venda recomendado pela marca, em €, tal como aparece na ficha da i-Run (2026-11-18). */
   pvp?: number
   loja: string
-  bestseller?: boolean
 }
 
 export interface SensorFcProduto {
@@ -88,7 +88,6 @@ export interface SensorFcProduto {
   pvp?: number
   loja: string
   porque: string
-  bestseller?: boolean
 }
 
 export interface NutricaoProduto {
@@ -112,7 +111,6 @@ export interface NutricaoProduto {
   pvp?: number
   loja: string
   porque: string
-  bestseller?: boolean
 }
 
 export interface AcessorioProduto {
@@ -129,7 +127,6 @@ export interface AcessorioProduto {
   desconto?: number
   /** Preço de venda recomendado pela marca, em €, tal como aparece na ficha da i-Run (2026-11-18). */
   pvp?: number
-  bestseller?: boolean
 }
 
 /* ── SAPATOS DE CORRIDA ────────────────────────────────────────────── */
@@ -138,18 +135,18 @@ export const sapatos: SapatoProduto[] = [
     name: 'HOKA Clifton 10',
     categoria: 'Estrada',
     rating: 5,
-    preco: 'desde ~118 €',
+    preco: '~125,00 €',
     precoVerificado: true,
-    badge: 'Editor\'s Choice',
+    badge: 'Treino Diário',
     badgeColor: '#00ff87',
     img: 'https://photo.i-run.fr/hoka-one-one-clifton-10-chaussures-homme-840098-1-z.jpg',
-    desc: 'A 10.ª edição da sapatilha de treino diário mais popular da HOKA. Amortecimento leve e muito confortável para rodagens de todas as distâncias; na ficha da i-Run aparece com 260 g (homem).',
+    desc: 'Sapatilha de treino diário da HOKA, para rodagens de várias distâncias. Na ficha da i-Run: 260 g no tamanho 42 e 8 mm de drop.',
     pros: ['Amortecimento confortável e leve', 'Serve para todas as distâncias', 'Polivalente para treino diário'],
     contras: ['Pouco reativa para séries rápidas', 'Preço varia com a cor e o tamanho'],
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fhoka%2FClifton-10_fiche_144262.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fhoka%2FClifton-10_fiche_144262.html',
     loja: 'i-Run',
-    desconto: 26,
+    desconto: 21,
     pvp: 160,
   },
   {
@@ -174,7 +171,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'ASICS Novablast 5',
     categoria: 'Estrada',
     rating: 5,
-    preco: '~125,00 €',
+    preco: '~101,00 €',
     precoVerificado: true,
     badge: 'Geração Anterior',
     badgeColor: '#00ff87',
@@ -185,15 +182,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FNovablast-5_fiche_142960.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FNovablast-5_fiche_142960.html',
     loja: 'i-Run',
-    bestseller: true,
-    desconto: 16,
+    desconto: 32,
     pvp: 150,
   },
   {
     name: 'Nike Vomero Plus',
     categoria: 'Estrada',
     rating: 5,
-    preco: '~130,00 €',
+    preco: '~180,00 €',
     precoVerificado: true,
     badge: 'Amortecimento Alto',
     badgeColor: '#f59e0b',
@@ -204,10 +200,7 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FVomero-Plus_fiche_145032.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FVomero-Plus_fiche_145032.html',
     loja: 'i-Run',
-    bestseller: true,
     novidade: 'Novidade',
-    desconto: 27,
-    pvp: 180,
   },
   {
     name: 'Nike Pegasus 41',
@@ -219,8 +212,8 @@ export const sapatos: SapatoProduto[] = [
     badgeColor: '#3b82f6',
     img: 'https://photo.i-run.fr/nike-pegasus-41-chaussures-homme-733731-1-z.jpg',
     desc: 'Geração anterior da Pegasus, a sapatilha de treino diário da Nike, com espuma ReactX, unidades Air Zoom e 10 mm de drop. A Pegasus 42 já a substituiu.',
-    pros: ['Versátil para treino diário', 'Geração anterior, por isso mais barata', 'Drop de 10 mm para quem está habituado'],
-    contras: ['Não se destaca em nenhum tipo de treino', 'Drop de 10 mm pode não agradar a todos'],
+    pros: ['Versátil para treino diário', 'Drop de 10 mm para quem está habituado'],
+    contras: ['Já existe a versão 42', 'Drop de 10 mm pode não agradar a todos'],
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-41_fiche_141717.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-41_fiche_141717.html',
     loja: 'i-Run',
@@ -249,7 +242,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'HOKA Mafate 5',
     categoria: 'Trail',
     rating: 5,
-    preco: '~140,00 €',
+    preco: '~136,00 €',
     precoVerificado: true,
     badge: 'Trail Longo',
     badgeColor: '#00ff87',
@@ -260,9 +253,8 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FMafate-5_fiche_144983.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FMafate-5_fiche_144983.html',
     loja: 'i-Run',
-    bestseller: true,
     novidade: 'Trail técnico',
-    desconto: 26,
+    desconto: 28,
     pvp: 190,
   },
   {
@@ -287,7 +279,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'New Balance Fresh Foam X Hierro v9',
     categoria: 'Trail',
     rating: 4,
-    preco: '~118,00 €',
+    preco: '~138,00 €',
     precoVerificado: true,
     badge: 'Conforto no Trail',
     badgeColor: '#8b5cf6',
@@ -298,14 +290,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fnew-balance%2FFresh-Foam-X-Hierro-V9_fiche_143489.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fnew-balance%2FFresh-Foam-X-Hierro-V9_fiche_143489.html',
     loja: 'i-Run',
-    desconto: 26,
+    desconto: 13,
     pvp: 160,
   },
   {
     name: 'Nike Vaporfly 3',
     categoria: 'Competição',
     rating: 5,
-    preco: '~135,00 €',
+    preco: '~177,00 €',
     precoVerificado: true,
     badge: 'Competição',
     badgeColor: '#ef4444',
@@ -316,8 +308,8 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FZoomX-Vaporfly-Next--3_fiche_139772.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FZoomX-Vaporfly-Next--3_fiche_139772.html',
     loja: 'i-Run',
-    desconto: 48,
-    pvp: 260,
+    desconto: 34,
+    pvp: 270,
   },
   {
     name: 'Nike Alphafly 3',
@@ -334,7 +326,6 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FAir-Zoom-Alphafly-Next--3_fiche_138328.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FAir-Zoom-Alphafly-Next--3_fiche_138328.html',
     loja: 'i-Run',
-    bestseller: true,
     novidade: 'Competição',
     desconto: 29,
     pvp: 310,
@@ -343,25 +334,25 @@ export const sapatos: SapatoProduto[] = [
     name: 'Adidas Adizero Adios Pro 4',
     categoria: 'Competição',
     rating: 5,
-    preco: '~179,00 €',
+    preco: '~190,00 €',
     precoVerificado: true,
     badge: 'Competição',
     badgeColor: '#3b82f6',
     img: 'https://photo.i-run.fr/adidas-adizero-adios-pro-4-chaussures-homme-834603-1-z.jpg',
     desc: 'Sapatilha de competição da Adidas com hastes de carbono, 6 mm de drop e 193 g no tamanho 42. Já existe a Adios Pro 5.',
-    pros: ['Hastes de carbono', 'Pensada para provas de estrada', 'Geração anterior, por isso mais barata'],
+    pros: ['Hastes de carbono', 'Pensada para provas de estrada', '193 g no tamanho 42'],
     contras: ['Já existe uma versão mais recente', 'Preço elevado'],
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fadidas%2Fadizero-Adios-Pro-4_fiche_142982.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fadidas%2Fadizero-Adios-Pro-4_fiche_142982.html',
     loja: 'i-Run',
-    desconto: 28,
+    desconto: 24,
     pvp: 250,
   },
   {
     name: 'ASICS Novablast 6',
     categoria: 'Estrada',
     rating: 5,
-    preco: '~125,00 €',
+    preco: '~160,00 €',
     precoVerificado: true,
     badge: 'Treino Diário',
     badgeColor: '#f59e0b',
@@ -372,14 +363,12 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FNovablast-6_fiche_147450.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FNovablast-6_fiche_147450.html',
     loja: 'i-Run',
-    desconto: 21,
-    pvp: 160,
   },
   {
     name: 'Nike Pegasus 42',
     categoria: 'Estrada',
     rating: 4,
-    preco: '~140,00 €',
+    preco: '~95,00 €',
     precoVerificado: true,
     badge: 'Treino Diário',
     badgeColor: '#f59e0b',
@@ -390,12 +379,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-42_fiche_146443.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fnike%2FPegasus-42_fiche_146443.html',
     loja: 'i-Run',
+    desconto: 32,
+    pvp: 140,
   },
   {
     name: 'ASICS Gel-Nimbus 28',
     categoria: 'Estrada',
     rating: 5,
-    preco: '~135,00 €',
+    preco: '~143,00 €',
     precoVerificado: true,
     badge: 'Amortecimento Alto',
     badgeColor: '#f59e0b',
@@ -406,7 +397,7 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FGel-Nimbus-28_fiche_145675.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fasics%2FGel-Nimbus-28_fiche_145675.html',
     loja: 'i-Run',
-    desconto: 32,
+    desconto: 28,
     pvp: 200,
   },
   {
@@ -431,7 +422,7 @@ export const sapatos: SapatoProduto[] = [
     name: 'HOKA Speedgoat 7',
     categoria: 'Trail',
     rating: 5,
-    preco: '~110,00 €',
+    preco: '~135,00 €',
     precoVerificado: true,
     badge: 'Trail',
     badgeColor: '#f59e0b',
@@ -442,32 +433,32 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fhoka%2FSpeedgoat-7_fiche_146376.html',
     loja: 'i-Run',
-    desconto: 33,
+    desconto: 18,
     pvp: 165,
   },
   {
     name: 'Saucony Peregrine 16',
     categoria: 'Trail',
     rating: 4,
-    preco: '~99,00 €',
+    preco: '~116,00 €',
     precoVerificado: true,
     badge: 'Trail Versátil',
     badgeColor: '#f59e0b',
     img: 'https://photo.i-run.fr/saucony-peregrine-16-chaussures-homme-878494-1-z.jpg',
     desc: 'Sapatilha de trail da Saucony com 4 mm de drop, sola Vibram Megagrip e pitões de 4 mm, versátil em vários terrenos.',
-    pros: ['Sola Vibram Megagrip', 'Versátil em vários terrenos', 'Preço mais baixo da seleção de trail'],
+    pros: ['Sola Vibram Megagrip', 'Versátil em vários terrenos', '275 g no tamanho 42'],
     contras: ['Pouca proteção para ultra distância', 'Drop baixo pede adaptação a quem vem de drops altos'],
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Ftrail-running%2Fsaucony%2FPeregrine-16_fiche_145819.html',
     loja: 'i-Run',
-    desconto: 38,
+    desconto: 27,
     pvp: 160,
   },
   {
     name: 'Saucony Endorphin Pro 5',
     categoria: 'Competição',
     rating: 5,
-    preco: '~189,00 €',
+    preco: '~184,00 €',
     precoVerificado: true,
     badge: 'Competição',
     badgeColor: '#f59e0b',
@@ -478,14 +469,14 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fsaucony%2FEndorphin-Pro-5_fiche_146484.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fsaucony%2FEndorphin-Pro-5_fiche_146484.html',
     loja: 'i-Run',
-    desconto: 30,
+    desconto: 31,
     pvp: 270,
   },
   {
     name: 'Brooks Ghost Max 3',
     categoria: 'Estrada',
     rating: 4,
-    preco: 'desde ~118 €',
+    preco: '~132,00 €',
     precoVerificado: true,
     badge: 'Conforto Máximo',
     badgeColor: '#8b5cf6',
@@ -496,7 +487,7 @@ export const sapatos: SapatoProduto[] = [
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fbrooks%2FGhost-Max-3_fiche_145046.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Fhomem%2Fcalcados%2Fcorrida%2Fbrooks%2FGhost-Max-3_fiche_145046.html',
     loja: 'i-Run',
-    desconto: 26,
+    desconto: 17,
     pvp: 160,
   },
 ]
@@ -929,7 +920,6 @@ export const acessorios: AcessorioProduto[] = [
     desc: 'Bandana tubular multiusos que protege do sol, do frio e do vento.',
     link: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Facessorios%2Fgolas%2Fbuff%2FOriginal_fiche_124521.html',
     linkIrun: 'https://sln.i-run.pt/?P51383158DBBD1F1&redir=https%3A%2F%2Fwww.i-run.pt%2Facessorios%2Fgolas%2Fbuff%2FOriginal_fiche_124521.html',
-    bestseller: true,
     desconto: 33,
     pvp: 18,
   },

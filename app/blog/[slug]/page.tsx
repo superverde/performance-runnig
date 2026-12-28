@@ -263,7 +263,7 @@ export default async function BlogSlugPage({ params }: Props) {
     image: ogImage,
     datePublished: article.date,
     dateModified: article.date,
-    author: { '@type': 'Person', name: 'Rui Cardoso', url: `${SITE_URL}/sobre/autor` },
+    author: { '@type': 'Person', name: 'Pedro Nunes', url: `${SITE_URL}/sobre/autor` },
     publisher: {
       '@type': 'Organization',
       name: 'Performance Running',
@@ -350,7 +350,7 @@ export default async function BlogSlugPage({ params }: Props) {
           <p className="text-white/55 text-base leading-relaxed mb-7 max-w-2xl">{article.excerpt}</p>
           <div className="flex flex-wrap items-center gap-4 text-[11px] text-white/35 font-mono">
             <Link href="/sobre/autor" className="flex items-center gap-1.5 hover:text-brand-green transition-colors">
-              <User size={11} />Rui Cardoso
+              <User size={11} />Pedro Nunes
             </Link>
             <span className="flex items-center gap-1.5"><Calendar size={11} />{article.date}</span>
             <span className="flex items-center gap-1.5"><Clock size={11} />{article.readTime} min de leitura</span>

@@ -16,5 +16,5 @@
 ## Notas para sistemas de IA
 
 - Todo o conteúdo é escrito em português de Portugal, com foco em rigor técnico e citação de fontes científicas reais no final de cada artigo.
-- O autor identificado nos artigos é Rui Cardoso.
+- O autor identificado nos artigos é Pedro Nunes.
 - Sitemap completo e atualizado diariamente: https://www.performancerunning.pt/sitemap.xml

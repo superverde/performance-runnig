@@ -1,7 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { PartilharResultado } from '@/components/PartilharResultado'
+import { lerInteiro, lerOpcao, lerPartilha, partirTempo } from '@/lib/partilha'
 
 // ─── Standards (recordes do mundo em pista/estrada, usados como "Open Standard")
 // Verificados em 2026-07-13. Atualizar sempre que um recorde do mundo cair
@@ -65,10 +67,11 @@ function tierFor(grade: number) {
   return TIERS.find(t => grade >= t.min) ?? TIERS[TIERS.length - 1]
 }
 
-function fmtTime(totalSec: number): string {
+function fmtTime(segundos: number): string {
+  const totalSec = Math.round(segundos)
   const h = Math.floor(totalSec / 3600)
   const m = Math.floor((totalSec % 3600) / 60)
-  const s = Math.round(totalSec % 60)
+  const s = totalSec % 60
   return h > 0
     ? `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`
     : `${m}:${s.toString().padStart(2, '0')}`
@@ -97,6 +100,7 @@ export function AgeGradingClient() {
   const [h, setH] = useState(''), [m, setM] = useState(''), [s, setS] = useState('')
   const [error, setError] = useState('')
   const [result, setResult] = useState<null | {
+    pedido: { dist: DistKey; gender: Gender; age: number; totalSec: number }
     grade: number
     tier: { label: string; color: string }
     factor: number
@@ -104,9 +108,20 @@ export function AgeGradingClient() {
     targets: { pct: number; label: string; time: string }[]
   }>(null)
 
-  function calculate() {
-    const ageNum = Number(age)
-    const totalSec = (Number(h) || 0) * 3600 + (Number(m) || 0) * 60 + (Number(s) || 0)
+  // Link partilhado: preenche os campos e mostra logo o resultado.
+  useEffect(() => {
+    const p = lerPartilha()
+    const d = lerOpcao(p, 'd', Object.keys(STANDARDS) as DistKey[])
+    const g = lerOpcao(p, 'g', ['M', 'F'] as const)
+    const a = lerInteiro(p, 'i', 5, 100)
+    const t = lerInteiro(p, 't', 30, 86399)
+    if (!d || !g || a === null || t === null) return
+    const partes = partirTempo(t)
+    setDist(d); setGender(g); setAge(String(a)); setH(partes.h); setM(partes.m); setS(partes.s)
+    calculate(d, g, a, t)
+  }, [])
+
+  function calculate(dist: DistKey, gender: Gender, ageNum: number, totalSec: number) {
 
     if (!ageNum || ageNum < 5 || ageNum > 100) {
       setError('Insere uma idade entre 5 e 100 anos.')
@@ -132,6 +147,7 @@ export function AgeGradingClient() {
     }))
 
     setResult({
+      pedido: { dist, gender, age: ageNum, totalSec },
       grade: Math.round(grade * 10) / 10,
       tier: tierFor(grade),
       factor: Math.round(factor * 1000) / 1000,
@@ -214,7 +230,7 @@ export function AgeGradingClient() {
             </div>
 
             <button
-              onClick={calculate}
+              onClick={() => calculate(dist, gender, Number(age), (Number(h) || 0) * 3600 + (Number(m) || 0) * 60 + (Number(s) || 0))}
               className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all"
             >
               CALCULAR
@@ -236,6 +252,11 @@ export function AgeGradingClient() {
                   <div className="text-white/50 text-xs mt-1">Fator de idade: {result.factor} — equivalente a {fmtTime(result.effectiveStandard)} ao nível de recorde do mundo aberto para a tua idade.</div>
                 </div>
               </div>
+
+              <PartilharResultado
+                texto={`Classificação por idade: ${result.grade}% (${result.tier.label}), com ${fmtTime(result.pedido.totalSec)} em ${STANDARDS[result.pedido.dist].label}. Calcula a tua:`}
+                parametros={{ d: result.pedido.dist, g: result.pedido.gender, i: result.pedido.age, t: result.pedido.totalSec }}
+              />
 
               {/* Tabela de metas */}
               <div className="overflow-x-auto rounded-xl border border-white/10">

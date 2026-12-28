@@ -1,8 +1,10 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { Users, Footprints, ArrowRight } from 'lucide-react'
+import { PartilharResultado } from '@/components/PartilharResultado'
+import { lerInteiro, lerOpcao, lerPartilha, partirTempo } from '@/lib/partilha'
 
 // ─── Matemática VDOT (Jack Daniels) ──────────────────────────────────────────
 
@@ -22,15 +24,17 @@ function secPerKmFromIntensity(vdot: number, intensity: number): number {
 }
 
 function fmtPace(sPerKm: number): string {
-  const m = Math.floor(sPerKm / 60)
-  const s = Math.round(sPerKm % 60)
+  const total = Math.round(sPerKm) // arredonda antes de separar, para nunca dar «4:60»
+  const m = Math.floor(total / 60)
+  const s = total % 60
   return `${m}:${s.toString().padStart(2, '0')}`
 }
 
-function fmtTime(totalSec: number): string {
+function fmtTime(segundos: number): string {
+  const totalSec = Math.round(segundos)
   const h = Math.floor(totalSec / 3600)
   const m = Math.floor((totalSec % 3600) / 60)
-  const s = Math.round(totalSec % 60)
+  const s = totalSec % 60
   return h > 0
     ? `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`
     : `${m}:${s.toString().padStart(2, '0')}`
@@ -57,6 +61,14 @@ const DISTANCES = [
   { label: 'Meia Maratona', value: 21097 },
   { label: 'Maratona',      value: 42195 },
 ]
+
+const nomeDist = (v: number) => DISTANCES.find(d => d.value === v)?.label ?? `${v} m`
+
+/** Distância partilhada no link, se for uma das da lista. */
+function lerDistancia(p: URLSearchParams, lista: { value: number }[]): number | null {
+  const d = lerInteiro(p, 'd', 1, 100000)
+  return lista.some(x => x.value === d) ? d : null
+}
 
 const RACES = [
   { label: '5 km',          value: 5000 },
@@ -99,16 +111,28 @@ function VDOTCalc() {
   const [h, setH] = useState('')
   const [m, setM] = useState('')
   const [s, setS] = useState('')
-  const [result, setResult] = useState<null | { vdot: number; zones: { key: string; label: string; color: string; lo: string; hi: string; desc: string; ex: string }[] }>(null)
+  const [result, setResult] = useState<null | { dist: number; totalSec: number; vdot: number; zones: { key: string; label: string; color: string; lo: string; hi: string; desc: string; ex: string }[] }>(null)
   const [error, setError] = useState('')
 
-  function calculate() {
-    const totalSec = timeToSec(Number(h) || 0, Number(m) || 0, Number(s) || 0)
+  // Link partilhado: preenche os campos e mostra logo o resultado.
+  useEffect(() => {
+    const p = lerPartilha()
+    const d = lerDistancia(p, DISTANCES)
+    const t = lerInteiro(p, 't', 60, 86399)
+    if (p.get('c') !== 'vdot' || d === null || t === null) return
+    const partes = partirTempo(t)
+    setDist(d); setH(partes.h); setM(partes.m); setS(partes.s)
+    calculate(d, t)
+  }, [])
+
+  function calculate(dist: number, totalSec: number) {
     if (totalSec < 60) { setError('Insere um tempo válido.'); setResult(null); return }
     const vdot = calcVDOT(dist, totalSec / 60)
     if (vdot < 20 || vdot > 90) { setError('Tempo improvável para esta distância.'); setResult(null); return }
     setError('')
     setResult({
+      dist,
+      totalSec,
       vdot: Math.round(vdot * 10) / 10,
       zones: ZONES.map(z => ({
         key: z.key,
@@ -154,7 +178,7 @@ function VDOTCalc() {
           </div>
 
           <button
-            onClick={calculate}
+            onClick={() => calculate(dist, timeToSec(Number(h) || 0, Number(m) || 0, Number(s) || 0))}
             className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all"
           >
             CALCULAR
@@ -212,6 +236,11 @@ function VDOTCalc() {
             </table>
           </div>
 
+          <PartilharResultado
+            texto={`O meu VDOT é ${result.vdot}, com ${fmtTime(result.totalSec)} em ${nomeDist(result.dist)}. Calcula o teu:`}
+            parametros={{ c: 'vdot', d: result.dist, t: result.totalSec }}
+          />
+
           <p className="text-[11px] text-white/30">
             Fórmula de Jack Daniels (Running Formula, 3ª ed.). Os ritmos são orientações — ajusta sempre ao teu estado de forma e condições do dia.
           </p>
@@ -231,39 +260,57 @@ function PaceCalc() {
   // Tempo → Pace
   const [tpDist, setTpDist] = useState(10000)
   const [tpH, setTpH] = useState(''), [tpM, setTpM] = useState(''), [tpS, setTpS] = useState('')
-  const [tpResult, setTpResult] = useState<null | { paceKm: string; paceMi: string; totalSec: number }>(null)
+  const [tpResult, setTpResult] = useState<null | { dist: number; paceKm: string; paceMi: string; totalSec: number }>(null)
 
   // Pace → Tempo
   const [ptDist, setPtDist] = useState(10000)
   const [ptPaceM, setPtPaceM] = useState(''), [ptPaceS, setPtPaceS] = useState('')
-  const [ptResult, setPtResult] = useState<null | { total: string; paceKm: string }>(null)
+  const [ptResult, setPtResult] = useState<null | { dist: number; paceS: number; total: string; paceKm: string }>(null)
 
   // Previsão
   const [prDist, setPrDist] = useState(10000)
   const [prH, setPrH] = useState(''), [prM, setPrM] = useState(''), [prS, setPrS] = useState('')
-  const [prResult, setPrResult] = useState<null | { dist: string; time: string; pace: string }[]>(null)
+  const [prResult, setPrResult] = useState<null | { dist: number; totalSec: number; linhas: { dist: string; time: string; pace: string }[] }>(null)
 
   const [error, setError] = useState('')
 
-  function calcTempoToPace() {
-    const sec = timeToSec(Number(tpH) || 0, Number(tpM) || 0, Number(tpS) || 0)
+  // Link partilhado: abre o separador certo, preenchido e com o resultado.
+  useEffect(() => {
+    const p = lerPartilha()
+    const modo = lerOpcao(p, 'c', ['tempo-pace', 'pace-tempo', 'previsao'] as const)
+    const d = lerDistancia(p, modo === 'previsao' ? RACES : DISTANCES)
+    const t = lerInteiro(p, 't', modo === 'pace-tempo' ? 60 : 30, 86399)
+    if (!modo || d === null || t === null) return
+    const partes = partirTempo(t)
+    setMode(modo)
+    if (modo === 'tempo-pace') {
+      setTpDist(d); setTpH(partes.h); setTpM(partes.m); setTpS(partes.s)
+      calcTempoToPace(d, t)
+    } else if (modo === 'pace-tempo') {
+      setPtDist(d); setPtPaceM(String(Math.floor(t / 60))); setPtPaceS(String(t % 60))
+      calcPaceToTempo(d, t)
+    } else {
+      setPrDist(d); setPrH(partes.h); setPrM(partes.m); setPrS(partes.s)
+      calcPrevisao(d, t)
+    }
+  }, [])
+
+  function calcTempoToPace(tpDist: number, sec: number) {
     if (sec < 30) { setError('Insere um tempo válido.'); setTpResult(null); return }
     setError('')
     const sPerKm = (sec / tpDist) * 1000
     const sPerMi = (sec / tpDist) * 1609.34
-    setTpResult({ paceKm: fmtPace(sPerKm), paceMi: fmtPace(sPerMi), totalSec: sec })
+    setTpResult({ dist: tpDist, paceKm: fmtPace(sPerKm), paceMi: fmtPace(sPerMi), totalSec: sec })
   }
 
-  function calcPaceToTempo() {
-    const paceS = (Number(ptPaceM) || 0) * 60 + (Number(ptPaceS) || 0)
+  function calcPaceToTempo(ptDist: number, paceS: number) {
     if (paceS < 60) { setError('Insere um pace válido.'); setPtResult(null); return }
     setError('')
     const totalSec = (paceS / 1000) * ptDist
-    setPtResult({ total: fmtTime(totalSec), paceKm: `${ptPaceM || '0'}:${(ptPaceS || '00').toString().padStart(2, '0')}` })
+    setPtResult({ dist: ptDist, paceS, total: fmtTime(totalSec), paceKm: fmtPace(paceS) })
   }
 
-  function calcPrevisao() {
-    const sec = timeToSec(Number(prH) || 0, Number(prM) || 0, Number(prS) || 0)
+  function calcPrevisao(prDist: number, sec: number) {
     if (sec < 30) { setError('Insere um tempo válido.'); setPrResult(null); return }
     setError('')
     const predictions = RACES
@@ -273,7 +320,7 @@ function PaceCalc() {
         const paceS = (predicted / r.value) * 1000
         return { dist: r.label, time: fmtTime(predicted), pace: fmtPace(paceS) }
       })
-    setPrResult(predictions)
+    setPrResult({ dist: prDist, totalSec: sec, linhas: predictions })
   }
 
   const tabs: { key: PaceMode; label: string }[] = [
@@ -323,10 +370,11 @@ function PaceCalc() {
                 <NumInput value={tpS} onChange={setTpS} max={59} placeholder="ss" />
               </div>
             </div>
-            <button onClick={calcTempoToPace} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">CALCULAR</button>
+            <button onClick={() => calcTempoToPace(tpDist, timeToSec(Number(tpH) || 0, Number(tpM) || 0, Number(tpS) || 0))} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">CALCULAR</button>
           </div>
           {error && <p className="text-red-400 text-sm">{error}</p>}
           {tpResult && (
+            <>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 animate-fade-in">
               <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
                 <div className="text-2xl font-black font-mono text-brand-green">{tpResult.paceKm}</div>
@@ -341,6 +389,11 @@ function PaceCalc() {
                 <div className="text-[10px] uppercase tracking-widest text-white/40 mt-1">tempo total</div>
               </div>
             </div>
+            <PartilharResultado
+              texto={`${nomeDist(tpResult.dist)} em ${fmtTime(tpResult.totalSec)} dá um ritmo de ${tpResult.paceKm}/km. Calcula o teu:`}
+              parametros={{ c: 'tempo-pace', d: tpResult.dist, t: tpResult.totalSec }}
+            />
+            </>
           )}
         </div>
       )}
@@ -365,10 +418,11 @@ function PaceCalc() {
                 <NumInput value={ptPaceS} onChange={setPtPaceS} max={59} placeholder="ss" />
               </div>
             </div>
-            <button onClick={calcPaceToTempo} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">CALCULAR</button>
+            <button onClick={() => calcPaceToTempo(ptDist, timeToSec(0, Number(ptPaceM) || 0, Number(ptPaceS) || 0))} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">CALCULAR</button>
           </div>
           {error && <p className="text-red-400 text-sm">{error}</p>}
           {ptResult && (
+            <>
             <div className="grid grid-cols-2 gap-4 animate-fade-in">
               <div className="bg-white/5 border border-white/10 rounded-xl p-4 text-center">
                 <div className="text-2xl font-black font-mono text-brand-green">{ptResult.total}</div>
@@ -379,6 +433,11 @@ function PaceCalc() {
                 <div className="text-[10px] uppercase tracking-widest text-white/40 mt-1">min/km</div>
               </div>
             </div>
+            <PartilharResultado
+              texto={`A ${ptResult.paceKm}/km, ${nomeDist(ptResult.dist)} faz-se em ${ptResult.total}. Calcula o teu:`}
+              parametros={{ c: 'pace-tempo', d: ptResult.dist, t: ptResult.paceS }}
+            />
+            </>
           )}
         </div>
       )}
@@ -405,7 +464,7 @@ function PaceCalc() {
                 <NumInput value={prS} onChange={setPrS} max={59} placeholder="ss" />
               </div>
             </div>
-            <button onClick={calcPrevisao} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">PREVER</button>
+            <button onClick={() => calcPrevisao(prDist, timeToSec(Number(prH) || 0, Number(prM) || 0, Number(prS) || 0))} className="px-6 py-2.5 bg-brand-green text-black font-black text-sm rounded-lg hover:bg-white transition-all">PREVER</button>
           </div>
           {error && <p className="text-red-400 text-sm">{error}</p>}
           {prResult && (
@@ -420,7 +479,7 @@ function PaceCalc() {
                     </tr>
                   </thead>
                   <tbody>
-                    {prResult.map((r, i) => (
+                    {prResult.linhas.map((r, i) => (
                       <tr key={r.dist} className={`border-b border-white/5 ${i % 2 === 0 ? '' : 'bg-white/[0.015]'}`}>
                         <td className="px-4 py-3 font-bold text-white">{r.dist}</td>
                         <td className="px-4 py-3 font-mono font-bold text-brand-green">{r.time}</td>
@@ -430,6 +489,10 @@ function PaceCalc() {
                   </tbody>
                 </table>
               </div>
+              <PartilharResultado
+                texto={`Com ${fmtTime(prResult.totalSec)} em ${nomeDist(prResult.dist)}, a minha previsão: ${prResult.linhas.map(r => `${r.dist} em ${r.time}`).join(', ')}. Calcula a tua:`}
+                parametros={{ c: 'previsao', d: prResult.dist, t: prResult.totalSec }}
+              />
               <p className="text-[11px] text-white/30">
                 Baseado na fórmula de Riegel (expoente 1.06). Previsões para distâncias muito diferentes do resultado base têm menor precisão.
               </p>
@@ -447,6 +510,11 @@ type Tool = 'vdot' | 'pace'
 
 export function CalculadorasClient() {
   const [tool, setTool] = useState<Tool>('vdot')
+
+  // Um link partilhado de ritmo ou previsão abre logo o separador respetivo.
+  useEffect(() => {
+    if (lerOpcao(lerPartilha(), 'c', ['tempo-pace', 'pace-tempo', 'previsao'] as const)) setTool('pace')
+  }, [])
 
   return (
     <section className="min-h-screen pt-24 pb-20">
