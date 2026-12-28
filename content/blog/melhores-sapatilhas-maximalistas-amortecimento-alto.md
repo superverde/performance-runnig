@@ -55,6 +55,8 @@ Alturas e pesos são valores anunciados para tamanho de homem e podem variar com
 
 Seja qual for a escolha, a sapatilha não substitui uma progressão de treino sensata. Vê também como [escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada), [quando trocar de sapatilhas](/blog/sapatilhas-corrida-quando-trocar-guia-pratico) e usa o nosso [comparador de sapatilhas](/ferramentas/comparador-sapatilhas).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

@@ -65,6 +65,8 @@ Os preços destas sapatilhas mudam muito com promoções e cores: confirma-os na
 - **Estás a começar nas provas de 5 e 10 km:** investe primeiro numa sapatilha de treino leve e num plano de treino; as super-sapatilhas podem vir depois. Vê os planos [5 km sub-20](/blog/5km-treino-velocidade-sub20) e [10 km sub-45](/blog/10km-sub-45-minutos-treino).
 - **Orçamento limitado:** vê o guia de [super-sapatilhas mais económicas](/blog/melhores-sapatilhas-super-shoes-economicas).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

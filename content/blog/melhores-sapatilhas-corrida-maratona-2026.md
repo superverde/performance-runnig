@@ -85,6 +85,8 @@ Os preços destas sapatilhas mudam muito com promoções e cores: confirma-os na
 
 No dia da prova, a sapatilha é só uma peça: vê também a [rotina do dia da maratona](/blog/dia-de-prova-maratona-rotina).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes
