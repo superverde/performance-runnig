@@ -12,7 +12,7 @@ import { IrunMontra } from '@/components/IrunMontra'
 export const revalidate = 21600
 
 export const metadata: Metadata = {
-  title: 'Equipamento de Corrida — Reviews e Recomendações',
+  title: 'Equipamento de Corrida — Análises Editoriais e Recomendações',
   description:
     'Análises de equipamento de corrida: sapatilhas, relógios GPS, sensores e acessórios, escolhidos com base nas especificações dos fabricantes e na evidência científica.',
   keywords: [
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://www.performancerunning.pt/equipamento' },
   openGraph: {
-    title: 'Equipamento de Corrida — Reviews Performance Running',
-    description: 'Reviews honestas de sapatos, relógios GPS e equipamento técnico de corrida.',
+    title: 'Equipamento de Corrida — Análises Editoriais | Performance Running',
+    description: 'Análises editoriais honestas de sapatos, relógios GPS e equipamento técnico de corrida, sem testes físicos próprios.',
     images: [{ url: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80', width: 1200, height: 630 }],
   },
 }
@@ -191,7 +191,7 @@ export default async function EquipamentoPage() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Equipamento de Corrida — Reviews Performance Running',
-    description: 'Reviews honestas de sapatos, relógios GPS e equipamento técnico de corrida.',
+    description: 'Análises editoriais honestas de sapatos, relógios GPS e equipamento técnico de corrida, sem testes físicos próprios.',
     url: `${SITE_URL}/equipamento`,
     inLanguage: 'pt-PT',
   }
@@ -309,7 +309,7 @@ export default async function EquipamentoPage() {
         {/* ── Sapatos ── */}
         <section id="sapatos">
           <div className="mb-8">
-            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 01</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Análises editoriais · 01</p>
             <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Sapatos de Corrida</h2>
             <p className="text-[#4c5d54] text-sm mt-1">Para estrada, pista e trilho. Avaliação independente.</p>
           </div>
@@ -386,7 +386,7 @@ export default async function EquipamentoPage() {
         {/* ── Relógios GPS ── */}
         <section id="relogios">
           <div className="mb-8">
-            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 02</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Análises editoriais · 02</p>
             <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Relógios GPS</h2>
             <p className="text-[#4c5d54] text-sm mt-1">A ferramenta mais importante de um corredor sério.</p>
           </div>
@@ -457,7 +457,7 @@ export default async function EquipamentoPage() {
         {/* ── Monitores FC ── */}
         <section className="border-t border-[#dde6df] pt-16">
           <div className="mb-10">
-            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 03</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Análises editoriais · 03</p>
             <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Bracelets e Sensores de Frequência Cardíaca</h2>
             <p className="text-[#4c5d54] text-sm mt-2 max-w-2xl">
               Treinar por zonas de FC exige precisão. Os sensores de pulso dos relógios GPS têm erros de ±5-10% em intensidades elevadas — os monitores dedicados são a solução usada em laboratórios de fisiologia.
@@ -540,7 +540,7 @@ export default async function EquipamentoPage() {
         {/* ── Nutrição ── */}
         <section id="nutricao" className="border-t border-[#dde6df] pt-16">
           <div className="mb-10">
-            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 04</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Análises editoriais · 04</p>
             <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Nutrição para Corredores</h2>
             <p className="text-[#4c5d54] text-sm mt-2 max-w-2xl">
               A nutrição é o fator mais negligenciado no treino de corrida. Gels, isotónicos e proteína de recuperação fazem a diferença entre bater um recorde pessoal e morrer ao km 30 de maratona.
@@ -623,7 +623,7 @@ export default async function EquipamentoPage() {
         {/* ── Acessórios ── */}
         <section id="acessorios">
           <div className="mb-8">
-            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 05</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Análises editoriais · 05</p>
             <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Acessórios Essenciais</h2>
             <p className="text-[#4c5d54] text-sm mt-1">O equipamento complementar que faz diferença.</p>
           </div>
@@ -663,6 +663,24 @@ export default async function EquipamentoPage() {
           <IrunFaixa />
           <IrunMontra grupo="sapatilhas" />
           <IrunMontra grupo="eletronica" />
+        </section>
+
+                {/* ── Metodologia de classificação ── */}
+        <section aria-label="Metodologia de classificação" className="border-t border-[#dde6df] pt-12">
+          <h2 className="font-display leading-[0.95] text-[#14201a] mb-4" style={{ fontSize: 'clamp(2rem, 4vw, 3rem)' }}>Como classificamos</h2>
+          <div className="grid md:grid-cols-2 gap-6 text-sm leading-relaxed text-[#4c5d54] max-w-4xl">
+            <p>
+              As notas de 1 a 5 são <strong className="text-[#14201a]">análises editoriais</strong>, não testes físicos
+              realizados pela equipa. Partem das especificações dos fabricantes, da evidência científica disponível
+              e da adequação declarada de cada produto ao uso indicado.
+            </p>
+            <p>
+              Pesamos conforto e amortecimento, estabilidade, durabilidade esperada, peso, preço e relação
+              qualidade/preço, e a utilização recomendada. Links de afiliado e comissões não alteram notas nem
+              posições, e nenhuma marca paga para aparecer aqui. Quando um produto for testado fisicamente pela
+              equipa, isso será dito explicitamente na ficha.
+            </p>
+          </div>
         </section>
 
         {/* ── Disclaimer ── */}

@@ -9,7 +9,7 @@ import { LOCALE_LABELS, LOCALES } from '@/lib/locale'
 import type { Locale } from '@/lib/locale'
 
 const TOOLS_SUBLINKS = [
-  { href: '/ferramentas', label: 'VDOT & Pace', isNew: false },
+  { href: '/ferramentas', label: 'VDOT e Ritmos de Treino', isNew: false },
   { href: '/ferramentas/idade', label: 'Classificação por Idade', isNew: true },
   { href: '/ferramentas/comparador-sapatilhas', label: 'Comparador de Sapatilhas', isNew: true },
 ]

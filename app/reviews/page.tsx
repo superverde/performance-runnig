@@ -1,18 +1,18 @@
 import type { Metadata } from 'next'
-import { ArrowRight, Quote, Star } from 'lucide-react'
+import { ArrowRight, Quote } from 'lucide-react'
 import Link from 'next/link'
 
 // Sem isto, a página herdava o título/descrição genéricos da homepage —
 // perdia SEO específico para quem procura "testemunhos performance running"
 // ou resultados reais de corredores.
 export const metadata: Metadata = {
-  title: 'Testemunhos — Corredores que Cresceram',
+  title: 'Exemplos Ilustrativos de Percursos de Corredores',
   description:
-    'Histórias reais de corredores que pediram uma consulta e transformaram a sua performance: maratona, trail e prevenção de lesões, com resultados concretos.',
+    'Exemplos ilustrativos de percursos possíveis de corredores — maratona, trail e prevenção de lesões. Não são testemunhos reais nem promessas de resultado.',
   alternates: { canonical: 'https://www.performancerunning.pt/reviews' },
   openGraph: {
-    title: 'Testemunhos — Corredores que Cresceram | Performance Running',
-    description: 'Resultados reais de corredores que treinaram com acompanhamento científico.',
+    title: 'Exemplos Ilustrativos de Percursos | Performance Running',
+    description: 'Percursos ilustrativos de corredores, sem promessas de resultado.',
     images: [{ url: 'https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1200&q=80', width: 1200, height: 630 }],
   },
 }
@@ -92,16 +92,6 @@ const REVIEWS = [
   },
 ]
 
-function Stars({ n }: { n: number }) {
-  return (
-    <div className="flex gap-0.5">
-      {Array.from({ length: n }).map((_, i) => (
-        <Star key={i} size={11} className="fill-[#0a7a55] text-[#0a7a55]" />
-      ))}
-    </div>
-  )
-}
-
 export default function ReviewsPage() {
   return (
     <>
@@ -119,18 +109,19 @@ export default function ReviewsPage() {
         <div className="relative mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-5">
-              Testemunhos · Resultados reais
+              Exemplos ilustrativos · Sem promessas
             </p>
             <h1
               className="font-display text-white leading-none mb-6"
               style={{ fontSize: 'clamp(3rem, 8vw, 7rem)' }}
             >
-              CORREDORES<br />
-              <span className="text-brand-green">QUE CRESCERAM.</span>
+              PERCURSOS<br />
+              <span className="text-brand-green">POSSÍVEIS.</span>
             </h1>
             <p className="text-white/45 text-base leading-relaxed max-w-lg">
-              Histórias reais de corredores que pediram uma consulta e transformaram a sua performance.
-              Diferentes idades, objetivos e pontos de partida. Resultados concretos.
+              Os cartões abaixo são exemplos ilustrativos, com nomes fictícios, do tipo de percurso que uma
+              análise pode ajudar a planear. Não são testemunhos reais, não representam clientes e não
+              garantem resultados semelhantes.
             </p>
           </div>
         </div>
@@ -141,10 +132,10 @@ export default function ReviewsPage() {
         <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { value: '100%', label: 'Consultas gratuitas' },
-              { value: '24–48h', label: 'Tempo de resposta' },
-              { value: '5★', label: 'Avaliação média' },
-              { value: '+200', label: 'Corredores analisados' },
+              { value: 'Exemplos', label: 'Ilustrativos, nomes fictícios' },
+              { value: 'Sem', label: 'Promessas de resultado' },
+              { value: 'Grátis', label: 'Consulta, sem compromisso' },
+              { value: 'Ciência', label: 'Base de cada análise' },
             ].map(({ value, label }) => (
               <div key={label} className="text-center">
                 <p className="font-display text-[#0a7a55] text-3xl md:text-4xl leading-none mb-2">{value}</p>
@@ -178,7 +169,7 @@ export default function ReviewsPage() {
                       <p className="text-[#71837a] text-[11px]">{r.age} anos · {r.city}</p>
                     </div>
                   </div>
-                  <Stars n={r.stars} />
+                  <span className="text-[9px] font-bold font-mono uppercase tracking-widest text-[#71837a]">Exemplo ilustrativo</span>
                 </div>
 
                 {/* Tag */}
