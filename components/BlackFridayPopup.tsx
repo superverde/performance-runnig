@@ -1,11 +1,14 @@
 'use client'
 
+import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
 import { IRUN_LOJA_LINK, CAMPANHA_IRUN, SEM_PUBLICIDADE, campanhaIrunAtiva } from '@/lib/irun-config'
-import { trackedLink } from '@/lib/tracking'
 import { podeMostrarPopupNewsletter, popupNewsletterVistoNaSessao } from '@/lib/newsletter-popup'
+
+/** Página nossa com a seleção de equipamento, para onde o botão leva. */
+const DESTINO = '/equipamento'
 
 const CHAVE_VISTO = 'fim-ano-2026-popup-visto'
 /** Espera antes de abrir, para não tapar a página à chegada (regra do Google sobre interstitials). */
@@ -18,8 +21,9 @@ const ATRASO_MS = 20000
  * - abre uma vez por sessão, só depois de 20 s (nunca ao primeiro scroll);
  * - na homepage cede o lugar ao pop-up da newsletter: se esse apareceu (ou vai
  *   aparecer) nesta sessão, este só abre noutra página;
- * - fecha com o X, com Esc ou a clicar fora; botão com tracking e
- *   rel="sponsored", identificado como parceiro.
+ * - NUNCA liga diretamente à i-Run: o programa de afiliados não permite pop-ups
+ *   que levem à loja (Kwanko, 2026-12-28). O botão leva a DESTINO, no nosso site;
+ * - fecha com o X, com Esc ou a clicar fora; identificado como parceiro.
  */
 export function BlackFridayPopup() {
   const pathname = usePathname() || '/'
@@ -107,17 +111,15 @@ export function BlackFridayPopup() {
           className="block h-auto w-full"
         />
         <div className="flex flex-col items-center gap-2 bg-[#d9fa85] px-4 py-6">
-          <a
+          <Link
             ref={botaoRef}
-            href={trackedLink('i-run-fim-ano-popup', IRUN_LOJA_LINK)}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
+            href={DESTINO}
             onClick={fechar}
             className="rounded-full bg-white px-7 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-black"
           >
-            Ver promoção até -25%
-          </a>
-          <p className="text-[10px] text-black/55">Parceiro i-Run · link de afiliado · até -25% numa seleção de artigos de desporto, ver condições na i-Run</p>
+            Ver a nossa seleção
+          </Link>
+          <p className="text-[10px] text-black/55">Parceiro i-Run · a seleção tem links de afiliado · até -25% numa seleção de artigos de desporto, ver condições na i-Run</p>
         </div>
       </div>
     </div>

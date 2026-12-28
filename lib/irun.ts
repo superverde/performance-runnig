@@ -6,6 +6,8 @@
  * - A i-Run aparece em destaque, mas no sítio certo: a meio de cada artigo,
  *   na homepage, no /blog e no /equipamento. Faixa no topo de todas as
  *   páginas só durante a Black Friday.
+ * - Pop-ups nunca ligam diretamente à i-Run (proibido pelo programa, Kwanko
+ *   2026-12-28): têm de levar a uma página nossa.
  * - Sem publicidade em /privacidade, /contacto, /consulta e /admin.
  * - Só links e imagens simples, sem scripts da Kwanko (site rápido e sem
  *   necessidade de consentimento de cookies). Sempre identificado como
