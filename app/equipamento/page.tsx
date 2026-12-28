@@ -223,7 +223,7 @@ export default async function EquipamentoPage() {
         <div className="relative mx-auto max-w-[1180px] px-5">
           <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-brand-green">Equipamento · Reviews honestas</p>
           <h1 className="font-display mb-4 leading-[0.95] text-white" style={{ fontSize: 'clamp(2.8rem, 7vw, 5rem)' }}>
-            Testado a correr.<br /><span className="text-brand-green">Não a ler folhetos.</span>
+            Analisado com critério.<br /><span className="text-brand-green">Não vendido por patrocínios.</span>
           </h1>
           <p className="max-w-[58ch] text-[1.08rem] leading-[1.65] text-[#cfe3d8]">
             Selecionamos e analisamos o equipamento mais relevante para corredores portugueses.
