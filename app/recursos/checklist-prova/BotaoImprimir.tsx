@@ -8,7 +8,7 @@ export function BotaoImprimir() {
     <button
       type="button"
       onClick={() => window.print()}
-      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand-green text-black text-xs font-black uppercase tracking-widest hover:bg-white transition-colors print:hidden"
+      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand-green text-black text-xs font-black uppercase tracking-widest hover:bg-[#e2f7ee] transition-colors print:hidden"
     >
       <Printer size={14} aria-hidden="true" /> Imprimir ou guardar em PDF
     </button>

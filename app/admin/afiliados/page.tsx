@@ -25,15 +25,15 @@ export default async function AfiliadosPage({
   if (!expected || searchParams.key !== expected) {
     return (
       <div style={{
-        fontFamily: 'system-ui, sans-serif', background: '#0a0a0a', minHeight: '100vh',
-        color: '#fff', padding: '2rem', display: 'grid', placeItems: 'center',
+        fontFamily: 'system-ui, sans-serif', background: '#f6f8f5', minHeight: '100vh',
+        color: '#14201a', padding: '2rem', display: 'grid', placeItems: 'center',
       }}>
         <div style={{ textAlign: 'center', maxWidth: '420px' }}>
           <h1 style={{ fontSize: '1.1rem', margin: '0 0 0.5rem' }}>Acesso restrito</h1>
           <p style={{ color: '#777', fontSize: '0.85rem', margin: 0 }}>
             Esta página precisa da chave interna no endereço:
             <br />
-            <code style={{ color: '#00ff87' }}>/admin/afiliados?key=…</code>
+            <code style={{ color: '#0a7a55' }}>/admin/afiliados?key=…</code>
           </p>
         </div>
       </div>
