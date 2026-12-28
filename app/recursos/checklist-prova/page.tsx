@@ -83,13 +83,13 @@ const BLOCOS: Bloco[] = [
 export default function ChecklistProvaPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 pt-32 pb-24 print:pt-4 print:pb-4 print:text-black">
-      <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-4 print:text-black">
+      <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-4 print:text-black">
         Performance Running · Checklist de prova
       </p>
-      <h1 className="font-display text-white leading-none mb-6 print:text-black" style={{ fontSize: 'clamp(2.5rem, 7vw, 4.5rem)' }}>
+      <h1 className="font-display text-[#14201a] leading-none mb-6 print:text-black" style={{ fontSize: 'clamp(2.5rem, 7vw, 4.5rem)' }}>
         CHECKLIST DE PROVA
       </h1>
-      <p className="text-white/60 leading-relaxed mb-8 print:text-black">
+      <p className="text-[#4c5d54] leading-relaxed mb-8 print:text-black">
         Da semana antes até à meta. Imprime, risca à medida que avanças e adapta à tua prova: as quantidades são
         indicações gerais dos consensos científicos, não uma prescrição individual.
       </p>
@@ -98,11 +98,11 @@ export default function ChecklistProvaPage() {
       <div className="space-y-12 mt-10">
         {BLOCOS.map((b) => (
           <section key={b.titulo} className="break-inside-avoid">
-            <h2 className="text-white text-xl font-black mb-4 print:text-black">{b.titulo}</h2>
+            <h2 className="text-[#14201a] text-xl font-black mb-4 print:text-black">{b.titulo}</h2>
             <ul className="space-y-3">
               {b.itens.map((item, i) => (
-                <li key={i} className="flex gap-3 text-white/70 text-sm leading-relaxed print:text-black">
-                  <span aria-hidden="true" className="mt-0.5 inline-block w-4 h-4 shrink-0 rounded border border-white/30 print:border-black" />
+                <li key={i} className="flex gap-3 text-[#4c5d54] text-sm leading-relaxed print:text-black">
+                  <span aria-hidden="true" className="mt-0.5 inline-block w-4 h-4 shrink-0 rounded border border-[#dde6df] print:border-black" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -111,15 +111,15 @@ export default function ChecklistProvaPage() {
         ))}
       </div>
 
-      <nav className="mt-14 pt-8 border-t border-white/5 text-sm flex flex-wrap gap-x-6 gap-y-2 print:hidden" aria-label="Leituras relacionadas">
-        <Link href="/blog/carga-hidratos-protocolo-3-dias" className="text-brand-green hover:underline">Carga de hidratos →</Link>
-        <Link href="/blog/pre-race-meal-refeicao-antes-prova" className="text-brand-green hover:underline">Refeição antes da prova →</Link>
-        <Link href="/ferramentas/splits" className="text-brand-green hover:underline">Calculadora de parciais →</Link>
-        <Link href="/calendario" className="text-brand-green hover:underline">Calendário de provas →</Link>
+      <nav className="mt-14 pt-8 border-t border-[#dde6df] text-sm flex flex-wrap gap-x-6 gap-y-2 print:hidden" aria-label="Leituras relacionadas">
+        <Link href="/blog/carga-hidratos-protocolo-3-dias" className="text-[#0a7a55] hover:underline">Carga de hidratos →</Link>
+        <Link href="/blog/pre-race-meal-refeicao-antes-prova" className="text-[#0a7a55] hover:underline">Refeição antes da prova →</Link>
+        <Link href="/ferramentas/splits" className="text-[#0a7a55] hover:underline">Calculadora de parciais →</Link>
+        <Link href="/calendario" className="text-[#0a7a55] hover:underline">Calendário de provas →</Link>
       </nav>
 
-      <section className="mt-12 text-white/35 text-xs leading-relaxed space-y-2 print:text-black">
-        <h2 className="text-white/50 font-bold uppercase tracking-widest text-[10px] print:text-black">Referências</h2>
+      <section className="bg-[#f6f8f5] mt-12 text-[#71837a] text-xs leading-relaxed space-y-2 print:text-black">
+        <h2 className="text-[#4c5d54] font-bold uppercase tracking-widest text-[10px] print:text-black">Referências</h2>
         <p>
           Bosquet, L., Montpetit, J., Arvisais, D., &amp; Mujika, I. (2007). Effects of tapering on performance: a meta-analysis.{' '}
           <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0

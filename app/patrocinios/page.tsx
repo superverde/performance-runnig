@@ -63,7 +63,7 @@ const marcas = [
 
 export default function PatrociniosPage() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a]">
 
       {/* ── Hero ── */}
       <div
@@ -74,24 +74,24 @@ export default function PatrociniosPage() {
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/92 via-black/88 to-black" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#f6f8f5]/92 via-[#f6f8f5]/88 to-[#f6f8f5]" />
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[200px] bg-brand-green/6 rounded-full blur-[100px] pointer-events-none" />
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand-green mb-4 font-mono">
+          <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#0a7a55] mb-4 font-mono">
             Media Kit · Parcerias
           </p>
-          <h1 className="font-display text-white leading-none mb-5" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}>
+          <h1 className="font-display text-[#14201a] leading-none mb-5" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}>
             ALCANÇA<br />
-            <span className="text-brand-green">CORREDORES.</span>
+            <span className="text-[#0a7a55]">CORREDORES.</span>
           </h1>
-          <p className="text-white/50 max-w-xl text-base leading-relaxed mb-8">
+          <p className="text-[#4c5d54] max-w-xl text-base leading-relaxed mb-8">
             Performance Running é o maior arquivo científico de corrida em Portugal.
             Audiência segmentada, conteúdo de alta qualidade, crescimento orgânico.
           </p>
           <a
             href="mailto:performance.running0224@gmail.com?subject=Parceria Performance Running"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black font-black text-sm rounded-full hover:bg-white transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black font-black text-sm rounded-full hover:bg-[#e2f7ee] transition-colors"
           >
             <Mail size={15} /> Falar connosco
           </a>
@@ -119,16 +119,16 @@ export default function PatrociniosPage() {
         </section>
 
         {/* ── Quem somos ── */}
-        <section className="border-t border-white/5 pt-16">
+        <section className="bg-[#f6f8f5] border-t border-[#dde6df] pt-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-3">O Projeto</p>
+              <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#0a7a55] font-mono mb-3">O Projeto</p>
               <h2 className="text-3xl font-black tracking-tight mb-4">A maior base de conhecimento científico de corrida em Portugal.</h2>
-              <p className="text-white/45 text-sm leading-relaxed mb-4">
+              <p className="text-[#4c5d54] text-sm leading-relaxed mb-4">
                 Publicamos novos artigos todos os dias sobre fisiologia do exercício, periodização, nutrição, biomecânica e trail running.
                 Todo o conteúdo é gratuito, sem paywall, em português europeu.
               </p>
-              <p className="text-white/45 text-sm leading-relaxed">
+              <p className="text-[#4c5d54] text-sm leading-relaxed">
                 O nosso leitor típico é um corredor entre 25-45 anos, comprometido com a melhoria da performance, com poder de compra acima da média.
                 Investe em equipamento de qualidade — o cliente certo para as marcas certas.
               </p>
@@ -140,9 +140,9 @@ export default function PatrociniosPage() {
                 { label: 'Páginas indexadas', val: '50+' },
                 { label: 'Modalidades cobertas', val: '8' },
               ].map((s) => (
-                <div key={s.label} className="border border-white/6 rounded-xl p-5 bg-white/[0.01]">
-                  <p className="text-2xl font-black text-brand-green">{s.val}</p>
-                  <p className="text-[11px] text-white/35 mt-1">{s.label}</p>
+                <div key={s.label} className="border border-[#dde6df] rounded-[20px] p-5 bg-white">
+                  <p className="text-2xl font-black text-[#0a7a55]">{s.val}</p>
+                  <p className="text-[11px] text-[#71837a] mt-1">{s.label}</p>
                 </div>
               ))}
             </div>
@@ -150,32 +150,32 @@ export default function PatrociniosPage() {
         </section>
 
         {/* ── Opções de Parceria ── */}
-        <section className="border-t border-white/5 pt-16">
+        <section className="bg-[#f6f8f5] border-t border-[#dde6df] pt-16">
           <div className="mb-10">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-2">Oportunidades</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#0a7a55] font-mono mb-2">Oportunidades</p>
             <h2 className="text-3xl font-black tracking-tight">Formatos de Parceria</h2>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {opcoes.map((o) => (
-              <div key={o.num} className="border border-white/6 rounded-2xl p-6 bg-white/[0.01] hover:border-white/12 transition-colors">
+              <div key={o.num} className="border border-[#dde6df] rounded-[20px] p-6 bg-white hover:border-[#dde6df] transition-colors">
                 <div className="flex items-start justify-between mb-3">
-                  <span className="text-[10px] font-mono font-bold text-brand-green/50 uppercase tracking-widest">{o.num}</span>
+                  <span className="text-[10px] font-mono font-bold text-[#0a7a55] uppercase tracking-widest">{o.num}</span>
                 </div>
                 <h3 className="font-black text-xl tracking-tight mb-2">{o.titulo}</h3>
-                <p className="text-white/45 text-sm leading-relaxed mb-4">{o.desc}</p>
+                <p className="text-[#4c5d54] text-sm leading-relaxed mb-4">{o.desc}</p>
                 <div className="mb-4">
-                  <p className="text-[9px] uppercase tracking-widest text-brand-green font-bold mb-2">Inclui</p>
+                  <p className="text-[9px] uppercase tracking-widest text-[#0a7a55] font-bold mb-2">Inclui</p>
                   <ul className="space-y-1.5">
                     {o.inclui.map((item) => (
-                      <li key={item} className="flex items-start gap-2 text-[11px] text-white/40">
-                        <ArrowRight size={10} className="text-brand-green mt-0.5 shrink-0" />
+                      <li key={item} className="flex items-start gap-2 text-[11px] text-[#4c5d54]">
+                        <ArrowRight size={10} className="text-[#0a7a55] mt-0.5 shrink-0" />
                         {item}
                       </li>
                     ))}
                   </ul>
                 </div>
-                <p className="text-[10px] text-white/25 border-t border-white/5 pt-3 mt-3">
-                  <span className="text-white/35 font-bold">Ideal para: </span>{o.ideal}
+                <p className="text-[10px] text-[#71837a] border-t border-[#dde6df] pt-3 mt-3">
+                  <span className="text-[#71837a] font-bold">Ideal para: </span>{o.ideal}
                 </p>
               </div>
             ))}
@@ -183,49 +183,49 @@ export default function PatrociniosPage() {
         </section>
 
         {/* ── Marcas ideais ── */}
-        <section className="border-t border-white/5 pt-16">
-          <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-6">Marcas com fit perfeito</p>
+        <section className="bg-[#f6f8f5] border-t border-[#dde6df] pt-16">
+          <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#0a7a55] font-mono mb-6">Marcas com fit perfeito</p>
           <div className="flex flex-wrap gap-3">
             {marcas.map((m) => (
-              <div key={m.name} className="flex items-center gap-2 border border-white/8 rounded-full px-4 py-2 text-sm text-white/50">
+              <div key={m.name} className="flex items-center gap-2 border border-[#dde6df] rounded-full px-4 py-2 text-sm text-[#4c5d54]">
                 <span>{m.emoji}</span>
                 <span>{m.name}</span>
               </div>
             ))}
-            <div className="flex items-center gap-2 border border-white/8 rounded-full px-4 py-2 text-sm text-white/30 border-dashed">
+            <div className="flex items-center gap-2 border border-[#dde6df] rounded-full px-4 py-2 text-sm text-[#71837a] border-dashed">
               + a tua marca
             </div>
           </div>
         </section>
 
         {/* ── CTA Contacto ── */}
-        <section className="border-t border-white/5 pt-16">
+        <section className="bg-[#f6f8f5] border-t border-[#dde6df] pt-16">
           <div
-            className="relative rounded-2xl overflow-hidden border border-white/5 p-10 sm:p-14 text-center"
+            className="relative rounded-[20px] overflow-hidden border border-[#dde6df] p-10 sm:p-14 text-center"
             style={{
               backgroundImage: 'url(https://images.unsplash.com/photo-1571008887538-b36bb32f4571?w=1600&q=80)',
               backgroundSize: 'cover',
               backgroundPosition: 'center',
             }}
           >
-            <div className="absolute inset-0 bg-gradient-to-br from-black/97 to-black/93" />
+            <div className="absolute inset-0 bg-gradient-to-br from-[#f6f8f5]/97 to-[#f6f8f5]/93" />
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[300px] h-[100px] bg-brand-green/8 rounded-full blur-[60px]" />
             <div className="relative">
-              <h2 className="font-display text-white leading-none mb-3" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
+              <h2 className="font-display text-[#14201a] leading-none mb-3" style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}>
                 VAMOS TRABALHAR JUNTOS?
               </h2>
-              <p className="text-white/40 max-w-md mx-auto text-sm mb-8">
+              <p className="text-[#4c5d54] max-w-md mx-auto text-sm mb-8">
                 Envia-nos um email com a tua proposta. Respondemos em 48h com disponibilidade e condições.
               </p>
               <a
                 href="mailto:performance.running0224@gmail.com?subject=Parceria Performance Running&body=Olá, tenho interesse em uma parceria com o Performance Running. Gostaria de discutir as opções disponíveis."
-                className="inline-flex items-center gap-2 px-8 py-4 bg-brand-green text-black font-black text-sm rounded-full hover:bg-white transition-colors"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-brand-green text-black font-black text-sm rounded-full hover:bg-[#e2f7ee] transition-colors"
               >
                 <Mail size={15} />
                 performance.running0224@gmail.com
                 <ArrowUpRight size={13} />
               </a>
-              <p className="text-[11px] text-white/20 mt-5">
+              <p className="text-[11px] text-[#71837a] mt-5">
                 Resposta garantida em 48h · Media kit detalhado disponível a pedido
               </p>
             </div>
@@ -233,11 +233,11 @@ export default function PatrociniosPage() {
         </section>
 
         {/* ── Links internos ── */}
-        <div className="border-t border-white/5 pt-8 flex gap-4 flex-wrap">
-          <Link href="/blog" className="text-xs text-white/30 hover:text-brand-green transition-colors">← Arquivo de Artigos</Link>
-          <Link href="/equipamento" className="text-xs text-white/30 hover:text-brand-green transition-colors">Equipamento · Reviews</Link>
-          <Link href="/consulta" className="text-xs text-white/30 hover:text-brand-green transition-colors">Consulta Gratuita com IA</Link>
-          <Link href="/sobre" className="text-xs text-white/30 hover:text-brand-green transition-colors">Sobre o Projeto</Link>
+        <div className="border-t border-[#dde6df] pt-8 flex gap-4 flex-wrap">
+          <Link href="/blog" className="text-xs text-[#71837a] hover:text-[#0a7a55] transition-colors">← Arquivo de Artigos</Link>
+          <Link href="/equipamento" className="text-xs text-[#71837a] hover:text-[#0a7a55] transition-colors">Equipamento · Reviews</Link>
+          <Link href="/consulta" className="text-xs text-[#71837a] hover:text-[#0a7a55] transition-colors">Consulta Gratuita com IA</Link>
+          <Link href="/sobre" className="text-xs text-[#71837a] hover:text-[#0a7a55] transition-colors">Sobre o Projeto</Link>
         </div>
       </div>
     </div>
