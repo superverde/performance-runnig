@@ -3,7 +3,7 @@ title: "Cintos e Porta-Dorsais de Corrida: O Que Usar em Prova"
 date: '2026-07-20'
 category: "Equipamento"
 excerpt: "Cinto porta-dorsal ou alfinetes? Vê as opções para levar o dorsal, géis e telemóvel em prova, e como escolher um cinto que não salte nem roce."
-seoTitle: "Cinto Porta-Dorsal: O Que Usar em Prova"
+seoTitle: "Porta-Dorsal para Corrida: Cinto ou Alfinetes?"
 keyword: "cinto porta-dorsal"
 keywords: ["porta-dorsal corrida", "cinto de corrida prova", "equipamento de prova"]
 readTime: 5

@@ -2,8 +2,9 @@
 title: "Bicarbonato de Sódio: Protocolo de Prova"
 date: '2026-11-11'
 category: "Nutrição"
-excerpt: "Bicarbonato de sódio no desporto: em que provas funciona, dose de 0,2–0,5 g/kg, timing e como evitar problemas intestinais, segundo a ISSN."
+excerpt: "Bicarbonato de sódio na corrida: quanto tomar (0,2 a 0,5 g/kg), quanto tempo antes da prova, em que distâncias ajuda e como evitar problemas intestinais."
 readTime: 7
+seoTitle: "Bicarbonato de Sódio na Corrida: Dose e Quando Tomar"
 keyword: "bicarbonato de sódio desporto"
 keywords: ["bicarbonato de sódio corrida", "protocolo bicarbonato", "tampão de ácido"]
 faqs:

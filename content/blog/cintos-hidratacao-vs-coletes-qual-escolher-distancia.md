@@ -1,11 +1,12 @@
 ---
 title: "Cintos de Hidratação vs Coletes: Qual Escolher Para Cada Distância"
 date: '2026-08-03'
+updated: '2026-12-28'
 category: "Equipamento"
 excerpt: "Cinto de hidratação vs colete: a partir dos 15-20 km, levar água faz diferença. Vê qual escolher para cada distância, ritmo e tipo de prova."
 seoTitle: "Cinto de Hidratação vs Colete: Qual Escolher por Distância"
 keyword: "cinto de hidratação vs colete"
-keywords: ["cinto de hidratação", "colete de hidratação", "hidratação em trail"]
+keywords: ["cinto de hidratação", "colete de hidratação", "mochila de hidratação", "hidratação em trail"]
 readTime: 5
 faqs:
   - q: "Cinto ou colete de hidratação gastam mais energia?"
@@ -42,6 +43,10 @@ Cintos com garrafas tendem a saltar ou rodar com cargas maiores; coletes bem aju
 
 Garrafas e flasks à frente (colete ou cinto com coldre frontal) permitem beber sem parar. Bolsas de água nas costas obrigam a tubo e são mais difíceis de reabastecer rapidamente. Vê [soft flasks vs. garrafas rígidas](/blog/garrafas-soft-flask-vs-rigidas-trail-guia).
 
+### 5. Calor
+
+Um colete cobre parte do tronco e retém mais calor do que um cinto. Em provas de estrada com calor, se a capacidade de um cinto chegar, é a opção mais fresca.
+
 ## As melhores opções
 
 | Produto | Para quem é | Pontos fortes | Pontos fracos | Preço indicativo |
@@ -52,6 +57,7 @@ Garrafas e flasks à frente (colete ou cinto com coldre frontal) permitem beber 
 | **Nathan TrailMix Plus 3.0** | Treinos longos sem colete | Duas flasks de 300 ml incluídas, bolso frontal para telemóvel | Mais pesado que um cinto elástico | cerca de 60 $ (preço em euros variável) |
 | **Salomon Active Skin 8** | Trail longo e primeiras ultras | Colete de 8 L ajustado ao tronco | Menos espaço que coletes de 12 L | cerca de 85–120 € |
 | **Salomon ADV Skin 12** | Ultra trail com muito material obrigatório | Colete de 12 L, referência em ultras | Preço | cerca de 160 € |
+| **CamelBak Apex Pro Vest 12 L** | Ultra trail, alternativa à Salomon | Colete de 12 L | Preço; disponibilidade variável | cerca de 170–180 € |
 
 *Preços indicativos em outubro de 2026; confirma na loja antes de comprar.*
 
@@ -71,7 +77,7 @@ Garrafas e flasks à frente (colete ou cinto com coldre frontal) permitem beber 
 - i-Run — Salomon Pulse Belt: https://www.i-run.com/accessories/belts/salomon/Pulse_fiche_137763.html
 - Fit2Run — Nathan TrailMix Plus 3.0: https://www.fit2run.com/Nathan_Trail_Mix_Plus_3.0_Hydration_Belt/NS30490.html
 - i-Run — Salomon Active Skin 8 Set: https://www.i-run.com/accessories/hydration-pack/salomon/ACTIVE-SKIN-8-SET_fiche_121441.html
-- Decathlon Portugal — página de marca Salomon (ADV Skin 12): https://www.decathlon.pt/brands/salomon
+- Decathlon Portugal — páginas de marca Salomon e CamelBak (ADV Skin 12, Apex Pro Vest 12 L): https://www.decathlon.pt/brands/salomon e https://www.decathlon.pt/brands/camelbak
 
 ## Referências Científicas
 

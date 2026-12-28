@@ -54,7 +54,7 @@ Os estudos não dão uma receita única, mas permitem algumas ideias práticas, 
 - **Define primeiro o objetivo da sessão.** Queres trabalhar perto do VO2máx, a tolerância ao lactato, a velocidade ou a economia?
 - **Muda uma variável de cada vez.** Assim percebes o efeito de cada alteração.
 - **Respeita a tua carga total.** Uma sessão que parece "pouco" no papel pode pesar muito se a recuperação entre séries for curta.
-- **Começa por modelos conhecidos.** Vê exemplos concretos em [intervalos curtos vs longos para o VO2máx](/blog/intervalos-curtos-longos-vo2max), [intervalos 30-30](/blog/intervalos-vo2max-30-30-nordbeck) e [repetições de 800 e 1000 m](/blog/repetitions-800m-1000m-como-fazer).
+- **Começa por modelos conhecidos.** Vê exemplos concretos em [intervalos curtos vs longos para o VO2máx](/blog/intervalos-longos-vs-curtos-vo2max), [intervalos 30-30](/blog/intervalos-vo2max-30-30-nordbeck) e [repetições de 800 e 1000 m](/blog/repetitions-800m-1000m-como-fazer).
 
 ## Limitações
 

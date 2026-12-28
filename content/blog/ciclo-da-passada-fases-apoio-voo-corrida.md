@@ -2,7 +2,8 @@
 title: "O Ciclo da Passada: As Fases da Corrida e o Que Cada Uma Exige"
 date: '2026-11-29'
 category: "Biomecânica"
-excerpt: "Apoio, balanço e fase de voo: conhece o ciclo da passada, o que acontece em cada fase e porque é que perceber a biomecânica da corrida te ajuda a treinar."
+excerpt: "As fases da corrida são o apoio, o balanço e o voo. Vê o que acontece em cada uma, como se ligam à cadência e o que podes treinar a partir daí."
+seoTitle: "Fases da Corrida: Apoio, Balanço e Voo Explicados"
 keyword: "ciclo da passada"
 keywords: ["fases da corrida", "fase de voo", "biomecânica da corrida", "apoio e balanço"]
 readTime: 4

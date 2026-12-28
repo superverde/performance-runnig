@@ -79,7 +79,7 @@ Uma combinação muito prática é a fita nas orelhas com um boné por cima nos 
 - **Depois do treino:** troca por um gorro seco, sobretudo se vais ficar parado a conversar ou a alongar.
 - **Montanha:** leva um gorro seco na mochila mesmo que o dia comece ameno.
 
-O resto da roupa conta mais do que o gorro. Vê como montar o conjunto no guia de [roupa de inverno por camadas](/blog/roupa-corrida-inverno-guia-camadas) e escolhe a proteção das mãos no guia de [luvas para correr no inverno](/blog/melhores-luvas-corrida-inverno). Se treinas em altitude, lê também a [gestão do frio em trail e montanha](/blog/gestao-frio-altitude-trail-montanha).
+O resto da roupa conta mais do que o gorro. Vê como montar o conjunto no guia de [roupa de inverno por camadas](/blog/roupa-corrida-inverno-guia-camadas) e escolhe a proteção das mãos no guia de [luvas para correr no inverno](/blog/luvas-corrida-inverno-guia-compra). Se treinas em altitude, lê também a [gestão do frio em trail e montanha](/blog/gestao-frio-altitude-trail-montanha).
 
 ## Sinais de alerta
 

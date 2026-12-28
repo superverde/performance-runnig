@@ -2,8 +2,8 @@
 title: "Correr vs Caminhar: O Custo Energético Real"
 date: '2026-11-18'
 category: "Fisiologia"
-excerpt: "Correr vs caminhar: quanto gasta cada um por quilómetro e por minuto, porque a corrida custa mais e quando caminhar é a escolha mais inteligente."
-seoTitle: "Correr vs Caminhar: O Custo Energético Real"
+excerpt: "Por quilómetro, correr gasta cerca do dobro de caminhar em gasto líquido. Vê os números por quilómetro e por minuto e quando caminhar é a melhor escolha."
+seoTitle: "Correr ou Caminhar: Qual Gasta Mais Calorias?"
 keyword: "correr vs caminhar"
 keywords: ["custo energético correr e caminhar", "calorias correr vs caminhar", "caminhar ou correr"]
 readTime: 7

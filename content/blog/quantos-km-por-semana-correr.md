@@ -2,8 +2,8 @@
 title: "Quantos km por Semana Deves Correr?"
 date: '2026-10-21'
 category: "Treino"
-excerpt: "Quantos km por semana deves correr? Depende do objetivo e da experiência. Vê os intervalos de referência para saúde, 5km, 10km, meia e maratona."
-seoTitle: "Quantos km por Semana Correr? Guia por Objetivo"
+excerpt: "Quantos km correr por semana para saúde, 5 km, 10 km, meia ou maratona? Vê a tabela de referência por objetivo e como aumentar o volume sem te lesionares."
+seoTitle: "Quantos km Correr por Semana: Tabela por Objetivo"
 keyword: "quantos km por semana correr"
 keywords: ["quilómetros por semana", "volume semanal corrida", "km por semana maratona"]
 readTime: 7

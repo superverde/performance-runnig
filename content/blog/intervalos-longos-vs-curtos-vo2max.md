@@ -1,6 +1,7 @@
 ---
 title: "Intervalos Longos vs Curtos: Qual Desenvolve Mais o VO2max"
 date: '2026-09-12'
+updated: '2026-12-28'
 category: "Treino"
 excerpt: "Intervalos longos vs curtos para o VO2max: o que mostram os estudos, quando as séries de 3 a 5 minutos rendem mais e quando as curtas fazem sentido."
 keyword: "intervalos longos vs curtos"
@@ -43,7 +44,9 @@ Em ciclistas treinados, Rønnestad et al. (2015) observaram, ao fim de 10 semana
 
 ### Atenção à forma de fazer as curtas
 
-Fleckenstein, Braunstein e Walter (2025) compararam, em 12 meio-fundistas altamente treinados, uma sessão de 24 × 30 s a 100 % da vVO₂max (com 30 s a 55 %) com outra de 4 × 3 min a 95 % da vVO₂max (com 3 min a 50 %). Apesar de mais rápidas, as séries curtas acumularam menos tempo acima de 90 % do VO₂max (cerca de 201 s contra 328 s). Correr mais depressa nas curtas não garante mais estímulo. Vê a análise completa em [intervalos curtos vs longos: o estudo de 2025](/blog/intervalos-curtos-longos-vo2max).
+Fleckenstein, Braunstein e Walter (2025) compararam, em 12 meio-fundistas altamente treinados, uma sessão de 24 × 30 s a 100 % da vVO₂max (com 30 s a 55 %) com outra de 4 × 3 min a 95 % da vVO₂max (com 3 min a 50 %). Apesar de mais rápidas, as séries curtas acumularam menos tempo acima de 90 % do VO₂max (cerca de 201 s contra 328 s). Correr mais depressa nas curtas não garante mais estímulo.
+
+A razão está na forma como o corpo responde. No início de cada repetição, o consumo de oxigénio demora dezenas de segundos a minutos a subir, e nas séries muito curtas boa parte do esforço é gasta nessa subida. O estudo tem limites: mediu uma única sessão num grupo pequeno, não as adaptações ao longo de semanas.
 
 ### A síntese
 

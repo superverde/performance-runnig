@@ -2,8 +2,8 @@
 title: "Corredores Vegetarianos e Veganos: Como Cobrir as Necessidades Nutricionais"
 date: '2026-11-01'
 category: "Nutrição"
-excerpt: "Corredores vegetarianos e veganos podem render ao mais alto nível se planearem energia, proteína, ferro, B12, cálcio, vitamina D, iodo e ómega-3."
-seoTitle: "Corredores Vegetarianos e Veganos: Necessidades"
+excerpt: "Podes correr ao mais alto nível com uma dieta vegetariana ou vegana. Vê como cobrir energia, proteína, ferro, B12, cálcio e ómega-3, com um dia tipo."
+seoTitle: "Dieta Vegetariana e Vegana para Corredores: Guia"
 keyword: "corredores vegetarianos"
 keywords: ["corredor vegano", "dieta vegetariana corrida", "proteína vegetal atletas"]
 readTime: 8

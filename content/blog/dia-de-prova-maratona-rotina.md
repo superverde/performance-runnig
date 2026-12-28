@@ -97,7 +97,7 @@ O objetivo é evitar perdas de peso superiores a cerca de 2 % sem beber mais do 
 
 ### Ritmo
 
-A estratégia mais segura para a maioria dos amadores é um ritmo constante ou uma segunda metade ligeiramente mais rápida. Partir rápido demais é uma das principais causas de quebra a partir do km 30. Mais detalhe em [estratégias de pacing na maratona](/blog/estrategias-pacing-maratona).
+A estratégia mais segura para a maioria dos amadores é um ritmo constante ou uma segunda metade ligeiramente mais rápida. Partir rápido demais é uma das principais causas de quebra a partir do km 30. Mais detalhe em [estratégias de pacing na maratona](/blog/pacing-estrategia-ritmo-maratona).
 
 ## Erros comuns
 

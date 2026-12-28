@@ -67,7 +67,7 @@ Buchheit e Laursen (2013) resumem a lógica: o estímulo depende da combinação
 | Intervalos médios | 95–100% da vVO2max | 6 × 2 min com 2 min de trote |
 | Intervalos longos | 90–95% da vVO2max | 5 × 3 min ou 4 × 4 min com 2–3 min de trote |
 
-Vê também [intervalos 30/30](/blog/intervalos-vo2max-30-30-nordbeck) e [intervalos curtos vs longos](/blog/intervalos-curtos-longos-vo2max).
+Vê também [intervalos 30/30](/blog/intervalos-vo2max-30-30-nordbeck) e [intervalos curtos vs longos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ### Quantas vezes
 

@@ -2,7 +2,8 @@
 title: "Dor Ciática e Lombar em Corredores: Causas e o Que Fazer"
 date: '2026-08-04'
 category: "Lesões"
-excerpt: "A dor lombar é menos comum em corredores do que se pensa. Vê como distinguir lombalgia de ciática, os sinais de alarme e como voltar a correr com segurança."
+excerpt: "Dor ciática ou lombar a correr? Aprende a distinguir uma da outra, a reconhecer os sinais de alarme e a decidir quando continuar, ajustar ou parar."
+seoTitle: "Dor Ciática e Corrida: Causas, Sinais e Quando Parar"
 keyword: "dor ciática corredor"
 keywords: ["dor lombar a correr", "ciático corrida", "dor nas costas corredor"]
 readTime: 6

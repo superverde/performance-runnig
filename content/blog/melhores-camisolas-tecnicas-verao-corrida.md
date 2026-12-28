@@ -2,8 +2,9 @@
 title: "Melhores Camisolas Técnicas de Verão para Corrida"
 date: '2026-09-30'
 category: "Equipamento"
-excerpt: "Como escolher camisolas técnicas de verão para corrida: tecido, ventilação, cor e proteção solar, com modelos reais da Decathlon, Nike e adidas."
+excerpt: "Que camisola usar para correr no verão? Vê o que importa no tecido, na ventilação, na cor e na proteção solar, com modelos da Decathlon, Nike e adidas."
 readTime: 5
+seoTitle: "Melhor Camisola de Corrida para o Verão: Como Escolher"
 keyword: "camisolas técnicas de verão corrida"
 keywords: ["t-shirt técnica corrida", "camisola de corrida", "roupa de corrida verão"]
 faqs:

@@ -26,7 +26,7 @@ Na dor no joelho associada à corrida — sobretudo a dor à volta ou atrás da 
 |---|---|---|
 | À volta ou atrás da rótula, pior a descer escadas, agachar ou após muito tempo sentado | Dor patelofemoral («joelho de corredor») | [síndrome patelofemoral](/blog/joelho-corredor-sindrome-patelofemoral) |
 | Logo abaixo da rótula, no tendão | Tendinopatia rotuliana | [tendinite rotuliana](/blog/tendinite-rotuliana-jumpers-knee) |
-| Na face externa do joelho, a meio da corrida | Síndrome da banda iliotibial | [síndrome iliotibial](/blog/sindrome-iliotibial-corredores-joelho) |
+| Na face externa do joelho, a meio da corrida | Síndrome da banda iliotibial | [síndrome iliotibial](/blog/sindrome-iliotibial-joelho-corredor) |
 
 Este artigo foca-se na dor patelofemoral, a mais frequente e a que tem mais estudos sobre o papel da força. Os princípios de carga progressiva aplicam-se também às outras, mas os exercícios específicos variam.
 

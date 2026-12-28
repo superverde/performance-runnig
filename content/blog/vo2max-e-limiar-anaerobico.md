@@ -1,6 +1,7 @@
 ---
 title: "VO2max e Limiar Anaeróbio: Qual é a Diferença?"
-excerpt: "VO2max vs limiar anaeróbio: o VO2max é o teto, o limiar é o que aguentas. Vê a diferença, qual limita o teu ritmo e como treinar cada um."
+excerpt: "O limiar anaeróbio é o ritmo que aguentas, o VO2max é o teto. Vê o que significa cada um, qual limita o teu ritmo de prova e como treinar os dois."
+seoTitle: "Limiar Anaeróbio e VO2max: O Que São e Qual a Diferença"
 keyword: "vo2max vs limiar anaeróbio"
 keywords: ["diferença vo2max e limiar", "limiar anaeróbio", "vo2max"]
 date: '2025-11-01'

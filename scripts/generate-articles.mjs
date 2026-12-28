@@ -734,6 +734,10 @@ function getExistingSlugs() {
       if (/^\d+-.+\.md$/.test(f)) slugs.add(deaccent(f.replace(/^\d+-/, '').replace('.md', '')))
     }
   }
+  // Artigos fundidos noutro (o endereço antigo é um redirecionamento): se o
+  // gerador os escrevesse de novo, ninguém os veria e o tema ficava repetido.
+  const FUNDIDOS = path.join(ARTICLES_DIR, '..', '..', 'lib', 'artigos-fundidos.json')
+  for (const antigo of Object.keys(JSON.parse(fs.readFileSync(FUNDIDOS, 'utf8')))) slugs.add(antigo)
   return slugs
 }
 

@@ -41,7 +41,7 @@ As adaptações musculares (mais mitocôndrias, mais capilares, mais enzimas oxi
 
 **Corredores treinados precisam de intensidade.** Em pessoas não treinadas, intensidades moderadas chegam para subir o VO2max; em corredores bem treinados, a evidência sugere que é preciso treinar perto do VO2max para continuar a progredir, embora faltassem estudos controlados que o confirmassem (Midgley et al., 2006).
 
-**Tempo perto do VO2max.** Buchheit e Laursen (2013) defendem que o estímulo ideal passa por acumular vários minutos por sessão acima de cerca de 90% do VO2max. É esta a lógica dos intervalos de 3–5 minutos: dão tempo para o consumo de oxigénio subir e ficar perto do máximo. Para aprofundar, lê [o tempo limite à vVO2max](/blog/tempo-limite-vvo2max-tlim) e [intervalos curtos ou longos para o VO2max](/blog/intervalos-curtos-longos-vo2max).
+**Tempo perto do VO2max.** Buchheit e Laursen (2013) defendem que o estímulo ideal passa por acumular vários minutos por sessão acima de cerca de 90% do VO2max. É esta a lógica dos intervalos de 3–5 minutos: dão tempo para o consumo de oxigénio subir e ficar perto do máximo. Para aprofundar, lê [o tempo limite à vVO2max](/blog/tempo-limite-vvo2max-tlim) e [intervalos curtos ou longos para o VO2max](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ## Aplicação Prática
 

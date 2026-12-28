@@ -72,7 +72,7 @@ O objetivo é aumentar a amplitude de movimento de forma transitória sem prejud
 - **Rolar sobre articulações, ossos ou zonas lesionadas**: evita joelho, rótula, tornozelo e coluna lombar. Em suspeita de lesão (por exemplo, uma dor óssea localizada), fala com um médico ou fisioterapeuta antes.
 - **Pressão excessiva**: dor intensa não significa mais efeito e pode deixar o músculo mais sensível.
 - **Passar 20 minutos no rolo e saltar o treino de força**: o rolo é um complemento, não um substituto.
-- **Usar o rolo para «tratar» a banda iliotibial**: a banda é uma estrutura muito rígida; se tens dor lateral do joelho, lê o artigo sobre [síndrome da banda iliotibial](/blog/sindrome-iliotibial-corredores-joelho).
+- **Usar o rolo para «tratar» a banda iliotibial**: a banda é uma estrutura muito rígida; se tens dor lateral do joelho, lê o artigo sobre [síndrome da banda iliotibial](/blog/sindrome-iliotibial-joelho-corredor).
 - **Esperar milagres na recuperação**: o sono, a alimentação e a gestão da carga pesam muito mais (ver [métodos de recuperação segundo as meta-análises](/blog/metodos-recuperacao-ranking-meta-analise)).
 
 ## Que rolo escolher

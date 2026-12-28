@@ -1,10 +1,11 @@
 ---
-title: "Periostite Tibial (Canelite): Causas Reais e Como Resolver"
+title: "Canelite (Periostite Tibial): Causas, Tratamento e Prevenção"
 date: '2026-08-02'
+updated: '2026-12-28'
 category: "Lesões"
-excerpt: "A periostite tibial, ou canelite, é a dor na face interna da tíbia. Vê as causas reais, como a distinguir de uma fratura de stress e como voltar a correr."
-keyword: "periostite tibial"
-keywords: ["canelite", "dor na canela", "shin splints tratamento"]
+excerpt: "A canelite dá dor na face interna da tíbia. Vê as causas, como a distinguir de uma fratura de stress, o que funciona no tratamento e como voltar a correr."
+keyword: "canelite"
+keywords: ["periostite tibial", "dor nas canelas a correr", "shin splints tratamento"]
 readTime: 5
 faqs:
   - q: "Periostite tibial e canelite são a mesma coisa?"
@@ -13,9 +14,11 @@ faqs:
     a: "Desconfia se a dor está num ponto pequeno e preciso, se piora ao longo da corrida, se aparece a andar, em repouso ou à noite, ou se dói saltar ao pé-coxinho. Nesse caso, para de correr e procura um médico."
   - q: "Gelo e anti-inflamatórios resolvem?"
     a: "Podem aliviar os sintomas, mas não tratam a causa, que é a carga acima do que o osso tolera. Não os uses para conseguires continuar a correr com dor, e toma anti-inflamatórios só com indicação médica."
+  - q: "Posso continuar a correr com canelite?"
+    a: "Depende. Se a dor é ligeira, desaparece pouco depois do treino e não piora de semana para semana, podes manter corrida reduzida. Se aparece a andar, está concentrada num ponto ou agrava a cada treino, para e procura avaliação."
 ---
 
-A periostite tibial, a que quase toda a gente chama canelite, é uma dor na **face interna da tíbia**, o osso da canela, que surge com a corrida. É das queixas mais frequentes em quem começa a correr ou aumenta o treino depressa. Na maioria dos casos resolve-se com gestão de carga e paciência, mas há sinais que obrigam a parar e a ir ao médico.
+A canelite, ou periostite tibial, é uma dor na **face interna da tíbia**, o osso da canela, que surge com a corrida. É das queixas mais frequentes em quem começa a correr ou aumenta o treino depressa. Na maioria dos casos resolve-se com gestão de carga e paciência, mas há sinais que obrigam a parar e a ir ao médico.
 
 ## O nome engana
 
@@ -54,12 +57,15 @@ A meta-análise de Hamstra-Wright et al. (2015) identificou como fatores de risc
 A estes juntam-se fatores que podes controlar:
 
 - **Aumentos rápidos de volume ou intensidade.** Num estudo com principiantes, quem aumentou a distância semanal mais de 30 % tendeu a ter mais lesões ligadas à distância, entre elas a canelite (Nielsen et al., 2014). O resultado ficou no limite da significância estatística, mas justifica prudência.
+- **Lesão de corrida anterior**, um dos preditores mais consistentes de nova lesão em corredores (van Gent et al., 2007).
 - **Mudanças bruscas** de piso, de sapatilhas ou de tipo de treino.
 - **Comer pouco para o treino que fazes.** A baixa disponibilidade energética compromete a saúde óssea (Mountjoy et al., 2023).
 
 Um fator de risco não é uma culpa nem um diagnóstico. E se o teu índice de massa corporal é mais alto, a resposta é progredir mais devagar, não passar a comer pouco: isso deixa o osso mais frágil.
 
 ## Como resolver
+
+Nenhum tratamento específico, das ondas de choque às palmilhas, meias de compressão ou laser, mostrou de forma clara ser superior ao repouso relativo seguido de regresso gradual à corrida (Winters et al., 2013). É por isso que o plano começa pela carga.
 
 ### 1. Baixa a carga
 
@@ -99,7 +105,7 @@ Marca consulta se a dor não melhora após 2 a 3 semanas de carga reduzida, se e
 
 ## Em resumo
 
-A periostite tibial é, na maior parte dos casos, uma resposta do osso a mais carga do que consegue suportar. Baixa a carga, reforça e regressa por etapas. Se a dor for num ponto, noturna ou piorar a correr, para e consulta um médico. Para mais detalhe, lê [canelite: causas, tratamento e prevenção](/blog/canelite-shin-splints-corredores).
+A canelite é, na maior parte dos casos, uma resposta do osso a mais carga do que consegue suportar. Baixa a carga, reforça e regressa por etapas. Se a dor for num ponto, noturna ou piorar a correr, para e consulta um médico. Se suspeitas de algo mais grave, lê [lesões ósseas de stress](/blog/lesoes-osseas-stress-corredores-prevencao).
 
 ## Referências Científicas
 
@@ -109,3 +115,5 @@ A periostite tibial é, na maior parte dos casos, uma resposta do osso a mais ca
 4. Nielsen, R. Ø., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747. https://doi.org/10.2519/jospt.2014.5164
 5. Lopes, A. D., Hespanhol Júnior, L. C., Yeung, S. S., & Costa, L. O. P. (2012). What are the main running-related musculoskeletal injuries? A systematic review. *Sports Medicine*, 42(10), 891–905. https://doi.org/10.1007/BF03262301
 6. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+7. van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners: a systematic review. *British Journal of Sports Medicine*, 41(8), 469–480. https://doi.org/10.1136/bjsm.2006.033548
+8. Winters, M., Eskes, M., Weir, A., Moen, M. H., Backx, F. J. G., & Bakker, E. W. P. (2013). Treatment of medial tibial stress syndrome: a systematic review. *Sports Medicine*, 43(12), 1315–1333.

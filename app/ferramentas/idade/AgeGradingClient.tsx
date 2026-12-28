@@ -63,6 +63,11 @@ const TIERS = [
   { min: 0,   label: 'Recreativo',                color: '#94a3b8' },
 ]
 
+// Tabela de referência por idade (sempre visível, para a distância e o sexo
+// escolhidos no formulário). Usa a mesma curva aproximada da calculadora.
+const IDADES_TABELA = [30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80]
+const NIVEIS_TABELA = [60, 70, 80]
+
 function tierFor(grade: number) {
   return TIERS.find(t => grade >= t.min) ?? TIERS[TIERS.length - 1]
 }
@@ -282,6 +287,40 @@ export function AgeGradingClient() {
             </div>
           )}
         </div>
+
+        {/* Tabela por idade */}
+        <section className="mt-10">
+          <h2 className="text-xl font-bold text-white mb-2">
+            Tabela de corrida por idade: {STANDARDS[dist].label}, {gender === 'M' ? 'homens' : 'mulheres'}
+          </h2>
+          <p className="text-white/60 text-sm leading-relaxed mb-4 max-w-2xl">
+            O tempo que corresponde a cada nível, em cada idade. Muda a distância ou o sexo no formulário e a tabela acompanha. São valores estimados com a mesma curva da calculadora, não os oficiais.
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-white/10">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="border-b border-white/10 bg-white/[0.02]">
+                  <th scope="col" className="text-left px-4 py-3 text-xs text-white/60 font-bold">Idade</th>
+                  {NIVEIS_TABELA.map(n => (
+                    <th key={n} scope="col" className="text-left px-4 py-3 text-xs text-white/60 font-bold">{tierFor(n).label} ({n}%)</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {IDADES_TABELA.map(i => (
+                  <tr key={i} className="border-b border-white/5">
+                    <th scope="row" className="text-left px-4 py-3 font-bold text-white whitespace-nowrap">{i} anos</th>
+                    {NIVEIS_TABELA.map(n => (
+                      <td key={n} className="px-4 py-3 font-mono text-white/80">
+                        {fmtTime(STANDARDS[dist][gender] / ageFactor(i) / (n / 100))}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         {/* Info cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">

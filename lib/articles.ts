@@ -35,6 +35,13 @@ export interface ArticleMeta {
   excerpt: string
   date: string      // formatted: "19 de junho de 2026"
   rawDate: string   // ISO: "2026-06-19" — use for sitemap / sort
+  /**
+   * Data da última revisão real do texto (`updated: 'AAAA-MM-DD'` no
+   * frontmatter). Só existe quando o conteúdo mudou de facto: não se
+   * preenche por mudar o título ou a descrição.
+   */
+  updated?: string    // formatted
+  rawUpdated?: string // ISO
   category: string
   readTime: number
   coverImage?: string
@@ -66,6 +73,17 @@ export interface ArticleMeta {
   keyword?: string
   keywords?: string[]
   seoTitle?: string
+}
+
+function formatarData(iso: string): string {
+  return iso ? format(new Date(iso), "d 'de' MMMM 'de' yyyy", { locale: pt }) : ''
+}
+
+/** Lê `updated`, ignorando datas inválidas ou anteriores à publicação. */
+function parseUpdated(value: unknown, rawDate: string): { updated?: string; rawUpdated?: string } {
+  const iso = toISODate(value)
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso) || Number.isNaN(Date.parse(iso)) || iso <= rawDate) return {}
+  return { updated: formatarData(iso), rawUpdated: iso }
 }
 
 /** Lê os campos SEO do frontmatter, ignorando valores com o tipo errado. */
@@ -125,9 +143,8 @@ function parseMeta(slug: string): ArticleMeta | null {
       title: data.title ?? slug,
       excerpt: data.excerpt ?? content.slice(0, 160).replace(/[#*_]/g, '') + '…',
       rawDate,
-      date: rawDate
-        ? format(new Date(rawDate), "d 'de' MMMM 'de' yyyy", { locale: pt })
-        : '',
+      date: formatarData(rawDate),
+      ...parseUpdated(data.updated, rawDate),
       category: data.category ?? 'Treino',
       readTime,
       coverImage: data.coverImage,
@@ -251,9 +268,8 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       title: data.title ?? slug,
       excerpt: data.excerpt ?? mdContent.slice(0, 160).replace(/[#*_]/g, '') + '…',
       rawDate,
-      date: rawDate
-        ? format(new Date(rawDate), "d 'de' MMMM 'de' yyyy", { locale: pt })
-        : '',
+      date: formatarData(rawDate),
+      ...parseUpdated(data.updated, rawDate),
       category: data.category ?? 'Treino',
       readTime,
       coverImage: data.coverImage,

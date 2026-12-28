@@ -71,7 +71,7 @@ Circulam receitas que fixam a duração de cada repetição numa percentagem do 
 | Acabas tudo igual, com margem para mais uma | Dose certa | Junta uma repetição ou passa a 4 × 4 min |
 | Parece um treino de limiar | Ritmo baixo para o objetivo | Sobe ligeiramente o ritmo |
 
-Se as repetições de 3 minutos te partem, o 30/30 é uma boa porta de entrada, com 2 blocos de 6 a 8 repetições. Vê como montar em [intervalos 30/30](/blog/intervalos-vo2max-30-30-nordbeck) e compara formatos em [intervalos curtos e longos](/blog/intervalos-curtos-longos-vo2max).
+Se as repetições de 3 minutos te partem, o 30/30 é uma boa porta de entrada, com 2 blocos de 6 a 8 repetições. Vê como montar em [intervalos 30/30](/blog/intervalos-vo2max-30-30-nordbeck) e compara formatos em [intervalos curtos e longos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 Uma sessão destas por semana chega para a maioria. O resto do volume deve ser fácil.
 

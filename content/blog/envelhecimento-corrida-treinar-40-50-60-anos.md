@@ -2,7 +2,8 @@
 title: "Correr Depois dos 40: O Que Muda e Como Treinar"
 date: 2026-07-02
 category: "Treino"
-excerpt: "Correr depois dos 40: o declínio é mais lento do que pensas. Vê o que muda na fisiologia e como ajustar volume, intensidade e força para evoluir."
+excerpt: "Correr depois dos 40, 50 ou 60 anos: o declínio é mais lento do que se pensa. Vê o que muda no corpo e como ajustar volume, intensidade e força."
+seoTitle: "Correr Depois dos 40, 50 e 60 Anos: Como Treinar"
 keyword: "correr depois dos 40"
 keywords: ["treino depois dos 40", "corredores veteranos", "masters corrida"]
 readTime: 7

@@ -58,7 +58,7 @@ Taunton e colaboradores (2002) reportaram associações específicas, que valem 
 
 Saber quais são as lesões mais comuns serve para reconheceres cedo os sinais, e não para viveres com medo.
 
-- Aprende como se manifesta cada uma: [síndrome patelofemoral](/blog/joelho-corredor-sindrome-patelofemoral), [banda iliotibial](/blog/sindrome-iliotibial-corredores-joelho), [fascite plantar](/blog/fascite-plantar-corredores-ciencia), [canelite](/blog/canelite-shin-splints-corredores) e [tendinopatia de Aquiles](/blog/tendinopatia-aquiles-corredores).
+- Aprende como se manifesta cada uma: [síndrome patelofemoral](/blog/joelho-corredor-sindrome-patelofemoral), [banda iliotibial](/blog/sindrome-iliotibial-joelho-corredor), [fascite plantar](/blog/fascite-plantar-corredores-ciencia), [canelite](/blog/periostite-tibial-canelite-corredores) e [tendinopatia de Aquiles](/blog/tendinopatia-aquiles-corredores).
 - Progride a carga de forma gradual; vê [como gerir a carga de treino](/blog/carga-treino-risco-lesao-acwr) e [a regra dos 10%](/blog/progressao-volume-regra-10-porcento).
 - Presta atenção aos [sinais de alerta de lesão iminente](/blog/sinais-alerta-lesao-iminente-corrida) e sabe [quando parar de correr com dor](/blog/correr-com-dor-quando-parar).
 - Se já tiveste uma lesão, cumpre um [regresso gradual à corrida](/blog/retorno-corrida-apos-lesao-progressao), porque o historial de lesões foi um dos fatores de risco mais consistentes.

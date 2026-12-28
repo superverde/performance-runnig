@@ -72,7 +72,7 @@ Os preços mudam com frequência: confirma-os na loja antes de comprar.
 - **Corres em trilhos com lama e erva molhada:** uma sapatilha de trail impermeável com pitons profundos, como a Salomon Speedcross 6 Gore-Tex.
 - **Corres com chuva muito forte ou atravessas ribeiros:** uma sapatilha de malha aberta que drene bem pode ser melhor do que uma impermeável.
 
-Uma sapatilha impermeável é um bom segundo par para os dias de pior tempo. Usar mais do que um par em paralelo associou-se a menor risco de lesão num estudo com 264 corredores (Malisoux et al., 2015). Completa o equipamento com o guia de [roupa de corrida para o inverno](/blog/roupa-corrida-inverno-guia-camadas) e o de [luvas de corrida para o inverno](/blog/melhores-luvas-corrida-inverno).
+Uma sapatilha impermeável é um bom segundo par para os dias de pior tempo. Usar mais do que um par em paralelo associou-se a menor risco de lesão num estudo com 264 corredores (Malisoux et al., 2015). Completa o equipamento com o guia de [roupa de corrida para o inverno](/blog/roupa-corrida-inverno-guia-camadas) e o de [luvas de corrida para o inverno](/blog/luvas-corrida-inverno-guia-compra).
 
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 

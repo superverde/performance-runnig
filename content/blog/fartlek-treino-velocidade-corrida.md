@@ -57,7 +57,7 @@ Ideal para quem nunca fez treino de qualidade ou está a regressar.
 - O minuto rápido aproxima-se do ritmo de 5 km ou um pouco mais rápido.
 - Mantém a técnica solta; se a qualidade cair muito nas últimas repetições, para.
 
-Para quem quer ainda mais especificidade em VO2max, vê os [intervalos 30-30](/blog/intervalos-vo2max-30-30-nordbeck) e as diferenças entre [intervalos curtos e longos](/blog/intervalos-curtos-longos-vo2max).
+Para quem quer ainda mais especificidade em VO2max, vê os [intervalos 30-30](/blog/intervalos-vo2max-30-30-nordbeck) e as diferenças entre [intervalos curtos e longos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ## Como encaixar o fartlek na semana
 

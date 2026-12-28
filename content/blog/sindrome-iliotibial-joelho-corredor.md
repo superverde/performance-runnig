@@ -1,6 +1,7 @@
 ---
 title: "Síndrome da Banda Iliotibial: O Joelho do Corredor Desmistificado"
 date: '2026-08-02'
+updated: '2026-12-28'
 category: "Lesões"
 excerpt: "A banda iliotibial dói do lado de fora do joelho e é comum em corredores. Vê os mitos, o que dizem os estudos e como voltar a correr com segurança."
 seoTitle: "Banda Iliotibial: O Joelho do Corredor Desmistificado"
@@ -24,7 +25,7 @@ A boa notícia é que costuma melhorar sem cirurgia. A má é que circulam muito
 
 Não é um músculo. É uma faixa espessa de tecido conjuntivo que desce pela parte de fora da coxa, da anca até à tíbia, logo abaixo do joelho. O glúteo máximo e o tensor da fáscia lata ligam-se a ela em cima, e é por isso que a anca entra nesta história.
 
-Durante anos explicou-se a dor como simples «fricção» da banda contra o fémur. Hoje a explicação é discutida, e há quem aponte antes para a compressão dos tecidos sensíveis que ficam por baixo. Na prática, a consequência é a mesma: esses tecidos receberam mais carga do que toleravam.
+Durante anos explicou-se a dor como simples «fricção» da banda contra o fémur. Hoje a explicação é discutida: um estudo anatómico mostrou que a banda está ancorada ao fémur e não rola sobre o osso, e propôs que a dor vem antes da compressão dos tecidos sensíveis que ficam por baixo (Fairclough et al., 2006). Na prática, a consequência é a mesma: esses tecidos receberam mais carga do que toleravam.
 
 ## Quatro mitos
 
@@ -71,6 +72,12 @@ Um exemplo de rotina, duas a três vezes por semana:
 
 É um ponto de partida prático; um fisioterapeuta pode ajustá-lo ao teu caso. Não esperes que a força mude sozinha a tua passada: num programa de fortalecimento da anca com corredoras, a força aumentou, mas a mecânica da corrida ficou igual (Willy & Davis, 2011). Tens mais exercícios em [fraqueza dos glúteos e lesões](/blog/fraqueza-gluteos-lesoes-corrida).
 
+Se tens a passada muito longa, um aumento ligeiro e gradual da cadência também é uma opção razoável. Em corredores saudáveis, subir a cadência cerca de 10% reduziu a adução da anca e a energia absorvida pela anca e pelo joelho (Heiderscheit et al., 2011), embora esse estudo não tenha testado pessoas com esta lesão. Vê [cadência e prevenção de lesões](/blog/cadencia-corrida-biomecanica-prevencao-lesoes).
+
+### E os tratamentos de clínica?
+
+A evidência é fraca. Uma revisão encontrou apenas quatro ensaios aleatorizados sobre anti-inflamatórios, massagem de fricção profunda, fonoforese e injeção de corticosteroides, com pouca evidência de benefício (Ellis et al., 2007). Mais tarde, um ensaio com 24 corredores comparou ondas de choque com terapia manual, os dois grupos com exercícios, e não encontrou diferenças (Weckström & Söderström, 2016). Podem complementar a gestão da carga e o fortalecimento, não substituí-los.
+
 ### Por fim: voltar
 
 1. Começa quando consegues andar depressa e descer escadas sem dor.
@@ -104,3 +111,7 @@ A banda iliotibial não precisa de ser esticada à força nem esmagada com um ro
 4. Nielsen, R. Ø., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747. https://doi.org/10.2519/jospt.2014.5164
 5. Taunton, J. E., Ryan, M. B., Clement, D. B., McKenzie, D. C., Lloyd-Smith, D. R., & Zumbo, B. D. (2002). A retrospective case-control analysis of 2002 running injuries. *British Journal of Sports Medicine*, 36(2), 95–101. https://doi.org/10.1136/bjsm.36.2.95
 6. Willy, R. W., & Davis, I. S. (2011). The effect of a hip-strengthening program on mechanics during running and during a single-leg squat. *Journal of Orthopaedic & Sports Physical Therapy*, 41(9), 625–632. https://doi.org/10.2519/jospt.2011.3470
+7. Ellis, R., Hing, W., & Reid, D. (2007). Iliotibial band friction syndrome: a systematic review. *Manual Therapy*, 12(3), 200–208. https://doi.org/10.1016/j.math.2006.08.004
+8. Fairclough, J., Hayashi, K., Toumi, H., Lyons, K., Bydder, G., Phillips, N., Best, T. M., & Benjamin, M. (2006). The functional anatomy of the iliotibial band during flexion and extension of the knee: implications for understanding iliotibial band syndrome. *Journal of Anatomy*, 208(3), 309–316. https://doi.org/10.1111/j.1469-7580.2006.00531.x
+9. Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). Effects of step rate manipulation on joint mechanics during running. *Medicine & Science in Sports & Exercise*, 43(2), 296–302. https://doi.org/10.1249/MSS.0b013e3181ebedf4
+10. Weckström, K., & Söderström, J. (2016). Radial extracorporeal shockwave therapy compared with manual therapy in runners with iliotibial band syndrome. *Journal of Back and Musculoskeletal Rehabilitation*, 29(1), 161–170. https://doi.org/10.3233/BMR-150612

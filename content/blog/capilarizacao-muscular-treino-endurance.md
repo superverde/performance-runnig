@@ -2,8 +2,9 @@
 title: "Capilarização Muscular: A Adaptação Invisível Que Sustenta o Endurance"
 date: '2026-11-08'
 category: "Fisiologia"
-excerpt: "A capilarização muscular ajuda a levar oxigénio às fibras que trabalham. Vê o que o treino aeróbio muda, o que ainda não se sabe e como treinar sem atalhos."
+excerpt: "A capilarização muscular é a rede de vasos finos que leva oxigénio às fibras do músculo. Vê o que é, como o treino aeróbio a muda e o que ainda não se sabe."
 readTime: 4
+seoTitle: "Capilarização Muscular: O Que É e Como Se Treina"
 keyword: "capilarização muscular"
 keywords: ["capilares musculares treino", "adaptações do treino aeróbio", "resistência muscular corrida"]
 faqs:

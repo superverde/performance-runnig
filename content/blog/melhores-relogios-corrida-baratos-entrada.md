@@ -3,7 +3,7 @@ title: "Melhores Relógios de Corrida Económicos para Começar"
 date: '2026-09-16'
 category: "Equipamento"
 excerpt: "Um relógio de corrida de entrada já mede ritmo, distância e frequência cardíaca. Vê o que importa, quatro modelos atuais e o que diz a ciência."
-seoTitle: "Relógio de Corrida Barato: Os Melhores para Começar"
+seoTitle: "Relógio de Corrida Barato: 4 Modelos para Começar"
 keyword: "relógio de corrida barato"
 keywords: ["relógio gps barato", "primeiro relógio de corrida", "relógio de corrida económico"]
 readTime: 5
