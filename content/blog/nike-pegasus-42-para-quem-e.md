@@ -35,16 +35,15 @@ A i-Run descreve-a como uma sapatilha para **treinos diários**, com uma passada
 
 Estas notas são nossas, não do fabricante nem da loja:
 
-1. **Se preferes um drop baixo.** Com 10 mm, tem um drop alto. O artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia) explica o que isso muda.
-2. **Se precisas de controlo de movimento.** A página não a apresenta como sapatilha de estabilidade. Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
-3. **Se procuras uma sapatilha de competição.** Para provas com placa de carbono, lê [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+1. **Se preferes um drop baixo.** Com 10 mm, tem um drop alto. O artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes) explica o que isso muda.
+2. **Se precisas de controlo de movimento.** A página não a apresenta como sapatilha de estabilidade. Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-corrida-pronacao-como-escolher).
+3. **Se procuras uma sapatilha de competição.** Para provas com placa de carbono, lê [placa de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Antes de comprar
 
 - Confirma o **tamanho e o ajuste**: o conforto no teu pé conta mais do que qualquer ficha técnica. Experimenta com as meias que usas para correr.
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 - Se corres várias vezes por semana, vê [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
-- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
 
 ## Como testar se te serve
 

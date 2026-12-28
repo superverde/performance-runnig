@@ -37,15 +37,15 @@ Segundo a i-Run, serve corredores de **todos os níveis** que procuram conforto,
 Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se queres uma sapatilha mais leve e versátil para ritmos variados.** A loja sugere a Novablast 5 para isso. Vê também o nosso artigo sobre a [Novablast 6](/blog/asics-novablast-6-para-quem-e).
-2. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
-3. **Se competes e procuras uma placa de carbono.** Lê [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+2. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-corrida-pronacao-como-escolher).
+3. **Se competes e procuras uma placa de carbono.** Lê [placa de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Antes de comprar
 
 - Confirma o **tamanho e o ajuste**: o conforto no teu pé conta mais do que qualquer ficha técnica. Experimenta com as meias que usas para correr.
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 - Se corres várias vezes por semana, vê [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
-- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

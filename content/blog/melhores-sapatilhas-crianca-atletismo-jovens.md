@@ -1,11 +1,12 @@
 ---
-title: "Melhores Sapatilhas de Atletismo para Crianças e Jovens"
+title: "Sapatilhas de Corrida e Atletismo para Crianças e Jovens"
 date: '2026-09-29'
+updated: '2026-12-28'
 category: "Equipamento"
-excerpt: "Sapatilhas de atletismo para crianças e jovens: quando comprar os primeiros bicos, como acertar no tamanho e que modelos de iniciação à pista existem."
+excerpt: "Sapatilhas para crianças e jovens atletas: como acertar no tamanho, que modelos júnior existem para treinar e quando comprar os primeiros bicos de pista."
 keyword: "sapatilhas atletismo crianças"
-keywords: ["sapatilhas de corrida para jovens", "sapatilhas de pista juvenis", "calçado atletismo infantil"]
-readTime: 5
+keywords: ["sapatilhas de corrida para crianças", "sapatilhas para jovens atletas", "sapatilhas de pista juvenis", "calçado atletismo infantil"]
+readTime: 8
 faqs:
   - q: "Com que idade uma criança pode usar sapatilhas de bicos?"
     a: "Não há uma idade definida pela ciência. Depende da prova, do escalão e do regulamento. Na fase de iniciação, uma sapatilha de corrida normal chega para quase tudo; os bicos fazem sentido quando há treino regular de pista e o treinador os recomenda."
@@ -13,9 +14,13 @@ faqs:
     a: "Um modelo polivalente, que sirva para velocidade, barreiras, saltos e meio-fundo. Um jovem que ainda experimenta várias disciplinas não precisa de um modelo especializado de competição."
   - q: "As sapatilhas de pista evitam lesões nos jovens?"
     a: "Não há evidência disso. O consenso internacional sobre corrida juvenil refere que faltam dados prospetivos sobre calçado e lesões nesta idade. Tamanho certo, carga de treino adequada e descanso contam mais."
+  - q: "Uma criança que corre precisa de sapatilhas de corrida caras?"
+    a: "Não. Não há estudos que mostrem que um tipo de calçado reduza as lesões em jovens corredores. O mais importante é o tamanho certo, conforto, flexibilidade e pouco peso. Um modelo júnior simples, bem ajustado, chega para a maioria."
+  - q: "Posso comprar um número acima para durar mais tempo?"
+    a: "Um pouco de folga é necessário, cerca da largura de um polegar à frente do dedo mais comprido. Mais do que isso deixa o pé solto, aumenta o risco de tropeçar e de bolhas. É preferível confirmar o tamanho com frequência e trocar quando ficar curto."
 ---
 
-O teu filho entrou no atletismo e o treinador falou em «sapatilhas de bicos». Antes de comprares, convém saber que uma criança em iniciação precisa primeiro de uma boa sapatilha de corrida normal. Os bicos vêm depois, quando a pista passa a ser treino regular. Este guia trata do calçado **para a pista e para as provas de atletismo**. Para o par de treino do dia a dia, lê o guia de [sapatilhas de corrida para crianças e jovens](/blog/sapatilhas-corrida-criancas-jovens-atletas-guia).
+O teu filho entrou no atletismo e o treinador falou em «sapatilhas de bicos». Antes de comprares, convém saber que uma criança em iniciação precisa primeiro de uma boa sapatilha de corrida normal. Os bicos vêm depois, quando a pista passa a ser treino regular. Este guia começa pela sapatilha de treino do dia a dia, com o tamanho certo para um pé que cresce depressa, e passa depois aos primeiros bicos.
 
 ## O Que Se Sabe Sobre Calçado em Idades Jovens
 
@@ -24,6 +29,30 @@ Sabe-se pouco, e é honesto dizê-lo. O consenso internacional sobre corrida juv
 A revisão de Wegener e colegas (2011) mostrou que os sapatos alteram a forma como as crianças caminham: passos mais longos e menos movimento das articulações do pé. Os efeitos a longo prazo são desconhecidos. São dados de marcha e não de corrida, mas apoiam uma escolha prudente: calçado leve e flexível na maior parte do tempo.
 
 Os bicos são o oposto. Têm uma placa rígida à frente e muito pouco amortecimento. Isso ajuda a correr depressa num piso de tartan e é também a razão para os usar em doses pequenas.
+
+## A Sapatilha de Treino: Como Escolher
+
+É o par que uma criança mais usa e o primeiro a comprar.
+
+1. **Tamanho certo.** Deixa cerca da largura de um polegar entre o dedo mais comprido e a ponta da sapatilha. Mede os dois pés, ao fim do dia, com as meias de desporto, e escolhe pelo pé maior.
+2. **Não compres «para durar».** Uma sapatilha dois números acima deixa o pé a deslizar, causa bolhas e tropeções. Confirma o tamanho com frequência, sobretudo nas fases de crescimento rápido, e troca quando a ponta do pé já toca à frente.
+3. **Flexibilidade e peso.** A sapatilha deve dobrar com facilidade na zona dos dedos e não ser pesada. Modelos júnior costumam ser mais leves do que os de adulto.
+4. **Conforto dito pela criança.** Pergunta e observa: se ela se queixa de pressão ou tira as sapatilhas assim que pode, não são as certas.
+5. **Apoio só se fizer falta.** Pés planos são comuns em crianças e muitas vezes não dão sintomas. Não há razão para sapatilhas de estabilidade «preventivas». Se houver dor persistente no pé, no calcanhar ou no joelho, a avaliação deve ser feita por um médico ou fisioterapeuta, porque nesta idade há lesões próprias das zonas de crescimento.
+6. **Adolescentes com pé de adulto.** A partir de certa altura, o pé entra nos tamanhos de adulto. Nessa fase, uma sapatilha de treino de adulto, leve e confortável, é uma opção válida.
+7. **Calçado usado.** Sapatilhas herdadas podem ter a sola gasta ou estar deformadas pelo pé de outra pessoa. Confirma o estado antes de as usar para treinar.
+
+### Modelos júnior para treinar
+
+São versões júnior de linhas de corrida conhecidas, à venda em 2026. Não os testámos: consulta a ficha do fabricante e experimenta-os na loja.
+
+| Produto | Para quem é | Observações |
+|---------|-------------|-------------|
+| **ASICS GT-1000 14 GS** | Crianças e jovens que treinam com regularidade | A ASICS indica uma forma específica para criança e um verificador de tamanho na palmilha para acompanhar o crescimento |
+| **Saucony Ride KDZ** | Jovens que procuram uma sapatilha de treino com bom amortecimento | Versão júnior da Ride; tamanhos de «Big Kid» |
+| **Nike Pegasus 41 (Big Kids)** | Jovens que preferem a linha Pegasus | Versão júnior de uma sapatilha de treino diário; confirma a versão disponível |
+
+Para adolescentes que já calçam tamanhos de adulto, vê o guia de [sapatilhas de treino diário](/blog/melhores-sapatilhas-treino-diario-daily-trainers-2026) e o de [melhor relação qualidade-preço](/blog/sapatilhas-corrida-melhor-relacao-qualidade-preco).
 
 ## Quando Faz Sentido Comprar Bicos
 
@@ -38,7 +67,7 @@ Se falta alguma, espera. Uma sapatilha de treino serve para aprender a correr, s
 
 **Sobre as regras:** o tipo de calçado, o número e o comprimento dos bicos dependem do regulamento da competição e também da pista, porque alguns recintos limitam o que se pode usar. Não publicamos valores porque variam. Confirma com o clube antes de cada prova.
 
-## Como Escolher o Primeiro Par
+## Como Escolher os Primeiros Bicos
 
 ### Polivalente em vez de especializado
 
@@ -67,7 +96,7 @@ Estes modelos são apresentados na página de atletismo da i-Run, parceira do Pe
 | **adidas Distancestar** | Leve e respirável, primeiro par versátil | Quem se inclina para as provas mais longas |
 | **Hoka Crescendo MD** | Placa de seis bicos com impulsão agressiva | Jovem já orientado para o meio-fundo |
 
-Para os treinos fora dos bicos, há versões júnior de linhas de corrida, como a **ASICS GT-1000 14 GS**, que traz um verificador de tamanho na palmilha, e a **Saucony Ride KDZ**.
+Os preços mudam muito com promoções e cores: confirma-os na loja antes de comprar.
 
 ## Super-Sapatilhas e Placas de Carbono
 
@@ -75,7 +104,7 @@ Não são prioridade para um jovem. Não encontrámos estudos sobre estes modelo
 
 ## Veredicto: O Que Comprar em Cada Fase
 
-- **Primeiros meses no clube:** só a sapatilha de treino, leve, flexível e no tamanho certo.
+- **Primeiros meses no clube ou na escola:** só a sapatilha de treino, leve, flexível e no tamanho certo. Não precisa de ser o modelo mais caro.
 - **Treino regular e primeiras provas:** sapatilha de treino e um bico polivalente, como o Rival Multi.
 - **Adolescente já orientado para uma disciplina:** um bico dessa disciplina, escolhido com o treinador. Vê o guia de [sapatilhas para treino de pista](/blog/melhores-sapatilhas-atletismo-pista-treino).
 
@@ -88,6 +117,8 @@ Seja qual for o par, o que mais protege um jovem atleta é uma carga de treino a
 1. i-Run. Atletismo: sapatilhas e bicos (guia de escolha e bicos de iniciação). https://www.i-run.com/athletics/
 2. ASICS. GT-1000 14 GS (ficha do produto). https://www.asics.com/ca/en-ca/gt-1000-14-gs-1014a382-005
 3. Saucony. Ride KDZ (ficha do produto). https://www.saucony.com/en/ride-kdz-sneaker/59439K.html
+4. Nike. Pegasus 41 Big Kids' Road Running Shoes (ficha do produto). https://www.nike.com/t/pegasus-41-big-kids-road-running-shoes-kX3l1b
+5. Fleet Feet. Best Running Shoes for Kids (conselhos de ajuste). https://www.fleetfeet.com/running-shoe-buyers-guide/best-running-shoes-kids
 
 ## Referências Científicas
 

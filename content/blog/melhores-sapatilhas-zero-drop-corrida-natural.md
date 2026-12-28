@@ -23,7 +23,7 @@ As sapatilhas zero drop ganharam popularidade com o movimento da «corrida natur
 - **Altura (stack):** a espessura total da sola. Uma sapatilha pode ter drop zero e quase 30 mm de espuma.
 - **Minimalismo:** um conjunto de características (pouca altura, drop baixo, flexibilidade, pouco peso e ausência de tecnologias de estabilidade). Esculier e colegas (2015) publicaram uma definição consensual e uma escala para classificar o grau de minimalismo de uma sapatilha.
 
-Isto importa porque os estudos sobre «calçado minimalista» não se aplicam automaticamente a uma sapatilha zero drop muito amortecida. Para aprofundar, lê [drop alto vs. baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia) e [drop do calçado e zero drop](/blog/drop-calcado-zero-drop-corrida).
+Isto importa porque os estudos sobre «calçado minimalista» não se aplicam automaticamente a uma sapatilha zero drop muito amortecida. Para aprofundar, lê [drop do calçado: alto, médio ou zero](/blog/drop-calcado-corrida-lesoes).
 
 ## O Que Diz a Ciência
 

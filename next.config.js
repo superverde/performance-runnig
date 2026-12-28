@@ -1,5 +1,6 @@
 // Artigos repetidos que foram juntos num só: o endereço antigo passa para o que
 // ficou. A mesma lista impede o gerador e a fila de voltarem a publicar o tema.
+// O destino é o slug de um artigo ou, se começar por «/», o caminho de uma página.
 const artigosFundidos = require('./lib/artigos-fundidos.json')
 
 /** @type {import('next').NextConfig} */
@@ -7,7 +8,7 @@ const nextConfig = {
   async redirects() {
     return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
       source: `/blog/${antigo}`,
-      destination: `/blog/${atual}`,
+      destination: atual.startsWith('/') ? atual : `/blog/${atual}`,
       statusCode: 301,
     }))
   },

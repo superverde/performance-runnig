@@ -34,7 +34,7 @@ Hébert-Losier e colegas (2022) estudaram 18 corredores recreativos do sexo masc
 
 A revisão sistemática de Fuller e colegas (2015) encontrou uma relação significativa entre a massa da sapatilha e o custo metabólico da corrida: sapatilhas mais leves tiveram pequenos efeitos benéficos na economia de corrida face a sapatilhas pesadas. Sapatilhas abaixo de cerca de 440 g o par não pioraram a economia.
 
-**Resumo:** em média, uma super-sapatilha ajuda; quanto ajuda a ti, só testando. Lê mais em [placas de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+**Resumo:** em média, uma super-sapatilha ajuda; quanto ajuda a ti, só testando. Lê mais em [placas de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Como Escolher: Critérios Que Importam
 

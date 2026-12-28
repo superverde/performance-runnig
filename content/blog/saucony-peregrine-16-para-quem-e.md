@@ -46,7 +46,7 @@ Estas notas são nossas, não do fabricante nem da loja:
 - Confirma o **tamanho e o ajuste**, sobretudo em descidas. Lê [técnica de descida em trail](/blog/descidas-em-trail-tecnica-medo-e-prevencao-de-lesoes).
 - Vê o [material obrigatório em trail running](/blog/material-obrigatorio-trail-running).
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
-- Para perceber o que o drop muda, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Para perceber o que o drop muda, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

@@ -65,7 +65,7 @@ Estas notas são nossas, não da marca nem da loja:
 
 - Se vais correr no inverno, lê o artigo sobre [trail com neve, lama e frio](/blog/trail-inverno-neve-lama-frio).
 - Compara com outras opções no guia de [sapatilhas para trilhos técnicos](/blog/melhores-sapatilhas-trail-terrenos-tecnicos).
-- Para perceber o que muda com o drop, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Para perceber o que muda com o drop, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

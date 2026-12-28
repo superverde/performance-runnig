@@ -39,7 +39,7 @@ Joubert e Jones (2022) compararam sete sapatilhas de competição com placa de c
 
 A revisão sistemática de Fuller e colegas (2015) relacionou a massa da sapatilha com o custo energético: sapatilhas mais leves tendem a ser mais económicas. Nigg e colegas (2015) defendem o conforto como melhor filtro para escolher calçado. Na meia maratona, procura o par mais leve que continue confortável e estável aos 18 km.
 
-Para aprofundar, lê [placas de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+Para aprofundar, lê [placas de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Como Escolher: Critérios Que Importam
 

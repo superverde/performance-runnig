@@ -27,7 +27,7 @@ As sapatilhas com mais amortecimento — as chamadas maximalistas — têm uma e
 ## Como escolher: critérios que importam
 
 1. **Tipo de espuma e sensação.** Há espumas muito macias e afundantes e outras mais firmes e reativas. Se puderes, experimenta em loja e dá uns passos de corrida.
-2. **Drop.** O desnível entre calcanhar e antepé varia de cerca de 4 mm a 10 mm nestes modelos. Se vens de sapatilhas com drop alto e mudas para um baixo, faz a transição aos poucos — vê o nosso guia sobre [drop alto vs. baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+2. **Drop.** O desnível entre calcanhar e antepé varia de cerca de 4 mm a 10 mm nestes modelos. Se vens de sapatilhas com drop alto e mudas para um baixo, faz a transição aos poucos — vê o nosso guia sobre [drop alto vs. baixo](/blog/drop-calcado-corrida-lesoes).
 3. **Base e estabilidade.** Uma base larga e uma entressola com paredes laterais dão mais estabilidade. Se precisas de apoio extra, há versões de estabilidade em várias destas famílias.
 4. **Largura e ajuste.** Vários modelos existem em versão larga (2E ou equivalente). Confirma o tamanho no fim do dia, com as meias que usas para correr.
 5. **Uso previsto.** Rodagens, longos e recuperação são o terreno natural destas sapatilhas. Para séries, prefere algo mais leve.

@@ -38,14 +38,14 @@ Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se procuras uma sapatilha de competição.** A página recomenda a gama Hyperion a quem quer progredir e competir.
 2. **Se preferes uma sapatilha leve.** São 294 g no tamanho 42. Compara com o resto do teu rotativo, no artigo sobre [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
-3. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
+3. **Se precisas de controlo de movimento.** Vê o guia de [sapatilhas para pronação](/blog/sapatilhas-corrida-pronacao-como-escolher).
 
 ## Antes de comprar
 
 - Confirma o **tamanho e o ajuste**: o conforto no teu pé conta mais do que qualquer ficha técnica. Experimenta com as meias que usas para correr.
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 - Se corres várias vezes por semana, vê [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
-- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

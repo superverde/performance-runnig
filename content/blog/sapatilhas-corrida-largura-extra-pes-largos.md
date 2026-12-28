@@ -68,7 +68,7 @@ Não testámos estas sapatilhas. Confirmámos a existência das larguras nas pá
 | **Hoka Bondi 9** | Versão larga | Amortecimento alto | 5 mm |
 | **Altra Torin 9** | Muito espaço para os dedos na largura normal | Treino diário | 0 mm |
 
-A Torin 9 tem drop zero. Se vens de sapatilhas com 8 ou 10 mm, o gémeo e o tendão de Aquiles vão trabalhar mais. Introdu-la aos poucos e lê antes sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+A Torin 9 tem drop zero. Se vens de sapatilhas com 8 ou 10 mm, o gémeo e o tendão de Aquiles vão trabalhar mais. Introdu-la aos poucos e lê antes sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 As características completas estão nos artigos sobre a [Hoka Clifton 10](/blog/hoka-clifton-10-para-quem-e) e a [Nike Pegasus 42](/blog/nike-pegasus-42-para-quem-e).
 

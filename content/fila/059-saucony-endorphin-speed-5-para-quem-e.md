@@ -69,7 +69,7 @@ Estas notas vêm de estudos sobre placas e rigidez do calçado em geral. Nenhum 
 
 **A placa pode não ser o fator principal.** Healey e Hoogkamer (2022) cortaram a placa de carbono de uma Nike Vaporfly 4% em seis sítios no antepé e compararam-na com a versão intacta, a 14 km/h. A versão cortada foi, em média, só 0,55% menos económica, uma diferença sem significado estatístico. Para os autores, a poupança destas sapatilhas deve vir da combinação da espuma, da geometria e de outros efeitos da placa.
 
-Na prática, o material da placa não te diz, sozinho, quanto vais poupar. Escolhe pela forma como a sapatilha te deixa correr nos ritmos rápidos. Para perceberes melhor a tecnologia, lê sobre a [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+Na prática, o material da placa não te diz, sozinho, quanto vais poupar. Escolhe pela forma como a sapatilha te deixa correr nos ritmos rápidos. Para perceberes melhor a tecnologia, lê sobre a [placa de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Em resumo
 

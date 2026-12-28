@@ -39,14 +39,14 @@ Estas notas são nossas, não do fabricante nem da loja:
 
 1. **Se procuras uma sapatilha de competição.** A própria página diz que não é indicada para competição nem para recordes pessoais.
 2. **Se preferes uma sensação de chão mais próxima.** O amortecimento máximo muda a sensação da passada. Lê o guia sobre [como escolher sapatilhas](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
-3. **Se queres perceber o papel da placa.** Lê [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos). A Cloudmonster 3 leva uma placa de nylon, não de carbono.
+3. **Se queres perceber o papel da placa.** Lê [placa de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo). A Cloudmonster 3 leva uma placa de nylon, não de carbono.
 
 ## Antes de comprar
 
 - Confirma o **tamanho e o ajuste**: o conforto no teu pé conta mais do que qualquer ficha técnica. Experimenta com as meias que usas para correr.
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
 - Se corres várias vezes por semana, vê [quantos pares de sapatilhas precisas](/blog/quantos-pares-sapatilhas-rotacao).
-- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Se não sabes o que o drop muda na tua passada, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

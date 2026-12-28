@@ -68,7 +68,7 @@ O **drop** é a diferença de altura entre calcanhar e antepé. Não existe um v
 | 5–8 mm | Distribuição intermédia | A maioria dos corredores, na maioria dos treinos |
 | 8–12 mm | Alivia a cadeia posterior, carrega mais o joelho | Historial de tendinopatia de Aquiles, apoio marcado de calcanhar |
 
-O ensaio aleatorizado de Malisoux e colegas (2016), com 553 corredores recreativos e sapatilhas de 0, 6 e 10 mm de drop, não encontrou diferenças no risco global de lesão. Mas nos corredores regulares o drop baixo associou-se a mais lesões, e nos ocasionais a menos — sinal de que a adaptação ao calçado que já usas pesa mais do que o número em si. A regra prática prudente: **evita mudanças grandes de drop de uma vez** e introduz um par novo com drop diferente de forma gradual, em rotação, em vez de substituir o anterior de um dia para o outro. Mais detalhe em [drop alto vs. drop baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+O ensaio aleatorizado de Malisoux e colegas (2016), com 553 corredores recreativos e sapatilhas de 0, 6 e 10 mm de drop, não encontrou diferenças no risco global de lesão. Mas nos corredores regulares o drop baixo associou-se a mais lesões, e nos ocasionais a menos — sinal de que a adaptação ao calçado que já usas pesa mais do que o número em si. A regra prática prudente: **evita mudanças grandes de drop de uma vez** e introduz um par novo com drop diferente de forma gradual, em rotação, em vez de substituir o anterior de um dia para o outro. Mais detalhe em [drop alto vs. drop baixo](/blog/drop-calcado-corrida-lesoes).
 
 A **altura de entressola** (stack) determina quanto material existe entre o pé e o solo. Stacks altos protegem em volumes elevados e treinos longos; stacks baixos dão mais informação do piso e mais estabilidade lateral. As duas opções são legítimas — ver [sapatilhas maximalistas](/blog/melhores-sapatilhas-maximalistas-amortecimento-alto).
 
@@ -103,7 +103,7 @@ Os indicadores práticos: a sapatilha deixou de "devolver" na fase de impulsão;
 
 O processo correto é quase o inverso do habitual: começa-se pela função do treino, passa-se pelas medidas do pé, ajusta-se drop e stack ao histórico de lesões e à adaptação atual, e só no fim — com duas ou três hipóteses válidas em cima da mesa — se decide pelo conforto em corrida. O tipo de pisada é informação de contexto, não critério de decisão.
 
-Para comparar os modelos atuais em peso, drop, stack e preço, o [comparador de sapatilhas](/ferramentas/comparador-sapatilhas) faz esse trabalho em segundos. Para recomendações por categoria, começa em [melhores sapatilhas de corrida 2026](/blog/melhores-sapatilhas-corrida-2026).
+Para comparar os modelos atuais em peso, drop, stack e preço, o [comparador de sapatilhas](/ferramentas/comparador-sapatilhas) faz esse trabalho em segundos. Para recomendações por categoria, começa em [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
 
 ## Referências Científicas
 

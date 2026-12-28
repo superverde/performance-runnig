@@ -21,7 +21,7 @@ Passar para calçado minimalista não é trocar de sapatilhas: é mudar a forma 
 
 Um painel de especialistas (Esculier et al., 2015) definiu calçado minimalista como aquele que interfere o mínimo possível com o movimento natural do pé, graças a uma grande flexibilidade, baixo drop, pouco peso, pouca espessura de sola e ausência de dispositivos de controlo de movimento ou estabilidade. O mesmo grupo criou uma escala que pontua estes cinco critérios. Na prática, há um espectro: entre uma sapatilha de treino convencional e uma sapatilha sem amortecimento nem drop há muitos modelos intermédios, e a transição pode (e deve) fazer-se por etapas ao longo desse espectro.
 
-Se queres perceber melhor o papel do drop, tens o tema desenvolvido em [drop zero na corrida](/blog/drop-calcado-zero-drop-corrida).
+Se queres perceber melhor o papel do drop, tens o tema desenvolvido em [drop zero na corrida](/blog/drop-calcado-corrida-lesoes).
 
 ## O que diz a ciência
 

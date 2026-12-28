@@ -78,11 +78,11 @@ Aqui está o valor da rotação: o segundo par deve ser **diferente** do primeir
 - Com sola de trail, se corres em terra batida ou montanha.
 - Simplesmente outro modelo confortável, para alternar nas rodagens.
 
-Se o segundo par tiver um drop muito diferente do primeiro, faz a transição de forma gradual: começa por treinos curtos. O artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia) explica porquê.
+Se o segundo par tiver um drop muito diferente do primeiro, faz a transição de forma gradual: começa por treinos curtos. O artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes) explica porquê.
 
 ### 3. O par de competição (opcional)
 
-As sapatilhas de competição com espumas de alta resiliência e placa podem melhorar a economia de corrida. Hoogkamer et al. (2018) mediram, em laboratório, um custo energético em média cerca de 4% inferior com um protótipo deste tipo, em comparação com duas sapatilhas de competição tradicionais. São sapatilhas caras, por isso faz sentido reservá-las para provas e para alguns treinos-chave de ritmo de prova. Lê mais sobre isto em [placa de carbono nas sapatilhas](/blog/placa-de-carbono-sapatilhas-corrida).
+As sapatilhas de competição com espumas de alta resiliência e placa podem melhorar a economia de corrida. Hoogkamer et al. (2018) mediram, em laboratório, um custo energético em média cerca de 4% inferior com um protótipo deste tipo, em comparação com duas sapatilhas de competição tradicionais. São sapatilhas caras, por isso faz sentido reservá-las para provas e para alguns treinos-chave de ritmo de prova. Lê mais sobre isto em [placa de carbono nas sapatilhas](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Regras práticas para a rotação
 
