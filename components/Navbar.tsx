@@ -63,7 +63,7 @@ export function Navbar() {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
           ? 'bg-black/85 backdrop-blur-2xl border-b border-white/[0.06] shadow-[0_1px_24px_rgba(0,0,0,0.6)]'
-          : 'bg-transparent'
+          : 'bg-black/60 backdrop-blur-md border-b border-white/[0.06]'
       }`}
     >
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -86,8 +86,8 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-1">
             <Link
               href="/metodologias"
-              className={`relative px-4 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                pathname === '/metodologias' ? 'text-white' : 'text-white/65 hover:text-white'
+              className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
+                pathname === '/metodologias' ? 'text-white' : 'text-white/80 hover:text-white'
               }`}
             >
               {t('nav', 'metodologias')}
@@ -97,8 +97,8 @@ export function Navbar() {
             </Link>
             <Link
               href="/blog"
-              className={`relative px-4 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                pathname === '/blog' ? 'text-white' : 'text-white/65 hover:text-white'
+              className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
+                pathname === '/blog' ? 'text-white' : 'text-white/80 hover:text-white'
               }`}
             >
               {t('nav', 'arquivo')}
@@ -111,8 +111,8 @@ export function Navbar() {
             <div ref={toolsRef} className="relative">
               <button
                 onClick={() => setToolsOpen(!toolsOpen)}
-                className={`relative flex items-center gap-1.5 px-4 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                  isToolsActive ? 'text-white' : 'text-white/65 hover:text-white'
+                className={`relative flex items-center gap-1.5 px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
+                  isToolsActive ? 'text-white' : 'text-white/80 hover:text-white'
                 }`}
               >
                 {t('nav', 'ferramentas')}
@@ -150,10 +150,10 @@ export function Navbar() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`relative px-4 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
+                className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
                   pathname === l.href
                     ? 'text-white'
-                    : 'text-white/65 hover:text-white'
+                    : 'text-white/80 hover:text-white'
                 }`}
               >
                 {t('nav', l.key)}

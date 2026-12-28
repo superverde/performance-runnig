@@ -3,7 +3,6 @@ import { Inter, JetBrains_Mono, Barlow_Condensed } from 'next/font/google'
 import './globals.css'
 import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'
-import { SocialBanner } from '@/components/SocialBanner'
 import { BlackFridayBar } from '@/components/BlackFridayBar'
 import { BlackFridayPopup } from '@/components/BlackFridayPopup'
 import { BLACK_FRIDAY } from '@/lib/irun-config'
@@ -156,7 +155,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <ScrollReveal />
           <BlackFridayBar href={blackFridayHref()} />
           <BlackFridayPopup />
-          <SocialBanner />
+          {/* Barra social removida (2026-12-28): ficava sob a navbar fixa e duplicava os ícones sociais já presentes no menu. */}
           <Navbar />
           <main>{children}</main>
           <Footer />

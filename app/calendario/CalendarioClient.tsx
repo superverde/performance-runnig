@@ -87,7 +87,7 @@ function ProvaCard({ prova, passada }: { prova: Prova; passada: boolean }) {
             )}
           </div>
 
-          <div className="flex items-center gap-3 text-[11px] text-white/40 mb-2 flex-wrap">
+          <div className="flex items-center gap-3 text-xs text-white/60 mb-2 flex-wrap">
             <span className="flex items-center gap-1">
               <MapPin size={11} /> {prova.local}
             </span>
@@ -96,7 +96,7 @@ function ProvaCard({ prova, passada }: { prova: Prova; passada: boolean }) {
             </span>
           </div>
 
-          <p className="text-white/45 text-xs leading-relaxed mb-3">{prova.desc}</p>
+          <p className="text-white/65 text-[13px] leading-relaxed mb-3">{prova.desc}</p>
 
           <div className="flex items-center justify-between flex-wrap gap-2">
             <div className="flex gap-1.5 flex-wrap">
@@ -109,15 +109,17 @@ function ProvaCard({ prova, passada }: { prova: Prova; passada: boolean }) {
                 </span>
               ))}
             </div>
-            {prova.link && (
+            {prova.link ? (
               <a
                 href={prova.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-[11px] font-bold text-white/40 hover:text-brand-green transition-colors"
+                className="inline-flex items-center gap-1 text-xs font-bold text-white/60 hover:text-brand-green transition-colors"
               >
                 Site oficial <ArrowUpRight size={11} />
               </a>
+            ) : (
+              <span className="text-xs font-bold text-white/35">Site oficial a confirmar</span>
             )}
           </div>
         </div>
@@ -251,6 +253,11 @@ export function CalendarioClient() {
           <p className="text-white/30 text-sm py-12 text-center">Nenhuma prova encontrada com estes filtros.</p>
         )}
 
+        {grupos.length > 0 && (
+          <p className="mb-8 text-sm text-white/55">
+            Só aparecem os meses com provas confirmadas — meses sem provas confirmadas são omitidos, não é um erro.
+          </p>
+        )}
         <div className="space-y-12">
           {grupos.map(([mes, provas]) => (
             <section key={mes}>
