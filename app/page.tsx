@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { getLatestArticles, getAllArticles, getTodayArticles, getVideoArticles } from '@/lib/articles'
 import { ArticleCard } from '@/components/ArticleCard'
 import { NewsletterSignup } from '@/components/NewsletterSignup'
+import { NewsletterPopup } from '@/components/NewsletterPopup'
 import { ObjetivosHome } from '@/components/ObjetivosHome'
 import { FerramentasMaisLidos } from '@/components/FerramentasMaisLidos'
 import { getMaisLidos } from '@/lib/mais-lidos'
@@ -100,6 +101,8 @@ export default async function HomePage() {
 
   return (
     <>
+      <NewsletterPopup />
+
       {/* HERO — backgroundColor garante que nunca aparece branco enquanto a imagem carrega.
           Imagem trocada de "corredor em estrada" para corredor de trail em
           crista de montanha (confirmada visualmente: atleta com colete de

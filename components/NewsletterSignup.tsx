@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from 'react'
 import { Mail, Zap, ShieldCheck, ClipboardCheck } from 'lucide-react'
+import { marcarNewsletterSubscrita } from '@/lib/newsletter-popup'
 
 interface Props {
-  variant?: 'hero' | 'inline' | 'footer'
+  variant?: 'hero' | 'inline' | 'footer' | 'popup'
 }
 
 const benefits = [
@@ -57,8 +58,10 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
       if (!res.ok) {
         setStatus('error')
       } else if (data.message === 'already_subscribed') {
+        marcarNewsletterSubscrita()
         setStatus('duplicate')
       } else {
+        marcarNewsletterSubscrita()
         setStatus('success')
         setEmail('')
       }
@@ -201,34 +204,107 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
     )
   }
 
-  // ─── FOOTER variant (rodapé compacto) ─────────────────────────────────────
+  // ─── POPUP variant (pop-up da homepage) ───────────────────────────────────
+  if (variant === 'popup') {
+    return (
+      <div>
+        <p className="mb-4 pr-12 text-xs font-bold uppercase tracking-[0.25em] text-brand-green">
+          Newsletter gratuita
+        </p>
+        <h2 id="newsletter-popup-titulo" className="font-display mb-4 text-5xl min-[375px]:text-6xl sm:text-7xl lg:text-8xl">
+          Treina com <span className="text-brand-green">ciência.</span>
+        </h2>
+        {status === 'success' || status === 'duplicate' ? (
+          <div role="status">
+            <p className="mb-6 text-lg text-white/80">
+              {status === 'success'
+                ? 'Subscrição feita. O checklist de prova também vai a caminho do teu email.'
+                : 'Já estás na lista. Obrigado! Aqui tens o checklist de prova.'}
+            </p>
+            <a
+              href={CHECKLIST_URL}
+              className="inline-block rounded-xl bg-brand-green px-8 py-5 text-base font-black text-black transition-colors hover:bg-white"
+            >
+              Abrir o checklist de prova
+            </a>
+          </div>
+        ) : (
+          <>
+            <p className="mb-5 max-w-lg text-base leading-relaxed sm:mb-7 sm:text-lg text-white/80">
+              Os melhores artigos da semana no teu email, todos os domingos. Ao subscreveres, recebes já o
+              checklist de prova: da semana antes até à meta, pronto a imprimir.
+            </p>
+            <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+              <input
+                type="email"
+                aria-label="O teu email"
+                autoComplete="email"
+                placeholder="o.teu@email.com"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+                className="w-full rounded-xl border border-white/25 bg-white/10 px-5 py-4 text-lg text-white sm:py-5 placeholder-white/50 transition-colors focus:border-brand-green focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={status === 'loading'}
+                className="w-full rounded-xl bg-brand-green px-8 py-4 text-lg sm:py-5 font-black text-black transition-colors hover:bg-white disabled:opacity-50"
+              >
+                {status === 'loading' ? 'A subscrever…' : 'Quero receber o checklist'}
+              </button>
+            </form>
+            {status === 'error' && (
+              <p role="alert" className="mt-3 text-sm text-red-400">Não foi possível subscrever. Tenta novamente.</p>
+            )}
+            <p className="mt-4 text-sm text-white/60">
+              Grátis e sem spam. Cancelas quando quiseres.{' '}
+              <a href="/privacidade" className="underline underline-offset-2 hover:text-white">Privacidade</a>
+            </p>
+          </>
+        )}
+      </div>
+    )
+  }
+
+  // ─── FOOTER variant (faixa larga no topo do rodapé) ───────────────────────
   return (
-    <div>
-      <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50 mb-1">Newsletter</p>
-      <p className="text-white/35 text-xs mb-3">3x/semana. Grátis. Zero spam.</p>
-      {status === 'success' ? (
-        <p className="text-brand-green text-sm font-bold">✓ Subscrito! <LinkChecklist /></p>
-      ) : (
-        <form onSubmit={handleSubmit} className="flex gap-2">
-          <input
-            type="email"
-            placeholder="email@exemplo.com"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            required
-            className="flex-1 bg-white/5 border border-white/10 rounded-md px-3 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-brand-green/40 transition-colors min-w-0"
-          />
-          <button
-            type="submit"
-            disabled={status === 'loading'}
-            className="bg-brand-green text-black font-black text-[10px] tracking-wider px-3 py-2 rounded-md hover:bg-white transition-colors disabled:opacity-50 whitespace-nowrap"
-          >
-            {status === 'loading' ? '…' : 'OK'}
-          </button>
-        </form>
-      )}
-      {status === 'duplicate' && <p className="text-white/30 text-xs mt-1.5">Já estás na lista!</p>}
-      {status === 'error' && <p className="text-red-400 text-xs mt-1.5">Erro. Tenta novamente.</p>}
+    <div className="grid items-center gap-8 rounded-3xl border border-brand-green/30 bg-brand-green/[0.06] p-6 sm:p-10 lg:grid-cols-2 lg:gap-12">
+      <div>
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-brand-green">Newsletter gratuita</p>
+        <h2 className="mb-3 text-3xl font-black leading-tight tracking-tight sm:text-4xl">
+          Os melhores artigos da semana, no teu email.
+        </h2>
+        <p className="text-base text-white/70">
+          Todos os domingos. Recebes o checklist de prova logo ao subscrever.
+        </p>
+      </div>
+      <div>
+        {status === 'success' ? (
+          <p role="status" className="text-lg font-bold text-brand-green">✓ Subscrito! <LinkChecklist /></p>
+        ) : (
+          <form onSubmit={handleSubmit} className="flex flex-col gap-3 sm:flex-row">
+            <input
+              type="email"
+              aria-label="O teu email"
+              autoComplete="email"
+              placeholder="o.teu@email.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+              className="min-w-0 flex-1 rounded-xl border border-white/25 bg-white/10 px-5 py-4 text-base text-white placeholder-white/50 transition-colors focus:border-brand-green focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={status === 'loading'}
+              className="whitespace-nowrap rounded-xl bg-brand-green px-7 py-4 text-base font-black text-black transition-colors hover:bg-white disabled:opacity-50"
+            >
+              {status === 'loading' ? 'A subscrever…' : 'Subscrever'}
+            </button>
+          </form>
+        )}
+        {status === 'duplicate' && <p role="status" className="mt-3 text-sm text-white/70">Já estás na lista!</p>}
+        {status === 'error' && <p role="alert" className="mt-3 text-sm text-red-400">Erro. Tenta novamente.</p>}
+      </div>
     </div>
   )
 }

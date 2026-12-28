@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
 import { IRUN_LOJA_LINK, CAMPANHA_IRUN, SEM_PUBLICIDADE, campanhaIrunAtiva } from '@/lib/irun-config'
 import { trackedLink } from '@/lib/tracking'
+import { podeMostrarPopupNewsletter, popupNewsletterVistoNaSessao } from '@/lib/newsletter-popup'
 
 const CHAVE_VISTO = 'fim-ano-2026-popup-visto'
 /** Espera antes de abrir, para não tapar a página à chegada (regra do Google sobre interstitials). */
@@ -17,6 +18,8 @@ const SCROLL_MINIMO = 0.35
  * artigos de desporto), a substituir o da Black Friday a 2026-12-02. Regras:
  * - só durante CAMPANHA_IRUN (hora de Lisboa) e nunca em SEM_PUBLICIDADE;
  * - abre uma vez por sessão, depois de 8 s ou de 35% de scroll;
+ * - na homepage cede o lugar ao pop-up da newsletter: se esse apareceu (ou vai
+ *   aparecer) nesta sessão, este só abre noutra página;
  * - fecha com o X, com Esc ou a clicar fora; botão com tracking e
  *   rel="sponsored", identificado como parceiro.
  */
@@ -28,10 +31,13 @@ export function BlackFridayPopup() {
   const bloqueada =
     !IRUN_LOJA_LINK || SEM_PUBLICIDADE.some((p) => pathname === p || pathname.startsWith(p + '/'))
 
+  const naHome = pathname === '/'
+
   const fechar = useCallback(() => setAberto(false), [])
 
   useEffect(() => {
     if (bloqueada || !campanhaIrunAtiva()) return
+    if (naHome && (podeMostrarPopupNewsletter() || popupNewsletterVistoNaSessao())) return
     try {
       if (sessionStorage.getItem(CHAVE_VISTO) === '1') return
     } catch {
@@ -61,7 +67,7 @@ export function BlackFridayPopup() {
       window.removeEventListener('scroll', aoScroll)
     }
     return limpar
-  }, [bloqueada])
+  }, [bloqueada, naHome])
 
   useEffect(() => {
     if (!aberto) return
