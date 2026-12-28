@@ -12,6 +12,7 @@ const TOOLS_SUBLINKS = [
   { href: '/ferramentas', label: 'VDOT e Ritmos de Treino', isNew: false },
   { href: '/ferramentas/idade', label: 'Classificação por Idade', isNew: true },
   { href: '/ferramentas/comparador-sapatilhas', label: 'Comparador de Sapatilhas', isNew: true },
+  { href: '/perfil', label: 'A Minha Área de Corredor', isNew: true },
 ]
 
 export function Navbar() {
