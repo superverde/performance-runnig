@@ -146,8 +146,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const messages = await getMessages(locale)
 
   return (
-    <html lang={locale} className="dark">
-      <body className={`${inter.variable} ${jetbrainsMono.variable} ${barlowCondensed.variable} antialiased bg-brand-dark text-white`}>
+    // As variáveis das fontes têm de estar no <html>: é aí que o Tailwind aplica
+    // font-family. No <body>, o <html> não as via e o texto caía em Times New Roman.
+    <html lang={locale} className={`dark ${inter.variable} ${jetbrainsMono.variable} ${barlowCondensed.variable}`}>
+      <body className="antialiased bg-brand-dark text-white">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }} />
         <LocaleProvider locale={locale} messages={messages}>
