@@ -89,13 +89,21 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
     const atual = await inspecionar(ambiente, appId, appSecret).catch(() => null)
     if (atual?.permanente) return { token: ambiente, estado: { ok: true, fonte: 'ambiente', ...atual } }
 
-    // Sem versão no endereço, tal como em /api/fb-exchange: com /v19.0 a Meta
-    // responde sempre com o código 2 a este pedido.
-    const pedido = { grant_type: 'fb_exchange_token', client_id: appId, client_secret: appSecret, fb_exchange_token: ambiente }
-    const longa = await lerMeta('troca', 'oauth/access_token', pedido, 'https://graph.facebook.com').catch((err) =>
-      lerMeta(`${err.message}; troca v25`, 'oauth/access_token', pedido, 'https://graph.facebook.com/v25.0'),
-    )
-    const pagina = await lerMeta('chave da página', pageId, { fields: 'access_token', access_token: longa.access_token })
+    const trocar = (passo: string, chave: string) =>
+      lerMeta(passo, 'oauth/access_token', {
+        grant_type: 'fb_exchange_token', client_id: appId, client_secret: appSecret, fb_exchange_token: chave,
+      }, 'https://graph.facebook.com')
+    const pedirPagina = (passo: string, chave: string) =>
+      lerMeta(passo, pageId, { fields: 'access_token', access_token: chave })
+
+    // Caminho normal: prolongar a chave de utilizador e pedir com ela a da página.
+    // Se a Meta falhar, tenta-se pela ordem inversa: pedir a da página e prolongá-la.
+    const pagina = await trocar('troca', ambiente)
+      .then((longa) => pedirPagina('chave da página', longa.access_token))
+      .catch(async (err) => {
+        const curta = await pedirPagina(`${err.message}; página`, ambiente)
+        return trocar(`${err.message}; troca da página`, curta.access_token)
+      })
     if (!pagina.access_token) throw new Error('A Meta não devolveu a chave da página')
 
     const nova = await inspecionar(pagina.access_token, appId, appSecret)
