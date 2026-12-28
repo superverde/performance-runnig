@@ -3,13 +3,13 @@ import { ArrowLeft } from 'lucide-react'
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen flex items-center justify-center px-4">
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a] flex items-center justify-center px-4">
       <div className="text-center">
-        <p className="text-brand-green text-xs font-mono font-bold tracking-widest uppercase mb-4">
+        <p className="text-[#0a7a55] text-xs font-mono font-bold tracking-widest uppercase mb-4">
           404
         </p>
         <h1 className="text-5xl font-black mb-4">Página não encontrada</h1>
-        <p className="text-brand-text mb-8 max-w-sm mx-auto">
+        <p className="text-[#14201a] mb-8 max-w-sm mx-auto">
           A página que procuras não existe ou foi movida.
         </p>
         <Link
