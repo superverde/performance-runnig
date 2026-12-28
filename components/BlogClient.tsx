@@ -10,7 +10,7 @@ const ARTICLES_PER_PAGE = 12
 
 const ALL_CATEGORIES = [
   'Todos', 'Treino', 'Fisiologia', 'Nutrição', 'Biomecânica',
-  'Recuperação', 'VO2max', 'Trail Running', 'Psicologia', 'Lesões',
+  'Recuperação', 'VO2max', 'Trail Running', 'Psicologia', 'Lesões', 'Equipamento',
 ]
 
 /** Data de hoje em Lisboa: "2026-06-21" (igual à do servidor e da fila) */

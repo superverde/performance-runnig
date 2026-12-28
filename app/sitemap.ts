@@ -22,23 +22,32 @@ const BLOG_CATEGORIAS = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const articles = getAllArticles()
 
+  // O Google só usa `lastmod` quando é fiável. Por isso só leva data o que tem
+  // uma data real: os artigos e as listas que mudam quando sai um artigo novo.
+  // As páginas fixas não a indicam (antes diziam sempre "hoje").
+  const dataDe = (a: (typeof articles)[number]) => (a.rawDate ? new Date(a.rawUpdated ?? a.rawDate) : undefined)
+  const ultimoArtigo = articles[0]?.rawDate ? new Date(articles[0].rawDate) : undefined
+  const slugCategoria = (c: string) =>
+    c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-')
+
   const articleUrls: MetadataRoute.Sitemap = articles.map((article) => ({
     url: `${SITE_URL}/blog/${article.slug}`,
-    lastModified: article.rawDate ? new Date(article.rawUpdated ?? article.rawDate) : new Date(),
+    lastModified: dataDe(article),
     changeFrequency: 'weekly',
     priority: 0.8,
   }))
 
   const modalidadesUrls: MetadataRoute.Sitemap = MODALIDADES_SLUGS.map((slug) => ({
     url: `${SITE_URL}/modalidades/${slug}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.85,
   }))
 
   const categoriaUrls: MetadataRoute.Sitemap = BLOG_CATEGORIAS.map((cat) => ({
     url: `${SITE_URL}/blog/${cat}`,
-    lastModified: new Date(),
+    lastModified: articles
+      .filter((a) => slugCategoria(a.category) === cat && a.rawDate)
+      .map((a) => new Date(a.rawDate))[0],
     changeFrequency: 'weekly',
     priority: 0.75,
   }))
@@ -46,73 +55,63 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: SITE_URL,
-      lastModified: new Date(),
+      lastModified: ultimoArtigo,
       changeFrequency: 'daily',
       priority: 1.0,
     },
     {
       url: `${SITE_URL}/blog`,
-      lastModified: new Date(),
+      lastModified: ultimoArtigo,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
       url: `${SITE_URL}/modalidades`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
       url: `${SITE_URL}/metodologias`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
       url: `${SITE_URL}/sobre`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/patrocinios`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/equipamento`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${SITE_URL}/equipamento/melhores-sapatilhas`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.85,
     },
     {
       url: `${SITE_URL}/calendario`,
-      lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/ferramentas`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/ferramentas/idade`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${SITE_URL}/ferramentas/comparador-sapatilhas`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
     },
@@ -121,37 +120,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // pesquisas e o Google nao tinha como as descobrir a partir daqui.
     {
       url: `${SITE_URL}/ferramentas/zonas-fc`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${SITE_URL}/ferramentas/splits`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.75,
     },
     {
       url: `${SITE_URL}/sobre/autor`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/consulta`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/reviews`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.65,
     },
     {
       url: `${SITE_URL}/contacto`,
-      lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.5,
     },

@@ -15,6 +15,8 @@ import { BLACK_FRIDAY } from '@/lib/irun-config'
 import { produtosIrunPara } from '@/lib/irun'
 import { Sondagem } from '@/components/Sondagem'
 import { sondagemParaCategoria } from '@/lib/sondagens'
+import { getRelacionados } from '@/lib/relacionados'
+import { IndiceArtigos } from '@/components/IndiceArtigos'
 
 const SITE_URL = 'https://www.performancerunning.pt'
 
@@ -233,6 +235,7 @@ export default async function BlogSlugPage({ params }: Props) {
           heroDescription={cat.description}
           heroBg={cat.hero}
         />
+        <IndiceArtigos titulo={`Todos os artigos de ${cat.label}`} artigos={categoryArticles} />
       </>
     )
   }
@@ -241,9 +244,7 @@ export default async function BlogSlugPage({ params }: Props) {
   const article = await getArticleBySlug(params.slug)
   if (!article) notFound()
 
-  const related = getAllArticles()
-    .filter((a) => a.category === article.category && a.slug !== params.slug)
-    .slice(0, 3)
+  const related = getRelacionados(article.slug)
 
   const ogImage = categoryOgImages[article.category] ?? defaultOgImage
   // Caminho relativo (mesmo ficheiro local em public/pool-images/) para o
@@ -450,7 +451,7 @@ export default async function BlogSlugPage({ params }: Props) {
             <div className="flex items-center justify-between mb-8">
               <div>
                 <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">Continua a ler</p>
-                <h2 className="font-display text-white text-3xl leading-none">MAIS EM {article.category.toUpperCase()}</h2>
+                <h2 className="font-display text-white text-3xl leading-none">ARTIGOS RELACIONADOS</h2>
               </div>
               <Link
                 href={`/blog/${article.category.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '-')}`}
