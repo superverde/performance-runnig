@@ -2,9 +2,10 @@ import { NextRequest, NextResponse } from 'next/server'
 
 export const runtime = 'edge'
 
-// Groq — free tier: 14 400 req/day, 30 req/min, rápido (Llama 3.3 70B)
+// Groq — llama-3.3-70b-versatile foi descontinuado a 16/08/2026 (free/dev);
+// substituto recomendado pela Groq: openai/gpt-oss-120b
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const GROQ_MODEL = 'llama-3.3-70b-versatile'
+const GROQ_MODEL = 'openai/gpt-oss-120b'
 
 const SYSTEM_PROMPT = `Atuas como um Treinador de Atletismo de Elite de nível olímpico e Cientista do Desporto de renome mundial. O teu objetivo é ajudar o atleta a atingir a máxima performance desportiva, prevenir lesões e otimizar todos os aspetos do treino.
 
@@ -66,7 +67,7 @@ export async function POST(req: NextRequest) {
         model: GROQ_MODEL,
         messages: chatMessages,
         temperature: 0.7,
-        max_tokens: 1200,
+        max_tokens: 3000,
         top_p: 0.9,
       }),
     })
