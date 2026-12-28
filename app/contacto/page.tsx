@@ -22,8 +22,8 @@ export default function ContactoPage() {
           backgroundPosition: 'center 40%',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-black/97 via-black/88 to-black/60" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06110c]/97 via-[#06110c]/88 to-[#06110c]/60" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#06110c] via-transparent to-transparent" />
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-5">
             Sugestões
@@ -51,20 +51,20 @@ export default function ContactoPage() {
           backgroundAttachment: 'scroll',
         }}
       >
-        <div className="absolute inset-0 bg-black/95" />
+        <div className="absolute inset-0 bg-white" />
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16">
         {submitted ? (
-          <div className="text-center py-16 rounded-xl border border-brand-green/20 bg-brand-green/5">
-            <Lightbulb size={40} className="text-brand-green mx-auto mb-4" />
-            <h2 className="text-xl font-black mb-2 text-white">Sugestão Recebida!</h2>
-            <p className="text-white/40 text-sm max-w-xs mx-auto">
+          <div className="text-center py-16 rounded-[20px] border border-[#0a7a55]/20 bg-brand-green/5">
+            <Lightbulb size={40} className="text-[#0a7a55] mx-auto mb-4" />
+            <h2 className="text-xl font-black mb-2 text-[#14201a]">Sugestão Recebida!</h2>
+            <p className="text-[#4c5d54] text-sm max-w-xs mx-auto">
               Obrigado. Vamos analisar o tema e incluí-lo na programação de artigos.
             </p>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-5 max-w-lg">
             <div>
-              <label className="block text-xs font-bold text-white/40 uppercase tracking-widest mb-2">
+              <label className="block text-xs font-bold text-[#4c5d54] uppercase tracking-widest mb-2">
                 Que tema queres ver abordado? *
               </label>
               <textarea
@@ -73,7 +73,7 @@ export default function ContactoPage() {
                 onChange={(e) => setTopic(e.target.value)}
                 rows={4}
                 placeholder="Ex: Como melhorar a economia de corrida, Nutrição antes de um ultra trail, Diferenças entre treino de 5km e maratona..."
-                className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder-white/20 text-sm focus:outline-none focus:border-brand-green/50 transition-all resize-none"
+                className="w-full px-4 py-3 rounded-[20px] bg-white border border-[#dde6df] text-[#14201a] placeholder-[#71837a] text-sm focus:outline-none focus:border-[#0a7a55]/50 transition-all resize-none"
               />
             </div>
 
@@ -86,11 +86,11 @@ export default function ContactoPage() {
           </form>
         )}
 
-        <div className="mt-14 pt-8 border-t border-white/5">
-          <p className="text-white/25 text-xs font-mono uppercase tracking-widest mb-4">Contacto</p>
+        <div className="mt-14 pt-8 border-t border-[#dde6df]">
+          <p className="text-[#71837a] text-xs font-mono uppercase tracking-widest mb-4">Contacto</p>
           <a
             href="mailto:performance.running0224@gmail.com"
-            className="inline-flex items-center gap-3 text-white/40 hover:text-brand-green transition-colors text-sm"
+            className="inline-flex items-center gap-3 text-[#4c5d54] hover:text-[#0a7a55] transition-colors text-sm"
           >
             <Mail size={15} />
             performance.running0224@gmail.com
