@@ -100,6 +100,8 @@ Se os treinos são separados (séries e rodagens na estrada, longo no monte), do
 
 Se estás a dar os primeiros passos fora do alcatrão, lê também [da estrada para o trail: como fazer a transição](/blog/da-estrada-para-o-trail-transicao) e [diferenças entre corrida off-road e estrada](/blog/corrida-off-road-trail-diferencas-estrada).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

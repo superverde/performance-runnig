@@ -117,7 +117,7 @@ Selecionámos modelos atuais que cobrem toda a gama de drop. O site não testou 
 
 Não existe um drop certo para todos. A evidência mostra que o drop, por si só, não muda o risco de lesão na generalidade dos corredores, e que as mudanças bruscas de calçado merecem mais cuidado do que o número na ficha técnica. Escolhe pelo conforto, mantém o que funciona e, se mudares, faz a transição devagar.
 
-Para ires mais longe, vê [as melhores sapatilhas zero drop](/blog/melhores-sapatilhas-zero-drop-corrida-natural), [como fazer a transição para calçado minimalista](/blog/transicao-calcado-minimalista-sem-lesoes) e a nossa [página de equipamento](/equipamento).
+Para ires mais longe, vê [as melhores sapatilhas zero drop](/blog/melhores-sapatilhas-zero-drop-corrida-natural), [como fazer a transição para calçado minimalista](/blog/transicao-calcado-minimalista-sem-lesoes) e o guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
 
 ## Fontes
 

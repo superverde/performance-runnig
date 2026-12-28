@@ -108,6 +108,8 @@ Os modelos abaixo estão presentes em dezembro de 2026 no catálogo da i-Run. N�
 - **Queres uma sapatilha com placa para treino e provas:** um modelo como a Nike Zoom Fly 6 é um compromisso. Vê também as [super-sapatilhas mais económicas](/blog/melhores-sapatilhas-super-shoes-economicas).
 - **Para provas curtas:** vê o guia de [sapatilhas para 5 e 10 km](/blog/melhores-sapatilhas-5km-10km-rapidos).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

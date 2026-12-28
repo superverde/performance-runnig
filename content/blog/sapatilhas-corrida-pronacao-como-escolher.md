@@ -92,6 +92,8 @@ Os preços destas sapatilhas mudam muito com promoções e cores: confirma-os na
 - **Pé largo:** New Balance 860v15 numa largura adequada. Vê também [sapatilhas para pés largos](/blog/sapatilhas-corrida-largura-extra-pes-largos).
 - **Dor recorrente:** fala com um fisioterapeuta antes de trocares de sapatilha; a carga de treino costuma ser o fator principal (vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr)).
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

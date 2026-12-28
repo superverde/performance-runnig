@@ -81,6 +81,8 @@ Em qualquer dos casos, não estreies nada na prova. Isso inclui meias e palmilha
 - **Um só par para longos com ritmo e para a prova:** Superblast 3.
 - **Já tens uma sapatilha que chega ao fim dos longos sem queixas:** compra outra igual. É uma decisão aborrecida e quase sempre acertada.
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes

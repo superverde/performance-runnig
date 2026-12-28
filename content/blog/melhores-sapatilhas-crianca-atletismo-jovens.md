@@ -110,6 +110,8 @@ Não são prioridade para um jovem. Não encontrámos estudos sobre estes modelo
 
 Seja qual for o par, o que mais protege um jovem atleta é uma carga de treino adequada à idade, pelo menos um dia de descanso por semana e comida suficiente para treinar e crescer. Aprofunda em [treino de meio-fundo e fundo para jovens](/blog/jovens-atletas-treino-meio-fundo-fundo). Uma dor que persiste deve ser vista por um médico.
 
+Para comparar modelos de estrada, competição e trail, começa pelo guia das [melhores sapatilhas de corrida](/equipamento/melhores-sapatilhas).
+
 👉 **Vê a nossa seleção de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
 ## Fontes
