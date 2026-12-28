@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowUpRight, BookOpen } from 'lucide-react'
+import { ArrowUpRight, BookOpen, Footprints } from 'lucide-react'
 import { sapatos, linkCompra, type SapatoProduto } from '@/lib/products'
 import { getAllArticles } from '@/lib/articles'
 import { trackedLink, toSlug } from '@/lib/tracking'
@@ -50,6 +50,7 @@ interface Linha {
   preco?: string
   linkLoja?: string
   artigo?: string
+  img?: string
 }
 
 /**
@@ -179,6 +180,7 @@ function linhas(excerpts: Map<string, string>): Linha[] {
       preco: s.precoVerificado ? s.preco : undefined,
       linkLoja: compra.url ? trackedLink(s.name, compra.url) : undefined,
       artigo: excerpts.has(slug) ? slug : undefined,
+      img: s.img || undefined,
     }
   })
   const nomes = new Set(doInventario.map((l) => l.nome.toLowerCase()))
@@ -225,46 +227,109 @@ export default function MelhoresSapatilhasPage() {
     })),
   }
 
+  const precoNum = (l: Linha) => {
+    const m = l.preco?.replace(/\./g, '').replace(',', '.').match(/[\d.]+/)
+    return m ? parseFloat(m[0]) : Number.POSITIVE_INFINITY
+  }
+  const maisAcessiveis = todas
+    .filter((l) => l.preco)
+    .sort((a, b) => precoNum(a) - precoNum(b))
+    .slice(0, 6)
+
+  const cartao = (l: Linha) => (
+    <article
+      key={l.nome}
+      className="group flex flex-col overflow-hidden rounded-[20px] border border-[#dde6df] bg-white transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]"
+    >
+      <div className="relative h-44 overflow-hidden bg-white">
+        {l.img ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={l.img}
+            alt={l.nome}
+            loading="lazy"
+            className="h-full w-full object-contain p-4 transition-transform duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#f6f8f5] text-[#71837a]">
+            <Footprints size={30} strokeWidth={1.5} aria-hidden="true" />
+            <span className="text-[9px] font-bold uppercase tracking-widest">Imagem em breve</span>
+          </div>
+        )}
+        <span className="absolute left-3 top-3 rounded-full bg-[#e2f7ee] px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-[#0a7a55]">
+          {l.grupo === 'Estrada' ? 'Treino diário' : l.grupo === 'Competição' ? 'Prova / maratona' : 'Trail'}
+        </span>
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="mb-2 flex items-start justify-between gap-2">
+          <h3 className="min-w-0 break-words text-lg font-black tracking-tight text-[#14201a]">{l.nome}</h3>
+          <span className="shrink-0 whitespace-nowrap text-[1.45rem] font-extrabold text-[#14201a]">{l.preco ?? '—'}</span>
+        </div>
+        <p className="mb-4 text-sm leading-relaxed text-[#4c5d54]">{l.resumo}</p>
+        <div className="mt-auto flex flex-wrap gap-3">
+          {l.artigo && (
+            <Link
+              href={`/blog/${l.artigo}`}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#dde6df] px-5 py-3 text-sm font-extrabold text-[#14201a] transition-colors hover:border-[#0a7a55] hover:text-[#0a7a55]"
+            >
+              <BookOpen size={14} aria-hidden="true" /> Para quem é
+            </Link>
+          )}
+          {l.linkLoja && (
+            <a
+              href={l.linkLoja}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="inline-flex items-center gap-1.5 rounded-full bg-brand-green px-[26px] py-[15px] font-extrabold text-[#04241a] transition-colors hover:bg-[#5ff0bc]"
+            >
+              Ver na i-Run <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  )
+
   return (
-    <>
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
-      <section className="relative pt-32 pb-14 border-b border-white/5">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-4">
+      <section className="relative overflow-hidden bg-[#06110c] pb-16 pt-[124px] text-white">
+        <div className="relative mx-auto max-w-[1180px] px-5">
+          <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-brand-green">
             Guia de compra · atualizado a {ATUALIZADO}
           </p>
-          <h1 className="font-display text-white leading-none mb-6" style={{ fontSize: 'clamp(2.5rem, 7vw, 5rem)' }}>
-            MELHORES SAPATILHAS DE CORRIDA {ANO_GUIA}
+          <h1 className="font-display mb-4 leading-[0.95] text-white" style={{ fontSize: 'clamp(2.8rem, 7vw, 5rem)' }}>
+            Melhores sapatilhas<br /><span className="text-brand-green">de corrida {ANO_GUIA}</span>
           </h1>
-          <p className="text-white/70 text-lg leading-relaxed max-w-3xl">
+          <p className="max-w-[58ch] text-[1.08rem] leading-[1.65] text-[#cfe3d8]">
             Não existe a melhor sapatilha para toda a gente: existe a sapatilha certa para cada tipo de treino e
             para o teu pé. Aqui organizamos os modelos por função, com a análise de cada um e o preço indicativo na loja.
           </p>
-          <nav aria-label="Secções do guia" className="flex flex-wrap gap-2 mt-8">
+          <nav aria-label="Secções do guia" className="mt-8 flex flex-wrap gap-2">
             {GRUPOS.map((g) => (
               <a
                 key={g.id}
                 href={`#${g.ancora}`}
-                className="px-4 py-2 rounded-full border border-white/10 text-white/70 text-xs font-bold hover:border-brand-green hover:text-white transition-colors"
+                className="rounded-full border border-white/20 px-4 py-2 text-xs font-bold text-white/80 transition-colors hover:border-brand-green hover:text-white"
               >
-                {g.id === 'Estrada' ? 'Estrada' : g.id}
+                {g.id === 'Estrada' ? 'Treino diário' : g.id === 'Competição' ? 'Prova / maratona' : 'Trail'}
               </a>
             ))}
-            <a
-              href="#como-escolher"
-              className="px-4 py-2 rounded-full border border-white/10 text-white/70 text-xs font-bold hover:border-brand-green hover:text-white transition-colors"
-            >
+            <a href="#custo-beneficio" className="rounded-full border border-white/20 px-4 py-2 text-xs font-bold text-white/80 transition-colors hover:border-brand-green hover:text-white">
+              Custo-benefício
+            </a>
+            <a href="#como-escolher" className="rounded-full border border-white/20 px-4 py-2 text-xs font-bold text-white/80 transition-colors hover:border-brand-green hover:text-white">
               Como escolher
             </a>
           </nav>
         </div>
       </section>
 
-      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-14">
-        <p className="text-white/50 text-sm leading-relaxed border-l-2 border-brand-green/50 pl-4 mb-14">
+      <div className="mx-auto max-w-[1180px] px-5 py-[72px]">
+        <p className="mb-14 max-w-3xl border-l-2 border-brand-green pl-4 text-sm leading-relaxed text-[#4c5d54]">
           Não testámos estas sapatilhas: as características vêm dos fabricantes e da ficha da loja, e as análises
           explicam para quem cada modelo faz sentido. A i-Run é parceira do Performance Running; se comprares pelos
           nossos links podemos receber uma comissão, sem custo extra para ti. Preços indicativos lidos na i-Run a{' '}
@@ -276,85 +341,18 @@ export default function MelhoresSapatilhasPage() {
           if (!doGrupo.length) return null
           return (
             <section key={g.id} id={g.ancora} className="mb-20 scroll-mt-24">
-              <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-4">{g.titulo.toUpperCase()}</h2>
-              <p className="text-white/60 leading-relaxed max-w-3xl mb-8">{g.intro}</p>
-
-              <div className="hidden md:block overflow-x-auto rounded-2xl border border-white/10">
-                <table className="w-full text-left text-sm">
-                  <caption className="sr-only">{g.titulo}</caption>
-                  <thead className="bg-white/[0.03] text-[10px] uppercase tracking-widest text-white/40 font-mono">
-                    <tr>
-                      <th scope="col" className="px-4 py-3">Modelo</th>
-                      <th scope="col" className="px-4 py-3">Em resumo</th>
-                      <th scope="col" className="px-4 py-3 whitespace-nowrap">Preço indicativo</th>
-                      <th scope="col" className="px-4 py-3"><span className="sr-only">Ligações</span></th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-white/5">
-                    {doGrupo.map((l) => (
-                      <tr key={l.nome} className="align-top">
-                        <th scope="row" className="px-4 py-4 text-white font-bold">
-                          {l.nome}
-                        </th>
-                        <td className="px-4 py-4 text-white/60 leading-relaxed">{l.resumo}</td>
-                        <td className="px-4 py-4 text-brand-green font-bold whitespace-nowrap">{l.preco ?? '—'}</td>
-                        <td className="px-4 py-4">
-                          <div className="flex flex-col gap-2 items-start">
-                            {l.artigo && (
-                              <Link
-                                href={`/blog/${l.artigo}`}
-                                className="inline-flex items-center gap-1 text-white text-xs font-bold hover:text-brand-green whitespace-nowrap"
-                              >
-                                <BookOpen size={12} aria-hidden="true" /> Para quem é
-                              </Link>
-                            )}
-                            {l.linkLoja && (
-                              <a
-                                href={l.linkLoja}
-                                target="_blank"
-                                rel="noopener noreferrer sponsored"
-                                className="inline-flex items-center gap-1 text-white/60 text-xs font-bold hover:text-brand-green whitespace-nowrap"
-                              >
-                                Ver na i-Run <ArrowUpRight size={12} aria-hidden="true" />
-                              </a>
-                            )}
-                          </div>
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+              <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">
+                {g.id === 'Estrada' ? 'Treino diário' : g.id === 'Competição' ? 'Prova / maratona' : 'Trail'}
+              </p>
+              <h2 className="font-display mb-4 leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{g.titulo}</h2>
+              <p className="mb-8 max-w-3xl leading-relaxed text-[#4c5d54]">{g.intro}</p>
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {doGrupo.map(cartao)}
               </div>
-
-              {/* Telemóvel: cartões em vez de tabela */}
-              <ul className="md:hidden space-y-3">
-                {doGrupo.map((l) => (
-                  <li key={l.nome} className="rounded-2xl border border-white/10 p-4">
-                    <div className="flex items-start justify-between gap-3">
-                      <h3 className="text-white font-bold">{l.nome}</h3>
-                      <span className="text-brand-green font-bold text-sm whitespace-nowrap">{l.preco ?? '—'}</span>
-                    </div>
-                    <p className="text-white/55 text-sm leading-relaxed mt-2">{l.resumo}</p>
-                    <div className="flex gap-5 mt-3">
-                      {l.artigo && (
-                        <Link href={`/blog/${l.artigo}`} className="inline-flex items-center gap-1 text-white text-xs font-bold">
-                          <BookOpen size={12} aria-hidden="true" /> Para quem é
-                        </Link>
-                      )}
-                      {l.linkLoja && (
-                        <a href={l.linkLoja} target="_blank" rel="noopener noreferrer sponsored" className="inline-flex items-center gap-1 text-white/60 text-xs font-bold">
-                          Ver na i-Run <ArrowUpRight size={12} aria-hidden="true" />
-                        </a>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-
-              <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-6 text-sm">
+              <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
                 {g.guias.filter((x) => slugs.has(x.slug)).map((x) => (
                   <li key={x.slug}>
-                    <Link href={`/blog/${x.slug}`} className="text-brand-green hover:underline">
+                    <Link href={`/blog/${x.slug}`} className="font-bold text-[#0a7a55] hover:underline">
                       {x.texto} →
                     </Link>
                   </li>
@@ -364,32 +362,45 @@ export default function MelhoresSapatilhasPage() {
           )
         })}
 
-        <section id="como-escolher" className="scroll-mt-24 border-t border-white/5 pt-14">
-          <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-6">COMO ESCOLHER</h2>
-          <div className="grid gap-6 md:grid-cols-3 text-white/60 text-sm leading-relaxed">
+        <section id="custo-beneficio" className="mb-20 scroll-mt-24">
+          <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Custo-benefício</p>
+          <h2 className="font-display mb-4 leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Os preços indicativos mais baixos da lista</h2>
+          <p className="mb-8 max-w-3xl leading-relaxed text-[#4c5d54]">
+            Sem classificações inventadas: estes são simplesmente os modelos acima com o preço indicativo confirmado
+            mais baixo a {PRECOS_LIDOS}. Confirma sempre o preço e o stock na loja.
+          </p>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {maisAcessiveis.map(cartao)}
+          </div>
+          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            {[
+              { slug: 'melhores-sapatilhas-super-shoes-economicas', texto: 'Super-sapatilhas mais acessíveis' },
+              { slug: 'melhores-sapatilhas-treino-diario-daily-trainers-2026', texto: 'Sapatilhas de treino diário' },
+            ].filter((x) => slugs.has(x.slug)).map((x) => (
+              <li key={x.slug}>
+                <Link href={`/blog/${x.slug}`} className="font-bold text-[#0a7a55] hover:underline">{x.texto} →</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section id="como-escolher" className="scroll-mt-24 border-t border-[#dde6df] pt-14">
+          <h2 className="font-display mb-6 leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Como escolher</h2>
+          <div className="grid gap-6 text-sm leading-relaxed text-[#4c5d54] md:grid-cols-3">
             <div>
-              <h3 className="text-white font-bold mb-2">1. Começa pelo uso</h3>
-              <p>
-                Rodagem diária, treinos rápidos, provas ou trail pedem sapatilhas diferentes. Define primeiro para que
-                vais usar o par, e só depois o modelo.
-              </p>
+              <h3 className="mb-2 font-bold text-[#14201a]">1. Começa pelo uso</h3>
+              <p>Rodagem diária, treinos rápidos, provas ou trail pedem sapatilhas diferentes. Define primeiro para que vais usar o par, e só depois o modelo.</p>
             </div>
             <div>
-              <h3 className="text-white font-bold mb-2">2. O conforto é um bom critério</h3>
-              <p>
-                A investigação não encontrou um tipo de sapatilha que previna lesões em toda a gente. Nigg e colegas
-                (2015) propõem usar o conforto percebido como filtro de escolha. Experimenta a correr, não só de pé.
-              </p>
+              <h3 className="mb-2 font-bold text-[#14201a]">2. O conforto é um bom critério</h3>
+              <p>A investigação não encontrou um tipo de sapatilha que previna lesões em toda a gente. Nigg e colegas (2015) propõem usar o conforto percebido como filtro de escolha. Experimenta a correr, não só de pé.</p>
             </div>
             <div>
-              <h3 className="text-white font-bold mb-2">3. Muda aos poucos</h3>
-              <p>
-                Se a nova sapatilha tem menos drop, mais altura ou uma placa, começa por sessões curtas e vigia os
-                gémeos, o tendão de Aquiles e a planta do pé nos dias seguintes.
-              </p>
+              <h3 className="mb-2 font-bold text-[#14201a]">3. Muda aos poucos</h3>
+              <p>Se a nova sapatilha tem menos drop, mais altura ou uma placa, começa por sessões curtas e vigia os gémeos, o tendão de Aquiles e a planta do pé nos dias seguintes.</p>
             </div>
           </div>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-8 text-sm">
+          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {[
               { slug: 'como-escolher-sapatilhas-corrida-guia-pisada', texto: 'Como escolher sapatilhas (e o mito da pisada)' },
               { slug: 'drop-calcado-corrida-lesoes', texto: 'Drop alto, médio ou zero?' },
@@ -397,45 +408,45 @@ export default function MelhoresSapatilhasPage() {
               { slug: 'melhores-sapatilhas-crianca-atletismo-jovens', texto: 'Sapatilhas para crianças e jovens' },
             ].filter((x) => slugs.has(x.slug)).map((x) => (
               <li key={x.slug}>
-                <Link href={`/blog/${x.slug}`} className="text-brand-green hover:underline">{x.texto} →</Link>
+                <Link href={`/blog/${x.slug}`} className="font-bold text-[#0a7a55] hover:underline">{x.texto} →</Link>
               </li>
             ))}
             <li>
-              <Link href="/ferramentas/comparador-sapatilhas" className="text-brand-green hover:underline">
+              <Link href="/ferramentas/comparador-sapatilhas" className="font-bold text-[#0a7a55] hover:underline">
                 Comparador de sapatilhas →
               </Link>
             </li>
           </ul>
         </section>
 
-        <section id="ciencia" className="scroll-mt-24 border-t border-white/5 pt-14 mt-14">
-          <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-6">O QUE DIZ A CIÊNCIA</h2>
-          <div className="grid gap-6 md:grid-cols-3 text-white/60 text-sm leading-relaxed">
+        <section id="ciencia" className="mt-14 scroll-mt-24 border-t border-[#dde6df] pt-14">
+          <h2 className="font-display mb-6 leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>O que diz a ciência</h2>
+          <div className="grid gap-6 text-sm leading-relaxed text-[#4c5d54] md:grid-cols-3">
             {CIENCIA.map((c) => (
               <div key={c.titulo}>
-                <h3 className="text-white font-bold mb-2">{c.titulo}</h3>
+                <h3 className="mb-2 font-bold text-[#14201a]">{c.titulo}</h3>
                 <p>{c.texto}</p>
               </div>
             ))}
           </div>
         </section>
 
-        <section id="perguntas" className="scroll-mt-24 border-t border-white/5 pt-14 mt-14">
-          <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-6">PERGUNTAS FREQUENTES</h2>
-          <dl className="space-y-6 max-w-3xl">
+        <section id="perguntas" className="mt-14 scroll-mt-24 border-t border-[#dde6df] pt-14">
+          <h2 className="font-display mb-6 leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Perguntas frequentes</h2>
+          <dl className="max-w-3xl space-y-6">
             {PERGUNTAS.map((p) => (
               <div key={p.q}>
-                <dt className="text-white font-bold mb-2">{p.q}</dt>
-                <dd className="text-white/60 text-sm leading-relaxed">{p.a}</dd>
+                <dt className="mb-2 font-bold text-[#14201a]">{p.q}</dt>
+                <dd className="text-sm leading-relaxed text-[#4c5d54]">{p.a}</dd>
               </div>
             ))}
           </dl>
-          <h3 className="text-white/50 text-xs font-bold mt-14 mb-3">Referências</h3>
-          <ol className="list-decimal pl-5 space-y-2 text-white/50 text-xs leading-relaxed">
+          <h3 className="mb-3 mt-14 text-xs font-bold text-[#71837a]">Referências</h3>
+          <ol className="list-decimal space-y-2 pl-5 text-xs leading-relaxed text-[#71837a]">
             {REFERENCIAS.map((r) => (
               <li key={r.doi} className="break-words">
                 {r.texto}{' '}
-                <a href={`https://doi.org/${r.doi}`} target="_blank" rel="noopener noreferrer" className="hover:text-brand-green underline">
+                <a href={`https://doi.org/${r.doi}`} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0a7a55]">
                   https://doi.org/{r.doi}
                 </a>
               </li>
@@ -443,6 +454,6 @@ export default function MelhoresSapatilhasPage() {
           </ol>
         </section>
       </div>
-    </>
+    </div>
   )
 }
