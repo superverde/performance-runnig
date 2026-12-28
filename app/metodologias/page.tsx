@@ -159,8 +159,8 @@ export default function MethodologiesPage() {
           backgroundPosition: 'center 30%',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/82 to-black" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#06110c]/90 via-[#06110c]/82 to-[#06110c]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#06110c]/60 to-transparent" />
         {/* Green ambient */}
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[100px] bg-brand-green/10 rounded-full blur-[80px] pointer-events-none" />
         <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
@@ -182,14 +182,14 @@ export default function MethodologiesPage() {
       </section>
 
       {/* Nav de modalidades */}
-      <nav className="sticky top-16 z-40 bg-brand-dark/95 backdrop-blur border-b border-brand-border overflow-x-auto">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <nav className="sticky top-16 z-40 bg-white backdrop-blur border-b border-[#dde6df] overflow-x-auto">
+        <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
           <div className="flex gap-1 py-3">
             {modalities.map((m) => (
               <a
                 key={m.id}
                 href={`#${m.id}`}
-                className="whitespace-nowrap px-3 py-1.5 text-xs text-brand-text hover:text-brand-green hover:bg-brand-muted rounded-md transition-colors font-medium"
+                className="whitespace-nowrap px-3 py-1.5 text-xs text-[#14201a] hover:text-[#0a7a55] hover:bg-[#e2f7ee] rounded-md transition-colors font-medium"
               >
                 {m.name}
               </a>
@@ -204,49 +204,49 @@ export default function MethodologiesPage() {
           <section key={m.id} id={m.id} className="scroll-mt-32">
             {/* Header */}
             <div
-              className="relative rounded-2xl overflow-hidden border border-white/8 mb-8"
+              className="relative rounded-[20px] overflow-hidden border border-[#dde6df] mb-8"
               style={{
                 backgroundImage: `url(${m.img})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
               }}
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-black/95 via-black/92 to-black/88" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#f6f8f5]/95 via-[#f6f8f5]/92 to-[#f6f8f5]/88" />
               <div className="relative p-8 sm:p-10">
-                <span className="inline-block px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-widest text-brand-green border border-brand-green/30 bg-brand-green/10 mb-4">
+                <span className="inline-block px-2.5 py-1 rounded-full text-[10px] font-mono font-bold tracking-widest text-[#0a7a55] border border-[#0a7a55]/30 bg-brand-green/10 mb-4">
                   {m.tag}
                 </span>
                 <h2
-                  className="font-display text-white leading-none mb-2"
+                  className="font-display text-[#14201a] leading-none mb-2"
                   style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)' }}
                 >
                   {m.name}
                 </h2>
-                <p className="text-brand-green font-semibold text-sm sm:text-base">{m.headline}</p>
+                <p className="text-[#0a7a55] font-semibold text-sm sm:text-base">{m.headline}</p>
               </div>
             </div>
 
             {/* Description */}
-            <p className="text-brand-text leading-relaxed mb-8 text-base">{m.description}</p>
+            <p className="text-[#14201a] leading-relaxed mb-8 text-base">{m.description}</p>
 
             {/* Grid: fisiologia + zonas + treinos + erros */}
             <div className="grid sm:grid-cols-2 gap-5">
               {/* Fisiologia */}
-              <div className="p-5 rounded-lg border border-brand-border bg-brand-muted">
-                <h3 className="text-xs font-mono font-bold tracking-widest text-brand-green uppercase mb-3">
+              <div className="p-5 rounded-lg border border-[#dde6df] bg-white">
+                <h3 className="text-xs font-mono font-bold tracking-widest text-[#0a7a55] uppercase mb-3">
                   FISIOLOGIA
                 </h3>
-                <p className="text-sm text-brand-text leading-relaxed">{m.physiology}</p>
+                <p className="text-sm text-[#14201a] leading-relaxed">{m.physiology}</p>
               </div>
 
               {/* Zonas */}
-              <div className="p-5 rounded-lg border border-brand-border bg-brand-muted">
-                <h3 className="text-xs font-mono font-bold tracking-widest text-brand-green uppercase mb-3">
+              <div className="p-5 rounded-lg border border-[#dde6df] bg-white">
+                <h3 className="text-xs font-mono font-bold tracking-widest text-[#0a7a55] uppercase mb-3">
                   ZONAS DE INTENSIDADE
                 </h3>
                 <ul className="space-y-2">
                   {m.zones.map((z) => (
-                    <li key={z} className="text-sm text-brand-text flex items-start gap-2">
+                    <li key={z} className="text-sm text-[#14201a] flex items-start gap-2">
                       <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-green shrink-0" />
                       {z}
                     </li>
@@ -255,32 +255,32 @@ export default function MethodologiesPage() {
               </div>
 
               {/* Treinos */}
-              <div className="p-5 rounded-lg border border-brand-border bg-brand-muted">
-                <h3 className="text-xs font-mono font-bold tracking-widest text-brand-green uppercase mb-3">
+              <div className="p-5 rounded-lg border border-[#dde6df] bg-white">
+                <h3 className="text-xs font-mono font-bold tracking-widest text-[#0a7a55] uppercase mb-3">
                   TIPOS DE TREINO
                 </h3>
                 <ul className="space-y-2">
                   {m.trainings.map((t) => (
-                    <li key={t} className="text-sm text-brand-text flex items-start gap-2">
+                    <li key={t} className="text-sm text-[#14201a] flex items-start gap-2">
                       <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-green shrink-0" />
                       {t}
                     </li>
                   ))}
                 </ul>
-                <div className="mt-4 pt-4 border-t border-brand-border text-xs text-brand-text">
-                  <span className="text-white font-semibold">Volume: </span>
+                <div className="mt-4 pt-4 border-t border-[#dde6df] text-xs text-[#14201a]">
+                  <span className="text-[#14201a] font-semibold">Volume: </span>
                   {m.volume}
                 </div>
               </div>
 
               {/* Erros comuns */}
-              <div className="p-5 rounded-lg border border-brand-border bg-brand-muted">
+              <div className="p-5 rounded-lg border border-[#dde6df] bg-white">
                 <h3 className="text-xs font-mono font-bold tracking-widest text-red-400 uppercase mb-3">
                   ERROS COMUNS
                 </h3>
                 <ul className="space-y-2">
                   {m.errors.map((e) => (
-                    <li key={e} className="text-sm text-brand-text flex items-start gap-2">
+                    <li key={e} className="text-sm text-[#14201a] flex items-start gap-2">
                       <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-red-400 shrink-0" />
                       {e}
                     </li>
@@ -305,23 +305,23 @@ export default function MethodologiesPage() {
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-black/95 via-black/88 to-black/90" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#f6f8f5]/95 via-[#f6f8f5]/88 to-[#f6f8f5]/90" />
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[150px] bg-brand-green/10 rounded-full blur-[80px] pointer-events-none" />
         <div className="relative mx-auto max-w-2xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-5">Coaching Online</p>
+          <p className="text-[#0a7a55] text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-5">Coaching Online</p>
           <h2
-            className="font-display text-white leading-none mb-6"
+            className="font-display text-[#14201a] leading-none mb-6"
             style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)' }}
           >
             QUERES UM PLANO<br />
-            <span className="text-brand-green">PERSONALIZADO?</span>
+            <span className="text-[#0a7a55]">PERSONALIZADO?</span>
           </h2>
-          <p className="text-white/40 mb-10 text-sm leading-relaxed">
+          <p className="text-[#4c5d54] mb-10 text-sm leading-relaxed">
             Coaching online com base na tua fisiologia, disponibilidade e objetivos.
           </p>
           <Link
             href="/contacto"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-brand-green text-black font-black rounded-full hover:bg-white transition-all hover:gap-3 text-sm"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-brand-green text-black font-black rounded-full hover:bg-[#e2f7ee] transition-all hover:gap-3 text-sm"
           >
             Contactar Treinador <ArrowRight size={15} />
           </Link>
