@@ -1,7 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { PartilharResultado } from '@/components/PartilharResultado'
+import { lerInteiro, lerOpcao, lerPartilha, partirTempo } from '@/lib/partilha'
 
 type DistKey = '5km' | '10km' | 'meia' | 'maratona'
 
@@ -14,10 +16,11 @@ const DISTS: Record<DistKey, { label: string; km: number }> = {
 
 type Estrategia = 'uniforme' | 'negativo'
 
-function fmt(sec: number): string {
+function fmt(segundos: number): string {
+  const sec = Math.round(segundos)
   const h = Math.floor(sec / 3600)
   const m = Math.floor((sec % 3600) / 60)
-  const s = Math.round(sec % 60)
+  const s = sec % 60
   return h > 0
     ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
     : `${m}:${String(s).padStart(2, '0')}`
@@ -30,9 +33,21 @@ export function SplitsClient() {
   const [ss, setSs] = useState('0')
   const [estrategia, setEstrategia] = useState<Estrategia>('uniforme')
   const [rows, setRows] = useState<null | { km: string; split: string; acumulado: string }[]>(null)
+  const [pedido, setPedido] = useState<null | { dist: DistKey; total: number; estrategia: Estrategia }>(null)
 
-  function calcular() {
-    const total = (parseInt(hh, 10) || 0) * 3600 + (parseInt(mm, 10) || 0) * 60 + (parseInt(ss, 10) || 0)
+  // Link partilhado: preenche os campos e mostra logo a tabela.
+  useEffect(() => {
+    const p = lerPartilha()
+    const d = lerOpcao(p, 'd', Object.keys(DISTS) as DistKey[])
+    const e = lerOpcao(p, 'e', ['uniforme', 'negativo'] as const)
+    const t = lerInteiro(p, 't', 600, 86399)
+    if (!d || !e || t === null) return
+    const partes = partirTempo(t)
+    setDist(d); setEstrategia(e); setHh(partes.h); setMm(partes.m); setSs(partes.s)
+    calcular(d, e, t)
+  }, [])
+
+  function calcular(dist: DistKey, estrategia: Estrategia, total: number) {
     if (total < 600) return
     const { km } = DISTS[dist]
     const nFull = Math.floor(km)
@@ -55,6 +70,7 @@ export function SplitsClient() {
       out.push({ km: DISTS[dist].label.includes('Meia') ? '21,1' : '42,2', split: fmt(split), acumulado: fmt(total) })
     }
     setRows(out)
+    setPedido({ dist, total, estrategia })
   }
 
   return (
@@ -110,13 +126,13 @@ export function SplitsClient() {
                 ))}
               </div>
             </div>
-            <button onClick={calcular}
+            <button onClick={() => calcular(dist, estrategia, (parseInt(hh, 10) || 0) * 3600 + (parseInt(mm, 10) || 0) * 60 + (parseInt(ss, 10) || 0))}
               className="px-6 py-2.5 bg-brand-green text-black text-sm font-black rounded-lg hover:bg-white transition-colors">
               GERAR TABELA
             </button>
           </div>
 
-          {rows && (
+          {rows && pedido && (
             <div className="space-y-4 animate-fade-in">
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-h-[480px] overflow-y-auto pr-1">
                 {rows.map((r) => (
@@ -127,8 +143,12 @@ export function SplitsClient() {
                   </div>
                 ))}
               </div>
+              <PartilharResultado
+                texto={`Tabela de passagens para ${DISTS[pedido.dist].label} em ${fmt(pedido.total)} (${pedido.estrategia === 'negativo' ? 'negative split' : 'ritmo uniforme'}):`}
+                parametros={{ d: pedido.dist, e: pedido.estrategia, t: pedido.total }}
+              />
               <p className="text-white/55 text-sm leading-relaxed">
-                {estrategia === 'negativo'
+                {pedido.estrategia === 'negativo'
                   ? 'Negative split: começa ~2% mais lento que o ritmo médio e acaba ~2% mais rápido — a estratégia usada na maioria dos recordes do mundo de fundo.'
                   : 'Ritmo uniforme: o mesmo parcial em todos os quilómetros. Em provas com desnível, ajusta mentalmente ±5-10 s/km nas subidas e descidas.'}
               </p>

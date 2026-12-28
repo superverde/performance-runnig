@@ -1,7 +1,9 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { PartilharResultado } from '@/components/PartilharResultado'
+import { lerInteiro, lerPartilha } from '@/lib/partilha'
 
 // ─── Zonas (percentagens amplamente usadas na literatura de treino) ──────────
 // %FCmáx: modelo simples de 5 zonas; Karvonen usa FC de reserva (FCmáx − FCrep),
@@ -23,16 +25,29 @@ export function ZonasFcClient() {
   const [idade, setIdade] = useState('40')
   const [fcMax, setFcMax] = useState('')     // opcional: FCmáx real medida
   const [fcRep, setFcRep] = useState('')     // opcional: FC repouso p/ Karvonen
-  const [result, setResult] = useState<null | { max: number; rep: number | null; estimada: boolean }>(null)
+  const [result, setResult] = useState<null | { max: number; rep: number | null; estimada: boolean; idade: number }>(null)
 
-  function calcular() {
+  // Link partilhado: preenche os campos e mostra logo as zonas.
+  useEffect(() => {
+    const p = lerPartilha()
+    const max = lerInteiro(p, 'm', 120, 230)
+    const a = lerInteiro(p, 'i', 10, 100)
+    if (max === null && a === null) return
+    const rep = lerInteiro(p, 'r', 30, 100)
+    if (a !== null) setIdade(String(a))
+    setFcMax(max === null ? '' : String(max))
+    setFcRep(rep === null ? '' : String(rep))
+    calcular(a === null ? '' : String(a), max === null ? '' : String(max), rep === null ? '' : String(rep))
+  }, [])
+
+  function calcular(idade: string, fcMax: string, fcRep: string) {
     const a = parseInt(idade, 10)
     const maxIn = parseInt(fcMax, 10)
     const repIn = parseInt(fcRep, 10)
     const max = !isNaN(maxIn) && maxIn >= 120 && maxIn <= 230 ? maxIn : (!isNaN(a) && a >= 10 && a <= 100 ? tanakaMax(a) : null)
     if (!max) return
     const rep = !isNaN(repIn) && repIn >= 30 && repIn <= 100 ? repIn : null
-    setResult({ max, rep, estimada: isNaN(maxIn) || maxIn < 120 })
+    setResult({ max, rep, estimada: max !== maxIn, idade: a })
   }
 
   return (
@@ -68,7 +83,7 @@ export function ZonasFcClient() {
               <input type="number" value={fcRep} onChange={e => setFcRep(e.target.value)} placeholder="ex: 55" min={30} max={100}
                 className="w-24 text-center bg-white/5 border border-white/10 rounded-lg px-2 py-2.5 text-white text-sm font-mono placeholder-white/20 focus:outline-none focus:border-brand-green transition-colors" />
             </div>
-            <button onClick={calcular}
+            <button onClick={() => calcular(idade, fcMax, fcRep)}
               className="px-6 py-2.5 bg-brand-green text-black text-sm font-black rounded-lg hover:bg-white transition-colors">
               CALCULAR
             </button>
@@ -120,6 +135,14 @@ export function ZonasFcClient() {
                   </tbody>
                 </table>
               </div>
+
+              <PartilharResultado
+                texto={`As minhas zonas de frequência cardíaca, com FC máxima ${result.estimada ? 'estimada' : 'medida'} de ${result.max} bpm. Calcula as tuas:`}
+                parametros={{
+                  ...(result.estimada ? { i: result.idade } : { m: result.max }),
+                  ...(result.rep ? { r: result.rep } : {}),
+                }}
+              />
 
               <p className="text-white/55 text-sm leading-relaxed">
                 A FC máxima estimada usa a fórmula de Tanaka (208 − 0,7 × idade), mais precisa que a clássica 220 − idade. O método de Karvonen calcula cada zona sobre a FC de reserva (FCmáx − FC repouso), refletindo melhor a tua condição física atual. Para valores exatos, mede a FCmáx num teste de terreno ou de laboratório.

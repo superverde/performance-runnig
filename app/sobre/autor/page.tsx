@@ -1,22 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, GraduationCap, Timer, Flag, Mountain } from 'lucide-react'
+import { ArrowRight, Flag, GraduationCap, Timer } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Sobre o Autor — Rui Cardoso',
+  title: 'Sobre o Autor — Pedro Nunes',
   alternates: { canonical: 'https://www.performancerunning.pt/sobre/autor' },
   description:
-    'Rui Cardoso, professor de Educação Física e corredor há 7 anos, é quem escreve e revê o conteúdo do Performance Running. Credenciais, percurso e resultados pessoais.',
+    'Pedro Nunes, professor de Educação Física e corredor há 7 anos, é quem escreve e revê o conteúdo do Performance Running. Formação, percurso e forma de trabalhar.',
 }
-
-const stats = [
-  { label: '1 km', value: '3:28.4' },
-  { label: '1 milha', value: '6:16.3' },
-  { label: '5 km', value: '20:26' },
-  { label: '10 km', value: '42:16' },
-  { label: 'Meia maratona', value: '1:34:34' },
-  { label: 'Maratona', value: '3:48:18' },
-]
 
 export default function AutorPage() {
   return (
@@ -41,15 +32,11 @@ export default function AutorPage() {
               className="font-display text-white leading-none mb-8"
               style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}
             >
-              RUI CARDOSO.
+              PEDRO NUNES.
             </h1>
             <p className="text-white/70 text-lg sm:text-xl leading-relaxed max-w-2xl mb-6">
               Escrevo e reviso o conteúdo do Performance Running como <strong className="text-white">professor de Educação Física</strong> (mestrado em Ensino de Educação Física em curso) e como corredor há <strong className="text-white">7 anos</strong>.
               Não sou nenhum atleta de elite — sou um praticante sério que trata a formação técnica e a evidência científica como parte do trabalho, não como acessório.
-            </p>
-            <p className="text-white/60 leading-relaxed max-w-2xl">
-              &quot;Rui Cardoso&quot; é um nome profissional — escrevo aqui à parte da minha atividade como docente e prefiro manter as duas coisas separadas.
-              As credenciais, o percurso e os resultados abaixo são reais.
             </p>
           </div>
         </div>
@@ -58,8 +45,8 @@ export default function AutorPage() {
       {/* Credenciais */}
       <section className="relative py-24 bg-[#0a0a0a]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-14 items-start">
-            <div>
+          <div>
+            <div className="max-w-3xl">
               <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
                 Formação
               </p>
@@ -85,41 +72,14 @@ export default function AutorPage() {
                     e não finjo o contrário — mas é tempo suficiente para ter passado por lesões, planos mal feitos, e planos que finalmente resultaram.
                   </p>
                 </div>
-              </div>
-            </div>
-
-            <div>
-              <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-3">
-                Resultados Pessoais
-              </p>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                {stats.map((s) => (
-                  <div key={s.label} className="rounded-xl border border-white/5 bg-white/[0.02] p-4">
-                    <p className="text-white/40 text-[11px] font-mono uppercase tracking-widest mb-1">{s.label}</p>
-                    <p className="font-display text-white text-2xl">{s.value}</p>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-4 grid grid-cols-2 gap-3">
-                <div className="rounded-xl border border-white/5 bg-white/[0.02] p-4 flex items-center gap-3">
-                  <Flag className="w-4 h-4 text-brand-green shrink-0" />
-                  <div>
-                    <p className="text-white/40 text-[11px] font-mono uppercase tracking-widest">Maratona de Lisboa</p>
-                    <p className="text-white text-sm font-bold">2024 — 3h49 &nbsp;·&nbsp; 2025 — 3:48:18</p>
-                  </div>
-                </div>
-                <div className="rounded-xl border border-white/5 bg-white/[0.02] p-4 flex items-center gap-3">
-                  <Mountain className="w-4 h-4 text-brand-green shrink-0" />
-                  <div>
-                    <p className="text-white/40 text-[11px] font-mono uppercase tracking-widest">Corrida mais longa</p>
-                    <p className="text-white text-sm font-bold">42.58 km</p>
-                  </div>
+                <div className="flex gap-4">
+                  <Flag className="w-5 h-5 text-brand-green shrink-0 mt-1" />
+                  <p>
+                    Maratona do Porto: <strong className="text-white">3:27:02</strong>{' '}
+                    <span className="text-white/50">(tempo registado no Strava)</span>.
+                  </p>
                 </div>
               </div>
-              <p className="text-white/40 text-xs mt-4 leading-relaxed">
-                Tempos e distâncias autorreportados, atualizados manualmente — não há aqui nenhuma pretensão de nível de elite,
-                só a transparência de mostrar quem escreve também aplica isto a si próprio.
-              </p>
             </div>
           </div>
         </div>

@@ -20,7 +20,7 @@ import { trackedLink, toSlug } from '@/lib/tracking'
 const SITE_URL = 'https://www.performancerunning.pt'
 const ANO_GUIA = 2027
 const ATUALIZADO = '28 de dezembro de 2026'
-const PRECOS_LIDOS = '28 de novembro de 2026'
+const PRECOS_LIDOS = '28 de dezembro de 2026'
 
 export const revalidate = 86400
 
@@ -119,7 +119,7 @@ const GRUPOS: { id: Grupo; titulo: string; ancora: string; intro: string; guias:
 /**
  * Liga cada produto ao seu artigo «Para Quem É», quando existe. O resumo é o
  * excerpt do artigo (revisto cientificamente), e não a `desc` de
- * lib/products.ts, que tem frases comerciais sem fonte. Sem artigo, não há
+ * lib/products.ts, que descreve só a ficha do produto. Sem artigo, não há
  * resumo.
  */
 function linhas(excerpts: Map<string, string>): Linha[] {
