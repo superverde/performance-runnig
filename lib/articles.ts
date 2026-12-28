@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import { remark } from 'remark'
+import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
 import { trackedLink } from '@/lib/tracking'
 import { nomePorLinkIrun } from '@/lib/irun'
@@ -237,6 +238,13 @@ function marcarLinksAfiliado(html: string): string {
   })
 }
 
+/** Tabelas largas deslizam dentro da sua caixa em vez de alargarem a página no telemóvel. */
+function envolverTabelas(html: string): string {
+  return html
+    .replace(/<table>/g, '<div class="tabela-artigo" role="region" aria-label="Tabela" tabindex="0"><table>')
+    .replace(/<\/table>/g, '</table></div>')
+}
+
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
   let filePath = path.join(ARTICLES_DIR, `${slug}.md`)
   if (!fs.existsSync(filePath)) {
@@ -254,8 +262,12 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
     const raw = fs.readFileSync(filePath, 'utf8')
     const { data, content: mdContent } = matter(raw)
 
-    const processed = await remark().use(remarkHtml, { sanitize: false }).process(mdContent)
-    const htmlContent = marcarLinksAfiliado(processed.toString())
+    const processed = await remark()
+      // Sem o GFM as tabelas saíam como texto com barras verticais.
+      .use(remarkGfm, { singleTilde: false })
+      .use(remarkHtml, { sanitize: false })
+      .process(mdContent)
+    const htmlContent = envolverTabelas(marcarLinksAfiliado(processed.toString()))
 
     const wordCount = mdContent.split(/\s+/).length
     // Respect frontmatter readTime; fallback to word-count estimate
