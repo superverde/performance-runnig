@@ -36,18 +36,30 @@ export interface EstadoChaveMeta {
 const utilizavel = (v: string | undefined | null): v is string => !!v && v !== 'placeholder'
 const impressao = (v: string) => createHash('sha256').update(v).digest('hex')
 
-async function lerMeta(caminho: string, params: Record<string, string>) {
-  const res = await fetch(`${GRAPH}/${caminho}?${new URLSearchParams(params)}`, {
-    cache: 'no-store',
-    signal: AbortSignal.timeout(8000),
-  })
-  const d = await res.json()
-  if (!res.ok || d.error) throw new Error(d.error?.message ?? `HTTP ${res.status}`)
-  return d
+/** Leitura à Meta, com uma segunda tentativa quando o erro é temporário. O erro diz o passo que falhou. */
+async function lerMeta(passo: string, caminho: string, params: Record<string, string>) {
+  let erro = ''
+  for (let tentativa = 0; tentativa < 2; tentativa++) {
+    if (tentativa) await new Promise((r) => setTimeout(r, 1500))
+    try {
+      const res = await fetch(`${GRAPH}/${caminho}?${new URLSearchParams(params)}`, {
+        cache: 'no-store',
+        signal: AbortSignal.timeout(8000),
+      })
+      const d = await res.json()
+      if (res.ok && !d.error) return d
+      erro = `${d.error?.message ?? 'erro'} (código ${d.error?.code ?? res.status})`
+      const temporario = d.error?.is_transient === true || [1, 2].includes(d.error?.code) || res.status >= 500
+      if (!temporario) break
+    } catch (err) {
+      erro = err instanceof Error ? err.name : 'erro de rede'
+    }
+  }
+  throw new Error(`${passo}: ${erro}`)
 }
 
 async function inspecionar(token: string, appId: string, appSecret: string) {
-  const { data } = await lerMeta('debug_token', { input_token: token, access_token: `${appId}|${appSecret}` })
+  const { data } = await lerMeta('verificação', 'debug_token', { input_token: token, access_token: `${appId}|${appSecret}` })
   return {
     tipo: data?.type as string | undefined,
     permanente: data?.is_valid === true && data?.type === 'PAGE' && data?.expires_at === 0,
@@ -73,16 +85,17 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
   }
 
   try {
-    const atual = await inspecionar(ambiente, appId, appSecret)
-    if (atual.permanente) return { token: ambiente, estado: { ok: true, fonte: 'ambiente', ...atual } }
+    // Se a verificação falhar, segue-se para a troca na mesma.
+    const atual = await inspecionar(ambiente, appId, appSecret).catch(() => null)
+    if (atual?.permanente) return { token: ambiente, estado: { ok: true, fonte: 'ambiente', ...atual } }
 
-    const longa = await lerMeta('oauth/access_token', {
+    const longa = await lerMeta('troca', 'oauth/access_token', {
       grant_type: 'fb_exchange_token',
       client_id: appId,
       client_secret: appSecret,
       fb_exchange_token: ambiente,
     })
-    const pagina = await lerMeta(pageId, { fields: 'access_token', access_token: longa.access_token })
+    const pagina = await lerMeta('chave da página', pageId, { fields: 'access_token', access_token: longa.access_token })
     if (!pagina.access_token) throw new Error('A Meta não devolveu a chave da página')
 
     const nova = await inspecionar(pagina.access_token, appId, appSecret)
@@ -92,7 +105,9 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
   } catch (err) {
     const erro = err instanceof Error ? err.message : 'erro desconhecido'
     console.error(`[meta-token] troca falhou: ${erro}`)
-    return { token: ambiente, estado: { ok: false, fonte: 'ambiente', erro } }
+    // Recurso: a chave da página pedida sem a troca. Dura pouco, por isso não se guarda.
+    const pagina = await lerMeta('recurso', pageId, { fields: 'access_token', access_token: ambiente }).catch(() => null)
+    return { token: pagina?.access_token ?? ambiente, estado: { ok: false, fonte: 'ambiente', erro } }
   }
 }
 
