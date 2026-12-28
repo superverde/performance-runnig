@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { redis } from '@/lib/redis'
+import { getMetaPageToken } from '@/lib/meta-token'
 import { hojeLisboa } from '@/lib/irun-config'
 import {
   carrosseisDevidos,
@@ -60,33 +61,10 @@ async function passoFinal(pedido: () => Promise<{ id: string }>): Promise<Result
   }
 }
 
-/**
- * O Facebook só aceita publicações com a chave da própria página. Se em
- * META_PAGE_ACCESS_TOKEN estiver uma chave de utilizador, pede-se a da página
- * com ela; se já for a da página, a Meta devolve a mesma. O registo diz qual
- * está gravada e quando expira (0 = nunca), sem mostrar a chave.
- */
-async function chaveDaPagina(guardada: string, pageId: string): Promise<string> {
-  const ler = async (caminho: string) => {
-    const res = await fetch(`${GRAPH}/${caminho}access_token=${encodeURIComponent(guardada)}`, { cache: 'no-store' })
-    return res.json()
-  }
-  const [info, pagina] = await Promise.all([
-    ler(`debug_token?input_token=${encodeURIComponent(guardada)}&`).catch(() => null),
-    ler(`${pageId}?fields=access_token&`).catch(() => null),
-  ])
-  console.log(
-    `[carrosseis-social] chave gravada: tipo=${info?.data?.type ?? '?'} expira=${info?.data?.expires_at ?? '?'} ` +
-      `permissoes=${info?.data?.scopes?.join(',') ?? '?'} pagina=${pagina?.access_token ? 'obtida' : pagina?.error?.message ?? 'sem chave'}`,
-  )
-  return pagina?.access_token ?? guardada
-}
-
 async function publicarFacebook(c: Carrossel): Promise<Resultado> {
-  const guardada = process.env.META_PAGE_ACCESS_TOKEN
+  const token = await getMetaPageToken()
   const pageId = process.env.META_PAGE_ID
-  if (!configurado(guardada) || !configurado(pageId)) return { success: false, error: 'Credenciais Meta em falta' }
-  const token = await chaveDaPagina(guardada, pageId)
+  if (!configurado(token) || !configurado(pageId)) return { success: false, error: 'Credenciais Meta em falta' }
 
   // As fotos sobem por publicar (invisíveis) e só depois são juntas numa publicação.
   const fotos = await Promise.all(
@@ -120,7 +98,7 @@ async function esperarPronto(id: string, token: string): Promise<void> {
 }
 
 async function publicarInstagram(c: Carrossel): Promise<Resultado> {
-  const token = process.env.META_PAGE_ACCESS_TOKEN
+  const token = await getMetaPageToken()
   const igId = process.env.META_IG_ACCOUNT_ID
   if (!configurado(token) || !configurado(igId)) return { success: false, error: 'Credenciais Instagram em falta' }
 

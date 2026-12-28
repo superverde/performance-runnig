@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { getMetaPageToken } from '@/lib/meta-token'
 import { redis } from '@/lib/redis'
 import { getThreadsAccessToken } from '@/lib/threads-token'
 import { diaDaCampanha, imagemDoDia, linkComUtm, textoDoDia, type Rede } from '@/lib/black-friday-campanha'
@@ -31,7 +32,7 @@ function configurado(v: string | undefined): v is string {
 type Resultado = { platform: string; success: boolean; id?: string; error?: string }
 
 async function publicarFacebook(texto: string, imagem: string, link: string): Promise<Resultado> {
-  const token = process.env.META_PAGE_ACCESS_TOKEN
+  const token = await getMetaPageToken()
   const pageId = process.env.META_PAGE_ID
   if (!configurado(token) || !configurado(pageId)) return { platform: 'Facebook', success: false, error: 'Credenciais Meta em falta' }
   const res = await fetch(`https://graph.facebook.com/v19.0/${pageId}/photos`, {
@@ -52,7 +53,7 @@ async function publicarFacebook(texto: string, imagem: string, link: string): Pr
 }
 
 async function publicarInstagram(texto: string, imagemJpg: string): Promise<Resultado> {
-  const token = process.env.META_PAGE_ACCESS_TOKEN
+  const token = await getMetaPageToken()
   const igId = process.env.META_IG_ACCOUNT_ID
   if (!configurado(token) || !configurado(igId)) return { platform: 'Instagram', success: false, error: 'Credenciais Instagram em falta' }
   const c = await fetch(`https://graph.facebook.com/v19.0/${igId}/media`, {

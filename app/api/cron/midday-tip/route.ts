@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { getMetaPageToken } from '@/lib/meta-token'
 import { TwitterApi } from 'twitter-api-v2'
 import { allSocialImages } from '@/lib/images'
 
@@ -119,7 +120,7 @@ Responde em JSON:
 }
 
 async function postToFacebook(message: string): Promise<boolean> {
-  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageToken = await getMetaPageToken()
   const pageId = process.env.META_PAGE_ID
   if (!pageToken || !pageId) return false
 
@@ -132,7 +133,7 @@ async function postToFacebook(message: string): Promise<boolean> {
 }
 
 async function postToInstagram(caption: string, imageUrl: string): Promise<boolean> {
-  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageToken = await getMetaPageToken()
   const igId = process.env.META_IG_ACCOUNT_ID
   if (!pageToken || !igId || igId === 'placeholder') return false
 
