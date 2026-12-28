@@ -100,9 +100,90 @@ const PEDRO_SOCIAL_PHOTOS: string[] = [
   'pedro-porto-940',
 ]
 
+// 2026-12-28 — fotos reais do Pedro em trail (Nexebra/Agroal, TAUT, rio, BOA, Dornes, Ericeira). Créditos em docs/fotos-creditos.md; marcas de água mantidas.
+const PEDRO_TRAIL_PHOTOS: string[] = [
+  'pedro-trail-nexebra-1',
+  'pedro-trail-nexebra-2',
+  'pedro-trail-nexebra-3',
+  'pedro-trail-nexebra-4',
+  'pedro-trail-taut-1',
+  'pedro-trail-taut-2',
+  'pedro-trail-rio-1',
+  'pedro-trail-rio-2',
+  'pedro-trail-rio-3',
+  'pedro-trail-taut-3',
+  'pedro-trail-taut-4',
+  'pedro-trail-taut-5',
+  'pedro-trail-boa-1',
+  'pedro-trail-boa-2',
+  'pedro-trail-boa-3',
+  'pedro-trail-boa-4',
+  'pedro-trail-boa-5',
+  'pedro-trail-boa-6',
+  'pedro-trail-dornes-1',
+  'pedro-trail-ericeira-1',
+  'pedro-trail-ericeira-2',
+  'pedro-trail-ericeira-3',
+  'pedro-trail-ericeira-4',
+  'pedro-trail-ericeira-5',
+  'pedro-trail-ericeira-6',
+]
+
+// 2026-12-28 — fotos reais do Pedro em estrada (Óbidos, Lisboa, costa, grupo). Créditos em docs/fotos-creditos.md.
+const PEDRO_ROAD_PHOTOS: string[] = [
+  'pedro-estrada-grupo-1',
+  'pedro-estrada-obidos-1',
+  'pedro-estrada-obidos-2',
+  'pedro-estrada-obidos-3',
+  'pedro-estrada-obidos-4',
+  'pedro-estrada-obidos-5',
+  'pedro-estrada-obidos-6',
+  'pedro-estrada-costa-1',
+  'pedro-estrada-costa-2',
+  'pedro-estrada-costa-3',
+  'pedro-estrada-lisboa-1',
+  'pedro-estrada-lisboa-2',
+  'pedro-estrada-lisboa-3',
+  'pedro-estrada-lisboa-4',
+  'pedro-estrada-lisboa-5',
+  'pedro-estrada-lisboa-6',
+  'pedro-estrada-lisboa-7',
+  'pedro-estrada-lisboa-8',
+]
+
+// 2026-12-28 — trail livre de direitos (Pexels), para não serem só fotos do Pedro. Autores em docs/fotos-creditos.md.
+const STOCK_TRAIL_PHOTOS: string[] = [
+  'pexels-trail-32798743',
+  'pexels-trail-32798759',
+  'pexels-trail-6932160',
+  'pexels-trail-30742916',
+  'pexels-trail-5733614',
+  'pexels-trail-33284135',
+  'pexels-trail-33188520',
+  'pexels-trail-32798746',
+  'pexels-trail-33076361',
+  'pexels-trail-35599354',
+]
+
+// 2026-12-28 — estrada livre de direitos (Pexels). Autores em docs/fotos-creditos.md.
+const STOCK_ROAD_PHOTOS: string[] = [
+  'pexels-estrada-3019696',
+  'pexels-estrada-29840322',
+  'pexels-estrada-30770033',
+  'pexels-estrada-29840320',
+  'pexels-estrada-8447268',
+  'pexels-estrada-10313672',
+  'pexels-estrada-2567040',
+  'pexels-estrada-37547761',
+  'pexels-estrada-10168167',
+  'pexels-estrada-29840325',
+]
+
 export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
   'Treino': [
     ...PEDRO_SITE_PHOTOS,
+    ...PEDRO_ROAD_PHOTOS,
+    ...STOCK_ROAD_PHOTOS,
     'photo-1571019614242-c5c5dee9f50b',
     'photo-1534438327276-14e5300c3a48',
     'photo-1571019613454-1cb2f99b2d8b',
@@ -126,6 +207,8 @@ export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
   ],
   'Fisiologia': [
     ...PEDRO_SITE_PHOTOS,
+    ...PEDRO_ROAD_PHOTOS,
+    ...STOCK_ROAD_PHOTOS,
     'photo-1727094141271-9bea5bc8c757',
     'photo-1613936360976-8f35cf0e5461',
     'photo-1557800636-894a64c1696f',
@@ -160,6 +243,8 @@ export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
   ],
   'Biomecânica': [
     ...PEDRO_SITE_PHOTOS,
+    ...PEDRO_ROAD_PHOTOS,
+    ...STOCK_ROAD_PHOTOS,
     'photo-1476480862126-209bfaa8edc8',
     'photo-1461897104016-0b3b00cc81ee',
     'photo-1524646349956-1590eacfa324',
@@ -190,6 +275,8 @@ export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
     'photo-1640262653851-103cbaf802d5',
   ],
   'Trail Running': [
+    ...PEDRO_TRAIL_PHOTOS,
+    ...STOCK_TRAIL_PHOTOS,
     'photo-1504025468847-0e438279542c',
     'photo-1464822759023-fed622ff2c3b',
     'photo-1456613820599-bfe244172af5',
@@ -225,6 +312,8 @@ export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
   ],
   'Psicologia': [
     ...PEDRO_SITE_PHOTOS,
+    ...PEDRO_ROAD_PHOTOS,
+    ...STOCK_ROAD_PHOTOS,
     'photo-1552674605-db6ffd4facb5',
     'photo-1513593771513-7b58b6c4af38',
     'photo-1551632811-561732d1e306',
@@ -240,6 +329,8 @@ export const CATEGORY_IMAGE_POOLS: Record<string, string[]> = {
   ],
   'VO2max': [
     ...PEDRO_SITE_PHOTOS,
+    ...PEDRO_ROAD_PHOTOS,
+    ...STOCK_ROAD_PHOTOS,
     'photo-1541534741688-6078c6bfb5c5',
     'photo-1648995361141-30676a75fd27',
     'photo-1542291026-7eec264c27ff',
