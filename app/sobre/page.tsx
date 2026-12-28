@@ -206,8 +206,11 @@ export default function SobrePage() {
                 entre muitas outras publicações indexadas.
               </p>
               <p>
-                Este projeto não tem fins comerciais. É uma iniciativa dedicada à partilha livre
-                e responsável de conhecimento científico sobre corrida e performance desportiva.
+                Transparência comercial: o conteúdo é gratuito e a leitura não está atrás de paywall. Algumas
+                páginas de equipamento incluem links de afiliado (por exemplo, para a i-Run): se comprares
+                através deles, podemos receber uma comissão sem custo adicional para ti. Essa comissão ajuda
+                a manter o site, mas não compra notas nem posições — nenhuma marca paga para aparecer aqui e
+                as análises editoriais distinguem-se de testes físicos próprios.
               </p>
             </div>
 
