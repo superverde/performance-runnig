@@ -4,6 +4,8 @@ aclimatacao-altitude-trail-competicao
 aclimatacao-calor-protocolo-10-dias
 adaptacoes-cardiacas-ao-treino-de-endurance
 adidas-adizero-adios-pro-4-para-quem-e
+adidas-adizero-adios-pro-5-para-quem-e
+adidas-adizero-boston-13-para-quem-e
 agachamento-corredores-como-fazer
 agasalho-maratona-descarte-estrategia
 alcool-recuperacao-desportiva-impacto
@@ -21,11 +23,13 @@ anti-inflamatorios-recuperacao-corredores-riscos
 antioxidantes-excesso-bloqueiam-adaptacao
 apoio-pe-corrida-heel-mid-forefoot
 apple-watch-para-corredores-vale
+aptidao-cardiorrespiratoria-mortalidade
 aquecimento-corrida-antes-prova-protocolo
 arm-swing-balanco-bracos-corrida
 arrefecimento-cool-down-importancia
 asics-gel-nimbus-28-para-quem-e
 asics-novablast-6-para-quem-e
+asics-superblast-3-para-quem-e
 assimetrias-corrida-desequilibrios-bilaterais
 aterragem-calcanhar-antepe-corrida-evidencia
 atividade-fisica-declinio-cognitivo
@@ -99,6 +103,7 @@ correr-com-dor-quando-parar
 correr-com-poluicao-do-ar
 correr-de-manha-ou-a-noite
 correr-descalco-o-que-a-ciencia-mostra
+correr-discos-intervertebrais-coluna
 correr-emagrece-o-que-dizem-os-estudos
 correr-poucos-minutos-por-dia-mortalidade
 correr-saude-mental-depressao-ansiedade
@@ -172,6 +177,7 @@ estar-sentado-mortalidade-atividade-fisica
 estrategias-pacing-maratona
 estrategias-psicologicas-resistencia-o-que-funciona
 exercicio-aerobio-colesterol-hdl-ldl
+exercicio-aerobio-enxaqueca-prevencao
 exercicio-aerobio-pressao-arterial
 exercicio-diabetes-tipo-2-hba1c
 exercicios-unilaterais-assimetrias

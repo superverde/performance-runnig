@@ -29,11 +29,11 @@ A Adizero Adios Pro é a linha de competição em estrada da Adidas, e a Adios P
 - **Sola exterior:** LIGHTTRAXION, com uma zona de borracha Continental. A i-Run fala numa aderência 30% melhor, sem dizer como foi medida; lê esse número como argumento comercial.
 - **Parte superior:** Lightlock 2.0, um têxtil elástico num só sentido, segundo a Adidas.
 - **Palmilha:** removível, segundo a i-Run.
-- **Tamanho:** a Adidas recomenda o teu número habitual.
+- **Altura da sola:** 38 mm no calcanhar e 34 mm no antepé, no tamanho US 9 de homem, segundo a Running Warehouse.
 - **Uso indicado pela Adidas:** maratona, recordes pessoais e dia da prova.
 - **Uso indicado pela i-Run:** estrada, utilização intensiva, do 5 km à maratona, corredores experientes a elite, com peso até 75 kg e passada neutra.
 
-A página da Adidas que consultámos não indica peso, drop nem altura da sola. Se a altura da sola importa para as regras da tua prova, confirma-a junto da marca.
+A página da Adidas que consultámos não indica peso, drop nem altura da sola. A Running Warehouse, uma loja norte-americana, indica os mesmos 170 g e 4 mm de drop que a i-Run, e a altura de sola acima. Se a altura da sola importa para as regras da tua prova, confirma-a junto da marca.
 
 ## O que muda face à Adios Pro 4
 
@@ -79,9 +79,10 @@ A Adizero Adios Pro 5 é a sapatilha de competição em estrada da Adidas, com e
 
 ## Fontes
 
-1. Adidas. Adizero Adios Pro 5 Shoes (espuma, Energyrim, sola exterior, parte superior, tamanho, uso). https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7041.html
+1. Adidas. Adizero Adios Pro 5 Shoes (espuma, Energyrim, sola exterior, parte superior, uso). https://www.adidas.com/us/adizero-adios-pro-5-shoes/KJ7041.html
 2. i-Run. adidas Adizero Adios Pro 5 (página do produto: peso no tamanho 42, drop, carbono, palmilha, utilização e corredor indicado). https://www.i-run.fr/chaussures_homme/Running_c23/adidas_m10/adidas-Adizero-Adios-Pro-5_adidas_fiche_148102.html
 3. i-Run. adidas Adizero Adios Pro 5 (página da gama: peso do modelo de mulher, drop face à Pro 4). https://www.i-run.fr/adidas/adidas-adizero-adios/adidas-adizero-adios-pro-5.html
+4. Running Warehouse. adidas adizero Adios Pro 5 (peso, drop e altura da sola no tamanho US 9 de homem; Energyrim, Lightlock 2.0, sola LIGHTTRAXION com borracha Continental). https://www.runningwarehouse.com/adidas_adizero_Adios_Pro_5/descpage-A5AAPM1.html
 
 ## Referências Científicas
 

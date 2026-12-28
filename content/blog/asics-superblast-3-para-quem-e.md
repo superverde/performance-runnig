@@ -22,7 +22,7 @@ A Superblast é a sapatilha da ASICS que a marca chama de «super trainer»: uma
 
 ## Ficha técnica segundo a ASICS e a i-Run
 
-- **Entressola:** duas camadas de espuma, FF LEAP e FF BLAST PLUS. A ASICS apresenta a FF LEAP como a espuma mais leve e com mais energia que já fez, sem publicar números na página que consultámos. Na Superblast 2, o lugar da FF LEAP era ocupado pela FF TURBO PLUS.
+- **Entressola:** duas camadas de espuma, FF LEAP e FF BLAST PLUS. A ASICS apresenta a FF LEAP como a sua espuma mais leve e com mais retorno, e diz na página do produto que é 33% mais leve e 13% mais reativa do que a FF BLAST; são números da marca, sem indicação de como foram medidos. Na Superblast 2, o lugar da FF LEAP era ocupado pela FF TURBO PLUS.
 - **Placa:** nenhuma referida, nem pela marca nem pela loja.
 - **Altura da sola:** 46,5 mm no calcanhar e 38,5 mm no antepé, segundo o comunicado da ASICS.
 - **Drop:** 8 mm.
@@ -74,7 +74,7 @@ A ASICS Superblast 3 é uma sapatilha de estrada alta, sem placa, com espumas FF
 
 ## Fontes
 
-1. ASICS. SUPERBLAST 3 (peso, drop, espumas, sola exterior, parte superior, apoio, tamanhos, uso). https://www.asics.com/ca/en-ca/superblast-3-1013a177-750
+1. ASICS. SUPERBLAST 3 (peso, drop, espumas, sola exterior, parte superior, apoio, tamanhos, uso). https://www.asics.com/ca/en-ca/superblast-3-1013a177-400
 2. ASICS. Comunicado de imprensa de 13 de fevereiro de 2026 sobre a SUPERBLAST 3 (espumas, altura da sola, uso). https://corp.asics.com/en/press/article/unleash-more-energy-to-move-body-and-mind-%E2%80%93-asics-launches-the-next-generation-superblasttm-3-with-new-ff-leaptm-foam-technology
 3. i-Run. Asics Superblast 3 (página do produto: peso no tamanho 42, drop, espumas, sola, palmilha, utilização e corredor indicado). https://www.i-run.com/man/shoes/asics/road/Superblast-3_fiche_146403.html
 
