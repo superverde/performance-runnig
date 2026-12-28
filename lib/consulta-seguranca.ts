@@ -20,7 +20,7 @@ const FOLGA_KM = 0.5
 export const REGRAS_VOLUME = `Volume e planos (regras obrigatórias):
 - Não escreves planos semanais nem calendários de treino por dias, mesmo que te peçam. Nesse caso explicas, numa frase, que um plano completo deve ser feito com um treinador que acompanhe o atleta, e dás orientação útil: que tipos de treino priorizar, para que serve cada um, um ou dois exemplos de sessão e como progredir.
 - Nunca propões um volume semanal mais de 10 % acima do atual. Se não souberes o atual, não indicas quilómetros por semana.
-- Nenhuma corrida deve passar mais de 10 % acima da mais longa dos últimos 30 dias. Se não souberes qual foi, perguntas antes de sugerires a distância da corrida longa.
+- Nenhuma corrida deve passar mais de 10 % acima da mais longa dos últimos 30 dias. Se não souberes qual foi, perguntas antes de sugerires a distância da corrida longa. Indicas só a distância da próxima corrida longa, nunca as das semanas seguintes.
 - Num exemplo de sessão, indicas o aquecimento, as repetições e a recuperação, sem dares o total de quilómetros.
 - A corrida longa é em ritmo fácil, em que se consegue conversar.
 - Não usas nem citas o rácio agudo/crónico.`
@@ -49,6 +49,31 @@ function temPlanoPorDias(texto: string): boolean {
   return dias.size >= 3 || (texto.match(DIA_NUMERADO) ?? []).length >= 3
 }
 
+const NUMERO_KM = '(\\d+(?:[.,]\\d+)?)\\s*(?:km|quil[óo]metros)'
+// "a mais longa foi 7 km", "corrida mais longa do último mês: 12 km"
+const MAIS_LONGA_DO_ATLETA = new RegExp(`(?:mais\\s+longa|mais\\s+longo|maior\\s+corrida)[^.;\\n\\d]{0,60}?${NUMERO_KM}`, 'gi')
+const FALA_DE_CORRIDA_LONGA = /corridas?\s+(?:mais\s+)?longas?|long[ãa]o|long\s+run|corrida\s+cont[íi]nua/i
+// "ritmo de 10 km", "tempos nos 5 km e 10 km": referência, não distância a correr.
+const DISTANCIA_DE_REFERENCIA = new RegExp(`(?:ritmo|prova|tempo|objetivo|recorde)[^.,;\\n\\d]{0,20}${NUMERO_KM}(?:\\s*(?:,|e|ou)\\s*(?:nos\\s+)?${NUMERO_KM})*`, 'gi')
+// Distâncias de prova: a meia e a maratona não são sugestões de treino.
+const DISTANCIAS_DE_PROVA = [21, 21.1, 42, 42.2]
+
+/** A maior distância sugerida em linhas que falam da corrida longa. */
+function maiorCorridaLonga(texto: string): number {
+  const linhas = texto.split('\n')
+  let maior = 0
+  linhas.forEach((linha, i) => {
+    // O título ("Corrida longa") pode vir até três linhas antes da distância.
+    if (!linhas.slice(Math.max(0, i - 3), i + 1).some((l) => FALA_DE_CORRIDA_LONGA.test(l))) return
+    const semVolumes = linha.replace(VOLUME_SEMANAL, '').replace(DISTANCIA_DE_REFERENCIA, '')
+    for (const m of Array.from(semVolumes.matchAll(new RegExp(NUMERO_KM, 'gi')))) {
+      const km = numero(m[1])
+      if (!DISTANCIAS_DE_PROVA.includes(km)) maior = Math.max(maior, km)
+    }
+  })
+  return maior
+}
+
 /** Problemas da resposta, escritos para a IA os corrigir. Vazio se está bem. */
 export function verificarResposta(resposta: string, textosDoAtleta: string[]): string[] {
   const problemas: string[] = []
@@ -67,11 +92,23 @@ export function verificarResposta(resposta: string, textosDoAtleta: string[]): s
       )
     }
   }
+
+  const longas = Array.from(textosDoAtleta.join('\n').matchAll(MAIS_LONGA_DO_ATLETA), (m) => numero(m[1]))
+  const maisLonga = longas[longas.length - 1]
+  if (maisLonga) {
+    const limite = maisLonga * MAX_AUMENTO
+    const sugerida = maiorCorridaLonga(resposta)
+    if (sugerida > limite + FOLGA_KM) {
+      problemas.push(
+        `Sugeres ${formatar(sugerida)} km na corrida longa e, para este atleta, o máximo agora é ${formatar(limite)} km. Indica só a próxima corrida longa, sem distâncias das semanas seguintes.`,
+      )
+    }
+  }
   return problemas
 }
 
 /** Resposta fixa para quando a IA falha a verificação duas vezes. */
-export const RESPOSTA_SEGURA = `Não te vou dar um plano semanal: feito por uma IA, sem ninguém a acompanhar-te, pode levar-te a treinar demais. Para isso, o melhor é um treinador.
+export const RESPOSTA_SEGURA = `Prefiro não te indicar volumes nem um plano semanal: feitos por uma IA, sem ninguém a acompanhar-te, podem levar-te a treinar demais. Para isso, o melhor é um treinador.
 
 Posso ajudar-te com orientação. Aumenta pouco de cada vez e evita que uma corrida passe mais de 10 % acima da mais longa do último mês.
 
