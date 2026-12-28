@@ -75,16 +75,16 @@ export function ArticleContent({ slug, originalContent, originalTitle, originalE
         if (!partes) {
           return (
             <>
-              <div className="prose" dangerouslySetInnerHTML={{ __html: content }} />
+              <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: content }} />
               {midSlot}
             </>
           )
         }
         return (
           <>
-            <div className="prose" dangerouslySetInnerHTML={{ __html: partes[0] }} />
+            <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[0] }} />
             {midSlot}
-            <div className="prose" dangerouslySetInnerHTML={{ __html: partes[1] }} />
+            <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[1] }} />
           </>
         )
       })()}

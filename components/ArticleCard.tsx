@@ -38,7 +38,7 @@ export function ArticleCard({ article, featured = false }: Props) {
     return (
       <Link
         href={`/blog/${article.slug}`}
-        className="group relative flex flex-col justify-end overflow-hidden rounded-2xl border border-white/5 hover:border-white/10 transition-all card-hover"
+        className="group relative flex flex-col justify-end overflow-hidden rounded-2xl border border-white/5 hover:border-white/20 transition-all card-hover"
         style={{ minHeight: '420px' }}
       >
         {/* Photo */}
@@ -86,10 +86,10 @@ export function ArticleCard({ article, featured = false }: Props) {
           <h3 className="font-black text-white text-xl sm:text-2xl leading-snug mb-3 group-hover:text-brand-green transition-colors">
             {article.title}
           </h3>
-          <p className="text-white/55 text-sm leading-relaxed line-clamp-2 mb-4">
+          <p className="text-white/75 text-[15px] leading-relaxed line-clamp-2 mb-4">
             {article.excerpt}
           </p>
-          <div className="flex items-center gap-3 text-white/35 text-[11px] font-mono">
+          <div className="flex items-center gap-3 text-white/60 text-xs font-mono">
             <Clock size={11} />
             <span>{article.readTime} min leitura</span>
             <span className="text-white/15">·</span>
@@ -146,10 +146,10 @@ export function ArticleCard({ article, featured = false }: Props) {
 
       {/* Content */}
       <div className="relative p-4 sm:p-5">
-        <h3 className="font-black text-white text-sm leading-snug mb-2 group-hover:text-brand-green transition-colors line-clamp-2">
+        <h3 className="font-black text-white text-[15px] leading-snug mb-2 group-hover:text-brand-green transition-colors line-clamp-2">
           {article.title}
         </h3>
-        <div className="flex items-center gap-2 text-white/35 text-[10px] font-mono">
+        <div className="flex items-center gap-2 text-white/60 text-[11px] font-mono">
           <Clock size={10} />
           <span>{article.readTime} min</span>
           <span className="text-white/15">·</span>

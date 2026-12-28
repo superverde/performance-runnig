@@ -127,7 +127,7 @@ function PriceTag({
     <span className={`flex flex-col items-end shrink-0 ${wrapperClassName}`}>
       <span className={className}>{preco}</span>
       {!verified && (
-        <span className="text-[8px] uppercase tracking-widest text-white/30 font-bold mt-0.5 whitespace-nowrap">
+        <span className="text-[9px] uppercase tracking-widest text-white/50 font-bold mt-0.5 whitespace-nowrap">
           Preço a confirmar
         </span>
       )}
@@ -227,7 +227,7 @@ export default async function EquipamentoPage() {
           <h1 className="font-display text-white leading-none mb-4" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}>
             EQUIPAMENTO
           </h1>
-          <p className="text-white/50 max-w-xl text-sm leading-relaxed">
+          <p className="text-white/70 max-w-xl text-[15px] leading-relaxed">
             Selecionamos e analisamos o equipamento mais relevante para corredores portugueses.
             Sem patrocínios que influenciem as notas. Links de afiliado ajudam a manter o site gratuito.
           </p>
@@ -241,12 +241,6 @@ export default async function EquipamentoPage() {
       </div>
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 space-y-20">
-
-        <div className="space-y-12">
-          <IrunFaixa />
-          <IrunMontra grupo="sapatilhas" />
-          <IrunMontra grupo="eletronica" />
-        </div>
 
         {/* ── Novidade do Dia ── */}
         <section className="relative rounded-3xl overflow-hidden border border-white/10 bg-white/[0.02]">
@@ -319,7 +313,7 @@ export default async function EquipamentoPage() {
           <div className="mb-8">
             <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">01</p>
             <h2 className="text-3xl font-black tracking-tight">Sapatos de Corrida</h2>
-            <p className="text-white/40 text-sm mt-1">Para estrada, pista e trilho. Avaliação independente.</p>
+            <p className="text-white/65 text-sm mt-1">Para estrada, pista e trilho. Avaliação independente.</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {sapatos_r.map((s) => (
@@ -347,7 +341,7 @@ export default async function EquipamentoPage() {
 
                 <div className="p-5">
                   <div className="flex items-start justify-between gap-2 mb-2">
-                    <h3 className="font-black text-lg tracking-tight">{s.name}</h3>
+                    <h3 className="min-w-0 break-words font-black text-lg tracking-tight">{s.name}</h3>
                     <PriceTag preco={s.preco} verified={s.precoVerificado} />
                   </div>
                   <div className="flex items-center gap-2 mb-3">
@@ -396,7 +390,7 @@ export default async function EquipamentoPage() {
           <div className="mb-8">
             <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">02</p>
             <h2 className="text-3xl font-black tracking-tight">Relógios GPS</h2>
-            <p className="text-white/40 text-sm mt-1">A ferramenta mais importante de um corredor sério.</p>
+            <p className="text-white/65 text-sm mt-1">A ferramenta mais importante de um corredor sério.</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {relogios_r.map((r) => (
@@ -418,7 +412,7 @@ export default async function EquipamentoPage() {
                 </div>
                 <div className="p-5">
                   <div className="flex items-start justify-between gap-2 mb-2">
-                    <h3 className="font-black text-lg tracking-tight">{r.name}</h3>
+                    <h3 className="min-w-0 break-words font-black text-lg tracking-tight">{r.name}</h3>
                     <PriceTag preco={r.preco} verified={r.precoVerificado} />
                   </div>
                   <div className="flex items-center gap-2 mb-3">
@@ -497,7 +491,7 @@ export default async function EquipamentoPage() {
                 </div>
                 <div className="p-5 flex flex-col flex-1">
                   <div className="flex items-start justify-between mb-2">
-                    <h3 className="font-black text-lg tracking-tight">{s.name}</h3>
+                    <h3 className="min-w-0 break-words font-black text-lg tracking-tight">{s.name}</h3>
                     <PriceTag preco={s.preco} verified={s.precoVerificado} className="text-brand-green font-black text-sm" wrapperClassName="ml-2" />
                   </div>
                   <p className="text-white/50 text-xs leading-relaxed mb-4">{s.desc}</p>
@@ -633,7 +627,7 @@ export default async function EquipamentoPage() {
           <div className="mb-8">
             <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">05</p>
             <h2 className="text-3xl font-black tracking-tight">Acessórios Essenciais</h2>
-            <p className="text-white/40 text-sm mt-1">O equipamento complementar que faz diferença.</p>
+            <p className="text-white/65 text-sm mt-1">O equipamento complementar que faz diferença.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {acessorios_r.map((a) => (
@@ -665,9 +659,17 @@ export default async function EquipamentoPage() {
           </div>
         </section>
 
+        {/* ── Parceiros ── depois das reviews/guias editoriais, para a página
+            se ler primeiro como guia e só depois como montra. */}
+        <section aria-label="Parceiros" className="space-y-12 border-t border-white/5 pt-12">
+          <IrunFaixa />
+          <IrunMontra grupo="sapatilhas" />
+          <IrunMontra grupo="eletronica" />
+        </section>
+
         {/* ── Disclaimer ── */}
         <div className="border-t border-white/5 pt-8">
-          <p className="text-[11px] text-white/20 leading-relaxed max-w-2xl">
+          <p className="text-xs text-white/55 leading-relaxed max-w-2xl">
             <strong className="text-white/30">Transparência:</strong> Os botões "Ver na i-Run" são links de afiliado:
             quando compras através deles, recebemos uma comissão sem custo adicional para ti. Os preços são indicativos
             e mudam com promoções e stock: confirma sempre na loja.

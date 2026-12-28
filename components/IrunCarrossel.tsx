@@ -90,7 +90,7 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
           onWheel={(e) => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) setParado(true) }}
           className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
-          {itens.map((p) => (
+          {itens.slice(0, 8).map((p) => (
             <li key={p.name} className="w-[46%] shrink-0 snap-start sm:w-[31%] lg:w-[19%]">
               <a
                 href={p.href}
@@ -110,10 +110,10 @@ export function IrunCarrossel({ titulo, itens }: { titulo: string; itens: ItemCa
                 </div>
                 <div className="flex flex-1 flex-col bg-gradient-to-b from-white to-neutral-100 px-3 pb-3 pt-2">
                   <p className="text-xs text-neutral-500">{p.marca}</p>
-                  <p className="mb-2 line-clamp-2 text-sm font-semibold leading-snug text-neutral-900">{p.modelo}</p>
+                  <p className="mb-2 line-clamp-2 break-words text-sm font-semibold leading-snug text-neutral-900">{p.modelo}</p>
                   <p className="mt-auto flex items-baseline gap-2 font-display">
-                    <span className="text-lg text-[#ff4d4d]">{p.preco.replace('~', '')}</span>
-                    {p.pvp ? <span className="text-sm text-neutral-800 line-through">{p.pvp} €</span> : null}
+                    <span className="whitespace-nowrap text-lg text-[#ff4d4d]">{p.preco.replace('~', '')}</span>
+                    {p.pvp ? <span className="whitespace-nowrap text-sm text-neutral-800 line-through">{p.pvp} €</span> : null}
                   </p>
                 </div>
               </a>

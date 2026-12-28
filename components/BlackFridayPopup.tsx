@@ -9,15 +9,13 @@ import { podeMostrarPopupNewsletter, popupNewsletterVistoNaSessao } from '@/lib/
 
 const CHAVE_VISTO = 'fim-ano-2026-popup-visto'
 /** Espera antes de abrir, para não tapar a página à chegada (regra do Google sobre interstitials). */
-const ATRASO_MS = 8000
-/** Ou abre mais cedo se o visitante já fez scroll de 35% da página. */
-const SCROLL_MINIMO = 0.35
+const ATRASO_MS = 20000
 
 /**
  * Pop-up de fim de ano com o banner da campanha da i-Run (até -25% numa seleção de
  * artigos de desporto), a substituir o da Black Friday a 2026-12-02. Regras:
  * - só durante CAMPANHA_IRUN (hora de Lisboa) e nunca em SEM_PUBLICIDADE;
- * - abre uma vez por sessão, depois de 8 s ou de 35% de scroll;
+ * - abre uma vez por sessão, só depois de 20 s (nunca ao primeiro scroll);
  * - na homepage cede o lugar ao pop-up da newsletter: se esse apareceu (ou vai
  *   aparecer) nesta sessão, este só abre noutra página;
  * - fecha com o X, com Esc ou a clicar fora; botão com tracking e
@@ -56,15 +54,9 @@ export function BlackFridayPopup() {
       setAberto(true)
       limpar()
     }
-    const aoScroll = () => {
-      const total = document.documentElement.scrollHeight - window.innerHeight
-      if (total > 0 && window.scrollY / total >= SCROLL_MINIMO) abrir()
-    }
     const t = window.setTimeout(abrir, ATRASO_MS)
-    window.addEventListener('scroll', aoScroll, { passive: true })
     function limpar() {
       window.clearTimeout(t)
-      window.removeEventListener('scroll', aoScroll)
     }
     return limpar
   }, [bloqueada, naHome])

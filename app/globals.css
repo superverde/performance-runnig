@@ -124,7 +124,19 @@ body {
 }
 .card-hover:hover {
   transform: translateY(-5px);
-  box-shadow: 0 20px 60px rgba(0, 200, 150, 0.07);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45), 0 12px 40px rgba(0, 200, 150, 0.10);
+}
+
+/* Foco visível consistente (teclado) — detalhe premium e acessível */
+:focus-visible {
+  outline: 2px solid #00C896;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
 }
 
 /* ── Photo card — image zoom on hover ── */
@@ -159,7 +171,7 @@ body {
 
 /* ── Prose styles for blog articles ── */
 .prose {
-  color: #c8c8c8;
+  color: #d6d6d6;
   max-width: 72ch;
 }
 .prose h1, .prose h2, .prose h3, .prose h4 {
@@ -175,7 +187,7 @@ body {
   border-bottom: 1px solid #1e1e1e;
   padding-bottom: 0.6rem;
 }
-.prose h3 { font-size: 1.2rem; color: #00C896; }
+.prose h3 { font-size: 1.2rem; color: #ffffff; }
 .prose p { margin-bottom: 1.35em; line-height: 1.85; }
 .prose a { color: #00C896; text-decoration: underline; text-underline-offset: 3px; }
 .prose strong { color: #fff; font-weight: 700; }
@@ -185,7 +197,7 @@ body {
   border-left: 3px solid #00C896;
   padding-left: 1.25em;
   margin: 1.75em 0;
-  color: #888;
+  color: #a8a8a8;
   font-style: italic;
 }
 .prose code {
@@ -217,3 +229,19 @@ body {
 /* As fontes trazem endereços longos, que no telemóvel alargavam a página. */
 .prose a { overflow-wrap: anywhere; }
 .prose img { border-radius: 10px; margin: 2em 0; width: 100%; }
+
+
+/* Artigo em fundo claro para leitura (híbrido: hero escuro, leitura clara) */
+.prose-light {
+  background: #fafaf7;
+  color: #1f2937;
+  border-radius: 1.25rem;
+  padding: clamp(1.25rem, 4vw, 2.75rem);
+  box-shadow: 0 24px 60px rgba(0,0,0,.35);
+}
+.prose-light h1, .prose-light h2, .prose-light h3, .prose-light h4 { color: #111827; }
+.prose-light strong { color: #111827; }
+.prose-light a { color: #047857; }
+.prose-light th { color: #111827; background: rgba(0,0,0,.05); }
+.prose-light tbody tr { border-top-color: rgba(0,0,0,.1); }
+.prose-light blockquote { color: #374151; }

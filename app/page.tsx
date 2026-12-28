@@ -140,7 +140,7 @@ export default async function HomePage() {
               }[locale] ?? '🎆 Happy New Year 2027!'}
             </p>
           )}
-          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-brand-green/20 bg-brand-green/8 mb-10 animate-fade-up">
+          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-brand-green/30 bg-black/40 backdrop-blur-md mb-10 animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-green animate-pulse-dot" />
             <span className="text-brand-green text-[10px] font-mono font-bold tracking-[0.2em] uppercase">
               {t('hp', 'badge_updated').replace('{n}', String(totalArticles))}
@@ -153,15 +153,15 @@ export default async function HomePage() {
             <span className="block text-[clamp(3rem,10vw,8.5rem)] leading-none text-brand-green">{t('hp', 'headline3')}</span>
           </h1>
 
-          <p className="text-white/50 text-base sm:text-lg leading-relaxed max-w-lg mb-10 animate-fade-up delay-200" style={{ opacity: 0 }}>
+          <p className="text-white/75 text-base sm:text-lg leading-relaxed max-w-lg mb-10 animate-fade-up delay-200" style={{ opacity: 0 }}>
             {t('hp', 'subtitle')}
           </p>
 
           <div className="flex flex-wrap items-center gap-4 animate-fade-up delay-300" style={{ opacity: 0 }}>
-            <Link href="/blog" className="group inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black text-sm font-black rounded-full hover:bg-white transition-all hover:gap-3">
+            <Link href="/blog" className="group inline-flex items-center gap-2 px-7 py-3.5 bg-brand-green text-black text-sm font-black rounded-full shadow-[0_8px_32px_rgba(0,255,135,0.25)] transition-all hover:-translate-y-0.5 hover:bg-white hover:gap-3">
               {t('hp', 'cta_today')} <ArrowRight size={15} />
             </Link>
-            <Link href="/modalidades" className="inline-flex items-center gap-2 px-7 py-3.5 border border-white/15 text-white/60 text-sm font-semibold rounded-full hover:border-white/30 hover:text-white transition-all">
+            <Link href="/modalidades" className="inline-flex items-center gap-2 px-7 py-3.5 border border-white/25 bg-white/5 text-white/85 text-sm font-semibold rounded-full backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/10 hover:text-white">
               {t('hp', 'cta_methodologies')}
             </Link>
           </div>
@@ -175,7 +175,7 @@ export default async function HomePage() {
             ].map((s) => (
               <div key={s.label}>
                 <div className="font-display text-brand-green leading-none mb-1" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}>{s.value}</div>
-                <div className="text-[10px] text-white/35 uppercase tracking-[0.15em] font-mono">{s.label}</div>
+                <div className="text-[11px] text-white/55 uppercase tracking-[0.15em] font-mono">{s.label}</div>
               </div>
             ))}
           </div>
@@ -193,13 +193,13 @@ export default async function HomePage() {
           treino, logo a seguir ao hero para reforçar a credibilidade antes
           da newsletter. Vídeo servido diretamente do CDN da Synthesia (o
           mesmo ficheiro usado no og:video da página de partilha). */}
-      <section className="relative py-20 sm:py-28 border-t border-white/5 bg-[#0a0a0a] overflow-hidden">
+      <section className="relative py-14 sm:py-20 border-t border-white/5 bg-[#0a0a0a] overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-brand-green/5 rounded-full blur-[140px] pointer-events-none" />
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10" data-reveal>
             <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'video_label')}</p>
             <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}>{t('hp', 'video_title')}</h2>
-            <p className="text-white/55 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed">{t('hp', 'video_desc')}</p>
+            <p className="text-white/70 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed">{t('hp', 'video_desc')}</p>
           </div>
           <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl" data-reveal style={{ aspectRatio: '16 / 9' }}>
             <video
@@ -218,7 +218,7 @@ export default async function HomePage() {
       {/* NEWSLETTER — movida para logo a seguir ao hero, antes do resto do
           conteúdo, para captar subscritores enquanto a atenção ainda está
           alta (pedido do Pedro: "devia estar logo na 1ª página"). */}
-      <section className="py-20 sm:py-28 border-t border-white/5 bg-[#0a0a0a]">
+      <section className="py-14 sm:py-20 border-t border-white/5 bg-[#0a0a0a]">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <NewsletterSignup variant="hero" />
         </div>
@@ -252,7 +252,7 @@ export default async function HomePage() {
                     <span className="text-[10px] font-mono text-white/50">{article.readTime} min</span>
                   </div>
                   <h3 className="text-sm font-black text-white group-hover:text-brand-green transition-colors leading-snug line-clamp-2">{article.title}</h3>
-                  <p className="text-[12px] text-white/65 leading-relaxed line-clamp-2 flex-1">{article.excerpt}</p>
+                  <p className="text-[13px] text-white/75 leading-relaxed line-clamp-2 flex-1">{article.excerpt}</p>
                   <div className="flex items-center gap-1 text-[10px] font-bold text-white/45 group-hover:text-brand-green transition-colors uppercase tracking-widest mt-1">
                     {t('hp', 'read_article')} <ArrowRight size={10} className="group-hover:translate-x-0.5 transition-transform" />
                   </div>
@@ -297,7 +297,7 @@ export default async function HomePage() {
 
       {/* ÚLTIMOS ARTIGOS */}
       {articles.length > 0 && (
-        <section className="relative py-24 sm:py-32 overflow-hidden"
+        <section className="relative py-16 sm:py-24 overflow-hidden"
           style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center 20%', backgroundAttachment: 'scroll' }}>
           <div className="absolute inset-0 bg-gradient-to-b from-black/98 via-black/93 to-black/98" />
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -306,7 +306,7 @@ export default async function HomePage() {
                 <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-3">{t('hp', 'recent_label')}</p>
                 <h2 className="font-display text-white leading-none" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}>{t('hp', 'recent_section')}</h2>
               </div>
-              <Link href="/blog" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/35 hover:text-brand-green transition-colors uppercase tracking-widest">
+              <Link href="/blog" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/60 hover:text-brand-green transition-colors uppercase tracking-widest">
                 {t('hp', 'see_archive')} <ArrowUpRight size={12} />
               </Link>
             </div>
@@ -343,7 +343,7 @@ export default async function HomePage() {
       <IrunDestaques />
 
       {/* CATEGORIAS */}
-      <section className="relative py-20 border-t border-white/5 overflow-hidden"
+      <section className="relative py-14 border-t border-white/5 overflow-hidden"
         style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1461897104016-0b3b00cc81ee?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
         <div className="absolute inset-0 bg-gradient-to-br from-black/96 via-black/90 to-black/95" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -364,7 +364,7 @@ export default async function HomePage() {
       </section>
 
       {/* MODALIDADES */}
-      <section className="py-24 sm:py-32 bg-[#0a0a0a] border-t border-white/5">
+      <section className="py-16 sm:py-24 bg-[#0a0a0a] border-t border-white/5">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between mb-12" data-reveal>
             <div>
@@ -374,7 +374,7 @@ export default async function HomePage() {
                 <span className="text-white/25">{t('hp', 'methods_sub')}</span>
               </h2>
             </div>
-            <Link href="/metodologias" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/35 hover:text-brand-green transition-colors uppercase tracking-widest">
+            <Link href="/metodologias" className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-white/60 hover:text-brand-green transition-colors uppercase tracking-widest">
               {t('hp', 'see_all_methods')} <ArrowUpRight size={12} />
             </Link>
           </div>
@@ -405,7 +405,7 @@ export default async function HomePage() {
           visualmente, uma cerimónia de formatura académica — não tinha
           nenhuma relação com corrida. Substituída por corredores ao
           pôr do sol, também confirmada visualmente. */}
-      <section className="py-24 sm:py-32 border-t border-white/5">
+      <section className="py-16 sm:py-24 border-t border-white/5">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="relative rounded-3xl overflow-hidden border border-white/5 p-10 sm:p-16 lg:p-20"
             style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=1600&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }}
@@ -418,7 +418,7 @@ export default async function HomePage() {
                 {totalArticles} {t('hp', 'stat_articles').toUpperCase()}.<br />
                 <span className="text-brand-green">{t('hp', 'cta_section_free')}</span>
               </h2>
-              <p className="text-white/40 max-w-md mx-auto mb-10 text-sm leading-relaxed">{t('hp', 'cta_desc')}</p>
+              <p className="text-white/65 max-w-md mx-auto mb-10 text-sm leading-relaxed">{t('hp', 'cta_desc')}</p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link href="/blog" className="inline-flex items-center gap-2 px-9 py-4 bg-brand-green text-black text-sm font-black rounded-full hover:bg-white transition-all hover:gap-3">
                   {t('hp', 'cta_access')} <ArrowRight size={15} />
