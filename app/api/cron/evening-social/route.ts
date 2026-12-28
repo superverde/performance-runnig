@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { getMetaPageToken } from '@/lib/meta-token'
 import { TwitterApi } from 'twitter-api-v2'
 import { getAllArticles, getTodayArticles } from '@/lib/articles'
 import { pickSocialImage } from '@/lib/images'
@@ -168,7 +169,7 @@ async function postToFacebook(
   imageUrl: string,
   titulo: string
 ): Promise<PlatformResult> {
-  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageToken = await getMetaPageToken()
   const pageId = process.env.META_PAGE_ID
   if (!pageToken || !pageId) return { success: false, error: 'Credenciais Meta não configuradas' }
 
@@ -196,7 +197,7 @@ async function postToFacebook(
 }
 
 async function postToInstagram(caption: string, imageUrl: string): Promise<PlatformResult> {
-  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageToken = await getMetaPageToken()
   const igId = process.env.META_IG_ACCOUNT_ID
   if (!pageToken || !igId || igId === 'placeholder') {
     return { success: false, error: 'Credenciais Instagram não configuradas (placeholder)' }
@@ -301,7 +302,7 @@ export async function GET(req: NextRequest) {
     (Date.now() - new Date(new Date().getFullYear(), 0, 0).getTime()) / 86_400_000
   )
   let article = allArticles[(dayOfYear + 1) % allArticles.length]
-  const pageToken = process.env.META_PAGE_ACCESS_TOKEN
+  const pageToken = await getMetaPageToken()
   const pageId = process.env.META_PAGE_ID
   if (pageToken && pageId) {
     for (const hoje of getTodayArticles()) {
