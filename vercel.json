@@ -75,6 +75,22 @@
     {
       "path": "/api/cron/black-friday-social?platform=threads",
       "schedule": "0 13 20-30 11 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=instagram",
+      "schedule": "30 13 28-31 12 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=facebook",
+      "schedule": "45 13 28-31 12 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=instagram",
+      "schedule": "30 13 1-5 1 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=facebook",
+      "schedule": "45 13 1-5 1 *"
     }
   ]
 }
