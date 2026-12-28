@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
-import { ArrowRight, CalendarDays, Calculator, ClipboardCheck, Footprints, Share2, Check } from 'lucide-react'
+import { ArrowRight, CalendarDays, Calculator, ClipboardCheck, Footprints, Users, Share2, Check } from 'lucide-react'
 
 /**
  * Faixa de crescimento na homepage (pedido do Pedro, 2026-12-28):
@@ -30,6 +30,12 @@ const atalhos = [
     titulo: 'Calculadoras gratuitas',
     desc: 'VDOT, zonas de FC, splits e previsão de tempo de prova.',
     Icon: Calculator,
+  },
+  {
+    href: '/clubes',
+    titulo: 'Clubes de corrida',
+    desc: 'Clubes de atletismo e corrida em Portugal, com contactos verificados.',
+    Icon: Users,
   },
   {
     href: '/recursos/checklist-prova',
@@ -84,7 +90,7 @@ export function CrescimentoHome() {
           </button>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {atalhos.map(({ href, titulo, desc, Icon }) => (
             <Link
               key={href}
