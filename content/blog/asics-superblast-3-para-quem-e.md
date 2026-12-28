@@ -1,6 +1,6 @@
 ---
 title: "ASICS Superblast 3: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-28'
 category: "Equipamento"
 excerpt: "A ASICS Superblast 3 tem espuma FF LEAP, 8 mm de drop e não tem placa. Vê para que treinos serve, para quem não é ideal e o que dizem os estudos."
 seoTitle: "ASICS Superblast 3: Para Quem É e Para Que Treinos"

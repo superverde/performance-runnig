@@ -1,6 +1,6 @@
 ---
 title: "VO2max e Longevidade: Porque a Aptidão Aeróbia Prevê Quanto Tempo Vives"
-date: 'PENDENTE'
+date: '2026-12-28'
 category: "Fisiologia"
 excerpt: "Cada MET a mais de aptidão aeróbia associou-se a 13% menos risco de morte numa meta-análise. Vê o que dizem os estudos e como melhorar a tua aptidão."
 seoTitle: "VO2max e Longevidade: Aptidão Aeróbia e Mortalidade"
