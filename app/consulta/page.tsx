@@ -16,7 +16,7 @@ const WELCOME: Message = {
 
 const SUGGESTIONS = [
   'Como melhorar o meu VO2max?',
-  'Plano para primeira maratona',
+  'Como preparar a primeira maratona?',
   'Como evitar lesões no joelho?',
   'Treino de velocidade para 10km',
 ]
