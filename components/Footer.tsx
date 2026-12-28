@@ -5,6 +5,7 @@ import { NewsletterSignup } from '@/components/NewsletterSignup'
 const nav = [
   { href: '/blog', label: 'Arquivo de Artigos' },
   { href: '/metodologias', label: 'Metodologias' },
+  { href: '/clubes', label: 'Clubes de Corrida' },
   { href: '/sobre', label: 'Sobre o Projeto' },
   { href: '/contacto', label: 'Sugerir Tema' },
 ]

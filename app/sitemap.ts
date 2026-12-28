@@ -101,6 +101,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/clubes`,
+      changeFrequency: 'monthly',
+      priority: 0.75,
+    },
+    {
       url: `${SITE_URL}/ferramentas`,
       changeFrequency: 'monthly',
       priority: 0.8,
