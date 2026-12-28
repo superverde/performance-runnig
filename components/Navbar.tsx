@@ -49,6 +49,7 @@ export function Navbar() {
     { href: '/metodologias', key: 'metodologias' },
     { href: '/blog', key: 'arquivo' },
     { href: '/calendario', key: 'calendario' },
+    { href: '/clubes', key: 'clubes' },
     { href: '/equipamento', key: 'equipamento' },
     { href: '/reviews', key: 'testemunhos' },
     { href: '/sobre', key: 'sobre' },
