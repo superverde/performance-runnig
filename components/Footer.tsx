@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
-import { NewsletterSignup } from '@/components/NewsletterSignup'
 
 const nav = [
   { href: '/blog', label: 'Arquivo de Artigos' },
@@ -19,31 +18,22 @@ export function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="relative border-t border-white/10 overflow-hidden bg-black">
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-8">
-        {/* Newsletter */}
-        <div className="mb-16">
-          <NewsletterSignup variant="footer" />
-        </div>
-
+    <footer className="relative border-t border-white/10 overflow-hidden bg-[#06110c]">
+      <div className="relative mx-auto max-w-[1180px] px-5 pt-16 pb-8">
+        {/* Sem newsletter no rodapé: vive uma só vez na homepage, igual à pré-visualização. */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-16">
           {/* Brand */}
           <div className="md:col-span-5">
-            <Link href="/" className="flex items-center gap-2.5 mb-5">
-              <div className="w-7 h-7 rounded-md bg-brand-green flex items-center justify-center">
-                <span className="text-black font-black text-xs">PR</span>
-              </div>
-              <span className="font-black text-sm tracking-tight">
-                PERFORMANCE<span className="text-brand-green">RUNNING</span>
-              </span>
+            <Link href="/" className="mb-5 block">
+              <span className="font-display text-[1.8rem] uppercase leading-none text-white">Performance <span className="text-brand-green">Running</span></span>
             </Link>
-            <p className="text-white/60 text-sm leading-relaxed max-w-xs mb-6">
+            <p className="text-[#b9d4c6] text-sm leading-relaxed max-w-xs mb-6">
               Metodologias científicas de treino para corredores de todos os níveis.
               Corrida de estrada, trail running e atletismo.
             </p>
             <a
               href="mailto:performance.running0224@gmail.com"
-              className="inline-flex items-center gap-1.5 text-xs text-white/50 hover:text-brand-green transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs text-[#9fc4b2] hover:text-brand-green transition-colors"
             >
               performance.running0224@gmail.com
               <ArrowUpRight size={11} />
@@ -56,7 +46,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
-                className="w-8 h-8 flex items-center justify-center rounded-lg border border-white/10 text-white/50 hover:text-white hover:border-white/30 transition-all"
+                className="w-8 h-8 flex items-center justify-center rounded-lg border border-white/10 text-[#9fc4b2] hover:text-white hover:border-white/30 transition-all"
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
@@ -67,7 +57,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="w-8 h-8 flex items-center justify-center rounded-lg border border-white/10 text-white/50 hover:text-white hover:border-white/30 transition-all"
+                className="w-8 h-8 flex items-center justify-center rounded-lg border border-white/10 text-[#9fc4b2] hover:text-white hover:border-white/30 transition-all"
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
@@ -80,13 +70,13 @@ export function Footer() {
 
           {/* Nav */}
           <div className="md:col-span-3">
-            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/40 mb-4">Navegação</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#9fc4b2] mb-4">Navegação</p>
             <ul className="space-y-2.5">
               {nav.map((l) => (
                 <li key={l.href}>
                   <Link
                     href={l.href}
-                    className="text-sm text-white/65 hover:text-white transition-colors"
+                    className="text-sm text-[#dcebe2] hover:text-white transition-colors"
                   >
                     {l.label}
                   </Link>
@@ -97,13 +87,13 @@ export function Footer() {
 
           {/* Modalities */}
           <div className="md:col-span-4">
-            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/40 mb-4">Modalidades</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#9fc4b2] mb-4">Modalidades</p>
             <ul className="grid grid-cols-2 gap-2">
               {modalities.map((m) => (
                 <li key={m}>
                   <Link
                     href="/metodologias"
-                    className="text-sm text-white/65 hover:text-white transition-colors"
+                    className="text-sm text-[#dcebe2] hover:text-white transition-colors"
                   >
                     {m}
                   </Link>
@@ -115,10 +105,10 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-[11px] text-white/40">
+          <p className="text-[11px] text-[#9fc4b2]">
             © {year} Performance Running. Todos os direitos reservados.
           </p>
-          <p className="text-[11px] text-white/30 font-mono">
+          <p className="text-[11px] text-[#9fc4b2] font-mono">
             Next.js · Tailwind CSS · Vercel
           </p>
         </div>

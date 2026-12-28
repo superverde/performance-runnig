@@ -62,32 +62,27 @@ export function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? 'bg-black/85 backdrop-blur-2xl border-b border-white/[0.06] shadow-[0_1px_24px_rgba(0,0,0,0.6)]'
-          : 'bg-black/60 backdrop-blur-md border-b border-white/[0.06]'
+          ? 'bg-[rgba(6,17,12,0.88)] backdrop-blur-[14px] border-b border-[rgba(46,230,168,0.22)]'
+          : 'bg-[rgba(6,17,12,0.88)] backdrop-blur-[14px] border-b border-[rgba(46,230,168,0.22)]'
       }`}
     >
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <nav className="mx-auto max-w-[1180px] px-5">
         <div className="flex h-[60px] items-center justify-between">
 
           {/* Logo */}
-          <Link href="/" className="group flex items-center gap-2.5">
-            <div className="relative w-8 h-8 flex items-center justify-center">
-              <div className="absolute inset-0 bg-brand-green rounded-lg" />
-              <span className="relative font-display text-black text-[15px] leading-none" style={{ fontStyle: 'italic' }}>
-                PR
-              </span>
-            </div>
-            <span className="font-display text-white tracking-tight text-[17px] leading-none" style={{ fontStyle: 'italic' }}>
-              PERFORMANCE<span className="text-brand-green">RUNNING</span>
+          <Link href="/" className="group shrink-0 py-1" aria-label="Performance Running — página inicial">
+            <span className="font-display text-white uppercase text-[1.55rem] leading-none" style={{ fontStyle: 'italic' }}>
+              Performance <span className="text-brand-green">Running</span>
             </span>
+            <span className="block text-[0.62rem] font-semibold tracking-[0.22em] uppercase text-[#9fc4b2]">Corre com ciência</span>
           </Link>
 
           {/* Desktop nav */}
           <div className="hidden md:flex items-center gap-1">
             <Link
               href="/metodologias"
-              className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                pathname === '/metodologias' ? 'text-white' : 'text-white/80 hover:text-white'
+              className={`relative px-3.5 py-2 text-[0.92rem] font-bold rounded-full border border-transparent transition-all ${
+                pathname === '/metodologias' ? 'bg-brand-green text-[#04241a]' : 'text-[#dcebe2] hover:text-white hover:border-white/25'
               }`}
             >
               {t('nav', 'metodologias')}
@@ -97,8 +92,8 @@ export function Navbar() {
             </Link>
             <Link
               href="/blog"
-              className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                pathname === '/blog' ? 'text-white' : 'text-white/80 hover:text-white'
+              className={`relative px-3.5 py-2 text-[0.92rem] font-bold rounded-full border border-transparent transition-all ${
+                pathname === '/blog' ? 'bg-brand-green text-[#04241a]' : 'text-[#dcebe2] hover:text-white hover:border-white/25'
               }`}
             >
               {t('nav', 'arquivo')}
@@ -111,8 +106,8 @@ export function Navbar() {
             <div ref={toolsRef} className="relative">
               <button
                 onClick={() => setToolsOpen(!toolsOpen)}
-                className={`relative flex items-center gap-1.5 px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
-                  isToolsActive ? 'text-white' : 'text-white/80 hover:text-white'
+                className={`relative flex items-center gap-1.5 px-3.5 py-2 text-[0.92rem] font-bold rounded-full border border-transparent transition-all ${
+                  isToolsActive ? 'bg-brand-green text-[#04241a]' : 'text-[#dcebe2] hover:text-white hover:border-white/25'
                 }`}
               >
                 {t('nav', 'ferramentas')}
@@ -124,7 +119,7 @@ export function Navbar() {
               </button>
 
               {toolsOpen && (
-                <div className="absolute left-0 top-full mt-2 bg-black/95 backdrop-blur-xl border border-white/10 rounded-xl overflow-hidden shadow-2xl min-w-[260px]">
+                <div className="absolute left-0 top-full mt-2 bg-[#06110c]/95 backdrop-blur-xl border border-[rgba(46,230,168,0.22)] rounded-2xl overflow-hidden shadow-2xl min-w-[260px]">
                   {TOOLS_SUBLINKS.map((tool) => (
                     <Link
                       key={tool.href}
@@ -150,7 +145,7 @@ export function Navbar() {
               <Link
                 key={l.href}
                 href={l.href}
-                className={`relative px-3 py-2 font-display text-[15px] tracking-[0.08em] uppercase rounded-lg transition-all ${
+                className={`relative px-3.5 py-2 text-[0.92rem] font-bold rounded-full border border-transparent transition-all ${
                   pathname === l.href
                     ? 'text-white'
                     : 'text-white/80 hover:text-white'
@@ -180,7 +175,7 @@ export function Navbar() {
               </button>
 
               {langOpen && (
-                <div className="absolute right-0 top-full mt-2 bg-black/95 backdrop-blur-xl border border-white/10 rounded-xl overflow-hidden shadow-2xl min-w-[130px]">
+                <div className="absolute right-0 top-full mt-2 bg-[#06110c]/95 backdrop-blur-xl border border-[rgba(46,230,168,0.22)] rounded-2xl overflow-hidden shadow-2xl min-w-[130px]">
                   {LOCALES.map((loc) => {
                     const info = LOCALE_LABELS[loc as Locale]
                     return (

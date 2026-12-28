@@ -1,161 +1,57 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowUpRight, Clock, Play } from 'lucide-react'
+import { Play } from 'lucide-react'
 import type { ArticleMeta } from '@/lib/articles'
 import { pickCategoryImage } from '@/lib/images'
-
-/**
- * Cor de destaque por categoria — antes eram 8 cores à parte da marca
- * (índigo, âmbar, laranja, rosa, roxo...), o que dava ao arquivo um ar de
- * painel de gestão de conteúdo genérico em vez de uma marca premium de
- * cor única. Agora só usamos tons dentro da paleta oficial (verde e azul
- * profundo, tailwind.config.ts) mais um único acento quente reservado
- * para "Lesões" (o único caso em que um tom de alerta faz sentido
- * semântico — prevenção/cuidado).
- */
-const categoryAccent: Record<string, string> = {
-  'Treino':        '#00C896', // brand green
-  'Nutrição':      '#00C896', // brand green
-  'Trail Running': '#00A87D', // brand green, tom mais escuro/natureza
-  'Fisiologia':     '#0066FF', // brand blue
-  'Biomecânica':    '#0066FF', // brand blue
-  'VO2max':         '#3D8BFF', // brand blue, tom mais claro
-  'Recuperação':    '#A0A0A0', // cinza neutro da marca
-  'Psicologia':     '#A0A0A0', // cinza neutro da marca
-  'Lesões':         '#F5A623', // único acento quente, reservado para alerta/cuidado
-}
 
 interface Props {
   article: ArticleMeta
   featured?: boolean
 }
 
+/**
+ * Cartão de artigo igual ao da pré-visualização aprovada pelo Pedro
+ * (2026-12-28): cartão branco sobre fundo claro, imagem no topo, chip de
+ * categoria verde-claro, título, resumo e meta no fundo do cartão.
+ */
 export function ArticleCard({ article, featured = false }: Props) {
   const photo = article.coverImage ?? pickCategoryImage(article.category, article.slug, 700)
-  const accent = categoryAccent[article.category] ?? '#00C896'
-
-  if (featured) {
-    return (
-      <Link
-        href={`/blog/${article.slug}`}
-        className="group relative flex flex-col justify-end overflow-hidden rounded-2xl border border-white/5 hover:border-white/20 transition-all card-hover"
-        style={{ minHeight: '420px' }}
-      >
-        {/* Photo */}
-        <Image
-          src={photo}
-          alt={article.title}
-          fill
-          sizes="(max-width: 1024px) 100vw, 60vw"
-          className="photo-card-img object-cover"
-        />
-        {/* Deep gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/10" />
-        {/* Subtle tint from accent */}
-        <div
-          className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500"
-          style={{ background: accent }}
-        />
-
-        {/* Arrow */}
-        <ArrowUpRight
-          size={20}
-          className="absolute top-5 right-5 text-white/0 group-hover:text-white transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-        />
-
-        {/* Category */}
-        <span
-          className="absolute top-5 left-5 text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full backdrop-blur-sm border border-white/20 text-white"
-          style={{ background: `${accent}22` }}
-        >
-          {article.category}
-        </span>
-
-        {/* Vídeo — círculo de play centrado sobre a foto, padrão reconhecível
-            de "esta card tem vídeo" sem colidir com a seta/categoria dos cantos. */}
-        {article.hasVideo && (
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="w-14 h-14 rounded-full bg-black/40 backdrop-blur-sm border border-white/30 flex items-center justify-center group-hover:bg-brand-green/80 group-hover:border-brand-green transition-all duration-300 group-hover:scale-110">
-              <Play size={20} className="text-white ml-0.5" fill="currentColor" />
-            </div>
-          </div>
-        )}
-
-        {/* Content */}
-        <div className="relative p-6 sm:p-8">
-          <h3 className="font-black text-white text-xl sm:text-2xl leading-snug mb-3 group-hover:text-brand-green transition-colors">
-            {article.title}
-          </h3>
-          <p className="text-white/75 text-[15px] leading-relaxed line-clamp-2 mb-4">
-            {article.excerpt}
-          </p>
-          <div className="flex items-center gap-3 text-white/60 text-xs font-mono">
-            <Clock size={11} />
-            <span>{article.readTime} min leitura</span>
-            <span className="text-white/15">·</span>
-            <span>{article.date}</span>
-          </div>
-        </div>
-      </Link>
-    )
-  }
 
   return (
     <Link
       href={`/blog/${article.slug}`}
-      className="group relative flex flex-col justify-end overflow-hidden rounded-2xl border border-white/5 hover:border-white/10 transition-all card-hover aspect-[4/3]"
+      className="group flex h-full w-full flex-col overflow-hidden rounded-[20px] border border-[#dde6df] bg-white text-left transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]"
     >
-      {/* Photo */}
-      <Image
-        src={photo}
-        alt={article.title}
-        fill
-        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-        className="photo-card-img object-cover"
-      />
-      {/* Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent" />
-      {/* Hover tint */}
-      <div
-        className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity duration-500"
-        style={{ background: accent }}
-      />
-
-      {/* Arrow */}
-      <ArrowUpRight
-        size={16}
-        className="absolute top-4 right-4 text-white/0 group-hover:text-white transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-      />
-
-      {/* Category */}
-      <span
-        className="absolute top-4 left-4 text-[9px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full backdrop-blur-sm border border-white/15 text-white/90"
-        style={{ background: `${accent}20` }}
-      >
-        {article.category}
+      <span className={`relative block w-full overflow-hidden ${featured ? 'h-[260px]' : 'h-[190px]'}`}>
+        <Image
+          src={photo}
+          alt={article.title}
+          fill
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          className="photo-card-img object-cover"
+        />
+        {article.hasVideo && (
+          <span className="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <span className="flex h-12 w-12 items-center justify-center rounded-full border border-white/30 bg-black/40 backdrop-blur-sm transition-all group-hover:scale-110 group-hover:bg-brand-green/80">
+              <Play size={18} className="ml-0.5 text-white" fill="currentColor" />
+            </span>
+          </span>
+        )}
       </span>
-
-      {/* Vídeo — círculo de play centrado, versão pequena */}
-      {article.hasVideo && (
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div className="w-10 h-10 rounded-full bg-black/40 backdrop-blur-sm border border-white/30 flex items-center justify-center group-hover:bg-brand-green/80 group-hover:border-brand-green transition-all duration-300 group-hover:scale-110">
-            <Play size={14} className="text-white ml-0.5" fill="currentColor" />
-          </div>
-        </div>
-      )}
-
-      {/* Content */}
-      <div className="relative p-4 sm:p-5">
-        <h3 className="font-black text-white text-[15px] leading-snug mb-2 group-hover:text-brand-green transition-colors line-clamp-2">
+      <span className="flex flex-1 flex-col gap-2.5 p-5">
+        <span className="self-start rounded-full bg-[#e2f7ee] px-2.5 py-1 text-[0.72rem] font-extrabold uppercase tracking-[0.1em] text-[#0a7a55]">
+          {article.category}
+        </span>
+        <span className="text-[1.55rem] font-bold leading-[1.25] tracking-[-0.01em] text-[#14201a] group-hover:text-[#0a7a55] transition-colors">
           {article.title}
-        </h3>
-        <div className="flex items-center gap-2 text-white/60 text-[11px] font-mono">
-          <Clock size={10} />
-          <span>{article.readTime} min</span>
-          <span className="text-white/15">·</span>
-          <span>{article.date}</span>
-        </div>
-      </div>
+        </span>
+        <span className="line-clamp-3 text-[0.95rem] leading-[1.55] text-[#4c5d54]">
+          {article.excerpt}
+        </span>
+        <span className="mt-auto pt-1 text-[0.85rem] font-semibold text-[#71837a]">
+          {article.readTime} min de leitura · {article.date} · Ler artigo →
+        </span>
+      </span>
     </Link>
   )
 }

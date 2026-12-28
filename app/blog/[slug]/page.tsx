@@ -307,7 +307,7 @@ export default async function BlogSlugPage({ params }: Props) {
   } : null
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       {faqSchema && (
@@ -322,7 +322,7 @@ export default async function BlogSlugPage({ params }: Props) {
       ) : null}
 
       {/* ── Hero banner ── */}
-      <div className={`relative ${params.slug === BLACK_FRIDAY.artigoSlug ? 'pt-10' : 'pt-24'} pb-14 overflow-hidden`}>
+      <div className={`relative overflow-hidden bg-[#06110c] text-white ${params.slug === BLACK_FRIDAY.artigoSlug ? 'pt-10' : 'pt-[124px]'}`}>
         <Image
           src={heroImgSrc}
           alt=""
@@ -331,28 +331,28 @@ export default async function BlogSlugPage({ params }: Props) {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/80 to-black" />
-        <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(90deg, rgba(6,17,12,.94) 0%, rgba(6,17,12,.78) 55%, rgba(6,17,12,.45) 100%)' }} />
+        <div className="relative mx-auto max-w-[1180px] px-5">
           {/* Breadcrumbs */}
-          <nav aria-label="breadcrumb" className="flex items-center gap-1.5 text-[11px] text-white/30 font-mono uppercase tracking-widest mb-8 flex-wrap">
+          <nav aria-label="breadcrumb" className="mb-8 flex flex-wrap items-center gap-1.5 text-sm font-bold text-brand-green">
             <Link href="/" className="hover:text-brand-green transition-colors">Início</Link>
             <span>/</span>
             <Link href="/blog" className="hover:text-brand-green transition-colors">Arquivo</Link>
             <span>/</span>
             <Link href={`/blog/${categorySlug}`} className="hover:text-brand-green transition-colors">{article.category}</Link>
             <span>/</span>
-            <span className="text-white/20 truncate max-w-[200px]">{article.title}</span>
+            <span className="max-w-[260px] truncate text-[#9fc4b2]">{article.title}</span>
           </nav>
           <div className="mb-4">
-            <span className="inline-block px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-brand-green border border-brand-green/25 bg-brand-green/10">
+            <span className="text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-brand-green">
               {article.category}
             </span>
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-5 text-white">
+          <h1 className="font-display mb-[18px] mt-3.5 max-w-[20ch] leading-[0.95] text-white" style={{ fontSize: 'clamp(2.6rem, 6vw, 4.6rem)' }}>
             {article.title}
           </h1>
-          <p className="text-white/55 text-base leading-relaxed mb-7 max-w-2xl">{article.excerpt}</p>
-          <div className="flex flex-wrap items-center gap-4 text-[11px] text-white/35 font-mono">
+          <p className="max-w-[62ch] text-[1.08rem] leading-[1.65] text-[#cfe3d8]">{article.excerpt}</p>
+          <div className="flex flex-wrap items-center gap-3.5 pb-9 pt-5 text-[0.92rem] font-semibold text-[#b9d4c6]">
             <Link href="/sobre/autor" className="flex items-center gap-1.5 hover:text-brand-green transition-colors">
               <User size={11} />Pedro Nunes
             </Link>
@@ -362,7 +362,7 @@ export default async function BlogSlugPage({ params }: Props) {
             <span className="flex items-center gap-1.5"><Tag size={11} />{article.category}</span>
             <ViewCounter slug={params.slug} />
           </div>
-          <div className="mt-6">
+          <div className="pb-9">
             <PartilharArtigo titulo={article.title} url={canonicalUrl} />
           </div>
         </div>
@@ -372,7 +372,7 @@ export default async function BlogSlugPage({ params }: Props) {
       {params.slug === BLACK_FRIDAY.artigoSlug ? <BlackFridayDestaque variante="artigo" /> : null}
 
       {/* ── Article content ── */}
-      <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-14">
+      <article className="mx-auto max-w-[800px] px-5 pb-[72px] pt-14">
         <ArticleContent
           slug={params.slug}
           originalContent={article.content}
@@ -385,49 +385,49 @@ export default async function BlogSlugPage({ params }: Props) {
           }
         />
         <div className="mt-14">
-          <p className="text-sm text-white/70 font-bold mb-3">Conheces alguém a quem isto dava jeito?</p>
+          <p className="mb-3 font-bold text-[#14201a]">Conheces alguém a quem isto dava jeito?</p>
           <PartilharArtigo titulo={article.title} url={canonicalUrl} />
         </div>
-        <div className="mt-10 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm text-white/40 hover:text-brand-green transition-colors font-medium">
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#dde6df] pt-8 sm:flex-row sm:items-center">
+          <Link href="/blog" className="inline-flex items-center gap-1.5 rounded-full border border-[#dde6df] bg-white px-[26px] py-[15px] font-extrabold text-[#14201a] transition-colors hover:border-[#0a7a55] hover:text-[#0a7a55]">
             <ArrowLeft size={13} /> Ver todos os artigos
           </Link>
-          <Link href={`/blog/${categorySlug}`} className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-green text-black font-black rounded-full hover:bg-white transition-all text-sm">
+          <Link href={`/blog/${categorySlug}`} className="inline-flex items-center gap-2 rounded-full bg-[#06110c] px-[26px] py-[15px] font-extrabold text-white transition-all hover:bg-[#0b1d15]">
             Mais sobre {article.category} →
           </Link>
         </div>
 
         {/* ── Links internos SEO ── */}
-        <div className="mt-10 p-5 rounded-xl border border-white/6 bg-white/[0.015]">
-          <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-white/20 mb-3">Explorar mais</p>
+        <div className="mt-10 rounded-[20px] border border-[#dde6df] bg-white p-6">
+          <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Explorar mais</p>
           <div className="flex flex-wrap gap-2">
             <Link href={`/blog/${categorySlug}`}
-              className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/40 hover:border-brand-green/40 hover:text-brand-green transition-all">
+              className="rounded-full border border-[#dde6df] bg-white px-[18px] py-[11px] font-bold text-[#14201a] transition-all hover:border-[#0a7a55] hover:text-[#0a7a55]">
               Arquivo · {article.category}
             </Link>
             <Link href="/metodologias"
-              className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/40 hover:border-brand-green/40 hover:text-brand-green transition-all">
+              className="rounded-full border border-[#dde6df] bg-white px-[18px] py-[11px] font-bold text-[#14201a] transition-all hover:border-[#0a7a55] hover:text-[#0a7a55]">
               Metodologias de Treino
             </Link>
             <Link href="/consulta"
-              className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/40 hover:border-brand-green/40 hover:text-brand-green transition-all">
+              className="rounded-full border border-[#dde6df] bg-white px-[18px] py-[11px] font-bold text-[#14201a] transition-all hover:border-[#0a7a55] hover:text-[#0a7a55]">
               Consulta Gratuita com IA
             </Link>
             <Link href="/blog"
-              className="text-xs px-3 py-1.5 rounded-full border border-white/10 text-white/40 hover:border-brand-green/40 hover:text-brand-green transition-all">
+              className="rounded-full border border-[#dde6df] bg-white px-[18px] py-[11px] font-bold text-[#14201a] transition-all hover:border-[#0a7a55] hover:text-[#0a7a55]">
               Todos os Artigos
             </Link>
           </div>
         </div>
         {/* ── FAQ ── */}
         {article.faqs && article.faqs.length > 0 && (
-          <section className="mt-14 pt-8 border-t border-white/5">
-            <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-6">Perguntas Frequentes</p>
+          <section className="mt-14 border-t border-[#dde6df] pt-8">
+            <p className="mb-6 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Perguntas Frequentes</p>
             <div className="space-y-4">
               {article.faqs.map((f) => (
-                <div key={f.q} className="p-6 rounded-xl border border-white/8 bg-white/[0.015]">
-                  <h3 className="text-white font-bold text-sm mb-3">{f.q}</h3>
-                  <p className="text-white/50 text-sm leading-relaxed">{f.a}</p>
+                <div key={f.q} className="rounded-[20px] border border-[#dde6df] bg-white p-6">
+                  <h3 className="mb-3 font-bold text-[#14201a]">{f.q}</h3>
+                  <p className="leading-[1.65] text-[#4c5d54]">{f.a}</p>
                 </div>
               ))}
             </div>
@@ -438,40 +438,40 @@ export default async function BlogSlugPage({ params }: Props) {
       </article>
 
       {/* ── Newsletter ── */}
-      <section className="border-t border-white/5 bg-[#0a0a0a]">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
+      <section className="bg-[#f6f8f5]">
+        <div className="mx-auto max-w-[800px] px-5 py-12">
           <NewsletterSignup variant="inline" />
         </div>
       </section>
 
       {/* ── Artigos relacionados ── */}
       {related.length > 0 && (
-        <section className="border-t border-white/5 bg-[#080808]">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-14">
+        <section className="bg-[#f6f8f5]">
+          <div className="mx-auto max-w-[1180px] px-5 py-[72px]">
             <div className="flex items-center justify-between mb-8">
               <div>
-                <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.25em] uppercase mb-1">Continua a ler</p>
-                <h2 className="font-display text-white text-3xl leading-none">ARTIGOS RELACIONADOS</h2>
+                <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Continua a ler</p>
+                <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Artigos relacionados</h2>
               </div>
               <Link
                 href={`/blog/${article.category.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '-')}`}
-                className="hidden sm:inline-flex items-center gap-1 text-[10px] font-bold text-white/30 hover:text-brand-green transition-colors uppercase tracking-widest"
+                className="hidden items-center gap-1 font-bold text-[#0a7a55] transition-colors hover:text-[#14201a] sm:inline-flex"
               >
                 Ver todos <ArrowRight size={10} />
               </Link>
             </div>
-            <div className="space-y-4">
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((rel) => (
                 <Link key={rel.slug} href={`/blog/${rel.slug}`}
-                  className="group flex items-start gap-4 p-4 rounded-xl border border-white/5 hover:border-brand-green/20 bg-white/[0.01] hover:bg-brand-green/[0.03] transition-all"
+                  className="group flex h-full items-start gap-4 rounded-[20px] border border-[#dde6df] bg-white p-5 transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]"
                 >
                   <div className="flex-1 min-w-0">
-                    <span className="text-[9px] font-mono font-bold text-brand-green/60 uppercase tracking-wider block mb-1">
+                    <span className="mb-2 inline-block rounded-full bg-[#e2f7ee] px-2.5 py-1 text-[0.72rem] font-extrabold uppercase tracking-[0.1em] text-[#0a7a55]">
                       {rel.category} · {rel.readTime} min
                     </span>
-                    <h3 className="text-sm font-bold text-white/75 group-hover:text-white transition-colors leading-snug line-clamp-2">{rel.title}</h3>
+                    <h3 className="line-clamp-3 text-[1.55rem] font-bold leading-[1.25] text-[#14201a] transition-colors group-hover:text-[#0a7a55]">{rel.title}</h3>
                   </div>
-                  <ArrowRight size={14} className="text-white/20 group-hover:text-brand-green transition-colors shrink-0 mt-1" />
+                  <ArrowRight size={16} className="mt-1 shrink-0 text-[#71837a] transition-colors group-hover:text-[#0a7a55]" />
                 </Link>
               ))}
             </div>

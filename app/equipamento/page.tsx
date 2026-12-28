@@ -115,7 +115,7 @@ function ProductImage({
 function PriceTag({
   preco,
   verified,
-  className = 'text-brand-green font-bold text-sm whitespace-nowrap',
+  className = 'text-[1.45rem] font-extrabold text-[#14201a] whitespace-nowrap',
   wrapperClassName = '',
 }: {
   preco: string
@@ -127,7 +127,7 @@ function PriceTag({
     <span className={`flex flex-col items-end shrink-0 ${wrapperClassName}`}>
       <span className={className}>{preco}</span>
       {!verified && (
-        <span className="text-[9px] uppercase tracking-widest text-white/50 font-bold mt-0.5 whitespace-nowrap">
+        <span className="text-[0.75rem] font-semibold text-[#71837a] mt-0.5 whitespace-nowrap">
           Preço a confirmar
         </span>
       )}
@@ -206,44 +206,42 @@ export default async function EquipamentoPage() {
   }
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-[#f6f8f5] text-[#14201a]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       {/* ── Hero ── */}
       <div
-        className="relative pt-28 pb-16 overflow-hidden"
+        className="relative overflow-hidden bg-[#06110c] pb-16 pt-[124px] text-white"
         style={{
           backgroundImage: 'url(https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1920&q=80)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/85 to-black" />
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand-green mb-4 font-mono">
-            Reviews Honestas
-          </p>
-          <h1 className="font-display text-white leading-none mb-4" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}>
-            EQUIPAMENTO
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(90deg, rgba(6,17,12,.94) 0%, rgba(6,17,12,.72) 52%, rgba(6,17,12,.18) 100%)' }} />
+        <div className="relative mx-auto max-w-[1180px] px-5">
+          <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-brand-green">Equipamento · Reviews honestas</p>
+          <h1 className="font-display mb-4 leading-[0.95] text-white" style={{ fontSize: 'clamp(2.8rem, 7vw, 5rem)' }}>
+            Testado a correr.<br /><span className="text-brand-green">Não a ler folhetos.</span>
           </h1>
-          <p className="text-white/70 max-w-xl text-[15px] leading-relaxed">
+          <p className="max-w-[58ch] text-[1.08rem] leading-[1.65] text-[#cfe3d8]">
             Selecionamos e analisamos o equipamento mais relevante para corredores portugueses.
             Sem patrocínios que influenciem as notas. Links de afiliado ajudam a manter o site gratuito.
           </p>
           <Link
             href="/equipamento/melhores-sapatilhas"
-            className="inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-full bg-brand-green text-black text-xs font-black uppercase tracking-widest hover:opacity-90 transition-opacity"
+            className="mt-7 inline-flex items-center gap-2 rounded-full bg-brand-green px-[26px] py-[15px] font-extrabold text-[#04241a] shadow-[0_10px_34px_rgba(46,230,168,0.35)] transition-colors hover:bg-[#5ff0bc]"
           >
             Guia: melhores sapatilhas de corrida 2027 <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
         </div>
       </div>
 
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+      <div className="mx-auto max-w-[1180px] space-y-20 px-5 py-[72px]">
 
         {/* ── Novidade do Dia ── */}
-        <section className="relative rounded-3xl overflow-hidden border border-white/10 bg-white/[0.02]">
+        <section className="relative rounded-3xl overflow-hidden border border-[#dde6df] bg-white">
           <div
             className="absolute inset-0 pointer-events-none opacity-70"
             style={{ background: `radial-gradient(80% 60% at 85% 30%, ${novidade.badgeColor}20, transparent 65%)` }}
@@ -268,14 +266,14 @@ export default async function EquipamentoPage() {
                   <Sparkles size={11} /> Novidade do Dia
                 </span>
                 {novidade.novidade && (
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-white/50 border border-white/15 px-2.5 py-1 rounded-full">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#4c5d54] border border-[#dde6df] px-2.5 py-1 rounded-full">
                     {novidade.novidade}
                   </span>
                 )}
               </div>
 
               <h2
-                className="font-display text-white leading-[0.95] mb-4"
+                className="font-display mb-4 leading-[0.95] text-[#14201a]"
                 style={{ fontSize: 'clamp(2.1rem, 5vw, 3.4rem)' }}
               >
                 {novidade.name}
@@ -283,12 +281,12 @@ export default async function EquipamentoPage() {
 
               <div className="flex items-center gap-3 mb-4">
                 <Stars n={novidade.rating} />
-                <span className="text-white/40 text-xs">{novidade.rating}/5</span>
-                <span className="text-white/20">•</span>
-                <span className="text-[11px] text-white/40 font-mono uppercase tracking-wider">{novidade.categoria}</span>
+                <span className="text-[#71837a] text-xs">{novidade.rating}/5</span>
+                <span className="text-[#71837a]">•</span>
+                <span className="text-[11px] text-[#71837a] font-mono uppercase tracking-wider">{novidade.categoria}</span>
               </div>
 
-              <p className="text-white/55 text-sm sm:text-base leading-relaxed mb-7 max-w-md">
+              <p className="text-[#4c5d54] text-sm sm:text-base leading-relaxed mb-7 max-w-md">
                 {novidade.desc}
               </p>
 
@@ -297,12 +295,12 @@ export default async function EquipamentoPage() {
                   href={trackedLink(novidade.name, linkCompra(novidade).url)}
                   target="_blank"
                   rel={linkCompra(novidade).rel}
-                  className="group/cta inline-flex items-center gap-2.5 text-sm font-black uppercase tracking-wider text-black bg-brand-green px-6 py-3.5 rounded-xl hover:bg-white transition-colors"
+                  className="group/cta inline-flex items-center gap-2.5 font-extrabold text-[#04241a] bg-brand-green px-[26px] py-[15px] rounded-full hover:bg-[#5ff0bc] transition-colors"
                 >
                   Ver em {linkCompra(novidade).loja}
                   <ArrowUpRight size={16} className="transition-transform group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5" />
                 </a>
-                <PriceTag preco={novidade.preco} verified={novidade.precoVerificado} className="text-brand-green font-black text-xl" />
+                <PriceTag preco={novidade.preco} verified={novidade.precoVerificado} className="text-[1.45rem] font-extrabold text-[#14201a] whitespace-nowrap" />
               </div>
             </div>
           </div>
@@ -311,15 +309,15 @@ export default async function EquipamentoPage() {
         {/* ── Sapatos ── */}
         <section id="sapatos">
           <div className="mb-8">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">01</p>
-            <h2 className="text-3xl font-black tracking-tight">Sapatos de Corrida</h2>
-            <p className="text-white/65 text-sm mt-1">Para estrada, pista e trilho. Avaliação independente.</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 01</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Sapatos de Corrida</h2>
+            <p className="text-[#4c5d54] text-sm mt-1">Para estrada, pista e trilho. Avaliação independente.</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {sapatos_r.map((s) => (
               <article
                 key={s.name}
-                className="group border border-white/6 rounded-2xl overflow-hidden bg-white/[0.01] hover:border-white/15 transition-all"
+                className="group border border-[#dde6df] rounded-[20px] overflow-hidden bg-white hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)] transition-all"
               >
                 <div className="relative h-44 overflow-hidden">
                   <ProductImage src={s.img} alt={s.name} icon={Footprints} />
@@ -333,7 +331,7 @@ export default async function EquipamentoPage() {
                     </span>
                   </div>
                   <div className="absolute bottom-3 left-3">
-                    <span className="text-[10px] text-white/50 font-mono uppercase tracking-wider border border-white/20 px-2 py-0.5 rounded">
+                    <span className="text-[10px] text-[#4c5d54] font-mono uppercase tracking-wider border border-[#dde6df] px-2 py-0.5 rounded">
                       {s.categoria}
                     </span>
                   </div>
@@ -346,15 +344,15 @@ export default async function EquipamentoPage() {
                   </div>
                   <div className="flex items-center gap-2 mb-3">
                     <Stars n={s.rating} />
-                    <span className="text-[11px] text-white/30">{s.rating}/5</span>
+                    <span className="text-[11px] text-[#71837a]">{s.rating}/5</span>
                   </div>
-                  <p className="text-white/50 text-sm leading-relaxed mb-4">{s.desc}</p>
+                  <p className="text-[#4c5d54] text-sm leading-relaxed mb-4">{s.desc}</p>
                   <div className="grid grid-cols-2 gap-3 mb-4">
                     <div>
                       <p className="text-[9px] uppercase tracking-widest text-brand-green font-bold mb-1.5">Pontos fortes</p>
                       <ul className="space-y-1">
                         {s.pros.map((p) => (
-                          <li key={p} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={p} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-brand-green mt-px">+</span>{p}
                           </li>
                         ))}
@@ -364,7 +362,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-red-400/60 font-bold mb-1.5">Limitações</p>
                       <ul className="space-y-1">
                         {s.contras.map((c) => (
-                          <li key={c} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={c} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-red-400/60 mt-px">−</span>{c}
                           </li>
                         ))}
@@ -375,7 +373,7 @@ export default async function EquipamentoPage() {
                     href={trackedLink(s.name, linkCompra(s).url)}
                     target="_blank"
                     rel={linkCompra(s).rel}
-                    className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2 rounded-lg hover:bg-white transition-colors"
+                    className="inline-flex items-center gap-1.5 font-extrabold text-[#04241a] bg-brand-green px-[26px] py-[15px] rounded-full hover:bg-[#5ff0bc] transition-colors"
                   >
                     Ver na {linkCompra(s).loja} <ArrowUpRight size={12} />
                   </a>
@@ -388,15 +386,15 @@ export default async function EquipamentoPage() {
         {/* ── Relógios GPS ── */}
         <section id="relogios">
           <div className="mb-8">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">02</p>
-            <h2 className="text-3xl font-black tracking-tight">Relógios GPS</h2>
-            <p className="text-white/65 text-sm mt-1">A ferramenta mais importante de um corredor sério.</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 02</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Relógios GPS</h2>
+            <p className="text-[#4c5d54] text-sm mt-1">A ferramenta mais importante de um corredor sério.</p>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {relogios_r.map((r) => (
               <article
                 key={r.name}
-                className="group border border-white/6 rounded-2xl overflow-hidden bg-white/[0.01] hover:border-white/15 transition-all"
+                className="group border border-[#dde6df] rounded-[20px] overflow-hidden bg-white hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)] transition-all"
               >
                 <div className="relative h-44 overflow-hidden">
                   <ProductImage src={r.img} alt={r.name} icon={Watch} />
@@ -417,15 +415,15 @@ export default async function EquipamentoPage() {
                   </div>
                   <div className="flex items-center gap-2 mb-3">
                     <Stars n={r.rating} />
-                    <span className="text-[11px] text-white/30">{r.rating}/5</span>
+                    <span className="text-[11px] text-[#71837a]">{r.rating}/5</span>
                   </div>
-                  <p className="text-white/50 text-sm leading-relaxed mb-3">{r.desc}</p>
+                  <p className="text-[#4c5d54] text-sm leading-relaxed mb-3">{r.desc}</p>
                   <div className="grid grid-cols-2 gap-3 mb-4">
                     <div>
                       <p className="text-[9px] uppercase tracking-widest text-brand-green font-bold mb-1.5">Pontos fortes</p>
                       <ul className="space-y-1">
                         {r.pros.map((p) => (
-                          <li key={p} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={p} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-brand-green mt-px">+</span>{p}
                           </li>
                         ))}
@@ -435,7 +433,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-red-400/60 font-bold mb-1.5">Limitações</p>
                       <ul className="space-y-1">
                         {r.contras.map((c) => (
-                          <li key={c} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={c} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-red-400/60 mt-px">−</span>{c}
                           </li>
                         ))}
@@ -446,7 +444,7 @@ export default async function EquipamentoPage() {
                     href={trackedLink(r.name, linkCompra(r).url)}
                     target="_blank"
                     rel={linkCompra(r).rel}
-                    className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2 rounded-lg hover:bg-white transition-colors"
+                    className="inline-flex items-center gap-1.5 font-extrabold text-[#04241a] bg-brand-green px-[26px] py-[15px] rounded-full hover:bg-[#5ff0bc] transition-colors"
                   >
                     Ver na {linkCompra(r).loja} <ArrowUpRight size={12} />
                   </a>
@@ -457,11 +455,11 @@ export default async function EquipamentoPage() {
         </section>
 
         {/* ── Monitores FC ── */}
-        <section className="border-t border-white/5 pt-16">
+        <section className="border-t border-[#dde6df] pt-16">
           <div className="mb-10">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">03</p>
-            <h2 className="text-3xl font-black tracking-tight">Bracelets e Sensores de Frequência Cardíaca</h2>
-            <p className="text-white/50 text-sm mt-2 max-w-2xl">
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 03</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Bracelets e Sensores de Frequência Cardíaca</h2>
+            <p className="text-[#4c5d54] text-sm mt-2 max-w-2xl">
               Treinar por zonas de FC exige precisão. Os sensores de pulso dos relógios GPS têm erros de ±5-10% em intensidades elevadas — os monitores dedicados são a solução usada em laboratórios de fisiologia.
             </p>
           </div>
@@ -469,7 +467,7 @@ export default async function EquipamentoPage() {
             {sensoresFc_r.map((s) => (
               <article
                 key={s.name}
-                className="group border border-white/6 rounded-2xl overflow-hidden bg-white/[0.01] hover:border-white/15 transition-all flex flex-col"
+                className="group border border-[#dde6df] rounded-[20px] overflow-hidden bg-white hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)] transition-all flex flex-col"
               >
                 <div className="relative h-48 overflow-hidden">
                   <ProductImage src={s.img} alt={s.name} icon={HeartPulse} />
@@ -481,7 +479,7 @@ export default async function EquipamentoPage() {
                     >
                       {s.badge}
                     </span>
-                    <span className="text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider bg-white/10 text-white/70 border border-white/10">
+                    <span className="text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider bg-[#e2f7ee] text-[#0a7a55] border border-[#dde6df]">
                       {s.tipo}
                     </span>
                   </div>
@@ -492,14 +490,14 @@ export default async function EquipamentoPage() {
                 <div className="p-5 flex flex-col flex-1">
                   <div className="flex items-start justify-between mb-2">
                     <h3 className="min-w-0 break-words font-black text-lg tracking-tight">{s.name}</h3>
-                    <PriceTag preco={s.preco} verified={s.precoVerificado} className="text-brand-green font-black text-sm" wrapperClassName="ml-2" />
+                    <PriceTag preco={s.preco} verified={s.precoVerificado} className="text-[1.45rem] font-extrabold text-[#14201a] whitespace-nowrap" wrapperClassName="ml-2" />
                   </div>
-                  <p className="text-white/50 text-xs leading-relaxed mb-4">{s.desc}</p>
+                  <p className="text-[#4c5d54] text-xs leading-relaxed mb-4">{s.desc}</p>
 
                   {/* Porque escolher */}
                   <div className="bg-brand-green/5 border border-brand-green/15 rounded-lg p-3 mb-4">
                     <p className="text-[9px] uppercase tracking-widest text-brand-green font-bold mb-1">Porque escolher</p>
-                    <p className="text-[11px] text-white/60 leading-relaxed">{s.porque}</p>
+                    <p className="text-[11px] text-[#4c5d54] leading-relaxed">{s.porque}</p>
                   </div>
 
                   <div className="grid grid-cols-2 gap-3 mb-4">
@@ -507,7 +505,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-brand-green/70 font-bold mb-1.5">Pontos fortes</p>
                       <ul className="space-y-1">
                         {s.pros.map((p) => (
-                          <li key={p} className="text-[11px] text-white/50 flex items-start gap-1.5">
+                          <li key={p} className="text-[11px] text-[#4c5d54] flex items-start gap-1.5">
                             <span className="text-brand-green mt-px">+</span>{p}
                           </li>
                         ))}
@@ -517,7 +515,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-red-400/60 font-bold mb-1.5">Limitações</p>
                       <ul className="space-y-1">
                         {s.contras.map((c) => (
-                          <li key={c} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={c} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-red-400/60 mt-px">−</span>{c}
                           </li>
                         ))}
@@ -529,7 +527,7 @@ export default async function EquipamentoPage() {
                     href={trackedLink(s.name, linkCompra(s).url)}
                     target="_blank"
                     rel={linkCompra(s).rel}
-                    className="mt-auto inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2.5 rounded-lg hover:bg-white transition-colors justify-center"
+                    className="mt-auto inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2.5 rounded-lg hover:bg-[#5ff0bc] transition-colors justify-center"
                   >
                     Ver na {linkCompra(s).loja} <ArrowUpRight size={12} />
                   </a>
@@ -540,11 +538,11 @@ export default async function EquipamentoPage() {
         </section>
 
         {/* ── Nutrição ── */}
-        <section id="nutricao" className="border-t border-white/5 pt-16">
+        <section id="nutricao" className="border-t border-[#dde6df] pt-16">
           <div className="mb-10">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">04</p>
-            <h2 className="text-3xl font-black tracking-tight">Nutrição para Corredores</h2>
-            <p className="text-white/50 text-sm mt-2 max-w-2xl">
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 04</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Nutrição para Corredores</h2>
+            <p className="text-[#4c5d54] text-sm mt-2 max-w-2xl">
               A nutrição é o fator mais negligenciado no treino de corrida. Gels, isotónicos e proteína de recuperação fazem a diferença entre bater um recorde pessoal e morrer ao km 30 de maratona.
             </p>
           </div>
@@ -552,7 +550,7 @@ export default async function EquipamentoPage() {
             {nutricao_r.map((n) => (
               <article
                 key={n.name}
-                className="group border border-white/6 rounded-2xl overflow-hidden bg-white/[0.01] hover:border-white/15 transition-all flex flex-col"
+                className="group border border-[#dde6df] rounded-[20px] overflow-hidden bg-white hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)] transition-all flex flex-col"
               >
                 <div className="relative h-40 overflow-hidden">
                   <ProductImage src={n.img} alt={n.name} icon={Zap} />
@@ -564,7 +562,7 @@ export default async function EquipamentoPage() {
                     >
                       {n.badge}
                     </span>
-                    <span className="text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider bg-white/10 text-white/70 border border-white/10">
+                    <span className="text-[9px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider bg-[#e2f7ee] text-[#0a7a55] border border-[#dde6df]">
                       {n.tipo}
                     </span>
                   </div>
@@ -575,14 +573,14 @@ export default async function EquipamentoPage() {
                 <div className="p-5 flex flex-col flex-1">
                   <div className="flex items-start justify-between mb-2">
                     <h3 className="font-black text-base tracking-tight">{n.name}</h3>
-                    <PriceTag preco={n.preco} verified={n.precoVerificado} className="text-brand-green font-black text-sm" wrapperClassName="ml-2" />
+                    <PriceTag preco={n.preco} verified={n.precoVerificado} className="text-[1.45rem] font-extrabold text-[#14201a] whitespace-nowrap" wrapperClassName="ml-2" />
                   </div>
-                  <p className="text-white/50 text-xs leading-relaxed mb-4">{n.desc}</p>
+                  <p className="text-[#4c5d54] text-xs leading-relaxed mb-4">{n.desc}</p>
 
                   {/* Porque escolher */}
                   <div className="bg-brand-green/5 border border-brand-green/15 rounded-lg p-3 mb-4">
                     <p className="text-[9px] uppercase tracking-widest text-brand-green font-bold mb-1">Porque usar</p>
-                    <p className="text-[11px] text-white/60 leading-relaxed">{n.porque}</p>
+                    <p className="text-[11px] text-[#4c5d54] leading-relaxed">{n.porque}</p>
                   </div>
 
                   <div className="grid grid-cols-2 gap-3 mb-4">
@@ -590,7 +588,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-brand-green/70 font-bold mb-1.5">Pontos fortes</p>
                       <ul className="space-y-1">
                         {n.pros.map((p) => (
-                          <li key={p} className="text-[11px] text-white/50 flex items-start gap-1.5">
+                          <li key={p} className="text-[11px] text-[#4c5d54] flex items-start gap-1.5">
                             <span className="text-brand-green mt-px">+</span>{p}
                           </li>
                         ))}
@@ -600,7 +598,7 @@ export default async function EquipamentoPage() {
                       <p className="text-[9px] uppercase tracking-widest text-red-400/60 font-bold mb-1.5">Limitações</p>
                       <ul className="space-y-1">
                         {n.contras.map((c) => (
-                          <li key={c} className="text-[11px] text-white/40 flex items-start gap-1.5">
+                          <li key={c} className="text-[11px] text-[#71837a] flex items-start gap-1.5">
                             <span className="text-red-400/60 mt-px">−</span>{c}
                           </li>
                         ))}
@@ -612,7 +610,7 @@ export default async function EquipamentoPage() {
                     href={trackedLink(n.name, linkCompra(n).url)}
                     target="_blank"
                     rel={linkCompra(n).rel}
-                    className="mt-auto inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2.5 rounded-lg hover:bg-white transition-colors justify-center"
+                    className="mt-auto inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-black bg-brand-green px-4 py-2.5 rounded-lg hover:bg-[#5ff0bc] transition-colors justify-center"
                   >
                     Ver na {linkCompra(n).loja} <ArrowUpRight size={12} />
                   </a>
@@ -625,15 +623,15 @@ export default async function EquipamentoPage() {
         {/* ── Acessórios ── */}
         <section id="acessorios">
           <div className="mb-8">
-            <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-brand-green font-mono mb-1">05</p>
-            <h2 className="text-3xl font-black tracking-tight">Acessórios Essenciais</h2>
-            <p className="text-white/65 text-sm mt-1">O equipamento complementar que faz diferença.</p>
+            <p className="mb-3.5 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">As nossas reviews · 05</p>
+            <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>Acessórios Essenciais</h2>
+            <p className="text-[#4c5d54] text-sm mt-1">O equipamento complementar que faz diferença.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {acessorios_r.map((a) => (
               <article
                 key={a.name}
-                className="group border border-white/6 rounded-xl overflow-hidden bg-white/[0.01] hover:border-white/15 transition-all"
+                className="group border border-[#dde6df] rounded-[20px] overflow-hidden bg-white hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)] transition-all"
               >
                 <div className="h-36 overflow-hidden">
                   <ProductImage src={a.img} alt={a.name} icon={Package} />
@@ -641,14 +639,14 @@ export default async function EquipamentoPage() {
                 <div className="p-4">
                   <span className="text-[9px] font-bold uppercase tracking-widest text-brand-green/70">{a.tipo}</span>
                   <h3 className="font-bold text-sm mt-1 mb-1">{a.name}</h3>
-                  <p className="text-white/35 text-xs leading-relaxed mb-3">{a.desc}</p>
+                  <p className="text-[#71837a] text-xs leading-relaxed mb-3">{a.desc}</p>
                   <div className="flex items-center justify-between">
-                    <PriceTag preco={a.preco} verified={a.precoVerificado} className="text-brand-green text-xs font-bold" />
+                    <PriceTag preco={a.preco} verified={a.precoVerificado} className="text-[1.45rem] font-extrabold text-[#14201a] whitespace-nowrap" />
                     <a
                       href={trackedLink(a.name, linkCompra(a).url)}
                       target="_blank"
                       rel={linkCompra(a).rel}
-                      className="inline-flex items-center gap-1 text-[10px] font-bold text-white/40 hover:text-brand-green transition-colors"
+                      className="inline-flex items-center gap-1 text-[10px] font-bold text-[#71837a] hover:text-brand-green transition-colors"
                     >
                       {linkCompra(a).loja} <ArrowUpRight size={10} />
                     </a>
@@ -661,24 +659,24 @@ export default async function EquipamentoPage() {
 
         {/* ── Parceiros ── depois das reviews/guias editoriais, para a página
             se ler primeiro como guia e só depois como montra. */}
-        <section aria-label="Parceiros" className="space-y-12 border-t border-white/5 pt-12">
+        <section aria-label="Parceiros" className="space-y-12 border-t border-[#dde6df] pt-12">
           <IrunFaixa />
           <IrunMontra grupo="sapatilhas" />
           <IrunMontra grupo="eletronica" />
         </section>
 
         {/* ── Disclaimer ── */}
-        <div className="border-t border-white/5 pt-8">
-          <p className="text-xs text-white/55 leading-relaxed max-w-2xl">
-            <strong className="text-white/30">Transparência:</strong> Os botões "Ver na i-Run" são links de afiliado:
+        <div className="border-t border-[#dde6df] pt-8">
+          <p className="text-xs text-[#4c5d54] leading-relaxed max-w-2xl">
+            <strong className="text-[#71837a]">Transparência:</strong> Os botões "Ver na i-Run" são links de afiliado:
             quando compras através deles, recebemos uma comissão sem custo adicional para ti. Os preços são indicativos
             e mudam com promoções e stock: confirma sempre na loja.
             As avaliações são independentes e baseadas nas especificações dos fabricantes e na evidência científica, não em testes próprios — nenhuma marca paga para aparecer aqui.
           </p>
           <div className="mt-4 flex gap-3 flex-wrap">
-            <Link href="/blog" className="text-xs text-white/30 hover:text-brand-green transition-colors">← Arquivo de Artigos</Link>
-            <Link href="/metodologias" className="text-xs text-white/30 hover:text-brand-green transition-colors">Metodologias de Treino</Link>
-            <Link href="/consulta" className="text-xs text-white/30 hover:text-brand-green transition-colors">Consulta Gratuita com IA</Link>
+            <Link href="/blog" className="text-xs text-[#71837a] hover:text-brand-green transition-colors">← Arquivo de Artigos</Link>
+            <Link href="/metodologias" className="text-xs text-[#71837a] hover:text-brand-green transition-colors">Metodologias de Treino</Link>
+            <Link href="/consulta" className="text-xs text-[#71837a] hover:text-brand-green transition-colors">Consulta Gratuita com IA</Link>
           </div>
         </div>
 
