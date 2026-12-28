@@ -231,6 +231,12 @@ export default async function EquipamentoPage() {
             Selecionamos e analisamos o equipamento mais relevante para corredores portugueses.
             Sem patrocínios que influenciem as notas. Links de afiliado ajudam a manter o site gratuito.
           </p>
+          <Link
+            href="/equipamento/melhores-sapatilhas"
+            className="inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-full bg-brand-green text-black text-xs font-black uppercase tracking-widest hover:opacity-90 transition-opacity"
+          >
+            Guia: melhores sapatilhas de corrida 2027 <ArrowUpRight size={14} aria-hidden="true" />
+          </Link>
         </div>
       </div>
 

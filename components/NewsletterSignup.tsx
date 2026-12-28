@@ -1,17 +1,28 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Mail, Zap, ShieldCheck, TrendingUp } from 'lucide-react'
+import { Mail, Zap, ShieldCheck, ClipboardCheck } from 'lucide-react'
 
 interface Props {
   variant?: 'hero' | 'inline' | 'footer'
 }
 
 const benefits = [
+  { icon: ClipboardCheck, text: 'Checklist de prova imprimível, logo ao subscrever' },
   { icon: Zap, text: 'Artigos científicos todas as semanas, em resumo' },
-  { icon: TrendingUp, text: 'Estudos e novidades antes de saírem no site' },
   { icon: ShieldCheck, text: 'Zero spam — cancela com um clique' },
 ]
+
+/** Íman da newsletter: mostrado no sucesso e enviado no email de boas-vindas (app/api/newsletter). */
+const CHECKLIST_URL = '/recursos/checklist-prova'
+
+function LinkChecklist({ className = '' }: { className?: string }) {
+  return (
+    <a href={CHECKLIST_URL} className={`underline underline-offset-2 hover:text-white ${className}`}>
+      Abre já o checklist de prova
+    </a>
+  )
+}
 
 export function NewsletterSignup({ variant = 'inline' }: Props) {
   const [email, setEmail] = useState('')
@@ -92,7 +103,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
 
           {status === 'success' ? (
             <div className="flex items-center justify-center gap-2 text-brand-green font-bold text-sm">
-              <span>✓</span> Subscrito! Verifica o teu email.
+              <span>✓</span> Subscrito! <LinkChecklist />
             </div>
           ) : (
             <>
@@ -144,7 +155,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
           Newsletter
         </p>
         <h3 className="text-xl font-black tracking-tight mb-1">
-          Mais artigos como este.
+          Mais artigos como este, e o checklist de prova.
         </h3>
         <p className="text-white/40 text-sm mb-4">
           Ciência do treino direto no teu email — grátis, sem spam, cancela quando quiseres.
@@ -159,7 +170,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
         </ul>
 
         {status === 'success' ? (
-          <p className="text-brand-green font-bold text-sm">✓ Subscrito! Verifica o teu email.</p>
+          <p className="text-brand-green font-bold text-sm">✓ Subscrito! <LinkChecklist /> (também vai no email).</p>
         ) : (
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2">
             <input
@@ -196,7 +207,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
       <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50 mb-1">Newsletter</p>
       <p className="text-white/35 text-xs mb-3">3x/semana. Grátis. Zero spam.</p>
       {status === 'success' ? (
-        <p className="text-brand-green text-sm font-bold">✓ Subscrito!</p>
+        <p className="text-brand-green text-sm font-bold">✓ Subscrito! <LinkChecklist /></p>
       ) : (
         <form onSubmit={handleSubmit} className="flex gap-2">
           <input

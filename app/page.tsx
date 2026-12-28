@@ -6,6 +6,9 @@ import Image from 'next/image'
 import { getLatestArticles, getAllArticles, getTodayArticles, getVideoArticles } from '@/lib/articles'
 import { ArticleCard } from '@/components/ArticleCard'
 import { NewsletterSignup } from '@/components/NewsletterSignup'
+import { ObjetivosHome } from '@/components/ObjetivosHome'
+import { FerramentasMaisLidos } from '@/components/FerramentasMaisLidos'
+import { getMaisLidos } from '@/lib/mais-lidos'
 import { ArrowRight, ArrowUpRight, Zap, Play } from 'lucide-react'
 import { IrunDestaques } from '@/components/IrunDestaques'
 import { BlackFridayDestaque } from '@/components/BlackFridayDestaque'
@@ -50,6 +53,27 @@ export default async function HomePage() {
   const totalArticles = allArticles.length
   const todayArticles = getTodayArticles()
   const videoArticles = getVideoArticles()
+  const maisLidos = await getMaisLidos(6)
+  const slugsExistentes = new Set(allArticles.map((a) => a.slug))
+  const textosObjetivos = {
+    label: t('hp', 'goals_label'), title: t('hp', 'goals_title'),
+    beginner: t('hp', 'goal_beginner'), beginnerDesc: t('hp', 'goal_beginner_desc'),
+    short: t('hp', 'goal_short'), shortDesc: t('hp', 'goal_short_desc'),
+    half: t('hp', 'goal_half'), halfDesc: t('hp', 'goal_half_desc'),
+    marathon: t('hp', 'goal_marathon'), marathonDesc: t('hp', 'goal_marathon_desc'),
+    trail: t('hp', 'goal_trail'), trailDesc: t('hp', 'goal_trail_desc'),
+  }
+  const textosFerramentas = {
+    toolsLabel: t('hp', 'tools_label'), toolsTitle: t('hp', 'tools_title'),
+    popularLabel: t('hp', 'popular_label'), popularTitle: t('hp', 'popular_title'),
+    vdot: t('hp', 'tool_vdot'), vdotDesc: t('hp', 'tool_vdot_desc'),
+    zones: t('hp', 'tool_zones'), zonesDesc: t('hp', 'tool_zones_desc'),
+    splits: t('hp', 'tool_splits'), splitsDesc: t('hp', 'tool_splits_desc'),
+    age: t('hp', 'tool_age'), ageDesc: t('hp', 'tool_age_desc'),
+    shoes: t('hp', 'tool_shoes'), shoesDesc: t('hp', 'tool_shoes_desc'),
+    calendar: t('hp', 'tool_calendar'), calendarDesc: t('hp', 'tool_calendar_desc'),
+    shoesGuide: t('hp', 'tool_shoes_guide'), shoesGuideDesc: t('hp', 'tool_shoes_guide_desc'),
+  }
 
   const [featured, ...rest] = articles
   const sideArticles = rest.slice(0, 2)
@@ -155,6 +179,9 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* COMEÇA AQUI — entradas por objetivo (auditoria de crescimento, 2026-12-28) */}
+      <ObjetivosHome t={textosObjetivos} slugs={slugsExistentes} />
+
       {/* BLACK FRIDAY — secção grande só entre BLACK_FRIDAY.inicio e .fim (lib/irun-config.ts). */}
       <BlackFridayDestaque variante="home" />
       <NatalDestaque className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8" />
@@ -232,6 +259,9 @@ export default async function HomePage() {
           </div>
         </section>
       )}
+
+      {/* FERRAMENTAS + MAIS LIDOS (auditoria de crescimento, 2026-12-28) */}
+      <FerramentasMaisLidos t={textosFerramentas} maisLidos={maisLidos} />
 
       {/* ARTIGOS EM VÍDEO — destaque na homepage para os artigos que têm vídeo
           embutido (independente da data de publicação, ao contrário de

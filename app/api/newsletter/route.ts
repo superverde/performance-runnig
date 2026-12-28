@@ -40,8 +40,15 @@ function buildWelcomeHtml(email: string): string {
           <p style="color:rgba(255,255,255,0.55);font-size:15px;line-height:1.7;margin:0 0 24px 0;">
             A partir de agora recebes os melhores artigos sobre corrida, trail e atletismo. Ci&#234;ncia aplicada. Sem spam.
           </p>
+          <p style="color:rgba(255,255,255,0.75);font-size:15px;line-height:1.7;margin:0 0 20px 0;">
+            Como prometido, aqui est&#225; o teu <strong style="color:#fff;">checklist de prova</strong>: da semana antes at&#233; &#224; meta, pronto a imprimir.
+          </p>
+          <a href="https://www.performancerunning.pt/recursos/checklist-prova"
+             style="display:inline-block;background:#22c55e;color:#000;font-weight:900;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:13px 26px;border-radius:8px;text-decoration:none;margin:0 8px 8px 0;">
+            ABRIR O CHECKLIST
+          </a>
           <a href="https://www.performancerunning.pt/blog"
-             style="display:inline-block;background:#22c55e;color:#000;font-weight:900;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:13px 26px;border-radius:8px;text-decoration:none;">
+             style="display:inline-block;border:1px solid rgba(255,255,255,0.2);color:#fff;font-weight:900;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:12px 24px;border-radius:8px;text-decoration:none;">
             VER ARQUIVO
           </a>
         </td></tr>

@@ -5,12 +5,12 @@ import { provasFuturas } from '@/lib/provas'
 const SITE_URL = 'https://www.performancerunning.pt'
 
 export const metadata: Metadata = {
-  title: 'Calendário de Provas de Corrida e Trail em Portugal 2026',
+  title: 'Calendário de Provas de Corrida e Trail 2027 em Portugal',
   description:
-    'Calendário completo de maratonas, meias maratonas, trail e ultra trail em Portugal em 2026. Datas, locais e distâncias das principais provas nacionais.',
+    'Calendário de provas de corrida e trail para 2027: maratonas, meias maratonas, trail e ultra trail em Portugal e no estrangeiro, com datas confirmadas pela organização.',
   keywords: [
-    'calendário provas corrida portugal', 'maratonas portugal 2026', 'meias maratonas portugal',
-    'calendário trail running portugal', 'ultra trail portugal', 'provas de atletismo 2026',
+    'calendário provas corrida portugal', 'calendário provas corrida 2027', 'maratonas portugal 2027', 'maratonas portugal 2026', 'meias maratonas portugal',
+    'calendário trail running portugal', 'ultra trail portugal', 'provas de atletismo 2027', 'trail running 2027 portugal',
     'maratona de lisboa', 'maratona do porto', 'são silvestre portugal',
   ],
   alternates: { canonical: `${SITE_URL}/calendario` },
@@ -62,7 +62,8 @@ export default function CalendarioPage() {
         '@type': 'PostalAddress',
         addressLocality: prova.local,
         addressRegion: prova.regiao,
-        addressCountry: 'PT',
+        // As provas internacionais têm o país no campo «local» (ex.: «Sevilha, Espanha»)
+        ...(prova.regiao === 'Internacional' ? {} : { addressCountry: 'PT' }),
       },
     },
     description: prova.desc,

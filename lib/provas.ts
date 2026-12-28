@@ -14,7 +14,7 @@
  *   3. Nunca inventar datas ou distâncias — se não houver confirmação,
  *      deixar de fora até confirmar.
  *
- * Dados verificados via pesquisa em 2026-07-04. Datas podem sofrer
+ * Dados verificados via pesquisa em 2026-07-04 (época 2027: 2026-12-28). Datas podem sofrer
  * pequenos ajustes por parte da organização — o link oficial (quando
  * disponível) é sempre a fonte de verdade final.
  */
@@ -637,6 +637,205 @@ export const PROVAS: Prova[] = [
     destaque: true,
     link: 'https://www.valenciaciudaddelrunning.com/en/marathon/info-registration-2026/',
     desc: 'World Athletics Platinum Label, percurso plano e rápido — a maratona europeia preferida de muitos corredores portugueses para bater o recorde pessoal.',
+  },
+  // ── Época 2027 ──
+  // Adicionadas a 2026-12-28. Cada data foi confirmada numa fonte do
+  // organizador, regulamento oficial ou imprensa que cita a organização
+  // (fonte indicada em comentário). Provas só confirmadas em agregadores
+  // (ex.: Finishers) ficaram de fora até haver confirmação oficial.
+  {
+    // Fonte: regulamento oficial (Stopandgo), 8.ª edição
+    nome: 'Vouga Trail',
+    dataInicio: '2027-01-08',
+    dataFim: '2027-01-10',
+    local: 'Sever do Vouga, Aveiro',
+    regiao: 'Centro',
+    tipo: 'Ultra Trail',
+    distancias: ['55km', '38km', '22km', '14km', '5km'],
+    desc: '8.ª edição, organizada pela AZtrail e pelo Município de Sever do Vouga, com provas entre 8 e 10 de janeiro de 2027. A distância mais longa é o Ultra de 55 km.',
+  },
+  {
+    // Fonte: comunicado do Montepio (patrocinador principal)
+    nome: 'Montepio Meia Maratona de Cascais',
+    dataInicio: '2027-02-06',
+    dataFim: '2027-02-07',
+    local: 'Cascais',
+    regiao: 'Lisboa',
+    tipo: 'Estrada',
+    distancias: ['21km', '10km', '5km'],
+    destaque: true,
+    link: 'https://www.meiamaratonadecascais.pt/',
+    desc: '11.ª edição na Baía de Cascais. Provas jovens a 6 de fevereiro; meia maratona, 10 km e 5 km a 7 de fevereiro de 2027.',
+  },
+  {
+    // Fonte: andalucia.com («confirmed by official website») e calendário marathons.com
+    nome: 'Maratona de Sevilha (Zurich Maratón de Sevilla)',
+    dataInicio: '2027-02-21',
+    local: 'Sevilha, Espanha',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    link: 'https://www.zurichmaratonsevilla.es/',
+    desc: 'Uma das maratonas mais planas e rápidas da Europa e das mais procuradas por corredores portugueses. Em 2027 realiza-se a 21 de fevereiro.',
+  },
+  {
+    // Fonte: regulamento oficial do Maratona Clube de Portugal (março de 2027)
+    nome: 'EDP Meia Maratona de Lisboa',
+    dataInicio: '2027-03-07',
+    local: 'Almada – Lisboa (Ponte 25 de Abril)',
+    regiao: 'Lisboa',
+    tipo: 'Estrada',
+    distancias: ['21km', '10km'],
+    destaque: true,
+    link: 'https://maratonaclubedeportugal.com',
+    desc: 'A meia maratona com partida na Ponte 25 de Abril, agora com a EDP como patrocinador principal. Realiza-se a 7 de março de 2027, com a prova de 10 km no mesmo dia.',
+  },
+  {
+    // Fonte: página oficial da prova
+    nome: 'Maratona de Tóquio',
+    dataInicio: '2027-03-07',
+    local: 'Tóquio, Japão',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    destaque: true,
+    link: 'https://www.marathon.tokyo/en/',
+    desc: 'Uma das World Marathon Majors. Em 2027 realiza-se no domingo, 7 de março.',
+  },
+  {
+    // Fonte: site oficial
+    nome: 'Maratona de Barcelona (Zurich Marató de Barcelona)',
+    dataInicio: '2027-03-14',
+    local: 'Barcelona, Espanha',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    link: 'https://zurichmaratobarcelona.es/en',
+    desc: 'Maratona urbana de Barcelona, a 14 de março de 2027, com inscrições já abertas no site oficial.',
+  },
+  {
+    // Fonte: regulamento oficial RRTM27
+    nome: 'Maratona de Roma (Run Rome The Marathon)',
+    dataInicio: '2027-03-14',
+    local: 'Roma, Itália',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    link: 'https://www.runromethemarathon.com',
+    desc: 'Maratona pelo centro histórico de Roma, no domingo, 14 de março de 2027.',
+  },
+  {
+    // Fonte: Stadion (imprensa desportiva, 09/09/2026) e Sortir à Paris
+    nome: 'Maratona de Paris (50.ª edição)',
+    dataInicio: '2027-04-04',
+    local: 'Paris, França',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    desc: 'Edição comemorativa dos 50 anos, a 4 de abril de 2027, agora com organização da Cadence.',
+  },
+  {
+    // Fonte: B.A.A. (organizador)
+    nome: 'Maratona de Boston',
+    dataInicio: '2027-04-19',
+    local: 'Boston, Estados Unidos',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    destaque: true,
+    link: 'https://www.baa.org',
+    desc: '131.ª edição, no Patriots\u2019 Day, segunda-feira, 19 de abril de 2027. Exige tempo de qualificação.',
+  },
+  {
+    // Fonte: regulamento oficial da 7.ª edição
+    nome: 'Maratona da Europa – Aveiro',
+    dataInicio: '2027-04-24',
+    dataFim: '2027-04-25',
+    local: 'Aveiro',
+    regiao: 'Centro',
+    tipo: 'Estrada',
+    distancias: ['42km', '21km', '10km'],
+    link: 'https://europemarathon.eu',
+    desc: '7.ª edição: 10 km a 24 de abril; maratona e meia maratona a 25 de abril de 2027.',
+  },
+  {
+    // Fonte: DN Madeira (13/10/2026), citando a organização
+    nome: 'MIUT — Madeira Island Ultra Trail',
+    dataInicio: '2027-04-24',
+    dataFim: '2027-04-25',
+    local: 'Ilha da Madeira',
+    regiao: 'Madeira',
+    tipo: 'Ultra Trail',
+    distancias: ['110km (Legend)'],
+    destaque: true,
+    desc: 'O maior ultra trail de Portugal, a 24 e 25 de abril de 2027. As 800 vagas da MIUT Legend (110 km) esgotaram no primeiro dia de inscrições. Confirma as restantes distâncias no site da organização.',
+  },
+  {
+    // Fonte: regulamento oficial (Lap2Go)
+    nome: 'Trail Run Real Priolo',
+    dataInicio: '2027-04-24',
+    local: 'Nordeste, São Miguel',
+    regiao: 'Açores',
+    tipo: 'Trail',
+    distancias: ['49km', '30km', '18km', '12km'],
+    desc: 'Trail no concelho do Nordeste, em São Miguel, a 24 de abril de 2027. A prova mais longa tem cerca de 49 km.',
+  },
+  {
+    // Fonte: Abbott World Marathon Majors
+    nome: 'Maratona de Londres (TCS London Marathon)',
+    dataInicio: '2027-04-24',
+    dataFim: '2027-04-25',
+    local: 'Londres, Reino Unido',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    destaque: true,
+    desc: 'Pela primeira vez em dois dias, 24 e 25 de abril de 2027. Cada corredor corre só num dos dias.',
+  },
+  {
+    // Fonte: esmadrid.com (turismo da Câmara de Madrid) e calendário marathons.com
+    nome: 'Maratona de Madrid (Zurich Rock \u2019n\u2019 Roll Running Series)',
+    dataInicio: '2027-04-25',
+    local: 'Madrid, Espanha',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    desc: 'Maratona de Madrid, no domingo, 25 de abril de 2027.',
+  },
+  {
+    // Fonte: site oficial UTMB
+    nome: 'Oh Meu Deus by UTMB',
+    dataInicio: '2027-04-30',
+    dataFim: '2027-05-02',
+    local: 'Serra da Estrela (Seia)',
+    regiao: 'Centro',
+    tipo: 'Ultra Trail',
+    distancias: ['100 milhas', '100km', '50km', '20km'],
+    destaque: true,
+    link: 'https://ohmeudeus.utmb.world',
+    desc: 'Prova do circuito UTMB World Series na Serra da Estrela, de 30 de abril a 2 de maio de 2027.',
+  },
+  {
+    // Fonte: página de inscrição oficial (UltraSignup); distâncias ainda por publicar
+    nome: 'Ultra Blue Island by Azores Trail Run',
+    dataInicio: '2027-04-30',
+    dataFim: '2027-05-02',
+    local: 'Horta, Faial',
+    regiao: 'Açores',
+    tipo: 'Ultra Trail',
+    distancias: [],
+    desc: 'Ultra trail na ilha do Faial, de 30 de abril a 2 de maio de 2027. As distâncias da edição de 2027 ainda não estão publicadas; confirma junto da organização.',
+  },
+  {
+    // Fonte: site oficial (Valencia Ciudad del Running)
+    nome: 'Meia Maratona de Valência (Medio Maratón Valencia Trinidad Alfonso)',
+    dataInicio: '2027-10-24',
+    local: 'Valência, Espanha',
+    regiao: 'Internacional',
+    tipo: 'Estrada',
+    distancias: ['21km'],
+    link: 'https://www.valenciaciudaddelrunning.com',
+    desc: 'Uma das meias maratonas mais rápidas do mundo, a 24 de outubro de 2027.',
   },
 ]
 

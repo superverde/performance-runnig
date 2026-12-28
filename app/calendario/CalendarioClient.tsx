@@ -172,14 +172,15 @@ export function CalendarioClient() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/85 to-black" />
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-brand-green mb-4 font-mono">
-            Calendário Nacional
+            Calendário 2026–2027
           </p>
           <h1 className="font-display text-white leading-none mb-4" style={{ fontSize: 'clamp(3rem, 8vw, 6rem)' }}>
             PROVAS EM PORTUGAL
           </h1>
           <p className="text-white/50 max-w-xl text-sm leading-relaxed">
-            Maratonas, meias maratonas, trail e ultra trail em Portugal. Datas, locais e
-            distâncias das principais provas de estrada e montanha do calendário nacional.
+            Maratonas, meias maratonas, trail e ultra trail em Portugal e as grandes maratonas
+            internacionais. Só publicamos datas confirmadas pela organização; a época de 2027
+            vai sendo acrescentada à medida que as datas oficiais saem.
           </p>
         </div>
       </div>

@@ -17,6 +17,8 @@ faqs:
 
 Escolher sapatilhas pela marca, pela cor ou porque um amigo usa é o erro mais comum. A escolha certa depende de três perguntas: **para que treinos**, **em que terreno** e **com que objetivo**. Este guia organiza as opções por objetivo, explica o que a ciência diz e indica modelos atuais para experimentares. Não testámos os modelos: a lista baseia-se no catálogo da i-Run, parceira do Performance Running, consultado em dezembro de 2026.
 
+> **Atualização (dezembro de 2026):** a lista de modelos atuais, organizada por tipo de treino e com a análise de cada sapatilha, está no guia [melhores sapatilhas de corrida 2027](/equipamento/melhores-sapatilhas).
+
 ## O Que a Ciência Diz Antes de Escolheres
 
 ### O conforto é o melhor filtro
