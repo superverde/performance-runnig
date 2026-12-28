@@ -48,10 +48,10 @@ A RunRepeat, um site que testa sapatilhas em laboratório, mediu no par que anal
 
 Estas notas são nossas, não do fabricante:
 
-1. **Se precisas de controlo de movimento.** A Novablast 6 é uma sapatilha neutra. Lê o guia de [sapatilhas com controlo de movimento para pronação](/blog/sapatilhas-controlo-movimento-pronacao-guia).
-2. **Se preferes drop baixo.** Com 8 mm, tem um drop moderado. O artigo [drop alto vs. baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia) ajuda a perceber o que muda.
+1. **Se precisas de controlo de movimento.** A Novablast 6 é uma sapatilha neutra. Lê o guia de [sapatilhas com controlo de movimento para pronação](/blog/sapatilhas-corrida-pronacao-como-escolher).
+2. **Se preferes drop baixo.** Com 8 mm, tem um drop moderado. O artigo [drop alto vs. baixo](/blog/drop-calcado-corrida-lesoes) ajuda a perceber o que muda.
 3. **Se vais correr em trilhos técnicos.** A i-Run indica-a para estrada e caminhos bem marcados, não para montanha.
-4. **Se procuras uma sapatilha de prova.** A Novablast é de treino; para competir, lê [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
+4. **Se procuras uma sapatilha de prova.** A Novablast é de treino; para competir, lê [placa de carbono: benefícios e riscos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Antes de comprar
 

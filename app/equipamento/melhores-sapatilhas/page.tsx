@@ -97,7 +97,7 @@ const GRUPOS: { id: Grupo; titulo: string; ancora: string; intro: string; guias:
     intro:
       'As chamadas super-sapatilhas. Em laboratório reduziram o custo energético da corrida face a sapatilhas tradicionais, mas o benefício varia muito de corredor para corredor. Guarda-as para as provas e para as sessões a ritmo de prova.',
     guias: [
-      { slug: 'placa-de-carbono-sapatilhas-corrida', texto: 'Como funciona a placa de carbono' },
+      { slug: 'sapatilhas-placa-carbono-vale-a-pena-comparativo', texto: 'Placa de carbono: ganhos, riscos e preço' },
       { slug: 'melhores-sapatilhas-super-shoes-economicas', texto: 'Super-sapatilhas mais acessíveis' },
       { slug: 'melhores-sapatilhas-corrida-maratona-2026', texto: 'Sapatilhas para maratona' },
       { slug: 'melhores-sapatilhas-5km-10km-rapidos', texto: 'Sapatilhas para 5 e 10 km' },
@@ -111,9 +111,55 @@ const GRUPOS: { id: Grupo; titulo: string; ancora: string; intro: string; guias:
       'No trail, a aderência, a proteção e o ajuste do pé contam mais do que o peso. Escolhe pelo terreno onde corres mais: lama, rocha técnica ou caminhos rápidos.',
     guias: [
       { slug: 'melhores-sapatilhas-trail-terrenos-tecnicos', texto: 'Trail em terreno técnico' },
-      { slug: 'melhores-sapatilhas-corrida-pisos-mistos-2026', texto: 'Pisos mistos (estrada e terra)' },
+      { slug: 'melhores-sapatilhas-hibridas-caminho-misto', texto: 'Pisos mistos (estrada e terra)' },
     ],
   },
+]
+
+/**
+ * O que veio do artigo «Melhores sapatilhas de corrida 2026», que passou a
+ * redirecionar para aqui. Cada afirmação tem a fonte em REFERENCIAS.
+ */
+const CIENCIA: { titulo: string; texto: string }[] = [
+  {
+    titulo: 'Mais amortecimento não é sempre melhor',
+    texto:
+      'Num ensaio com 848 corredores, as sapatilhas mais duras associaram-se a maior risco de lesão do que as macias, sobretudo nos corredores mais leves (Malisoux et al., 2020). Mas, noutro estudo, uma sapatilha maximalista aumentou o pico de impacto face a uma convencional, porque a perna ficou mais rígida (Kulmala et al., 2018).',
+  },
+  {
+    titulo: 'As super-sapatilhas ajudam, mas não por igual',
+    texto:
+      'Em 18 corredores de alto nível, um protótipo com espuma muito resiliente e placa de carbono reduziu o custo energético em cerca de 4 % (Hoogkamer et al., 2018). Em corredores muito treinados, as melhorias foram de 2,6 % a 4,2 %, com grandes diferenças individuais (Barnes e Kilding, 2019).',
+  },
+  {
+    titulo: 'Alternar pares é um hábito sensato',
+    texto:
+      'Em 264 corredores seguidos durante 22 semanas, quem usava mais do que um par em paralelo teve um risco de lesão cerca de 39 % menor (Malisoux et al., 2015). É uma associação, não prova de causa.',
+  },
+]
+
+const PERGUNTAS: { q: string; a: string }[] = [
+  {
+    q: 'Qual é a melhor sapatilha de corrida?',
+    a: 'Não existe uma melhor para todos. Escolhe pelo conforto e pelo objetivo: uma sapatilha de treino diário para o volume, uma de competição para provas e uma de trail se corres em trilhos. Experimenta sempre antes de comprar.',
+  },
+  {
+    q: 'As sapatilhas de carbono valem a pena para um corredor amador?',
+    a: 'Em laboratório, as super-sapatilhas reduziram o custo energético da corrida em vários por cento, e há dados positivos em corredores recreativos. A resposta individual varia muito. Reserva-as para provas e algumas sessões específicas e treina o volume com outro par.',
+  },
+  {
+    q: 'Vale a pena ter mais do que um par de sapatilhas?',
+    a: 'Para quem treina com regularidade, sim. Uma boa base é ter uma sapatilha de treino diário confortável e uma segunda para treinos rápidos ou para trilhos.',
+  },
+]
+
+const REFERENCIAS: { texto: string; doi: string }[] = [
+  { texto: 'Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: «preferred movement path» and «comfort filter». British Journal of Sports Medicine, 49(20), 1290–1294.', doi: '10.1136/bjsports-2015-095054' },
+  { texto: 'Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. The American Journal of Sports Medicine, 48(2), 473–480.', doi: '10.1177/0363546519892578' },
+  { texto: 'Kulmala, J.-P., Kosonen, J., Nurminen, J., et al. (2018). Running in highly cushioned shoes increases leg stiffness and amplifies impact loading. Scientific Reports, 8, 17496.', doi: '10.1038/s41598-018-35980-6' },
+  { texto: 'Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. Sports Medicine, 48(4), 1009–1019.', doi: '10.1007/s40279-017-0811-2' },
+  { texto: 'Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. Sports Medicine, 49(2), 331–342.', doi: '10.1007/s40279-018-1012-3' },
+  { texto: 'Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? Scandinavian Journal of Medicine & Science in Sports, 25(1), 110–115.', doi: '10.1111/sms.12154' },
 ]
 
 /**
@@ -169,8 +215,19 @@ export default function MelhoresSapatilhasPage() {
     ],
   }
 
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: PERGUNTAS.map((p) => ({
+      '@type': 'Question',
+      name: p.q,
+      acceptedAnswer: { '@type': 'Answer', text: p.a },
+    })),
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
@@ -335,7 +392,9 @@ export default function MelhoresSapatilhasPage() {
           <ul className="flex flex-wrap gap-x-6 gap-y-2 mt-8 text-sm">
             {[
               { slug: 'como-escolher-sapatilhas-corrida-guia-pisada', texto: 'Como escolher sapatilhas (e o mito da pisada)' },
-              { slug: 'drop-alto-vs-baixo-sapatilhas-diferenca-guia', texto: 'Drop alto ou baixo?' },
+              { slug: 'drop-calcado-corrida-lesoes', texto: 'Drop alto, médio ou zero?' },
+              { slug: 'sapatilhas-corrida-pronacao-como-escolher', texto: 'Sapatilhas para pronação' },
+              { slug: 'melhores-sapatilhas-crianca-atletismo-jovens', texto: 'Sapatilhas para crianças e jovens' },
             ].filter((x) => slugs.has(x.slug)).map((x) => (
               <li key={x.slug}>
                 <Link href={`/blog/${x.slug}`} className="text-brand-green hover:underline">{x.texto} →</Link>
@@ -347,11 +406,41 @@ export default function MelhoresSapatilhasPage() {
               </Link>
             </li>
           </ul>
-          <p className="text-white/30 text-xs mt-10">
-            Referência: Nigg, B. M., Baltich, J., Hoerzer, S., &amp; Enders, H. (2015). Running shoes and running injuries:
-            mythbusting and a proposal for two new paradigms: «preferred movement path» and «comfort filter».{' '}
-            <em>British Journal of Sports Medicine</em>, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
-          </p>
+        </section>
+
+        <section id="ciencia" className="scroll-mt-24 border-t border-white/5 pt-14 mt-14">
+          <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-6">O QUE DIZ A CIÊNCIA</h2>
+          <div className="grid gap-6 md:grid-cols-3 text-white/60 text-sm leading-relaxed">
+            {CIENCIA.map((c) => (
+              <div key={c.titulo}>
+                <h3 className="text-white font-bold mb-2">{c.titulo}</h3>
+                <p>{c.texto}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="perguntas" className="scroll-mt-24 border-t border-white/5 pt-14 mt-14">
+          <h2 className="font-display text-white text-3xl sm:text-4xl leading-none mb-6">PERGUNTAS FREQUENTES</h2>
+          <dl className="space-y-6 max-w-3xl">
+            {PERGUNTAS.map((p) => (
+              <div key={p.q}>
+                <dt className="text-white font-bold mb-2">{p.q}</dt>
+                <dd className="text-white/60 text-sm leading-relaxed">{p.a}</dd>
+              </div>
+            ))}
+          </dl>
+          <h3 className="text-white/50 text-xs font-bold mt-14 mb-3">Referências</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-white/50 text-xs leading-relaxed">
+            {REFERENCIAS.map((r) => (
+              <li key={r.doi} className="break-words">
+                {r.texto}{' '}
+                <a href={`https://doi.org/${r.doi}`} target="_blank" rel="noopener noreferrer" className="hover:text-brand-green underline">
+                  https://doi.org/{r.doi}
+                </a>
+              </li>
+            ))}
+          </ol>
         </section>
       </div>
     </>

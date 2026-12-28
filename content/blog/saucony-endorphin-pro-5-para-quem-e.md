@@ -60,8 +60,7 @@ Estas notas são nossas, não da marca nem da loja:
 
 ## Antes de comprar
 
-- Lê o artigo sobre [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos) para perceberes o que a placa faz e o que não faz.
-- Se ainda estás a decidir entre modelos, vê o [comparativo de sapatilhas com placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
+- Para perceberes o que a placa faz e não faz, ou se ainda estás a decidir entre modelos, vê o [comparativo de sapatilhas com placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 - Para enquadrar a escolha na tua prova, lê o guia de [sapatilhas para maratona](/blog/melhores-sapatilhas-corrida-maratona-2026).
 
 ## Como testar se te serve

@@ -41,7 +41,7 @@ Hébert-Losier e colegas (2022) estudaram 18 corredores recreativos. Num contrar
 
 A revisão sistemática de Fuller e colegas (2015) encontrou uma relação entre a massa da sapatilha e o custo energético: sapatilhas mais leves tendem a ser mais económicas. Ao mesmo tempo, Nigg e colegas (2015) defendem o conforto como melhor filtro para escolher calçado, porque tende a respeitar o teu padrão de movimento. Numa prova de três a cinco horas, uma sapatilha leve que te magoa aos 30 km é uma má troca.
 
-**Resumo:** em média, uma super-sapatilha ajuda; quanto te ajuda a ti, só testando. Lê mais em [placas de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos) e no [comparativo de sapatilhas com placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
+**Resumo:** em média, uma super-sapatilha ajuda; quanto te ajuda a ti, só testando. Lê mais em [sapatilhas com placa de carbono: ganhos, riscos e modelos](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Como Escolher: Critérios Que Importam
 

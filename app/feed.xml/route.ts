@@ -18,7 +18,6 @@ const ARTICLE_IMAGES: Record<string, string> = {
   'joelho-corredor-sindrome-patelofemoral': 'https://www.performancerunning.pt/pool-images/photo-1571008887538-b36bb32f4571.jpg',
   'long-run-como-fazer-corretamente': 'https://www.performancerunning.pt/pool-images/photo-1504025468847-0e438279542c.jpg',
   'melhor-relogio-gps-corrida-2026': 'https://www.performancerunning.pt/pool-images/photo-1549896869-ca27eeffe4fb.jpg',
-  'melhores-sapatilhas-corrida-2026': 'https://www.performancerunning.pt/pool-images/photo-1542291026-7eec264c27ff.jpg',
   'monitor-cardiaco-treino-zonas-polar-h10': 'https://www.performancerunning.pt/pool-images/photo-1557800636-894a64c1696f.jpg',
   'pacing-estrategia-ritmo-maratona': 'https://www.performancerunning.pt/pool-images/photo-1461897104016-0b3b00cc81ee.jpg',
   'plano-treino-meia-maratona': 'https://www.performancerunning.pt/pool-images/photo-1476480862126-209bfaa8edc8.jpg',

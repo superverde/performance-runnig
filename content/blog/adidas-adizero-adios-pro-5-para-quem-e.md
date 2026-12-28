@@ -71,7 +71,7 @@ Curiosamente, nos primeiros estudos sobre as «super-sapatilhas», o termo de co
 
 Hunter e colegas (2019) compararam a Vaporfly 4% com a Adidas Adios Boost e a Nike Zoom Streak em 19 corredores, a 4,44 m/s (cerca de 3:45/km). O consumo de oxigénio foi cerca de 2–3% mais baixo com a Vaporfly. O benefício variou entre corredores, e o tempo de contacto com o solo só explicou parte dessa variação.
 
-Os dois estudos foram feitos em laboratório, com corredores rápidos e com sapatilhas que já não são as atuais. Mostram que este tipo de calçado pode poupar energia, mas não dizem quanto vais ganhar tu, nem medem o risco de lesão. Para perceberes o mecanismo, lê sobre a [placa de carbono](/blog/placa-de-carbono-sapatilhas-corrida).
+Os dois estudos foram feitos em laboratório, com corredores rápidos e com sapatilhas que já não são as atuais. Mostram que este tipo de calçado pode poupar energia, mas não dizem quanto vais ganhar tu, nem medem o risco de lesão. Para perceberes o mecanismo, lê sobre a [placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Em resumo
 

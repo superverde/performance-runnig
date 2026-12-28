@@ -70,8 +70,7 @@ O ritmo também conta. Joubert e colegas (2023) mediram uma redução média do 
 
 ## Antes de comprar
 
-- Percebe primeiro o que a tecnologia faz e não faz no artigo sobre [placa de carbono: benefícios e riscos](/blog/carbono-placa-sapatos-beneficios-riscos).
-- Compara modelos no [comparativo de sapatilhas com placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
+- Percebe o que a tecnologia faz e não faz, e compara modelos, no [comparativo de sapatilhas com placa de carbono](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 - Vê os modelos que listamos na página de [equipamento](/equipamento).
 
 ## Em resumo

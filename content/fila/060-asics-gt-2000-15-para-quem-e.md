@@ -45,7 +45,7 @@ O drop de 8 mm é intermédio. Se vens de sapatilhas com 10 a 12 mm, a diferenç
 Estas notas são nossas, não da marca nem da loja:
 
 1. **Se sempre correste bem com sapatilhas neutras.** A estabilidade não é obrigatória para quem prona. Vê o que diz a investigação em baixo e o artigo sobre [pronação e lesões](/blog/pronacao-lesoes-mito-desfeito).
-2. **Se procuras controlo de movimento rígido.** A i-Run fala de estabilidade moderada. Para perceber as diferenças entre categorias, lê o guia de [sapatilhas de controlo de movimento](/blog/sapatilhas-controlo-movimento-pronacao-guia).
+2. **Se procuras controlo de movimento rígido.** A i-Run fala de estabilidade moderada. Para perceber as diferenças entre categorias, lê o guia de [sapatilhas de controlo de movimento](/blog/sapatilhas-corrida-pronacao-como-escolher).
 3. **Se queres uma sapatilha para provas ou séries rápidas.** Foi pensada para treino regular, não para competir.
 4. **Se preferes uma sapatilha neutra macia.** Experimenta-a lado a lado com uma neutra do mesmo segmento.
 

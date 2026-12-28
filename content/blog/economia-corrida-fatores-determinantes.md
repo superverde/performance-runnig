@@ -47,7 +47,7 @@ Transportar massa custa energia, mas o sítio onde está também conta: a massa 
 
 ### 6. Calçado
 
-O calçado altera a economia de forma mensurável. Moore (2016) refere que sapatilhas leves e uma interação firme mas complacente entre o calçado e o piso se associam a melhor economia. No estudo de Hoogkamer et al. (2018), um protótipo com espuma de alto retorno e placa de carbono reduziu o custo energético em cerca de 4 %, em média, face a duas sapatilhas de maratona de referência, em 18 corredores rápidos. A resposta varia de pessoa para pessoa. Mais detalhes em [placa de carbono nas sapatilhas](/blog/placa-de-carbono-sapatilhas-corrida).
+O calçado altera a economia de forma mensurável. Moore (2016) refere que sapatilhas leves e uma interação firme mas complacente entre o calçado e o piso se associam a melhor economia. No estudo de Hoogkamer et al. (2018), um protótipo com espuma de alto retorno e placa de carbono reduziu o custo energético em cerca de 4 %, em média, face a duas sapatilhas de maratona de referência, em 18 corredores rápidos. A resposta varia de pessoa para pessoa. Mais detalhes em [placa de carbono nas sapatilhas](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Aplicação prática
 

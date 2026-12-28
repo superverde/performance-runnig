@@ -13,6 +13,8 @@ export interface Carrossel {
   nome: string
   titulo: string
   slug: string
+  /** Página de destino quando não é um artigo do blogue. */
+  caminho?: string
   imagens: number
   texto: string
   hashtags: string
@@ -41,7 +43,8 @@ Guarda para o próximo treino e diz nos comentários: a tua zona 2 parece-te len
     data: '2026-12-29',
     nome: 'escolher-sapatilhas',
     titulo: 'Como escolher sapatilhas',
-    slug: 'melhores-sapatilhas-corrida-2026',
+    slug: 'melhores-sapatilhas',
+    caminho: '/equipamento/melhores-sapatilhas',
     imagens: 7,
     texto: `O que dizem os estudos sobre sapatilhas de corrida?
 
@@ -102,7 +105,7 @@ export function imagensDoCarrossel(c: Carrossel): string[] {
 }
 
 export function linkDoCarrossel(c: Carrossel, rede: RedeCarrossel): string {
-  return `${SITE_URL}/blog/${c.slug}?utm_source=${rede}&utm_medium=carrossel&utm_campaign=${c.nome}`
+  return `${SITE_URL}${c.caminho ?? `/blog/${c.slug}`}?utm_source=${rede}&utm_medium=carrossel&utm_campaign=${c.nome}`
 }
 
 /** No Facebook o link vai no 1.º comentário; no Instagram não há links clicáveis na legenda. */

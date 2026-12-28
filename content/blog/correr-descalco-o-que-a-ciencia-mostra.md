@@ -80,7 +80,7 @@ Em doses pequenas, pode valer. Correr ou fazer exercícios descalço é uma form
 
 ### E o calçado minimalista?
 
-O calçado minimalista (pouco amortecimento, drop baixo ou nulo, sola flexível) traz parte dos efeitos do descalço com mais proteção contra o chão. Os riscos da transição são os mesmos, por isso a progressão também deve ser lenta. Vê a explicação completa no artigo sobre o [drop do calçado](/blog/drop-calcado-zero-drop-corrida).
+O calçado minimalista (pouco amortecimento, drop baixo ou nulo, sola flexível) traz parte dos efeitos do descalço com mais proteção contra o chão. Os riscos da transição são os mesmos, por isso a progressão também deve ser lenta. Vê a explicação completa no artigo sobre o [drop do calçado](/blog/drop-calcado-corrida-lesoes).
 
 ## Mitos a pôr de lado
 

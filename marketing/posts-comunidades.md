@@ -37,7 +37,7 @@ A ciência é clara: os estudos mostram melhorias de ~4% na economia de corrida 
 E para ritmos acima de 5:00/km, o benefício pode nem justificar o preço (nem a instabilidade).
 
 Escrevemos uma análise completa da evidência científica, com referências:
-👉 www.performancerunning.pt/blog/placa-de-carbono-sapatilhas-corrida
+👉 www.performancerunning.pt/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo
 
 Quem aqui já correu com placa de carbono — notaram diferença real? 👇
 

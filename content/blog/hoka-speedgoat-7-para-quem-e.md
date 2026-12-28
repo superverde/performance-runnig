@@ -45,7 +45,7 @@ Estas notas são nossas, não do fabricante nem da loja:
 - Confirma o **tamanho e o ajuste**, sobretudo em descidas: um pé que escorrega dentro da sapatilha aumenta o risco de bolhas. Lê [bolhas nos pés: prevenção no ultra-trail](/blog/bolhas-pes-prevencao-ultratrail).
 - Vê o [material obrigatório em trail running](/blog/material-obrigatorio-trail-running).
 - Se tens dúvidas gerais, lê [como escolher sapatilhas de corrida](/blog/como-escolher-sapatilhas-corrida-guia-pisada).
-- Para perceber o que o drop muda, lê o artigo sobre [drop alto e baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+- Para perceber o que o drop muda, lê o artigo sobre [drop alto e baixo](/blog/drop-calcado-corrida-lesoes).
 
 ## Como testar se te serve
 

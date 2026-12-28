@@ -76,7 +76,7 @@ Nenhum dos estudos abaixo testou a Alphafly 3.
 
 **E depende do ritmo.** A 12 km/h (5:00/km) a redução média do consumo de oxigénio foi de 1,4%; a 10 km/h (6:00/km), de 0,9% e sem significado estatístico (Joubert et al., 2023).
 
-Atenção ainda a uma confusão frequente: poupar 4% de energia em laboratório **não** quer dizer correr 4% mais depressa numa prova. Para aprofundares, lê sobre a [placa de carbono e o que ela faz](/blog/placa-de-carbono-sapatilhas-corrida).
+Atenção ainda a uma confusão frequente: poupar 4% de energia em laboratório **não** quer dizer correr 4% mais depressa numa prova. Para aprofundares, lê sobre a [placa de carbono e o que ela faz](/blog/sapatilhas-placa-carbono-vale-a-pena-comparativo).
 
 ## Em resumo
 

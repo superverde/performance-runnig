@@ -31,7 +31,7 @@ Por outro lado, Kulmala e colegas (2018) verificaram que uma sapatilha maximalis
 
 ### Drop: cuidado com as mudanças bruscas
 
-Malisoux e colegas (2016) deram a 553 corredores sapatilhas com 10, 6 ou 0 mm de drop e seguiram-nos durante seis meses. No total não houve diferenças no risco de lesão, mas nos corredores regulares o drop baixo associou-se a maior risco. Se estás bem com o teu drop atual, mantém um valor parecido ou muda aos poucos. Vê [drop alto vs. baixo](/blog/drop-alto-vs-baixo-sapatilhas-diferenca-guia).
+Malisoux e colegas (2016) deram a 553 corredores sapatilhas com 10, 6 ou 0 mm de drop e seguiram-nos durante seis meses. No total não houve diferenças no risco de lesão, mas nos corredores regulares o drop baixo associou-se a maior risco. Se estás bem com o teu drop atual, mantém um valor parecido ou muda aos poucos. Vê [drop alto vs. baixo](/blog/drop-calcado-corrida-lesoes).
 
 ### Estabilidade: só para quem precisa
 
