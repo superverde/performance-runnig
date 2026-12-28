@@ -1,5 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { REGRAS_VOLUME, RESPOSTA_SEGURA, verificarResposta } from '@/lib/consulta-seguranca'
+import {
+  REGRAS_VOLUME,
+  calcularLimites,
+  instrucoesDosLimites,
+  respostaSegura,
+  verificarResposta,
+} from '@/lib/consulta-seguranca'
+import { corrigirBrasileirismos } from '@/lib/portugues-europeu'
 
 export const runtime = 'edge'
 
@@ -100,19 +107,19 @@ export async function POST(req: NextRequest) {
       )
     }
 
+    const limites = calcularLimites(
+      messages.filter((m: ChatMessage) => m.role !== 'model').map((m: ChatMessage) => m.content),
+    )
+
     // Groq usa formato OpenAI: array de {role, content}
     // role 'model' → 'assistant' para compatibilidade
     const chatMessages = [
-      { role: 'system', content: SYSTEM_PROMPT },
+      { role: 'system', content: [SYSTEM_PROMPT, instrucoesDosLimites(limites)].filter(Boolean).join('\n\n') },
       ...trimHistory(messages).map((m) => ({
         role: m.role === 'model' ? 'assistant' : 'user',
         content: m.content,
       })),
     ]
-
-    const userTexts = messages
-      .filter((m: ChatMessage) => m.role !== 'model')
-      .map((m: ChatMessage) => m.content)
 
     let lastStatus = 0
     let rejected = false
@@ -147,12 +154,12 @@ export async function POST(req: NextRequest) {
       const data = await res.json()
       const text: string | undefined = data?.choices?.[0]?.message?.content
       if (text?.trim()) {
-        const reply = toPlainText(text)
-        const problemas = verificarResposta(reply, userTexts)
+        const reply = corrigirBrasileirismos(toPlainText(text))
+        const problemas = verificarResposta(reply, limites)
         if (problemas.length === 0) return NextResponse.json({ reply })
 
         // Resposta fora das regras: o modelo seguinte recebe a lista do que
-        // tem de corrigir. Se também falhar, vai a resposta fixa.
+        // tem de corrigir. Se também falhar, vai a resposta escrita pelo site.
         console.warn(`Consulta: resposta recusada (${model}):`, problemas.join(' '))
         rejected = true
         chatMessages.push(
@@ -164,7 +171,7 @@ export async function POST(req: NextRequest) {
       console.error(`Groq devolveu uma resposta vazia (${model})`)
     }
 
-    if (rejected) return NextResponse.json({ reply: RESPOSTA_SEGURA })
+    if (rejected) return NextResponse.json({ reply: respostaSegura(limites) })
 
     if (lastStatus === 429) {
       return NextResponse.json(
