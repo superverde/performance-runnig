@@ -2,8 +2,8 @@
 title: "Melhores Sapatilhas para 5 km e 10 km Rápidos em 2026"
 date: '2026-07-17'
 category: "Equipamento"
-excerpt: "Sapatilhas para 5 km e 10 km rápidos: o que a ciência diz das super-sapatilhas, os critérios que importam e os modelos de competição atuais."
-seoTitle: "Sapatilhas para 5 km e 10 km: As Mais Rápidas de 2026"
+excerpt: "Vaporfly, Adios Pro ou Metaspeed? 6 sapatilhas com placa para 5 km e 10 km, o ganho real segundo a ciência e como escolheres a tua para a próxima prova."
+seoTitle: "Sapatilhas de Competição 5 km e 10 km: 6 Rápidas 2026"
 keyword: "sapatilhas para 5 km e 10 km"
 keywords: ["sapatilhas rápidas", "sapatilhas de competição 10km", "sapatilhas para provas curtas"]
 readTime: 6

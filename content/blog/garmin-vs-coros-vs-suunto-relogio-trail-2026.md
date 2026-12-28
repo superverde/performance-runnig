@@ -2,8 +2,8 @@
 title: "Garmin vs. Coros vs. Suunto: Que Relógio Escolher para Trail em 2026"
 date: 2026-07-04
 category: "Equipamento"
-excerpt: "Garmin vs Coros vs Suunto: comparamos autonomia, mapas, peso e preço dos relógios para trail em 2026 para escolheres a marca e o modelo certos para ti."
-seoTitle: "Garmin vs Coros vs Suunto: Que Relógio para Trail em 2026"
+excerpt: "7 relógios de trail comparados: autonomia, mapas, peso e preço, do Coros Apex 4 ao Garmin Fenix 8. Descobre qual marca serve as tuas provas."
+seoTitle: "Garmin, Coros ou Suunto? Melhor Relógio Trail 2026"
 keyword: "garmin vs coros vs suunto"
 keywords: ["relógio para trail 2026", "melhor relógio trail", "comparativo relógios trail"]
 readTime: 5
