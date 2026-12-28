@@ -82,7 +82,7 @@ A 6:30/km, um 10km demora 65 minutos; a 7:30/km, 75 minutos. Se o teu ritmo for 
 
 A famosa «regra dos 10 %» por semana parece segura, mas um ensaio com 532 principiantes não encontrou menos lesões num programa de 13 semanas baseado nessa regra do que num programa mais curto de 8 semanas (Buist et al., 2008). Por outro lado, num estudo com 874 principiantes, quem aumentou a distância semanal mais de 30 % em duas semanas tendeu a ter mais lesões ligadas ao volume, como a dor no joelho e a canelite — um resultado exploratório, mas que justifica prudência (Nielsen et al., 2014).
 
-O que isto significa para ti: progride de forma gradual, evita saltos grandes de uma semana para a outra e respeita as semanas mais leves. Se sentires dor na parte interna da tíbia, lê o artigo sobre [canelite](/blog/canelite-shin-splints-corredores) antes de continuares.
+O que isto significa para ti: progride de forma gradual, evita saltos grandes de uma semana para a outra e respeita as semanas mais leves. Se sentires dor na parte interna da tíbia, lê o artigo sobre [canelite](/blog/periostite-tibial-canelite-corredores) antes de continuares.
 
 ### Junta força, duas vezes por semana
 

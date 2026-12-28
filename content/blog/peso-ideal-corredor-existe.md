@@ -2,7 +2,8 @@
 title: "Peso Ideal do Corredor: Existe Mesmo?"
 date: '2026-09-24'
 category: "Nutrição"
-excerpt: "Não existe um peso ideal do corredor válido para todos. Vê porque a balança diz pouco, que sinais deves vigiar e quando comer pouco se torna perigoso."
+excerpt: "Não há tabela nem fórmula que diga com que peso corres melhor. Vê porque a balança engana, que sinais deves vigiar e quando comer pouco é um risco."
+seoTitle: "Peso Ideal para Correr: Existe Mesmo?"
 keyword: "peso ideal corredor"
 keywords: ["peso e performance corrida", "composição corporal corredor", "peso de corrida"]
 readTime: 5

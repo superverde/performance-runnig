@@ -78,7 +78,7 @@ A regra de ouro: **todas as repetições ao mesmo ritmo**. Se as últimas saem m
 | Desenvolvimento | 3 × 8 × (30/15) |
 | Avançado | 3 × 10–12 × (30/15) |
 
-Uma sessão por semana chega, dentro de uma semana com predominância de treino fácil. Para decidir entre intervalos curtos e longos ao longo da época, lê [intervalos curtos vs longos](/blog/intervalos-curtos-longos-vo2max).
+Uma sessão por semana chega, dentro de uma semana com predominância de treino fácil. Para decidir entre intervalos curtos e longos ao longo da época, lê [intervalos curtos vs longos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ### Variante com mudanças de direção
 

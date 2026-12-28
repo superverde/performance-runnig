@@ -63,7 +63,7 @@ Uma lente de policarbonato ou de material semelhante resiste melhor ao impacto d
 
 ### 7. Compatibilidade
 
-Experimenta com o [boné ou a viseira](/blog/melhores-viseiras-bones-corrida-sol), a lanterna frontal e os auriculares que usas. Se tens graduação, pergunta por lentes graduadas ou por um suporte interior.
+Experimenta com o [boné ou a viseira](/blog/bones-viseiras-corrida-sol-protecao), a lanterna frontal e os auriculares que usas. Se tens graduação, pergunta por lentes graduadas ou por um suporte interior.
 
 ## Estrada e trail pedem coisas diferentes
 

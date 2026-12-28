@@ -1,8 +1,10 @@
 ---
 title: "Melhores Luvas de Corrida para o Inverno: Guia de Compra"
 date: '2026-08-12'
+updated: '2026-12-28'
 category: "Equipamento"
-excerpt: "Como escolher luvas de corrida para o inverno: tipos de luva, materiais, vento, chuva e ecrã tátil para correres com frio sem ficar com as mãos geladas."
+excerpt: "Luvas para correr no frio: que tipo escolher para cada temperatura, vento e chuva, mitene ou luva de dedos, e cinco modelos com características confirmadas."
+seoTitle: "Luvas para Correr no Frio: Como Escolher"
 keyword: "luvas de corrida"
 keywords: ["luvas para correr no inverno", "luvas running", "mãos frias a correr"]
 readTime: 5
@@ -21,7 +23,7 @@ As mãos são das primeiras partes do corpo a sofrer com o frio. Quando a temper
 
 ### 1. Temperatura e vento
 
-O fator que mais arrefece as mãos não é apenas a temperatura: é o vento, que acelera a perda de calor, e a humidade. As orientações do ACSM sobre prevenção de lesões pelo frio sublinham precisamente o papel do vento, da humidade e da proteção das extremidades (Castellani et al., 2006). Na prática:
+O fator que mais arrefece as mãos não é apenas a temperatura: é o vento, que acelera a perda de calor, e a humidade. As orientações do ACSM sobre prevenção de lesões pelo frio sublinham precisamente o papel do vento, da humidade e da proteção das extremidades (Castellani et al., 2006), e o consenso de 2021 da mesma entidade acrescenta que a dormência é um sinal de alerta e que, em frio húmido, convém trocar as luvas com frequência, porque a pele molhada arrefece mais depressa (Castellani et al., 2021). Na prática:
 
 - **Frio moderado e seco:** uma luva fina de malha chega.
 - **Frio com vento:** procura uma luva com camada exterior corta-vento, pelo menos nas costas da mão.
@@ -55,7 +57,7 @@ Correr gera muito calor. Uma luva demasiado quente faz as mãos suar e, quando a
 
 ## As Melhores Opções por Tipo
 
-Os modelos de luvas mudam todas as temporadas e variam muito entre lojas. Em vez de te apontarmos um modelo concreto, eis o tipo de luva que serve cada perfil — usa os critérios acima para comparar as opções disponíveis na tua loja.
+Os modelos de luvas mudam todas as temporadas e variam muito entre lojas. Por isso, começa pelo tipo de luva que serve o teu perfil e só depois olha para os modelos.
 
 | Tipo de luva | Para quem é | Pontos fortes | Pontos fracos |
 |--------------|-------------|---------------|---------------|
@@ -64,6 +66,18 @@ Os modelos de luvas mudam todas as temporadas e variam muito entre lojas. Em vez
 | **Luva convertível com capa de mitene** | Quem começa com mãos geladas e aquece a meio do treino | Versátil: luva e mitene na mesma peça | Mais cara e um pouco mais volumosa |
 | **Mitene isolada** | Frio intenso, provas longas, quem tem mãos sempre frias | A opção mais quente | Pouca destreza para géis, relógio e telemóvel |
 | **Sobreluva impermeável + luva fina** | Trail, montanha e chuva forte | Sistema de camadas ajustável às condições | Exige levar duas peças; a impermeável retém suor |
+
+## Modelos com Características Confirmadas
+
+As características abaixo são as indicadas nas fichas dos produtos (ver Fontes). Não testámos estas luvas. Confirma o preço e a disponibilidade na loja antes de comprar.
+
+| Produto | Para quem é | Pontos fortes | Pontos fracos |
+|---|---|---|---|
+| **Kiprun Warm 100 V2** (Decathlon) | Manhãs frescas na estrada | Indicada para 6–11 °C; pontas táteis no indicador e no polegar; cerca de 38 g (tamanho L) | Pouca proteção contra vento e chuva |
+| **Kiprun Warm+ 500 V2** (Decathlon) | Um pouco mais de frio | Indicada para 5–10 °C; tátil; cerca de 40 g (L) | A ficha não indica proteção corta-vento |
+| **Kiprun Evolutiv V2** (Decathlon) | Quem começa com mãos geladas e aquece a meio | Capa de mitene guardada no punho, que protege do vento; 6–11 °C sem capa e 0–6 °C com capa | A capa não é tátil; cerca de 57 g (L) |
+| **Salomon Cross Warm Gloves** | Estrada e trail em dias frios | Tecido tátil; detalhes refletores; punho elástico | A ficha não indica resistência ao vento nem à água |
+| **Salomon Cross Warm Mittens** | Frio intenso, vento, montanha | Isolamento Thinsulate 140 g; exterior resistente ao vento e à água; refletores | Pouca destreza; não são convertíveis nem táteis |
 
 ## Veredicto: Qual Comprar
 
@@ -75,6 +89,16 @@ Se os dedos ficam brancos ou azulados e dormentes com frio moderado, fala com o 
 
 👉 **Vê a nossa seleção completa de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 
+## Fontes
+
+- Decathlon Portugal — Warm 100 V2: https://www.decathlon.pt/p/luvas-tateis-de-corrida-adulto-warm-100-v2-preto/340758/c382m8759626
+- Decathlon Irlanda — Kiprun Warm+ 500 V2: https://www.decathlon.ie/p/340853-172734-men-women-kiprun-warm-500-v2-touchscreen-running-gloves-black.html
+- Decathlon Espanha — Kiprun Evolutiv V2: https://www.decathlon.es/es/p/guantes-de-running-adulto-kiprun-evolutiv-v2-negro/340804/c382m8759614
+- Running Warehouse — Salomon Cross Warm Gloves: https://www.runningwarehouse.com/Salomon_Cross_Warm_Gloves/descpage-SALCWRM.html
+- Running Warehouse — Salomon Cross Warm Mittens: https://www.runningwarehouse.com/Salomon_Cross_Warm_Mittens/descpage-SALWMMI.html
+
 ## Referências Científicas
+
+Castellani, J. W., Eglin, C. M., Ikäheimo, T. M., Montgomery, H., Paal, P., & Tipton, M. J. (2021). ACSM expert consensus statement: injury prevention and exercise performance during cold-weather exercise. *Current Sports Medicine Reports*, 20(11), 594–607. https://doi.org/10.1249/JSR.0000000000000907
 
 Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*.

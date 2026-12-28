@@ -203,4 +203,17 @@ body {
   margin-bottom: 1.75em;
   border: 1px solid #1e1e1e;
 }
+.prose .tabela-artigo {
+  overflow-x: auto;
+  margin: 1.75em 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+.prose .tabela-artigo:focus-visible { outline: 2px solid #00C896; outline-offset: 2px; }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.55; }
+.prose th, .prose td { padding: 0.75em 1em; text-align: left; vertical-align: top; min-width: 7.5rem; }
+.prose th { color: #fff; font-weight: 700; background: rgba(255, 255, 255, 0.04); }
+.prose tbody tr { border-top: 1px solid rgba(255, 255, 255, 0.08); }
+/* As fontes trazem endereços longos, que no telemóvel alargavam a página. */
+.prose a { overflow-wrap: anywhere; }
 .prose img { border-radius: 10px; margin: 2em 0; width: 100%; }

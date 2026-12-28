@@ -50,7 +50,7 @@ Levar telemóvel, chaves, géis ou um cartão sem andar com as mãos ocupadas é
 
 *Preços indicativos em outubro de 2026; confirma na loja antes de comprar.* Os modelos e as dimensões mudam com frequência — confirma sempre a compatibilidade com o teu telemóvel e o tamanho da cintura na ficha do produto.
 
-Para comparar com outras formas de transportar água e material, vê [cintos vs mochilas de hidratação](/blog/cintos-vs-mochilas-hidratacao-qual-escolher) e [cintos de hidratação vs coletes](/blog/cintos-hidratacao-vs-coletes-qual-escolher-distancia). Mais equipamento na página de [equipamento](/equipamento).
+Para comparar com outras formas de transportar água e material, vê [cintos de hidratação vs coletes](/blog/cintos-hidratacao-vs-coletes-qual-escolher-distancia). Mais equipamento na página de [equipamento](/equipamento).
 
 ## Veredicto: qual comprar
 

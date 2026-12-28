@@ -4,6 +4,7 @@ date: '2026-11-06'
 category: "Treino"
 excerpt: "Força máxima ou resistência muscular? Vê o que a evidência mostra sobre cargas, repetições e economia de corrida, e como programar a força no teu plano."
 readTime: 5
+seoTitle: "Força Máxima ou Resistência: Qual Treinar para Correr?"
 keyword: "força máxima corredores"
 keywords: ["treino de força máxima", "resistência muscular", "musculação para corredores"]
 faqs:

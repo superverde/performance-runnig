@@ -2,8 +2,9 @@
 title: "Correr Todos os Dias: Benefícios e Riscos"
 date: '2026-10-14'
 category: "Treino"
-excerpt: "Correr todos os dias pode trazer benefícios para a saúde e a forma, mas também riscos. Vê o que diz a ciência e como estruturar uma run streak segura."
+excerpt: "Posso correr todos os dias? Podes, se controlares a carga e a intensidade. Vê os benefícios, os riscos, um modelo de semana e os sinais para parar."
 readTime: 7
+seoTitle: "Correr Todos os Dias Faz Mal? Benefícios e Riscos"
 keyword: "correr todos os dias"
 keywords: ["corrida diária", "run streak", "correr sem descanso"]
 faqs:

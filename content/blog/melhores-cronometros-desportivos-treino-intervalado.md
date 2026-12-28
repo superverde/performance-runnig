@@ -63,7 +63,7 @@ Botões físicos grandes, que respondam com luvas ou com as mãos suadas, e um e
 - **Ainda não tens relógio e queres começar a fazer séries:** um relógio de entrada como o COROS Pace 3 ou o Garmin Forerunner 165 dá-te cronómetro, voltas, treinos programados e GPS. Vê o nosso guia de [relógios de corrida económicos](/blog/melhores-relogios-corrida-baratos-entrada).
 - **És treinador ou cronometras um grupo:** um cronómetro de mão com memória de voltas continua a ser a ferramenta mais rápida e fiável.
 
-Mais importante do que o aparelho é a estrutura da sessão. Para tirares partido do cronómetro, lê os artigos sobre [repetições de 800 m e 1000 m](/blog/repetitions-800m-1000m-como-fazer) e sobre [intervalos curtos e longos para o VO2máx](/blog/intervalos-curtos-longos-vo2max).
+Mais importante do que o aparelho é a estrutura da sessão. Para tirares partido do cronómetro, lê os artigos sobre [repetições de 800 m e 1000 m](/blog/repetitions-800m-1000m-como-fazer) e sobre [intervalos curtos e longos para o VO2máx](/blog/intervalos-longos-vs-curtos-vo2max).
 
 👉 **Vê a nossa seleção completa de equipamento em [performancerunning.pt/equipamento](/equipamento)**
 

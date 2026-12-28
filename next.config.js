@@ -1,5 +1,16 @@
+// Artigos repetidos que foram juntos num só: o endereço antigo passa para o que
+// ficou. A mesma lista impede o gerador e a fila de voltarem a publicar o tema.
+const artigosFundidos = require('./lib/artigos-fundidos.json')
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
+      source: `/blog/${antigo}`,
+      destination: `/blog/${atual}`,
+      statusCode: 301,
+    }))
+  },
   images: {
     // Desde 2026-11-29 o otimizador da Vercel (/_next/image) não é usado:
     // o plano Hobby só dá 5000 transformações/mês e esgotou. O loader próprio

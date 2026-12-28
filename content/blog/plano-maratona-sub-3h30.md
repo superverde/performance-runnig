@@ -113,7 +113,7 @@ Usa as corridas longas e os blocos a RM para testar géis, bebidas e horários. 
 - **Hidratos a horas:** primeiro gel por volta dos 30–40 minutos e depois a cada 25–35 minutos, conforme treinaste.
 - **Tangentes:** corre pela linha mais curta e confia nos marcadores de quilómetro, não no relógio.
 
-Para outras estratégias de ritmo, lê o nosso artigo sobre [estratégias de pacing na maratona](/blog/estrategias-pacing-maratona).
+Para outras estratégias de ritmo, lê o nosso artigo sobre [estratégias de pacing na maratona](/blog/pacing-estrategia-ritmo-maratona).
 
 ## Erros que estragam a sub 3h30
 

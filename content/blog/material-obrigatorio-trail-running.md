@@ -78,7 +78,7 @@ Num estudo com 12 corredores recreativos, levar 1 kg na mão, à cintura ou numa
 - **No fundo:** manta, segunda camada e ligadura, num saco estanque.
 - **Antes da prova:** faz pelo menos dois treinos com a mochila carregada tal como a vais levar. É aí que descobres o que roça.
 
-Para escolher o sistema, vê [cinto ou mochila de hidratação](/blog/cintos-vs-mochilas-hidratacao-qual-escolher).
+Para escolher o sistema, vê [cinto ou mochila de hidratação](/blog/cintos-hidratacao-vs-coletes-qual-escolher-distancia).
 
 ## Se tiveres de parar
 

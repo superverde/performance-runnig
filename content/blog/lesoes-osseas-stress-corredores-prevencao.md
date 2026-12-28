@@ -33,7 +33,7 @@ A literatura aponta vários fatores, que se somam entre si:
 
 ## Sinais de alerta
 
-O sinal típico é uma dor localizada, que o corredor consegue apontar com um dedo, que surge durante a corrida e melhora em repouso nas fases iniciais. Com a progressão, a dor aparece mais cedo, pode surgir ao caminhar ou à noite, e há sensibilidade à palpação do osso. Confunde-se facilmente com a [canelite](/blog/canelite-shin-splints-corredores) ou com [dor no antepé](/blog/fratura-stress-metatarso-prevencao); se a dor é focal e persistente, não assumas que é benigna.
+O sinal típico é uma dor localizada, que o corredor consegue apontar com um dedo, que surge durante a corrida e melhora em repouso nas fases iniciais. Com a progressão, a dor aparece mais cedo, pode surgir ao caminhar ou à noite, e há sensibilidade à palpação do osso. Confunde-se facilmente com a [canelite](/blog/periostite-tibial-canelite-corredores) ou com [dor no antepé](/blog/fratura-stress-metatarso-prevencao); se a dor é focal e persistente, não assumas que é benigna.
 
 ## O que fazer na prática
 

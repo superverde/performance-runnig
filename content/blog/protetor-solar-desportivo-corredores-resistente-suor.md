@@ -54,7 +54,7 @@ Cuidado com rótulos e artigos que citam a norma EN ISO 12312-2 como certificaç
 
 ### 5. Olhos
 
-O suor leva o protetor para os olhos e arde. Um stick na testa e à volta dos olhos, mais uma fita ou um [boné](/blog/melhores-viseiras-bones-corrida-sol), costuma ajudar. Experimenta em treino.
+O suor leva o protetor para os olhos e arde. Um stick na testa e à volta dos olhos, mais uma fita ou um [boné](/blog/bones-viseiras-corrida-sol-protecao), costuma ajudar. Experimenta em treino.
 
 ## Quanto pôr e onde
 

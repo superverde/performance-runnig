@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, Clock, Tag, Calendar, User } from 'lucide-react'
 import { getArticleBySlug, getAllSlugs, getAllArticles } from '@/lib/articles'
 import { ViewCounter } from '@/components/ViewCounter'
 import { BlogClient } from '@/components/BlogClient'
+import { PartilharArtigo } from '@/components/PartilharArtigo'
 import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { ArticleContent } from '@/components/ArticleContent'
 import { IrunBloco } from '@/components/IrunBloco'
@@ -134,7 +135,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = CATEGORIAS[params.slug]
   if (cat) {
     return {
-      title: `Artigos de ${cat.label} | Performance Running`,
+      title: `Artigos de ${cat.label}`,
       description: cat.description,
       openGraph: {
         title: `${cat.label} — Base de Conhecimento Científico`,
@@ -161,12 +162,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: article.seoTitle ?? article.title,
     description: article.excerpt,
     keywords: articleKeywords(article),
-    authors: [{ name: 'Performance Running' }],
+    authors: [{ name: 'Pedro Nunes', url: `${SITE_URL}/sobre/autor` }],
     openGraph: {
       title: article.seoTitle ?? article.title,
       description: article.excerpt,
       type: 'article',
-      publishedTime: article.date,
+      publishedTime: article.rawDate,
+      modifiedTime: article.rawUpdated ?? article.rawDate,
+      authors: [`${SITE_URL}/sobre/autor`],
       section: article.category,
       url: canonicalUrl,
       images: [{ url: ogImage, width: 1200, height: 630, alt: article.title }],
@@ -215,7 +218,7 @@ export default async function BlogSlugPage({ params }: Props) {
         '@type': 'Article',
         headline: a.title,
         url: `${SITE_URL}/blog/${a.slug}`,
-        datePublished: a.date,
+        datePublished: a.rawDate,
       })),
     }
 
@@ -261,8 +264,8 @@ export default async function BlogSlugPage({ params }: Props) {
     headline: article.title,
     description: article.excerpt,
     image: ogImage,
-    datePublished: article.date,
-    dateModified: article.date,
+    datePublished: article.rawDate,
+    dateModified: article.rawUpdated ?? article.rawDate,
     author: { '@type': 'Person', name: 'Pedro Nunes', url: `${SITE_URL}/sobre/autor` },
     publisher: {
       '@type': 'Organization',
@@ -353,9 +356,13 @@ export default async function BlogSlugPage({ params }: Props) {
               <User size={11} />Pedro Nunes
             </Link>
             <span className="flex items-center gap-1.5"><Calendar size={11} />{article.date}</span>
+            {article.updated && <span>Atualizado a {article.updated}</span>}
             <span className="flex items-center gap-1.5"><Clock size={11} />{article.readTime} min de leitura</span>
             <span className="flex items-center gap-1.5"><Tag size={11} />{article.category}</span>
             <ViewCounter slug={params.slug} />
+          </div>
+          <div className="mt-6">
+            <PartilharArtigo titulo={article.title} url={canonicalUrl} />
           </div>
         </div>
       </div>
@@ -376,7 +383,11 @@ export default async function BlogSlugPage({ params }: Props) {
               : undefined
           }
         />
-        <div className="mt-16 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div className="mt-14">
+          <p className="text-sm text-white/70 font-bold mb-3">Conheces alguém a quem isto dava jeito?</p>
+          <PartilharArtigo titulo={article.title} url={canonicalUrl} />
+        </div>
+        <div className="mt-10 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm text-white/40 hover:text-brand-green transition-colors font-medium">
             <ArrowLeft size={13} /> Ver todos os artigos
           </Link>

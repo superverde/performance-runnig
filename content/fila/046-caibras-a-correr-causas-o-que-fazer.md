@@ -78,7 +78,7 @@ Não há um método garantido. Estas medidas são as que fazem mais sentido à l
 
 ### 1. Corre a prova ao ritmo que treinaste
 
-Acabar mais depressa do que o previsto é um dos fatores de risco apontados na revisão de Miller. Parte com prudência e segue um [plano de ritmo realista](/blog/estrategias-pacing-maratona).
+Acabar mais depressa do que o previsto é um dos fatores de risco apontados na revisão de Miller. Parte com prudência e segue um [plano de ritmo realista](/blog/pacing-estrategia-ritmo-maratona).
 
 ### 2. Prepara o músculo para a exigência
 

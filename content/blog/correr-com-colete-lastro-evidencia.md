@@ -2,8 +2,8 @@
 title: "Correr com Colete de Peso: O Que Diz a Ciência"
 date: '2026-11-19'
 category: "Treino"
-excerpt: "Colete de peso na corrida: o que a evidência mostra sobre carga extra, economia e velocidade, os riscos para as pernas e as poucas formas de o usar bem."
-seoTitle: "Colete de Peso na Corrida: O Que Diz a Ciência"
+excerpt: "Correr com colete de peso é bom? Para a maioria, os riscos superam os benefícios. Vê o que mostram os estudos e as poucas situações em que faz sentido."
+seoTitle: "Correr com Colete de Peso É Bom? O Que Diz a Ciência"
 keyword: "colete de peso corrida"
 keywords: ["correr com peso", "weighted vest", "colete lastrado"]
 readTime: 6

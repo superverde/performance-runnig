@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Modalidades de Corrida — Guias Científicos | Performance Running',
+  title: 'Modalidades de Corrida — Guias Científicos',
   description: 'Guias científicos completos para todas as modalidades: maratona, meia maratona, 10km, 5km, trail running, ultra trail e corrida de montanha. Fisiologia, treino e periodização.',
   alternates: { canonical: 'https://www.performancerunning.pt/modalidades' },
 }

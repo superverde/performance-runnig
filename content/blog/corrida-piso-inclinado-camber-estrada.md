@@ -50,7 +50,7 @@ Em resumo: o camber não te torna mais lento nem te faz gastar mais energia, mas
 
 ## O camber causa lesões?
 
-É aqui que é preciso ser honesto. A inclinação lateral aparece muitas vezes em textos clínicos como possível fator para dores no joelho, sobretudo a [síndrome da banda iliotibial](/blog/sindrome-iliotibial-corredores-joelho), mas **não há estudos prospetivos que o demonstrem**. A própria evidência sobre fatores de risco biomecânicos da síndrome iliotibial é muito limitada: a revisão sistemática de Aderem e Louw (2015) encontrou apenas um estudo prospetivo e concluiu que ainda não é possível fazer recomendações clínicas conclusivas.
+É aqui que é preciso ser honesto. A inclinação lateral aparece muitas vezes em textos clínicos como possível fator para dores no joelho, sobretudo a [síndrome da banda iliotibial](/blog/sindrome-iliotibial-joelho-corredor), mas **não há estudos prospetivos que o demonstrem**. A própria evidência sobre fatores de risco biomecânicos da síndrome iliotibial é muito limitada: a revisão sistemática de Aderem e Louw (2015) encontrou apenas um estudo prospetivo e concluiu que ainda não é possível fazer recomendações clínicas conclusivas.
 
 O que se pode dizer com segurança é que o camber **aumenta e torna assimétricas** algumas cargas no tornozelo e no joelho (Willwacher et al., 2013). Se a tua carga de treino já está no limite, ou se estás a regressar de uma lesão, faz sentido não acrescentar uma fonte de carga repetitiva e sempre do mesmo lado. Princípios gerais de gestão de carga e de [prevenção de lesões](/blog/fisioterapia-preventiva-corredores-rotina) pesam muito mais do que a inclinação da estrada em si.
 

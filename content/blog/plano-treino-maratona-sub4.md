@@ -83,7 +83,7 @@ Nos dois dias antes da prova, reforça os hidratos de carbono: as quantidades es
 1. **Longos demasiado rápidos.** Se os longos fáceis acabam a 5:50 min/km, gastas a frescura que te faz falta para os treinos de qualidade.
 2. **Saltar as semanas leves.** O cansaço acumula-se e o plano descarrila.
 3. **Estrear géis na prova.** Testa-os em pelo menos três longos.
-4. **Partir depressa demais.** O tempo ganho nos primeiros 10 km costuma pagar-se depois do km 30. Vê [estratégias de *pacing* na maratona](/blog/estrategias-pacing-maratona).
+4. **Partir depressa demais.** O tempo ganho nos primeiros 10 km costuma pagar-se depois do km 30. Vê [estratégias de *pacing* na maratona](/blog/pacing-estrategia-ritmo-maratona).
 5. **Treinar por cima da dor.** Dor localizada que altera a passada pede paragem e avaliação.
 
 ## Conclusão

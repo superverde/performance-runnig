@@ -1,6 +1,7 @@
 ---
 title: "Treino Polarizado vs Treino ao Limiar: O Que a Evidência Mostra"
 date: '2026-09-02'
+updated: '2026-12-28'
 category: "Treino"
 excerpt: "Treino polarizado vs limiar: 80% fácil e 20% duro ou mais tempo no limiar? Vê o que mostram os estudos e as meta-análises e o que serve o teu objetivo."
 seoTitle: "Treino Polarizado vs Limiar: O Que Diz a Evidência"
@@ -23,7 +24,7 @@ Poucos temas dividem tanto os treinadores como este: é melhor fazer quase tudo 
 A maioria dos estudos usa um modelo de três zonas, definidas pelos limiares fisiológicos:
 
 - **Zona 1:** abaixo do primeiro limiar (limiar aeróbio, VT1 ou LT1). Corrida fácil, em que consegues conversar.
-- **Zona 2:** entre o primeiro e o segundo limiar. O ritmo «confortavelmente duro» das corridas de limiar e de tempo.
+- **Zona 2:** entre o primeiro e o segundo limiar. Não é a «zona 2» de cinco zonas dos relógios: aqui já é um esforço moderado a alto. O ritmo «confortavelmente duro» das corridas de limiar e de tempo.
 - **Zona 3:** acima do segundo limiar (VT2 ou LT2). Intervalos perto do VO2max.
 
 Se precisas de rever como se determinam, vê os artigos sobre [VT1 e VT2](/blog/limiar-ventilatorio-vt1-vt2-corrida) e sobre [como calcular as zonas de treino pela frequência cardíaca](/blog/como-calcular-zonas-de-treino-frequencia-cardiaca).
@@ -35,6 +36,8 @@ O **treino polarizado** põe a grande maioria do volume na zona 1, uma fatia peq
 Seiler e Kjerland (2006) registaram durante 32 dias o treino de 11 esquiadores de fundo juniores. Cerca de três quartos das sessões de endurance estavam na zona mais baixa e apenas 6 a 8% na zona intermédia, um padrão que os autores descreveram como polarizado e que coincidia com o de outros estudos observacionais em atletas de elite.
 
 Na revisão de 2010, Seiler juntou estes dados: atletas de endurance de nível nacional e internacional treinam 10 a 13 vezes por semana, com cerca de **80% das sessões em intensidade baixa** e as restantes dominadas por trabalho de alta intensidade. Repara que os 80/20 dizem respeito a **sessões**, não a minutos — em tempo, a fatia de intensidade baixa é ainda maior. Seiler também nota que, em atletas já bem treinados, os estudos não mostram de forma convincente que acrescentar mais treino intervalado melhore o rendimento a longo prazo.
+
+Os dados mais recentes matizam a imagem. Nos estudos retrospetivos de atletas de elite, o padrão mais frequente é o **piramidal**, com mais de 70% do treino em intensidade baixa (Stöggl & Sperlich, 2015). Na corrida de fundo, uma revisão sobre atletas de nível mundial descreve 80% ou mais do volume em intensidade baixa durante todo o ano, com uma parte relevante de trabalho de limiar (Haugen et al., 2022). Os melhores fundistas treinam muito perto do limiar, mas dentro de um volume esmagadoramente fácil.
 
 ## O que mostram os ensaios controlados
 
@@ -83,7 +86,7 @@ Para um corredor amador com cinco sessões semanais, a estrutura seguinte respei
 
 ## Em resumo
 
-Os atletas de endurance de alto nível passam a maior parte do tempo em intensidade baixa, e isso é a base de qualquer bom plano. O treino polarizado tem a seu favor um estudo controlado sólido e uma vantagem pequena no VO2pico em meta-análise, mas não mostra superioridade clara no rendimento. Escolhe a distribuição de acordo com o teu objetivo, a fase da época e o tempo que tens para treinar — e garante, acima de tudo, que o fácil é mesmo fácil. Para outra perspetiva sobre o tema, lê [treino polarizado vs limiar: qual o melhor](/blog/treino-polarizado-vs-limiar-qual-melhor).
+Os atletas de endurance de alto nível passam a maior parte do tempo em intensidade baixa, e isso é a base de qualquer bom plano. O treino polarizado tem a seu favor um estudo controlado sólido e uma vantagem pequena no VO2pico em meta-análise, mas não mostra superioridade clara no rendimento. Escolhe a distribuição de acordo com o teu objetivo, a fase da época e o tempo que tens para treinar — e garante, acima de tudo, que o fácil é mesmo fácil.
 
 ## Referências Científicas
 
@@ -92,3 +95,5 @@ Os atletas de endurance de alto nível passam a maior parte do tempo em intensid
 3. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33. https://doi.org/10.3389/fphys.2014.00033
 4. Rosenblat, M. A., Perrotta, A. S., & Vicenzino, B. (2019). Polarized vs. threshold training intensity distribution on endurance sport performance: a systematic review and meta-analysis of randomized controlled trials. *Journal of Strength and Conditioning Research*, 33(12), 3491–3500. https://doi.org/10.1519/JSC.0000000000002618
 5. Oliveira, P. S., Boppre, G., & Fonseca, H. (2024). Comparison of polarized versus other types of endurance training intensity distribution on athletes' endurance performance: a systematic review with meta-analysis. *Sports Medicine*, 54(8), 2071–2095. https://doi.org/10.1007/s40279-024-02034-z
+6. Stöggl, T. L., & Sperlich, B. (2015). The training intensity distribution among well-trained and elite endurance athletes. *Frontiers in Physiology*, 6, 295. https://doi.org/10.3389/fphys.2015.00295
+7. Haugen, T., Sandbakk, Ø., Seiler, S., & Tønnessen, E. (2022). The training characteristics of world-class distance runners: an integration of scientific literature and results-proven practice. *Sports Medicine - Open*, 8, 46. https://doi.org/10.1186/s40798-022-00438-7

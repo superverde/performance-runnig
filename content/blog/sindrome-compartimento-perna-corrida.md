@@ -60,7 +60,7 @@ A dor na perna a correr tem várias causas, e algumas são mais frequentes do qu
 | Compressão de uma artéria | Cãibra com o esforço, por vezes com pé frio |
 | Trombose venosa | Perna inchada, quente e dorida, sem relação clara com o treino: **é urgente** |
 
-São pistas e não um autodiagnóstico. Para os dois primeiros casos, vê os artigos sobre [canelite](/blog/canelite-shin-splints-corredores) e [fratura de stress do metatarso](/blog/fratura-stress-metatarso-prevencao).
+São pistas e não um autodiagnóstico. Para os dois primeiros casos, vê os artigos sobre [canelite](/blog/periostite-tibial-canelite-corredores) e [fratura de stress do metatarso](/blog/fratura-stress-metatarso-prevencao).
 
 ## Como é feito o diagnóstico
 

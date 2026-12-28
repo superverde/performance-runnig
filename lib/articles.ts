@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import { remark } from 'remark'
+import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
 import { trackedLink } from '@/lib/tracking'
 import { nomePorLinkIrun } from '@/lib/irun'
@@ -35,6 +36,13 @@ export interface ArticleMeta {
   excerpt: string
   date: string      // formatted: "19 de junho de 2026"
   rawDate: string   // ISO: "2026-06-19" — use for sitemap / sort
+  /**
+   * Data da última revisão real do texto (`updated: 'AAAA-MM-DD'` no
+   * frontmatter). Só existe quando o conteúdo mudou de facto: não se
+   * preenche por mudar o título ou a descrição.
+   */
+  updated?: string    // formatted
+  rawUpdated?: string // ISO
   category: string
   readTime: number
   coverImage?: string
@@ -66,6 +74,17 @@ export interface ArticleMeta {
   keyword?: string
   keywords?: string[]
   seoTitle?: string
+}
+
+function formatarData(iso: string): string {
+  return iso ? format(new Date(iso), "d 'de' MMMM 'de' yyyy", { locale: pt }) : ''
+}
+
+/** Lê `updated`, ignorando datas inválidas ou anteriores à publicação. */
+function parseUpdated(value: unknown, rawDate: string): { updated?: string; rawUpdated?: string } {
+  const iso = toISODate(value)
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso) || Number.isNaN(Date.parse(iso)) || iso <= rawDate) return {}
+  return { updated: formatarData(iso), rawUpdated: iso }
 }
 
 /** Lê os campos SEO do frontmatter, ignorando valores com o tipo errado. */
@@ -125,9 +144,8 @@ function parseMeta(slug: string): ArticleMeta | null {
       title: data.title ?? slug,
       excerpt: data.excerpt ?? content.slice(0, 160).replace(/[#*_]/g, '') + '…',
       rawDate,
-      date: rawDate
-        ? format(new Date(rawDate), "d 'de' MMMM 'de' yyyy", { locale: pt })
-        : '',
+      date: formatarData(rawDate),
+      ...parseUpdated(data.updated, rawDate),
       category: data.category ?? 'Treino',
       readTime,
       coverImage: data.coverImage,
@@ -220,6 +238,13 @@ function marcarLinksAfiliado(html: string): string {
   })
 }
 
+/** Tabelas largas deslizam dentro da sua caixa em vez de alargarem a página no telemóvel. */
+function envolverTabelas(html: string): string {
+  return html
+    .replace(/<table>/g, '<div class="tabela-artigo" role="region" aria-label="Tabela" tabindex="0"><table>')
+    .replace(/<\/table>/g, '</table></div>')
+}
+
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
   let filePath = path.join(ARTICLES_DIR, `${slug}.md`)
   if (!fs.existsSync(filePath)) {
@@ -237,8 +262,12 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
     const raw = fs.readFileSync(filePath, 'utf8')
     const { data, content: mdContent } = matter(raw)
 
-    const processed = await remark().use(remarkHtml, { sanitize: false }).process(mdContent)
-    const htmlContent = marcarLinksAfiliado(processed.toString())
+    const processed = await remark()
+      // Sem o GFM as tabelas saíam como texto com barras verticais.
+      .use(remarkGfm, { singleTilde: false })
+      .use(remarkHtml, { sanitize: false })
+      .process(mdContent)
+    const htmlContent = envolverTabelas(marcarLinksAfiliado(processed.toString()))
 
     const wordCount = mdContent.split(/\s+/).length
     // Respect frontmatter readTime; fallback to word-count estimate
@@ -251,9 +280,8 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
       title: data.title ?? slug,
       excerpt: data.excerpt ?? mdContent.slice(0, 160).replace(/[#*_]/g, '') + '…',
       rawDate,
-      date: rawDate
-        ? format(new Date(rawDate), "d 'de' MMMM 'de' yyyy", { locale: pt })
-        : '',
+      date: formatarData(rawDate),
+      ...parseUpdated(data.updated, rawDate),
       category: data.category ?? 'Treino',
       readTime,
       coverImage: data.coverImage,

@@ -88,6 +88,7 @@ function main() {
   }
   console.log(`📅 ${hoje} — já publicados hoje: ${jaHoje.cientifico} científico(s) e ${jaHoje.comercial} comercial(is) (quota ${QUOTA.cientifico}+${QUOTA.comercial}); na fila: ${fila.length}`)
 
+  const fundidos = JSON.parse(fs.readFileSync(path.join(BLOG_DIR, '..', '..', 'lib', 'artigos-fundidos.json'), 'utf8'))
   let publicados = 0
   for (const f of fila) {
     if (faltam.cientifico === 0 && faltam.comercial === 0) break
@@ -96,6 +97,10 @@ function main() {
     const origem = path.join(FILA_DIR, f)
     if (fs.existsSync(destino)) {
       console.log(`::warning::"${slug}" já existe em content/blog — fica na fila por publicar; remove-o ou muda-lhe o slug.`)
+      continue
+    }
+    if (fundidos[slug]) {
+      console.log(`::warning::"${slug}" foi fundido em "${fundidos[slug]}" e redireciona para lá — fica na fila por publicar; remove-o ou muda-lhe o slug.`)
       continue
     }
     const txt = fs.readFileSync(origem, 'utf8')

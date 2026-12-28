@@ -24,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleUrls: MetadataRoute.Sitemap = articles.map((article) => ({
     url: `${SITE_URL}/blog/${article.slug}`,
-    lastModified: article.rawDate ? new Date(article.rawDate) : new Date(),
+    lastModified: article.rawDate ? new Date(article.rawUpdated ?? article.rawDate) : new Date(),
     changeFrequency: 'weekly',
     priority: 0.8,
   }))

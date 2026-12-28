@@ -35,7 +35,7 @@ E se treinavas mais e agora tens menos tempo, há boas notícias: uma revisão s
 - **Séries VO₂max:** repetições de 2 a 5 minutos a um ritmo forte (próximo do teu ritmo de 3–5km), com recuperações semelhantes. Ex.: 5×3 min com 2 min a trote.
 - **Limiar:** blocos de 8 a 20 minutos «confortavelmente difíceis». Ex.: 3×8 min com 1:30 de recuperação.
 
-Uma meta-análise de ensaios controlados concluiu que tanto o treino contínuo como o treino intervalado de alta intensidade melhoram o VO₂max, mas que o intervalado produziu ganhos ligeiramente superiores (Milanović et al., 2015). Com pouco tempo, isso torna a sessão de qualidade especialmente valiosa. Se quiseres escolher entre séries curtas e longas, vê [intervalos curtos vs longos](/blog/intervalos-curtos-longos-vo2max).
+Uma meta-análise de ensaios controlados concluiu que tanto o treino contínuo como o treino intervalado de alta intensidade melhoram o VO₂max, mas que o intervalado produziu ganhos ligeiramente superiores (Milanović et al., 2015). Com pouco tempo, isso torna a sessão de qualidade especialmente valiosa. Se quiseres escolher entre séries curtas e longas, vê [intervalos curtos vs longos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ### 2. A corrida longa
 

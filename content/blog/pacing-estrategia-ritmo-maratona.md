@@ -1,9 +1,11 @@
 ---
 title: 'Pacing: A Arte de Gerir o Ritmo e Não Morrer ao Km 30'
 excerpt: "O pacing decide grande parte da tua maratona. Percebe porque quebras depois do km 30, calcula um ritmo realista e aprende a gerir a prova por setores."
-keyword: "pacing"
-keywords: ["gerir o ritmo", "ritmo em prova", "não quebrar no km 30"]
+seoTitle: "Pacing na Maratona: Como Distribuir o Esforço"
+keyword: "pacing na maratona"
+keywords: ["estratégia de ritmo maratona", "gerir o ritmo", "ritmo em prova", "não quebrar no km 30"]
 date: '2026-06-22'
+updated: '2026-12-28'
 category: Treino
 readTime: 5
 faqs:
@@ -13,6 +15,8 @@ faqs:
     a: "Como orientação prática, 5 a 10 segundos por quilómetro mais lento do que o ritmo-alvo nos primeiros 3 a 5 km chega. Muito mais do que isso é tempo que dificilmente recuperas no fim."
   - q: "Porque é que quebro no km 30?"
     a: "As causas mais comuns são ter saído acima do ritmo que conseguias sustentar, ter comido pouco durante a prova e não ter feito volume ou corridas longas suficientes. As reservas de glicogénio são limitadas e gastam-se mais depressa quanto mais rápido corres."
+  - q: "Como ajustar o ritmo num dia de calor?"
+    a: "Abranda desde o início. O desempenho na maratona piora progressivamente com o calor, e os corredores mais lentos são mais afetados. Revê o objetivo na véspera e corre mais pelo esforço do que pelo relógio."
 ---
 
 Quase todos os maratonistas amadores conhecem a história: primeira metade fácil, km 30 pesado, últimos 10 km a contar postes. Nos resultados de 14 maratonas norte-americanas, com 91 929 corredores, tanto homens como mulheres abrandaram, em média, na segunda metade, e os homens mais (Deaner et al., 2015). O **pacing**, a forma como distribuis o esforço, é uma das coisas que mais controlas nesse resultado.
@@ -30,6 +34,8 @@ Os dados de corredores reais apontam no mesmo sentido. Numa análise de cerca de
 - **Ritmo regular (*even split*)**: as duas metades em tempos muito próximos. É o alvo mais sensato para a maioria. Também nos recordes mundiais da maratona, a estratégia associada às melhores marcas foi um ritmo muito estável (Díaz et al., 2018).
 - ***Negative split***: segunda metade mais rápida. Ligeiro, é ótimo. Muito marcado costuma significar que foste demasiado cauteloso.
 - ***Positive split***: segunda metade mais lenta. É o mais comum nos amadores e quase nunca é planeado.
+
+Desconfia do «banco de tempo», a ideia de ganhar dois minutos na primeira metade para gastar na segunda. Numa maratona com objetivo de 3h30, passar à meia em 1h44 a 1h45 dá-te margem; passar em 1h40 é um risco sério, porque o custo de sair acima do ritmo costuma ser maior do que o tempo ganho.
 
 A comparação detalhada está em [positive vs negative split](/blog/maratona-positivo-negativo-split).
 
@@ -84,7 +90,11 @@ O melhor pacing não compensa um depósito vazio. Para esforços de mais de 2h30
 - **Marcadores de quilómetro:** o GPS costuma medir a mais. Usa a volta manual em cada marca, ou de 5 em 5 km.
 - **Grupos de ritmo:** ajudam a poupar decisões. Confirma nos primeiros quilómetros se a lebre está mesmo no ritmo anunciado.
 - **Pulseira de tempos:** tempos de passagem a cada 5 km, para quando a cabeça já não faz contas.
-- **Ajuste às condições:** com calor, vento ou muito desnível, gere pelo esforço e aceita um ritmo mais lento.
+- **Percurso com desnível:** sobe mais devagar e deixa correr nas descidas. O que deve ficar constante é o esforço, não o ritmo no relógio.
+
+## Dias de calor
+
+O calor obriga a rever o objetivo, não apenas a beber mais. O desempenho na maratona piora progressivamente à medida que a temperatura sobe, e os corredores mais lentos são mais afetados do que os da frente (Ely et al., 2007; Vihma, 2010). Nas maratonas analisadas por Ely e colegas, os melhores resultados surgiram nas condições mais frescas, com um índice WBGT entre cerca de 5 e 10 °C. Se treinas no inverno para uma prova quente, vê o protocolo de [aclimatação ao calor](/blog/aclimatacao-calor-protocolo-10-dias).
 
 ## Em suma
 
@@ -95,6 +105,8 @@ O melhor pacing é o mais aborrecido: km 5 quase igual ao km 25 e, se tudo corre
 1. Deaner, R. O., Carter, R. E., Joyner, M. J., & Hunter, S. K. (2015). Men are more likely than women to slow in the marathon. *Medicine & Science in Sports & Exercise*, 47(3), 607–616. https://doi.org/10.1249/MSS.0000000000000432
 2. Díaz, J. J., Fernández-Ozcorta, E. J., & Santos-Concejero, J. (2018). The influence of pacing strategy on marathon world records. *European Journal of Sport Science*, 18(6), 781–786. https://doi.org/10.1080/17461391.2018.1450899
 3. Jeukendrup, A. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
-4. Rapoport, B. I. (2010). Metabolic factors limiting performance in marathon runners. *PLOS Computational Biology*, 6(10), e1000960. https://doi.org/10.1371/journal.pcbi.1000960
-5. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*, 4(3), 229–242. https://doi.org/10.3233/JSA-170205
-6. Smyth, B. (2021). How recreational marathon runners hit the wall: a large-scale data analysis of late-race pacing collapse in the marathon. *PLOS ONE*, 16(5), e0251513. https://doi.org/10.1371/journal.pone.0251513
+4. Ely, M. R., Cheuvront, S. N., Roberts, W. O., & Montain, S. J. (2007). Impact of weather on marathon-running performance. *Medicine & Science in Sports & Exercise*, 39(3), 487–493. https://doi.org/10.1249/mss.0b013e31802d3aba
+5. Rapoport, B. I. (2010). Metabolic factors limiting performance in marathon runners. *PLOS Computational Biology*, 6(10), e1000960. https://doi.org/10.1371/journal.pcbi.1000960
+6. Smyth, B. (2018). Fast starters and slow finishers: a large-scale data analysis of pacing at the beginning and end of the marathon for recreational runners. *Journal of Sports Analytics*, 4(3), 229–242. https://doi.org/10.3233/JSA-170205
+7. Smyth, B. (2021). How recreational marathon runners hit the wall: a large-scale data analysis of late-race pacing collapse in the marathon. *PLOS ONE*, 16(5), e0251513. https://doi.org/10.1371/journal.pone.0251513
+8. Vihma, T. (2010). Effects of weather on the performance of marathon runners. *International Journal of Biometeorology*, 54(3), 297–306. https://doi.org/10.1007/s00484-009-0280-x

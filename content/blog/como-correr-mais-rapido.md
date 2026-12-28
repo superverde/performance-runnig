@@ -48,7 +48,7 @@ Exemplos práticos:
 
 **O erro mais comum:** fazer as primeiras séries demasiado rápido e terminar muito mais devagar. A consistência entre séries é mais importante do que o ritmo da primeira.
 
-**Frequência:** 1 vez por semana chega para a maioria dos amadores. Duas sessões intensas por semana só fazem sentido com boa base e recuperação adequada. Vê [intervalos curtos vs longos para o VO2max](/blog/intervalos-curtos-longos-vo2max).
+**Frequência:** 1 vez por semana chega para a maioria dos amadores. Duas sessões intensas por semana só fazem sentido com boa base e recuperação adequada. Vê [intervalos curtos vs longos para o VO2max](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ---
 
