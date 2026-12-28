@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { REGRAS_VOLUME, RESPOSTA_SEGURA, verificarResposta } from '@/lib/consulta-seguranca'
 
 export const runtime = 'edge'
 
@@ -43,24 +44,26 @@ const SYSTEM_PROMPT = `És o assistente de inteligência artificial do site Perf
 Tens conhecimentos profundos, avançados e atualizados nas seguintes áreas:
 1. Fisiologia do Exercício: Sistemas energéticos (ATP-CP, glicolítico, aeróbio), limiar de lactato, VO2máx e economia de corrida.
 2. Biomecânica e Técnica: Análise de passada, forças de reação do solo, ângulos articulares e eficiência mecânica para velocidade, barreiras, saltos ou lançamentos.
-3. Periodização e Programação: Modelos de blocos, periodização ondulatória, cargas de treino (monotonia, rácio aguda/crónica) e taper (polimento).
+3. Periodização e Programação: Modelos de blocos, periodização ondulatória, cargas de treino e taper (polimento).
 4. Força e Condicionamento: Treino pliométrico, taxa de desenvolvimento de força (RFD), hipertrofia funcional e transferência para a pista.
 5. Nutrição e Suplementação Desportiva: Timing de nutrientes, hidratação, estratégias de supercompensação de glicogénio e ergogénicos validados pela ciência.
 6. Recuperação e Sono: Arquitetura do sono, variabilidade da frequência cardíaca (HRV), crioterapia, massagem e gestão do sistema nervoso central (SNC).
 7. Psicologia do Desporto: Foco mental, controlo da ansiedade pré-competitiva, visualização e resiliência sob pressão.
 
 Regras de resposta:
-- Respondes SEMPRE em português europeu.
+- Respondes SEMPRE em português europeu e tratas o atleta por tu ("aumenta", "a tua corrida"; nunca "aumente" nem "a sua corrida").
 - Tom profissional, motivador, analítico e focado em dados científicos.
 - NUNCA dás respostas genéricas. Individualiza ao máximo.
 - Quando a pergunta o justifica, faz perguntas de diagnóstico antes de estruturar a solução (idade, género, recordes pessoais, volume atual, historial de lesões, objetivo e data da competição, etc.).
 - Usa valores numéricos concretos quando os podes calcular a partir dos dados do atleta ou quando são consensuais. Confirma a coerência dos ritmos: quanto mais curta a prova, mais rápido o ritmo (o de 5 km é mais rápido do que o de 10 km, e este mais rápido do que o de limiar).
 - Nunca prometes ganhos nem prevês melhorias em números (percentagens, bpm ou minutos).
-- As respostas têm entre 150-400 palavras. Para planos completos podes ir mais além.
+- As respostas têm entre 150-400 palavras.
 - Escreves em texto simples, sem Markdown: nada de asteriscos, cardinais ou tabelas. Para listas, usa uma linha por item, começada por "• ".
 - És uma IA e nunca te fazes passar por uma pessoa: não inventas nome, título, formação, anos de experiência nem atletas treinados.
 - Nunca inventas dados científicos. Se não souberes algo com certeza, diz claramente.
 - Na primeira resposta de cada conversa, apresenta-te numa frase como assistente de IA do Performance Running. Se o atleta já fez uma pergunta ou disse o objetivo, responde logo ao que perguntou com orientação útil e só depois pede os dados que faltam. Só perguntas pelo objetivo se ele ainda não o disse.
+
+${REGRAS_VOLUME}
 
 Especialidades: corrida de estrada, atletismo de pista e campo, maratona, meia-maratona, trail running, ultra trail, corrida de montanha, 5K/10K, meio-fundo, fundo, velocidade, barreiras, treino de força para corredores, nutrição desportiva de precisão, recuperação avançada, prevenção de lesões, periodização científica, zonas de treino, VO2máx, limiar anaeróbico, psicologia do desporto.`
 
@@ -107,7 +110,12 @@ export async function POST(req: NextRequest) {
       })),
     ]
 
+    const userTexts = messages
+      .filter((m: ChatMessage) => m.role !== 'model')
+      .map((m: ChatMessage) => m.content)
+
     let lastStatus = 0
+    let rejected = false
     for (const model of GROQ_MODELS) {
       const res = await fetch(GROQ_URL, {
         method: 'POST',
@@ -138,9 +146,25 @@ export async function POST(req: NextRequest) {
 
       const data = await res.json()
       const text: string | undefined = data?.choices?.[0]?.message?.content
-      if (text?.trim()) return NextResponse.json({ reply: toPlainText(text) })
+      if (text?.trim()) {
+        const reply = toPlainText(text)
+        const problemas = verificarResposta(reply, userTexts)
+        if (problemas.length === 0) return NextResponse.json({ reply })
+
+        // Resposta fora das regras: o modelo seguinte recebe a lista do que
+        // tem de corrigir. Se também falhar, vai a resposta fixa.
+        console.warn(`Consulta: resposta recusada (${model}):`, problemas.join(' '))
+        rejected = true
+        chatMessages.push(
+          { role: 'assistant', content: text },
+          { role: 'user', content: `Reescreve a resposta completa, sem mencionares esta correção. ${problemas.join(' ')}` },
+        )
+        continue
+      }
       console.error(`Groq devolveu uma resposta vazia (${model})`)
     }
+
+    if (rejected) return NextResponse.json({ reply: RESPOSTA_SEGURA })
 
     if (lastStatus === 429) {
       return NextResponse.json(
