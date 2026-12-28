@@ -37,18 +37,18 @@ const utilizavel = (v: string | undefined | null): v is string => !!v && v !== '
 const impressao = (v: string) => createHash('sha256').update(v).digest('hex')
 
 /** Leitura à Meta, com uma segunda tentativa quando o erro é temporário. O erro diz o passo que falhou. */
-async function lerMeta(passo: string, caminho: string, params: Record<string, string>) {
+async function lerMeta(passo: string, caminho: string, params: Record<string, string>, base = GRAPH) {
   let erro = ''
   for (let tentativa = 0; tentativa < 2; tentativa++) {
     if (tentativa) await new Promise((r) => setTimeout(r, 1500))
     try {
-      const res = await fetch(`${GRAPH}/${caminho}?${new URLSearchParams(params)}`, {
+      const res = await fetch(`${base}/${caminho}?${new URLSearchParams(params)}`, {
         cache: 'no-store',
         signal: AbortSignal.timeout(8000),
       })
       const d = await res.json()
       if (res.ok && !d.error) return d
-      erro = `${d.error?.message ?? 'erro'} (código ${d.error?.code ?? res.status})`
+      erro = `${d.error?.message ?? 'erro'} (código ${d.error?.code ?? res.status}${d.error?.error_subcode ? `/${d.error.error_subcode}` : ''})`
       const temporario = d.error?.is_transient === true || [1, 2].includes(d.error?.code) || res.status >= 500
       if (!temporario) break
     } catch (err) {
@@ -89,12 +89,12 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
     const atual = await inspecionar(ambiente, appId, appSecret).catch(() => null)
     if (atual?.permanente) return { token: ambiente, estado: { ok: true, fonte: 'ambiente', ...atual } }
 
-    const longa = await lerMeta('troca', 'oauth/access_token', {
-      grant_type: 'fb_exchange_token',
-      client_id: appId,
-      client_secret: appSecret,
-      fb_exchange_token: ambiente,
-    })
+    // Sem versão no endereço, tal como em /api/fb-exchange: com /v19.0 a Meta
+    // responde sempre com o código 2 a este pedido.
+    const pedido = { grant_type: 'fb_exchange_token', client_id: appId, client_secret: appSecret, fb_exchange_token: ambiente }
+    const longa = await lerMeta('troca', 'oauth/access_token', pedido, 'https://graph.facebook.com').catch((err) =>
+      lerMeta(`${err.message}; troca v25`, 'oauth/access_token', pedido, 'https://graph.facebook.com/v25.0'),
+    )
     const pagina = await lerMeta('chave da página', pageId, { fields: 'access_token', access_token: longa.access_token })
     if (!pagina.access_token) throw new Error('A Meta não devolveu a chave da página')
 
