@@ -8,6 +8,7 @@ import { ArticleCard } from '@/components/ArticleCard'
 import { NewsletterSignup } from '@/components/NewsletterSignup'
 import { ObjetivosHome } from '@/components/ObjetivosHome'
 import { FerramentasMaisLidos } from '@/components/FerramentasMaisLidos'
+import { CrescimentoHome } from '@/components/CrescimentoHome'
 import { getMaisLidos } from '@/lib/mais-lidos'
 import { ArrowRight, ArrowUpRight, Zap, Play } from 'lucide-react'
 import { IrunDestaques } from '@/components/IrunDestaques'
@@ -179,6 +180,10 @@ export default async function HomePage() {
 
       {/* COMEÇA AQUI — entradas por objetivo (auditoria de crescimento, 2026-12-28) */}
       <ObjetivosHome t={textosObjetivos} slugs={slugsExistentes} />
+
+      {/* CRESCIMENTO — atalhos visuais calendário 2027 / sapatilhas /
+          calculadoras / checklist grátis + partilha (2026-12-28) */}
+      <CrescimentoHome />
 
       {/* BLACK FRIDAY — secção grande só entre BLACK_FRIDAY.inicio e .fim (lib/irun-config.ts). */}
       <BlackFridayDestaque variante="home" />
