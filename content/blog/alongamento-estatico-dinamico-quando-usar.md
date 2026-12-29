@@ -94,8 +94,8 @@ Antes de correr, prefere o dinâmico, integrado num aquecimento com corrida leve
 
 ## Referências Científicas
 
-1. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active populations: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11.
-2. Kay, A. D., & Blazevich, A. J. (2012). Effect of acute static stretch on maximal muscle performance: a systematic review. *Medicine & Science in Sports & Exercise*, 44(1), 154–164.
+1. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active populations: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11. https://doi.org/10.1139/apnm-2015-0235
+2. Kay, A. D., & Blazevich, A. J. (2012). Effect of acute static stretch on maximal muscle performance: a systematic review. *Medicine & Science in Sports & Exercise*, 44(1), 154–164. https://doi.org/10.1249/MSS.0b013e318225cb27
 3. Herbert, R. D., de Noronha, M., & Kamper, S. J. (2011). Stretching to prevent or reduce muscle soreness after exercise. *Cochrane Database of Systematic Reviews*, (7), CD004577. https://doi.org/10.1002/14651858.CD004577.pub3
 4. Afonso, J., et al. (2021). The effectiveness of post-exercise stretching in short-term and delayed recovery of strength, range of motion and delayed onset muscle soreness: a systematic review and meta-analysis of randomized controlled trials. *Frontiers in Physiology*, 12, 677581. https://doi.org/10.3389/fphys.2021.677581
-5. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877.
+5. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538

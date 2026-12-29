@@ -80,5 +80,5 @@ O peso e a composição corporal influenciam o rendimento, mas obsessão com nú
 ## Referências Científicas
 
 1. Bosy-Westphal, A., Later, W., Hitze, B., Sato, T., Kossel, E., Glüer, C.-C., Heller, M., & Müller, M. J. (2008). Accuracy of bioelectrical impedance consumer devices for measurement of body composition in comparison to whole body magnetic resonance imaging and dual X-ray absorptiometry. *Obesity Facts*, 1(6), 319–324. https://doi.org/10.1159/000176061
-2. Kyle, U. G., Bosaeus, I., De Lorenzo, A. D., Deurenberg, P., Elia, M., Gómez, J. M., et al. (2004). Bioelectrical impedance analysis — part I: review of principles and methods. *Clinical Nutrition*, 23(5), 1226–1243.
-3. Mountjoy, M., Ackerman, K. E., Bailey, D. M., Burke, L. M., Constantini, N., Hackney, A. C., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097.
+2. Kyle, U. G., Bosaeus, I., De Lorenzo, A. D., Deurenberg, P., Elia, M., Gómez, J. M., et al. (2004). Bioelectrical impedance analysis — part I: review of principles and methods. *Clinical Nutrition*, 23(5), 1226–1243. https://doi.org/10.1016/j.clnu.2004.06.004
+3. Mountjoy, M., Ackerman, K. E., Bailey, D. M., Burke, L. M., Constantini, N., Hackney, A. C., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994

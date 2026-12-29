@@ -99,6 +99,6 @@ A frequência cardíaca máxima é útil, mas só se for a tua — e não a de u
 ## Referências Científicas
 
 1. Robergs, R. A., & Landwehr, R. (2002). The surprising history of the «HRmax = 220 − age» equation. *Journal of Exercise Physiology Online*, 5(2), 1–10.
-2. Tanaka, H., Monahan, K. D., & Seals, D. R. (2001). Age-predicted maximal heart rate revisited. *Journal of the American College of Cardiology*, 37(1), 153–156.
-3. Nes, B. M., Janszky, I., Wisløff, U., Støylen, A., & Karlsen, T. (2013). Age-predicted maximal heart rate in healthy subjects: The HUNT Fitness Study. *Scandinavian Journal of Medicine & Science in Sports*, 23(6), 697–704.
+2. Tanaka, H., Monahan, K. D., & Seals, D. R. (2001). Age-predicted maximal heart rate revisited. *Journal of the American College of Cardiology*, 37(1), 153–156. https://doi.org/10.1016/s0735-1097(00)01054-8
+3. Nes, B. M., Janszky, I., Wisløff, U., Støylen, A., & Karlsen, T. (2013). Age-predicted maximal heart rate in healthy subjects: The HUNT Fitness Study. *Scandinavian Journal of Medicine & Science in Sports*, 23(6), 697–704. https://doi.org/10.1111/j.1600-0838.2012.01445.x
 4. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276

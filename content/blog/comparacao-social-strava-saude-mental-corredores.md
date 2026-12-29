@@ -76,10 +76,10 @@ A comparação social é humana e inevitável — e o Strava torna-a constante. 
 
 ## Referências Científicas
 
-Festinger, L. (1954). A theory of social comparison processes. *Human Relations*, 7(2), 117–140.
+Festinger, L. (1954). A theory of social comparison processes. *Human Relations*, 7(2), 117–140. https://doi.org/10.1177/001872675400700202
 
 Gerber, J. P., Wheeler, L., & Suls, J. (2018). A social comparison theory meta-analysis 60+ years on. *Psychological Bulletin*, 144(2), 177–197. https://doi.org/10.1037/bul0000127
 
-Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78.
+Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68
 
-Vallerand, R. J., Blanchard, C., Mageau, G. A., Koestner, R., Ratelle, C., Léonard, M., Gagné, M., & Marsolais, J. (2003). Les passions de l'âme: on obsessive and harmonious passion. *Journal of Personality and Social Psychology*, 85(4), 756–767.
+Vallerand, R. J., Blanchard, C., Mageau, G. A., Koestner, R., Ratelle, C., Léonard, M., Gagné, M., & Marsolais, J. (2003). Les passions de l'âme: on obsessive and harmonious passion. *Journal of Personality and Social Psychology*, 85(4), 756–767. https://doi.org/10.1037/0022-3514.85.4.756

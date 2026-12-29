@@ -149,8 +149,8 @@ export function SplitsClient() {
               />
               <p className="text-[#4c5d54] text-sm leading-relaxed">
                 {pedido.estrategia === 'negativo'
-                  ? 'Negative split: começa ~2% mais lento que o ritmo médio e acaba ~2% mais rápido — a estratégia usada na maioria dos recordes do mundo de fundo.'
-                  : 'Ritmo uniforme: o mesmo parcial em todos os quilómetros. Em provas com desnível, ajusta mentalmente ±5-10 s/km nas subidas e descidas.'}
+                  ? 'Negative split: começa ~2% mais lento que o ritmo médio e acaba ~2% mais rápido — uma forma simples de evitar partir depressa demais, o que nos corredores recreativos se associa a acabar mais lento (Smyth, 2018, doi.org/10.3233/JSA-170205).'
+                  : 'Ritmo uniforme: o mesmo parcial em todos os quilómetros. Em esforços com mais de dois minutos, distribuir o ritmo de forma regular pode melhorar o tempo (Abbiss e Laursen, 2008, doi.org/10.2165/00007256-200838030-00004). Em provas com desnível, ajusta mentalmente ±5-10 s/km nas subidas e descidas.'}
               </p>
             </div>
           )}

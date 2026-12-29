@@ -92,5 +92,5 @@ A força específica para trail assenta em três pilares: força pesada para sub
 
 1. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J. B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. *Sports Medicine*, 47(4), 615–629. https://doi.org/10.1007/s40279-016-0605-y
 2. Scheer, V., et al. (2020). Defining off-road running: a position statement from the Ultra Sports Science Foundation. *International Journal of Sports Medicine*, 41(5), 275–284. https://doi.org/10.1055/a-1096-0980
-3. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149.
+3. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 4. Giovanelli, N., et al. (2017). Effects of strength, explosive and plyometric training on energy cost of running in ultra-endurance athletes. *European Journal of Sport Science*, 17(7), 805–813. https://doi.org/10.1080/17461391.2017.1305454

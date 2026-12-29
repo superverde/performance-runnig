@@ -103,6 +103,8 @@ Com esta distribuição passas aos 10 km por volta dos 56:50 e terminas pouco ab
 
 A meia maratona sub 2h está ao alcance de muitos amadores que já correm 10 km à volta dos 54 a 57 minutos. Faz os dias fáceis mesmo fáceis, cumpre a corrida longa, respeita as semanas de alívio e sai com calma. Quando lá chegares, o próximo passo é o plano para a [meia maratona sub 1h45](/blog/plano-meia-maratona-sub-1h45).
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7

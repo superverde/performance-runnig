@@ -80,4 +80,4 @@ Se a situação envolver frio intenso, confusão ou tremores que param, é uma e
 
 ## Referências Científicas
 
-1. Dow, J., Giesbrecht, G. G., Danzl, D. F., Brugger, H., Sagalyn, E. B., Walpoth, B., et al. (2019). Wilderness Medical Society clinical practice guidelines for the out-of-hospital evaluation and treatment of accidental hypothermia: 2019 update. *Wilderness & Environmental Medicine*, 30(4S), S47–S69.
+1. Dow, J., Giesbrecht, G. G., Danzl, D. F., Brugger, H., Sagalyn, E. B., Walpoth, B., et al. (2019). Wilderness Medical Society clinical practice guidelines for the out-of-hospital evaluation and treatment of accidental hypothermia: 2019 update. *Wilderness & Environmental Medicine*, 30(4S), S47–S69. https://doi.org/10.1016/j.wem.2019.10.002

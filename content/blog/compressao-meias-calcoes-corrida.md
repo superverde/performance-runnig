@@ -81,6 +81,6 @@ A roupa de compressão não é um acelerador de rendimento, mas pode ser uma fer
 
 Brown, F., Gissane, C., Howatson, G., van Someren, K., Pedlar, C., & Hill, J. (2017). Compression garments and recovery from exercise: a meta-analysis. *Sports Medicine*, 47(11), 2245–2267. https://doi.org/10.1007/s40279-017-0728-9
 
-Engel, F. A., Holmberg, H.-C., & Sperlich, B. (2016). Is there evidence that runners can benefit from wearing compression clothing? *Sports Medicine*, 46(12), 1939–1952.
+Engel, F. A., Holmberg, H.-C., & Sperlich, B. (2016). Is there evidence that runners can benefit from wearing compression clothing? *Sports Medicine*, 46(12), 1939–1952. https://doi.org/10.1007/s40279-016-0546-5
 
 Hill, J., Howatson, G., van Someren, K., Leeder, J., & Pedlar, C. (2014). Compression garments and recovery from exercise-induced muscle damage: a meta-analysis. *British Journal of Sports Medicine*, 48(18), 1340–1346. https://doi.org/10.1136/bjsports-2013-092456

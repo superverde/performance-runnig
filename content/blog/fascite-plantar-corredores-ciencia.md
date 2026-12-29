@@ -93,4 +93,4 @@ Koc, T. A., Jr., Bise, C. G., Neville, C., Carreira, D., Martin, R. L., & McDono
 
 Rathleff, M. S., Mølgaard, C. M., Fredberg, U., Kaalund, S., Andersen, K. B., Jensen, T. T., Aaskov, S., & Olesen, J. L. (2015). High-load strength training improves outcome in patients with plantar fasciitis: A randomized controlled trial with 12-month follow-up. *Scandinavian Journal of Medicine & Science in Sports*, 25(3), e292–e300. https://doi.org/10.1111/sms.12313
 
-DiGiovanni, B. F., et al. (2003). Tissue-specific plantar fascia-stretching exercise enhances outcomes in patients with chronic heel pain: A prospective, randomized study. *Journal of Bone and Joint Surgery (American)*, 85(7), 1270–1277.
+DiGiovanni, B. F., et al. (2003). Tissue-specific plantar fascia-stretching exercise enhances outcomes in patients with chronic heel pain: A prospective, randomized study. *Journal of Bone and Joint Surgery (American)*, 85(7), 1270–1277. https://doi.org/10.2106/00004623-200307000-00013

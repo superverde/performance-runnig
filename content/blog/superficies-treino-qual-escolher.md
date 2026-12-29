@@ -125,5 +125,5 @@ A superfície ideal não existe em abstrato. O corpo adapta-se bem a pisos difer
 1. Ferris, D. P., Louie, M., & Farley, C. T. (1998). Running in the real world: adjusting leg stiffness for different surfaces. *Proceedings of the Royal Society B: Biological Sciences*, 265(1400), 989–994. https://doi.org/10.1098/rspb.1998.0388
 2. Ferris, D. P., Liang, K., & Farley, C. T. (1999). Runners adjust leg stiffness for their first step on a new running surface. *Journal of Biomechanics*, 32(8), 787–794. https://doi.org/10.1016/S0021-9290(99)00078-0
 3. Dixon, S. J., Collop, A. C., & Batt, M. E. (2000). Surface effects on ground reaction forces and lower extremity kinematics in running. *Medicine & Science in Sports & Exercise*, 32(11), 1919–1926. https://doi.org/10.1097/00005768-200011000-00016
-4. Lejeune, T. M., Willems, P. A., & Heglund, N. C. (1998). Mechanics and energetics of human locomotion on sand. *Journal of Experimental Biology*, 201(13), 2071–2080.
+4. Lejeune, T. M., Willems, P. A., & Heglund, N. C. (1998). Mechanics and energetics of human locomotion on sand. *Journal of Experimental Biology*, 201(13), 2071–2080. https://doi.org/10.1242/jeb.201.13.2071
 5. Voloshina, A. S., & Ferris, D. P. (2015). Biomechanics and energetics of running on uneven terrain. *Journal of Experimental Biology*, 218(5), 711–719. https://doi.org/10.1242/jeb.106518

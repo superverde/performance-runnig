@@ -19,6 +19,8 @@ faqs:
 
 Numa ultra trail podes passar uma ou duas noites na montanha, longe de estradas, com temperaturas que mudam dezenas de graus entre o vale e os cumes. A organização da prova do Mont-Blanc lembra que as condições podem ir de mais de 30 °C a −10 °C acima dos 2000 metros, com chuva, granizo ou neve, e que o equipamento serve para conseguires esperar por socorro em segurança se algo correr mal. O equipamento obrigatório não é burocracia: é a tua margem de sobrevivência se torceres um tornozelo a meio da noite num colo exposto ao vento.
 
+O risco de fundo é a hipotermia acidental, que tem recomendações médicas próprias para o socorro fora do hospital (Dow et al., 2019).
+
 Há ainda uma razão prática: o material é verificado antes da partida e pode ser controlado durante a prova. Falhar o controlo significa penalização ou desclassificação.
 
 ## Checklist: O Material Mais Exigido
@@ -96,3 +98,7 @@ Não indicamos marcas nem preços nesta lista: o que importa é o cumprimento do
 - UTMB Mont-Blanc — equipamento obrigatório (objetivo do material, condições meteorológicas e controlo): https://montblanc.utmb.world/races-runners/runners/mandatory-equipment
 - UTMB Mont-Blanc — regulamento 2026 (penalizações por falta de material): https://montblanc.utmb.world/races-runners/other-information/regulation
 - Running Warehouse — UTMB Mandatory Gear List (resumo dos requisitos e kits de calor e frio): https://www.runningwarehouse.com/learningcenter/gear_guides/apparel/utmb-mandatory-gear.html
+
+## Referências Científicas
+
+1. Dow, J., Giesbrecht, G. G., Danzl, D. F., et al. (2019). Wilderness Medical Society clinical practice guidelines for the out-of-hospital evaluation and treatment of accidental hypothermia: 2019 update. *Wilderness & Environmental Medicine*, 30(4S), S47–S69. https://doi.org/10.1016/j.wem.2019.10.002

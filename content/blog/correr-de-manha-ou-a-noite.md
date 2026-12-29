@@ -92,7 +92,7 @@ O pico fisiológico médio está ao fim da tarde, mas o cronotipo, o tempo desde
 
 ## Referências Científicas
 
-1. Chtourou, H., & Souissi, N. (2012). The effect of training at a specific time of day: A review. *Journal of Strength and Conditioning Research*, 26(7), 1984–2005.
+1. Chtourou, H., & Souissi, N. (2012). The effect of training at a specific time of day: A review. *Journal of Strength and Conditioning Research*, 26(7), 1984–2005. https://doi.org/10.1519/JSC.0b013e31825770a7
 2. Drust, B., Waterhouse, J., Atkinson, G., Edwards, B., & Reilly, T. (2005). Circadian rhythms in sports performance — an update. *Chronobiology International*, 22(1), 21–44. https://doi.org/10.1081/CBI-200041039
 3. Facer-Childs, E., & Brandstaetter, R. (2015). The impact of circadian phenotype and time since awakening on diurnal performance in athletes. *Current Biology*, 25(4), 518–522. https://doi.org/10.1016/j.cub.2014.12.036
 4. Stutz, J., Eiholzer, R., & Spengler, C. M. (2019). Effects of evening exercise on sleep in healthy participants: A systematic review and meta-analysis. *Sports Medicine*, 49(2), 269–287. https://doi.org/10.1007/s40279-018-1015-0

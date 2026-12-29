@@ -67,3 +67,12 @@ Ao corrigir ou reescrever:
 1. Valida o YAML de todos os ficheiros alterados com `node scripts/auditoria/estrutura.js` (corre na raiz, com `NODE_PATH=$PWD/node_modules`) — não pode haver erros de YAML.
 2. Faz um relatório com uma linha por artigo: `slug | OK/CORRIGIDO/REESCRITO | problemas | como verificaste`.
 3. A tua resposta final ao coordenador: resumo curto (quantos OK/corrigidos/reescritos, problemas mais graves, dúvidas).
+
+## Releitura afirmação a afirmação (desde 29/12/2026)
+
+A 29/12/2026 confirmou-se que os estudos citados existem. Falta confirmar que cada um diz o que o artigo lhe atribui. O registo é `scripts/auditoria/releitura.txt` (o `revistos.txt` é da revisão anterior e já está completo).
+
+1. Pega nas primeiras linhas com `POR FAZER`, por ordem.
+2. Em cada artigo, para cada frase que cita um estudo ou dá um número, lê o resumo do estudo no PubMed (`eutils.ncbi.nlm.nih.gov`, com `efetch` e `rettype=abstract`) ou na página da editora, e compara. Um número que não esteja no resumo nem no texto acessível sai, ou fica sem número.
+3. Uma afirmação técnica sem estudo: junta um estudo que a sustente mesmo, escreve-a como prática de treino, ou retira-a. Nunca juntes um estudo só para preencher.
+4. No fim do lote, corre `python3 -I scripts/auditoria/dois.py` e muda a linha para `OK`, `CORRIGIDO` ou `REESCRITO`, com a data. Se só leste o resumo, a releitura vale à mesma, mas não digas que leste o estudo inteiro.

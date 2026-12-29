@@ -88,8 +88,8 @@ O coração de atleta é uma resposta saudável ao treino de endurance: cavidade
 
 ## Referências Científicas
 
-1. Prior, D. L., & La Gerche, A. (2012). The athlete's heart. *Heart*, 98(12), 947–955.
-2. Pelliccia, A., Maron, B. J., Spataro, A., Proschan, M. A., & Spirito, P. (1991). The upper limit of physiologic cardiac hypertrophy in highly trained elite athletes. *New England Journal of Medicine*, 324(5), 295–301.
-3. Sharma, S., Drezner, J. A., Baggish, A., Papadakis, M., Wilson, M. G., Prutkin, J. M., et al. (2018). International recommendations for electrocardiographic interpretation in athletes. *European Heart Journal*, 39(16), 1466–1480.
-4. Pelliccia, A., Sharma, S., Gati, S., Bäck, M., Börjesson, M., Caselli, S., et al. (2021). 2020 ESC Guidelines on sports cardiology and exercise in patients with cardiovascular disease. *European Heart Journal*, 42(1), 17–96.
-5. D'Souza, A., Bucchi, A., Johnsen, A. B., Logantha, S. J. R. J., Monfredi, O., Yanni, J., et al. (2014). Exercise training reduces resting heart rate via downregulation of the funny channel HCN4. *Nature Communications*, 5, 3775.
+1. Prior, D. L., & La Gerche, A. (2012). The athlete's heart. *Heart*, 98(12), 947–955. https://doi.org/10.1136/heartjnl-2011-301329
+2. Pelliccia, A., Maron, B. J., Spataro, A., Proschan, M. A., & Spirito, P. (1991). The upper limit of physiologic cardiac hypertrophy in highly trained elite athletes. *New England Journal of Medicine*, 324(5), 295–301. https://doi.org/10.1056/NEJM199101313240504
+3. Sharma, S., Drezner, J. A., Baggish, A., Papadakis, M., Wilson, M. G., Prutkin, J. M., et al. (2018). International recommendations for electrocardiographic interpretation in athletes. *European Heart Journal*, 39(16), 1466–1480. https://doi.org/10.1093/eurheartj/ehw631
+4. Pelliccia, A., Sharma, S., Gati, S., Bäck, M., Börjesson, M., Caselli, S., et al. (2021). 2020 ESC Guidelines on sports cardiology and exercise in patients with cardiovascular disease. *European Heart Journal*, 42(1), 17–96. https://doi.org/10.1093/eurheartj/ehaa605
+5. D'Souza, A., Bucchi, A., Johnsen, A. B., Logantha, S. J. R. J., Monfredi, O., Yanni, J., et al. (2014). Exercise training reduces resting heart rate via downregulation of the funny channel HCN4. *Nature Communications*, 5, 3775. https://doi.org/10.1038/ncomms4775

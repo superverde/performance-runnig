@@ -250,15 +250,17 @@ A meia maratona recompensa quem se prepara bem. 12 semanas de trabalho inteligen
 
 Um plano de 12 semanas só funciona se a prova estiver bem escolhida: data compatível com o bloco de treino, percurso rápido ou com desnível, clima previsível. Antes de começares a semana 1, conta 12 semanas para trás a partir do dia da prova. Para encontrar e comparar meias maratonas e fazer a inscrição, o [RaceFinder](https://racefinder.pt) reúne as provas em Portugal por distância e data; o nosso [calendário de provas](/calendario) destaca as principais da época.
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências
 
 Pfitzinger, P., & Douglas, S. (2009). *Advanced Marathoning* (2nd ed.). Human Kinetics.
 
 Daniels, J. (2005). *Daniels' Running Formula* (2nd ed.). Human Kinetics.
 
-Helgerud, J., et al. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. *Medicine & Science in Sports & Exercise*, 39(4), 665–671.
+Helgerud, J., et al. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. *Medicine & Science in Sports & Exercise*, 39(4), 665–671. https://doi.org/10.1249/mss.0b013e3180304570
 
-Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance. *Sports Medicine*, 37(10), 857–880.
+Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance. *Sports Medicine*, 37(10), 857–880. https://doi.org/10.2165/00007256-200737100-00003
 
 Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
 
@@ -268,4 +270,4 @@ Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness o
 
 Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 
-Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., et al. (2015). Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. *Clinical Journal of Sport Medicine*, 25(4), 303–320.
+Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., et al. (2015). Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. *Clinical Journal of Sport Medicine*, 25(4), 303–320. https://doi.org/10.1097/JSM.0000000000000221

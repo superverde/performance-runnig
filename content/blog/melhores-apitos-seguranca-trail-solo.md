@@ -70,6 +70,8 @@ Para o resto das regras de segurança, vê também [segurança em montanha para 
 
 ## Fontes
 
+Este artigo não tem referências científicas: não conhecemos investigação revista por pares sobre apitos de segurança para corrida. Os critérios são práticos e as características vêm das páginas dos fabricantes.
+
 - UTMB (Eiger Ultra Trail by UTMB) — lista de material obrigatório (apito, manta de sobrevivência 1,40 m x 2 m): https://eiger.utmb.world/races-runners/runners/mandatory-equipment
 - Kullamannen by UTMB — lista de material obrigatório (apito no material básico): https://res.cloudinary.com/utmb-world/image/upload/v1788549060/kullamannen/K100_Mandatory_Equipment_ENG_WEBB_c2edc0df93.pdf.pdf
 - Cimalp — equipamento de sobrevivência e segurança para o UTMB (função do apito para alertar e ajudar os socorristas a localizar-te): https://www.cimalp.com/en/blogs/the-cimalp-blog/survival-and-safety-equipment-for-utmb

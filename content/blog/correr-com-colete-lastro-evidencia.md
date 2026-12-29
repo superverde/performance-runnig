@@ -94,5 +94,5 @@ O colete de peso não é um atalho para correr mais rápido. A evidência apoia 
 ## Referências Científicas
 
 1. Macadam, P., Cronin, J. B., & Simperingham, K. D. (2017). The Effects of Wearable Resistance Training on Metabolic, Kinematic and Kinetic Variables During Walking, Running, Sprint Running and Jumping: A Systematic Review. *Sports Medicine*, 47(5), 887–906. https://doi.org/10.1007/s40279-016-0622-x
-2. Barnes, K. R., Hopkins, W. G., McGuigan, M. R., & Kilding, A. E. (2015). Warm-up with a weighted vest improves running performance via leg stiffness and running economy. *Journal of Science and Medicine in Sport*, 18(1), 103–108.
+2. Barnes, K. R., Hopkins, W. G., McGuigan, M. R., & Kilding, A. E. (2015). Warm-up with a weighted vest improves running performance via leg stiffness and running economy. *Journal of Science and Medicine in Sport*, 18(1), 103–108. https://doi.org/10.1016/j.jsams.2013.12.005
 3. Bosco, C., Rusko, H., & Hirvonen, J. (1986). The effect of extra-load conditioning on muscle performance in athletes. *Medicine and Science in Sports and Exercise*, 18, 415–419.

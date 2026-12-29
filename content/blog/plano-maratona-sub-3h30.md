@@ -123,6 +123,8 @@ Para outras estratégias de ritmo, lê o nosso artigo sobre [estratégias de pac
 4. **Insistir num objetivo que o teste da semana 8 não confirmou.** Uma 3h35 bem gerida vale mais do que uma 3h45 depois de um início suicida.
 5. **Correr com dor.** Uma dor que piora durante a corrida ou altera a passada é motivo para parar e consultar um fisioterapeuta.
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: A meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0

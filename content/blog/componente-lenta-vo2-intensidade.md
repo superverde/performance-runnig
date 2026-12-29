@@ -80,7 +80,7 @@ A componente lenta do VO₂ é o sinal fisiológico de que, acima do limiar, a c
 
 ## Referências Científicas
 
-1. Jones, A. M., Grassi, B., Christensen, P. M., Krustrup, P., Bangsbo, J., & Poole, D. C. (2011). Slow component of VO2 kinetics: mechanistic bases and practical applications. *Medicine & Science in Sports & Exercise*, 43(11), 2046–2062.
-2. Poole, D. C., Schaffartzik, W., Knight, D. R., Derion, T., Kennedy, B., Guy, H. J., Prediletto, R., & Wagner, P. D. (1991). Contribution of exercising legs to the slow component of oxygen uptake kinetics in humans. *Journal of Applied Physiology*, 71(4), 1245–1253.
+1. Jones, A. M., Grassi, B., Christensen, P. M., Krustrup, P., Bangsbo, J., & Poole, D. C. (2011). Slow component of VO2 kinetics: mechanistic bases and practical applications. *Medicine & Science in Sports & Exercise*, 43(11), 2046–2062. https://doi.org/10.1249/MSS.0b013e31821fcfc1
+2. Poole, D. C., Schaffartzik, W., Knight, D. R., Derion, T., Kennedy, B., Guy, H. J., Prediletto, R., & Wagner, P. D. (1991). Contribution of exercising legs to the slow component of oxygen uptake kinetics in humans. *Journal of Applied Physiology*, 71(4), 1245–1253. https://doi.org/10.1152/jappl.1991.71.4.1245
 3. Jones, A. M., & Carter, H. (2000). The effect of endurance training on parameters of aerobic fitness. *Sports Medicine*, 29(6), 373–386. https://doi.org/10.2165/00007256-200029060-00001
-4. Carter, H., Jones, A. M., Barstow, T. J., Burnley, M., Williams, C., & Doust, J. H. (2000). Effect of endurance training on oxygen uptake kinetics during treadmill running. *Journal of Applied Physiology*, 89(5), 1744–1752.
+4. Carter, H., Jones, A. M., Barstow, T. J., Burnley, M., Williams, C., & Doust, J. H. (2000). Effect of endurance training on oxygen uptake kinetics during treadmill running. *Journal of Applied Physiology*, 89(5), 1744–1752. https://doi.org/10.1152/jappl.2000.89.5.1744

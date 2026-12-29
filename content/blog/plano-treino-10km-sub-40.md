@@ -112,6 +112,8 @@ Uma meta-análise sobre o *tapering* concluiu que a redução de volume na ordem
 - **Ignorar a força:** uma revisão sistemática concluiu que o treino de força tende a melhorar a economia de corrida e o desempenho em contrarrelógio de corredores de meio-fundo e fundo (Blagrove et al., 2018). Duas sessões curtas por semana chegam.
 - **Desvalorizar o sono e a alimentação** nas semanas de maior volume.
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance: can valid recommendations be given to runners and coaches based on current scientific knowledge? *Sports Medicine*, 37(10), 857–880. https://doi.org/10.2165/00007256-200737100-00003

@@ -99,11 +99,11 @@ Se tiveres dores persistentes nos pés, joelhos ou ancas, procura um fisioterape
 
 ## Referências Científicas
 
-1. Wunderlich, R. E., & Cavanagh, P. R. (2001). Gender differences in adult foot shape: implications for shoe design. *Medicine and Science in Sports and Exercise*, 33(4), 605–611.
+1. Wunderlich, R. E., & Cavanagh, P. R. (2001). Gender differences in adult foot shape: implications for shoe design. *Medicine and Science in Sports and Exercise*, 33(4), 605–611. https://doi.org/10.1097/00005768-200104000-00015
 2. Ferber, R., Davis, I. M., & Williams, D. S. (2003). Gender differences in lower extremity mechanics during running. *Clinical Biomechanics*, 18(4), 350–357. https://doi.org/10.1016/S0268-0033(03)00025-1
 3. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
 4. Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *The American Journal of Sports Medicine*, 48(2), 473–480. https://doi.org/10.1177/0363546519892578
 5. Barnes, K. R., & Kilding, A. E. (2019). A randomized crossover study investigating the running economy of highly-trained male and female distance runners in marathon racing shoes versus track spikes. *Sports Medicine*, 49(2), 331–342. https://doi.org/10.1007/s40279-018-1012-3
 6. Bermon, S., Garrandes, F., Szabo, A., Berkovics, I., & Adami, P. E. (2021). Effect of advanced shoe technology on the evolution of road race times in male and female elite runners. *Frontiers in Sports and Active Living*, 3, 653173. https://doi.org/10.3389/fspor.2021.653173
 7. Malisoux, L., Chambon, N., Delattre, N., Gueguen, N., Urhausen, A., & Theisen, D. (2016). Injury risk in runners using standard or motion control shoes: a randomised controlled trial with participant and assessor blinding. *British Journal of Sports Medicine*, 50(8), 481–487. https://doi.org/10.1136/bjsports-2015-095031
-8. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115.
+8. Malisoux, L., Ramesh, J., Mann, R., Seil, R., Urhausen, A., & Theisen, D. (2015). Can parallel use of different running shoes decrease running-related injury risk? *Scandinavian Journal of Medicine & Science in Sports*, 25(1), 110–115. https://doi.org/10.1111/sms.12154

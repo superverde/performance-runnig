@@ -82,6 +82,6 @@ Independentemente da marca, experimenta o relógio no pulso se puderes: tamanho 
 
 ## Referências Científicas
 
-1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118.
-2. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703.
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118
+2. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284
 3. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2019). RR interval signal quality of a heart rate monitor and an ECG Holter at rest and during exercise. *European Journal of Applied Physiology*, 119(7), 1525–1532. https://doi.org/10.1007/s00421-019-04142-5

@@ -121,6 +121,6 @@ As bolhas resultam de atrito repetido sobre pele húmida e, na maioria dos casos
 
 ## Referências Científicas
 
-1. Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147.
-2. Lipman, G. S., Sharp, L. J., Christensen, M., et al. (2016). Paper tape prevents foot blisters: a randomized prevention trial assessing paper tape in endurance distances II (Pre-TAPED II). *Clinical Journal of Sport Medicine*, 26(5), 362–368.
-3. Mailler, E. A., & Adams, B. B. (2004). The wear and tear of 26.2: dermatological injuries reported on marathon day. *British Journal of Sports Medicine*, 38(4), 498–501.
+1. Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147. https://doi.org/10.2165/00007256-199520030-00002
+2. Lipman, G. S., Sharp, L. J., Christensen, M., et al. (2016). Paper tape prevents foot blisters: a randomized prevention trial assessing paper tape in endurance distances II (Pre-TAPED II). *Clinical Journal of Sport Medicine*, 26(5), 362–368. https://doi.org/10.1097/JSM.0000000000000319
+3. Mailler, E. A., & Adams, B. B. (2004). The wear and tear of 26.2: dermatological injuries reported on marathon day. *British Journal of Sports Medicine*, 38(4), 498–501. https://doi.org/10.1136/bjsm.2004.011874

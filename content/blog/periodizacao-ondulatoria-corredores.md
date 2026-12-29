@@ -98,7 +98,7 @@ A periodização ondulatória não é superior por definição; é uma forma org
 ## Referências Científicas
 
 1. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle: Part I: cardiopulmonary emphasis. *Sports Medicine*, 43(5), 313–338. https://doi.org/10.1007/s40279-013-0029-x
-2. Harries, S. K., Lubans, D. R., & Callister, R. (2015). Systematic review and meta-analysis of linear and undulating periodized resistance training programs on muscular strength. *Journal of Strength and Conditioning Research*, 29(4), 1113–1125.
+2. Harries, S. K., Lubans, D. R., & Callister, R. (2015). Systematic review and meta-analysis of linear and undulating periodized resistance training programs on muscular strength. *Journal of Strength and Conditioning Research*, 29(4), 1113–1125. https://doi.org/10.1519/JSC.0000000000000712
 3. Kiely, J. (2018). Periodization theory: confronting an inconvenient truth. *Sports Medicine*, 48(4), 753–764. https://doi.org/10.1007/s40279-017-0823-y
 4. Laursen, P. B. (2010). Training for intense exercise performance: high-intensity or high-volume training? *Scandinavian Journal of Medicine & Science in Sports*, 20(Suppl 2), 1–10. https://doi.org/10.1111/j.1600-0838.2010.01184.x
 5. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *European Journal of Sport Science*, 13(1), 1–24. https://doi.org/10.1080/17461391.2012.730061

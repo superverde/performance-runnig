@@ -113,12 +113,12 @@ Os 90 g de hidratos por hora são um limite superior útil para esforços longos
 
 ## Referências Científicas
 
-1. Costa, R. J. S., Miall, A., Khoo, A., et al. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557.
-2. Cox, G. R., Clark, S. A., Cox, A. J., et al. (2010). Daily training with high carbohydrate availability increases exogenous carbohydrate oxidation during endurance cycling. *Journal of Applied Physiology*, 109(1), 126–134.
-3. de Oliveira, E. P., Burini, R. C., & Jeukendrup, A. (2014). Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. *Sports Medicine*, 44(Suppl 1), S79–S85.
-4. Jentjens, R. L. P. G., Moseley, L., Waring, R. H., Harding, L. K., & Jeukendrup, A. E. (2004). Oxidation of combined ingestion of glucose and fructose during exercise. *Journal of Applied Physiology*, 96(4), 1277–1284.
+1. Costa, R. J. S., Miall, A., Khoo, A., et al. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557. https://doi.org/10.1139/apnm-2016-0453
+2. Cox, G. R., Clark, S. A., Cox, A. J., et al. (2010). Daily training with high carbohydrate availability increases exogenous carbohydrate oxidation during endurance cycling. *Journal of Applied Physiology*, 109(1), 126–134. https://doi.org/10.1152/japplphysiol.00950.2009
+3. de Oliveira, E. P., Burini, R. C., & Jeukendrup, A. (2014). Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. *Sports Medicine*, 44(Suppl 1), S79–S85. https://doi.org/10.1007/s40279-014-0153-2
+4. Jentjens, R. L. P. G., Moseley, L., Waring, R. H., Harding, L. K., & Jeukendrup, A. E. (2004). Oxidation of combined ingestion of glucose and fructose during exercise. *Journal of Applied Physiology*, 96(4), 1277–1284. https://doi.org/10.1152/japplphysiol.00974.2003
 5. Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
 6. Jeukendrup, A. E. (2017). Training the gut for athletes. *Sports Medicine*, 47(Suppl 1), 101–110. https://doi.org/10.1007/s40279-017-0690-6
 7. Podlogar, T., & Wallis, G. A. (2022). New horizons in carbohydrate research and application for endurance athletes. *Sports Medicine*, 52(Suppl 1), 5–23. https://doi.org/10.1007/s40279-022-01757-1
-8. Rowlands, D. S., Houltham, S., Musa-Veloso, K., et al. (2015). Fructose–glucose composite carbohydrates and endurance performance: critical review and future perspectives. *Sports Medicine*, 45(11), 1561–1576.
+8. Rowlands, D. S., Houltham, S., Musa-Veloso, K., et al. (2015). Fructose–glucose composite carbohydrates and endurance performance: critical review and future perspectives. *Sports Medicine*, 45(11), 1561–1576. https://doi.org/10.1007/s40279-015-0381-0
 9. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852

@@ -86,7 +86,7 @@ Para mais contexto sobre a métrica, lê [running power: a métrica que vai subs
 
 ## Referências Científicas
 
-1. Aubry, R. L., Power, G. A., & Burr, J. F. (2018). An assessment of running power as a training metric for elite and recreational runners. *Journal of Strength and Conditioning Research*, 32(8), 2258–2264.
+1. Aubry, R. L., Power, G. A., & Burr, J. F. (2018). An assessment of running power as a training metric for elite and recreational runners. *Journal of Strength and Conditioning Research*, 32(8), 2258–2264. https://doi.org/10.1519/JSC.0000000000002650
 2. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle. Part I: cardiopulmonary emphasis. *Sports Medicine*, 43(5), 313–338. https://doi.org/10.1007/s40279-013-0029-x
 3. Cerezuela-Espejo, V., Hernández-Belmonte, A., Courel-Ibáñez, J., Conesa-Ros, E., Mora-Rodríguez, R., & Pallarés, J. G. (2021). Are we ready to measure running power? Repeatability and concurrent validity of five commercial technologies. *European Journal of Sport Science*, 21(3), 341–350. https://doi.org/10.1080/17461391.2020.1748117
 4. Jones, A. M., & Vanhatalo, A. (2017). The 'Critical Power' concept: applications to sports performance with a focus on intermittent high-intensity exercise. *Sports Medicine*, 47(Suppl 1), 65–78. https://doi.org/10.1007/s40279-017-0688-0

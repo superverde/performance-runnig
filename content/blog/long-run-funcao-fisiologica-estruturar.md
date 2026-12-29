@@ -102,11 +102,11 @@ Um long run semanal é o padrão recomendado para a maioria dos atletas. Um segu
 
 ## Referências Científicas
 
-Holloszy, J. O., & Coyle, E. F. (1984). Adaptations of skeletal muscle to endurance exercise and their metabolic consequences. *Journal of Applied Physiology*.
+Holloszy, J. O., & Coyle, E. F. (1984). Adaptations of skeletal muscle to endurance exercise and their metabolic consequences. *Journal of Applied Physiology*. https://doi.org/10.1152/jappl.1984.56.4.831
 
 Achten, J., & Jeukendrup, A. E. (2003). Maximal fat oxidation during exercise in trained men. *International Journal of Sports Medicine*, 24(8), 603–608. https://doi.org/10.1055/s-2003-43265
 
-Jeukendrup, A. E. (2011). Nutrition for endurance sports: marathon, triathlon, and road cycling. *Journal of Sports Sciences*, 29(S1), S91–S99.
+Jeukendrup, A. E. (2011). Nutrition for endurance sports: marathon, triathlon, and road cycling. *Journal of Sports Sciences*, 29(S1), S91–S99. https://doi.org/10.1080/02640414.2011.610348
 
 Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: Nutrition and athletic performance. *Journal of the Academy of Nutrition and Dietetics*, 116(3), 501–528. https://doi.org/10.1016/j.jand.2015.12.006
 

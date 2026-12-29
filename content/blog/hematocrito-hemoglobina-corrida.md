@@ -76,6 +76,6 @@ A hemoglobina e o hematócrito das análises são concentrações, influenciadas
 ## Referências Científicas
 
 1. Schmidt, W., & Prommer, N. (2010). Impact of alterations in total hemoglobin mass on VO2max. *Exercise and Sport Sciences Reviews*, 38(2), 68–75.
-2. Sawka, M. N., Convertino, V. A., Eichner, E. R., Schnieder, S. M., & Young, A. J. (2000). Blood volume: importance and adaptations to exercise training, environmental stresses, and trauma/sickness. *Medicine & Science in Sports & Exercise*, 32(2), 332–348.
-3. Peeling, P., Dawson, B., Goodman, C., Landers, G., & Trinder, D. (2008). Athletic induced iron deficiency: new insights into the role of inflammation, cytokines and hormones. *European Journal of Applied Physiology*, 103(4), 381–391.
+2. Sawka, M. N., Convertino, V. A., Eichner, E. R., Schnieder, S. M., & Young, A. J. (2000). Blood volume: importance and adaptations to exercise training, environmental stresses, and trauma/sickness. *Medicine & Science in Sports & Exercise*, 32(2), 332–348. https://doi.org/10.1097/00005768-200002000-00012
+3. Peeling, P., Dawson, B., Goodman, C., Landers, G., & Trinder, D. (2008). Athletic induced iron deficiency: new insights into the role of inflammation, cytokines and hormones. *European Journal of Applied Physiology*, 103(4), 381–391. https://doi.org/10.1007/s00421-008-0726-6
 4. Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. *Medicine & Science in Sports & Exercise*, 32(1), 70–84. https://doi.org/10.1097/00005768-200001000-00012

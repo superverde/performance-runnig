@@ -94,4 +94,4 @@ Assimetrias pequenas fazem parte da corrida de toda a gente e, no corredor saud�
 
 1. Malisoux, L., Gette, P., Delattre, N., Urhausen, A., & Theisen, D. (2024). Gait asymmetry in spatiotemporal and kinetic variables does not increase running-related injury risk in lower limbs: a secondary analysis of a randomised trial including 800+ recreational runners. *BMJ Open Sport & Exercise Medicine*, 10(1), e001787. https://doi.org/10.1136/bmjsem-2023-001787
 2. Bishop, C., Turner, A., & Read, P. (2018). Effects of inter-limb asymmetries on physical and sports performance: a systematic review. *Journal of Sports Sciences*, 36(10), 1135–1144. https://doi.org/10.1080/02640414.2017.1361894
-3. Beck, O. N., Azua, E. N., & Grabowski, A. M. (2018). Step time asymmetry increases metabolic energy expenditure during running. *European Journal of Applied Physiology*, 118(10), 2147–2154.
+3. Beck, O. N., Azua, E. N., & Grabowski, A. M. (2018). Step time asymmetry increases metabolic energy expenditure during running. *European Journal of Applied Physiology*, 118(10), 2147–2154. https://doi.org/10.1007/s00421-018-3939-3

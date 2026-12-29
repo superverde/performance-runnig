@@ -99,6 +99,8 @@ O sub-4 não se ganha num treino épico. Ganha-se com 16 semanas sensatas, cumpr
 
 Para um objetivo de tempo, o percurso conta tanto como o plano. Prefere maratonas com perfil plano, partida cedo e clima ameno, e confirma que a data deixa espaço para as 16 semanas de preparação. Para pesquisar maratonas e tratar da inscrição, o [RaceFinder](https://racefinder.pt) agrupa as provas em Portugal por distância e data; o portal [A Minha Corrida](https://aminhacorrida.pt/) acompanha o calendário nacional e a atualidade das provas. Vê também o nosso [calendário de provas](/calendario).
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Doherty, C., Keogh, A., Davenport, J., Lawlor, A., Smyth, B., & Caulfield, B. (2020). An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression. *Journal of Science and Medicine in Sport*, 23(2), 182–188. https://doi.org/10.1016/j.jsams.2019.09.013

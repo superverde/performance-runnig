@@ -98,8 +98,8 @@ O sono é uma das ferramentas de recuperação mais potentes — e mais baratas 
 
 ## Referências Científicas
 
-Mah, C. D., Mah, K. E., Kezirian, E. J., & Dement, W. C. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. *Sleep*, 34(7), 943–950.
+Mah, C. D., Mah, K. E., Kezirian, E. J., & Dement, W. C. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. *Sleep*, 34(7), 943–950. https://doi.org/10.5665/SLEEP.1132
 
-Vitale, K. C., Owens, R., Hopkins, S. R., & Malhotra, A. (2019). Sleep hygiene for optimizing recovery in athletes: Review and recommendations. *International Journal of Sports Medicine*, 40(8), 535–543.
+Vitale, K. C., Owens, R., Hopkins, S. R., & Malhotra, A. (2019). Sleep hygiene for optimizing recovery in athletes: Review and recommendations. *International Journal of Sports Medicine*, 40(8), 535–543. https://doi.org/10.1055/a-0905-3103
 
-Walsh, N. P., Halson, S. L., Sargent, C., et al. (2021). Sleep and the athlete: Narrative review and 2021 expert consensus recommendations. *British Journal of Sports Medicine*, 55(7), 356–368.
+Walsh, N. P., Halson, S. L., Sargent, C., et al. (2021). Sleep and the athlete: Narrative review and 2021 expert consensus recommendations. *British Journal of Sports Medicine*, 55(7), 356–368. https://doi.org/10.1136/bjsports-2020-102025

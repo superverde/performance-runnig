@@ -99,4 +99,4 @@ O agasalho de descarte é uma das estratégias mais simples e eficazes para as m
 ## Referências Científicas
 
 1. Ely, M. R., Cheuvront, S. N., Roberts, W. O., & Montain, S. J. (2007). Impact of weather on marathon-running performance. *Medicine & Science in Sports & Exercise*, 39(3), 487–493. https://doi.org/10.1249/mss.0b013e31802d3aba
-2. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029.
+2. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029. https://doi.org/10.1249/01.mss.0000241641.75101.64

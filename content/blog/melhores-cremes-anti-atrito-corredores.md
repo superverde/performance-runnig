@@ -79,5 +79,5 @@ Se apesar de tudo surgir uma bolha grande, dolorosa ou com sinais de infeção (
 
 ## Referências Científicas
 
-- Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147.
+- Knapik, J. J., Reynolds, K. L., Duplantis, K. L., & Jones, B. H. (1995). Friction blisters: pathophysiology, prevention and treatment. *Sports Medicine*, 20(3), 136–147. https://doi.org/10.2165/00007256-199520030-00002
 - Rushton, R., & Richie, D. (2024). Friction blisters on the feet: a critical assessment of current prevention strategies. *Journal of Athletic Training*, 59(1), 8–21. https://doi.org/10.4085/1062-6050-0341.22

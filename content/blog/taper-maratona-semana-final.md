@@ -147,7 +147,7 @@ A maratona começa três semanas antes do dia da prova.
 
 ## Referências Científicas
 
-1. Mujika, I., & Padilla, S. (2003). Scientific bases for precompetition tapering strategies. *Medicine & Science in Sports & Exercise*, 35(7), 1182–1187.
+1. Mujika, I., & Padilla, S. (2003). Scientific bases for precompetition tapering strategies. *Medicine & Science in Sports & Exercise*, 35(7), 1182–1187. https://doi.org/10.1249/01.MSS.0000074448.73931.11
 2. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
 3. Smyth, B., & Lawlor, A. (2021). Longer disciplined tapers improve marathon performance for recreational runners. *Frontiers in Sports and Active Living*, 3, 735220. https://doi.org/10.3389/fspor.2021.735220
 4. Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(Suppl 1), S17–S27. https://doi.org/10.1080/02640414.2011.585473

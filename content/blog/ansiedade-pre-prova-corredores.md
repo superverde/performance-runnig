@@ -107,7 +107,7 @@ A ansiedade pré-prova é o teu corpo a preparar-se para um desafio importante. 
 
 ## Referências Científicas
 
-1. Woodman, T., & Hardy, L. (2003). The relative impact of cognitive anxiety and self-confidence upon sport performance: a meta-analysis. *Journal of Sports Sciences*, 21(6), 443–457.
-2. Brooks, A. W. (2014). Get excited: reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General*, 143(3), 1144–1158.
+1. Woodman, T., & Hardy, L. (2003). The relative impact of cognitive anxiety and self-confidence upon sport performance: a meta-analysis. *Journal of Sports Sciences*, 21(6), 443–457. https://doi.org/10.1080/0264041031000101809
+2. Brooks, A. W. (2014). Get excited: reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General*, 143(3), 1144–1158. https://doi.org/10.1037/a0035325
 3. Hatzigeorgiadis, A., Zourbanos, N., Galanis, E., & Theodorakis, Y. (2011). Self-talk and sports performance: a meta-analysis. *Perspectives on Psychological Science*, 6(4), 348–356. https://doi.org/10.1177/1745691611413136
-4. McCormick, A., Meijen, C., & Marcora, S. (2015). Psychological determinants of whole-body endurance performance. *Sports Medicine*, 45(7), 997–1015.
+4. McCormick, A., Meijen, C., & Marcora, S. (2015). Psychological determinants of whole-body endurance performance. *Sports Medicine*, 45(7), 997–1015. https://doi.org/10.1007/s40279-015-0319-6

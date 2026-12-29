@@ -81,6 +81,6 @@ A fadiga não mora num único sítio. Em esforços curtos e intensos domina o m�
 
 ## Referências Científicas
 
-1. Thomas, K., Goodall, S., Stone, M., Howatson, G., St Clair Gibson, A., & Ansley, L. (2015). Central and peripheral fatigue in male cyclists after 4-, 20-, and 40-km time trials. *Medicine & Science in Sports & Exercise*, 47(3), 537–546.
+1. Thomas, K., Goodall, S., Stone, M., Howatson, G., St Clair Gibson, A., & Ansley, L. (2015). Central and peripheral fatigue in male cyclists after 4-, 20-, and 40-km time trials. *Medicine & Science in Sports & Exercise*, 47(3), 537–546. https://doi.org/10.1249/MSS.0000000000000448
 2. Marcora, S. M., Staiano, W., & Manning, V. (2009). Mental fatigue impairs physical performance in humans. *Journal of Applied Physiology*, 106(3), 857–864. https://doi.org/10.1152/japplphysiol.91324.2008
 3. Noakes, T. D. (2012). Fatigue is a brain-derived emotion that regulates the exercise behavior to ensure the protection of whole body homeostasis. *Frontiers in Physiology*, 3, 82. https://doi.org/10.3389/fphys.2012.00082

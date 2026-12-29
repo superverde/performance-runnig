@@ -87,4 +87,4 @@ Se a noite é o momento que encaixa na tua vida, corre à noite. Mantém os trei
 
 1. Kwan, I., & Mapstone, J. (2006). Interventions for increasing pedestrian and cyclist visibility for the prevention of death and injuries. *Cochrane Database of Systematic Reviews*, (4), CD003438. https://doi.org/10.1002/14651858.CD003438.pub2
 2. Stutz, J., Eiholzer, R., & Spengler, C. M. (2019). Effects of evening exercise on sleep in healthy participants: A systematic review and meta-analysis. *Sports Medicine*, 49(2), 269–287. https://doi.org/10.1007/s40279-018-1015-0
-3. Wood, J. M., Tyrrell, R. A., & Carberry, T. P. (2005). Limitations in drivers' ability to recognize pedestrians at night. *Human Factors*, 47(3), 644–653.
+3. Wood, J. M., Tyrrell, R. A., & Carberry, T. P. (2005). Limitations in drivers' ability to recognize pedestrians at night. *Human Factors*, 47(3), 644–653. https://doi.org/10.1518/001872005774859980

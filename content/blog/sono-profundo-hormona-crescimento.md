@@ -93,22 +93,22 @@ O sono profundo é a fase associada ao principal pulso de hormona do crescimento
 
 1. Van Cauter, E., & Plat, L. (1996). Physiology of growth hormone secretion during sleep. *The Journal of Pediatrics*, 128(5 Pt 2), S32–S37. https://doi.org/10.1016/S0022-3476(96)70008-2
 
-2. Ohayon, M. M., Carskadon, M. A., Guilleminault, C., & Vitiello, M. V. (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan. *Sleep*, 27(7), 1255–1273.
+2. Ohayon, M. M., Carskadon, M. A., Guilleminault, C., & Vitiello, M. V. (2004). Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan. *Sleep*, 27(7), 1255–1273. https://doi.org/10.1093/sleep/27.7.1255
 
-3. Dattilo, M., Antunes, H. K. M., Medeiros, A., et al. (2011). Sleep and muscle recovery: endocrinological and molecular basis for a new and promising hypothesis. *Medical Hypotheses*, 77(2), 220–222.
+3. Dattilo, M., Antunes, H. K. M., Medeiros, A., et al. (2011). Sleep and muscle recovery: endocrinological and molecular basis for a new and promising hypothesis. *Medical Hypotheses*, 77(2), 220–222. https://doi.org/10.1016/j.mehy.2011.04.017
 
 4. Lamon, S., Morabito, A., Arentson-Lantz, E., Knowles, O., Vincent, G. E., Condo, D., Alexander, S. E., Garnham, A., Paddon-Jones, D., & Aisbett, B. (2021). The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment. *Physiological Reports*, 9(1), e14660. https://doi.org/10.14814/phy2.14660
 
 5. Fullagar, H. H., Skorski, S., Duffield, R., Hammes, D., Coutts, A. J., & Meyer, T. (2015). Sleep and athletic performance: the effects of sleep loss on exercise performance, and physiological and cognitive responses to exercise. *Sports Medicine*, 45(2), 161–186. https://doi.org/10.1007/s40279-014-0260-0
 
-6. Mah, C. D., Mah, K. E., Kezirian, E. J., & Dement, W. C. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. *Sleep*, 34(7), 943–950.
+6. Mah, C. D., Mah, K. E., Kezirian, E. J., & Dement, W. C. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. *Sleep*, 34(7), 943–950. https://doi.org/10.5665/SLEEP.1132
 
 7. Walsh, N. P., Halson, S. L., Sargent, C., Roach, G. D., Nédélec, M., Gupta, L., et al. (2021). Sleep and the athlete: narrative review and 2021 expert consensus recommendations. *British Journal of Sports Medicine*, 55(7), 356–368. https://doi.org/10.1136/bjsports-2020-102025
 
-8. Chinoy, E. D., Cuellar, J. A., Huwa, K. E., et al. (2021). Performance of seven consumer sleep-tracking devices compared with polysomnography. *Sleep*, 44(5), zsaa291.
+8. Chinoy, E. D., Cuellar, J. A., Huwa, K. E., et al. (2021). Performance of seven consumer sleep-tracking devices compared with polysomnography. *Sleep*, 44(5), zsaa291. https://doi.org/10.1093/sleep/zsaa291
 
 9. Haghayegh, S., Khoshnevis, S., Smolensky, M. H., Diller, K. R., & Castriotta, R. J. (2019). Before-bedtime passive body heating by warm shower or bath to improve sleep: a systematic review and meta-analysis. *Sleep Medicine Reviews*, 46, 124–135. https://doi.org/10.1016/j.smrv.2019.04.008
 
-10. Drake, C., Roehrs, T., Shambroom, J., & Roth, T. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. *Journal of Clinical Sleep Medicine*, 9(11), 1195–1200.
+10. Drake, C., Roehrs, T., Shambroom, J., & Roth, T. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. *Journal of Clinical Sleep Medicine*, 9(11), 1195–1200. https://doi.org/10.5664/jcsm.3170
 
 11. Vitale, K. C., Owens, R., Hopkins, S. R., & Malhotra, A. (2019). Sleep hygiene for optimizing recovery in athletes: review and recommendations. *International Journal of Sports Medicine*, 40(8), 535–543. https://doi.org/10.1055/a-0905-3103

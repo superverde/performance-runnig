@@ -100,8 +100,8 @@ A pliometria treina a capacidade de os teus músculos e tendões funcionarem com
 
 ## Referências Científicas
 
-1. Paavolainen, L., Häkkinen, K., Hämäläinen, I., Nummela, A., & Rusko, H. (1999). Explosive-strength training improves 5-km running time by improving running economy and muscle power. *Journal of Applied Physiology*, 86(5), 1527–1533.
-2. Spurrs, R. W., Murphy, A. J., & Watsford, M. L. (2003). The effect of plyometric training on distance running performance. *European Journal of Applied Physiology*, 89(1), 1–7.
-3. Saunders, P. U., Telford, R. D., Pyne, D. B., Peltola, E. M., Cunningham, R. B., Gore, C. J., & Hawley, J. A. (2006). Short-term plyometric training improves running economy in highly trained middle and long distance runners. *Journal of Strength and Conditioning Research*, 20(4), 947–954.
-4. Balsalobre-Fernández, C., Santos-Concejero, J., & Grivas, G. V. (2016). Effects of strength training on running economy in highly trained runners: a systematic review with meta-analysis of controlled trials. *Journal of Strength and Conditioning Research*, 30(8), 2361–2368.
+1. Paavolainen, L., Häkkinen, K., Hämäläinen, I., Nummela, A., & Rusko, H. (1999). Explosive-strength training improves 5-km running time by improving running economy and muscle power. *Journal of Applied Physiology*, 86(5), 1527–1533. https://doi.org/10.1152/jappl.1999.86.5.1527
+2. Spurrs, R. W., Murphy, A. J., & Watsford, M. L. (2003). The effect of plyometric training on distance running performance. *European Journal of Applied Physiology*, 89(1), 1–7. https://doi.org/10.1007/s00421-002-0741-y
+3. Saunders, P. U., Telford, R. D., Pyne, D. B., Peltola, E. M., Cunningham, R. B., Gore, C. J., & Hawley, J. A. (2006). Short-term plyometric training improves running economy in highly trained middle and long distance runners. *Journal of Strength and Conditioning Research*, 20(4), 947–954. https://doi.org/10.1519/R-18235.1
+4. Balsalobre-Fernández, C., Santos-Concejero, J., & Grivas, G. V. (2016). Effects of strength training on running economy in highly trained runners: a systematic review with meta-analysis of controlled trials. *Journal of Strength and Conditioning Research*, 30(8), 2361–2368. https://doi.org/10.1519/JSC.0000000000001316
 5. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7

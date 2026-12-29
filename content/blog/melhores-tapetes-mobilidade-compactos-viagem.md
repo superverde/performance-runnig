@@ -69,7 +69,7 @@ Depois de uma viagem longa, sentado horas no avião ou no carro, uma rotina curt
 5. **Prancha lateral** — 2 × 20–30 s por lado.
 6. **Mobilidade de tornozelo com joelho à parede** — 10 por lado.
 
-Não é preciso fazer alongamentos estáticos longos antes de correr; a evidência sobre o efeito do alongamento na prevenção de lesões é limitada. Vê o que diz a ciência em [stretching e mobilidade: evidência científica](/blog/stretching-mobilidade-evidencia-cientifica) e em [alongamentos antes e depois de correr](/blog/alongamentos-antes-depois-correr). Se viajas para competir, combina isto com o nosso [protocolo para o jet lag](/blog/jet-lag-viagem-competicao-protocolo).
+Não é preciso fazer alongamentos estáticos longos antes de correr; uma revisão sistemática não encontrou um efeito claro do alongamento estático nas lesões por sobrecarga (Behm et al., 2016), e uma meta-análise de ensaios também não encontrou benefício do alongamento na prevenção de lesões, ao contrário do treino de força (Lauersen et al., 2014). Vê o que diz a ciência em [stretching e mobilidade: evidência científica](/blog/stretching-mobilidade-evidencia-cientifica) e em [alongamentos antes e depois de correr](/blog/alongamentos-antes-depois-correr). Se viajas para competir, combina isto com o nosso [protocolo para o jet lag](/blog/jet-lag-viagem-competicao-protocolo).
 
 ## Veredicto: qual comprar
 
@@ -89,3 +89,8 @@ Não é preciso fazer alongamentos estáticos longos antes de correr; a evidênc
 - Liforme — Classic Travel Yoga Mat (dimensões, peso, material, instruções de arrumação): https://liforme.com/products/liforme-travel-mat-blue
 - Liforme — Expressions Travel Yoga Mat (preço em euros): https://liforme.com/en-es/products/liforme-expressions-travel-yoga-mat
 - Galaxus — Gaiam Foldable Performance Yoga Mat 2 mm (material e preço): https://www.galaxus.de/en/s3/product/gaiam-foldable-performance-yoga-mat-2-mm-2-mm-yoga-mats-49621077
+
+## Referências Científicas
+
+1. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11. https://doi.org/10.1139/apnm-2015-0235
+2. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
