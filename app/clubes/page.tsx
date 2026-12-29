@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, ArrowUpRight, MapPin } from 'lucide-react'
 import { CLUBES } from '@/lib/clubes'
+import VozesDosClubes from '@/components/VozesDosClubes'
 
 const SITE_URL = 'https://www.performancerunning.pt'
 const TITULO = 'Clubes de Corrida e Atletismo em Portugal'
@@ -126,6 +127,8 @@ export default function ClubesPage() {
           Os horários podem mudar ao longo da época. Confirma sempre com o clube antes de ires ao primeiro treino.
         </p>
       </section>
+
+      <VozesDosClubes />
 
       <section className="bg-[#f6f8f5] mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8 pb-20">
         <div className="rounded-[20px] border border-[#0a7a55]/30 p-6 sm:p-10">

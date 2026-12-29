@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getAllArticles } from '@/lib/articles'
+import { ENTREVISTAS_APROVADAS } from '@/lib/entrevistas'
 
 // Mesma razao do app/blog/page.tsx: sem isto, o sitemap fica congelado com os
 // artigos que existiam no ultimo build/deploy em vez de refletir os artigos
@@ -50,6 +51,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .map((a) => new Date(a.rawDate))[0],
     changeFrequency: 'weekly',
     priority: 0.75,
+  }))
+
+  const entrevistaUrls: MetadataRoute.Sitemap = ENTREVISTAS_APROVADAS.map((e) => ({
+    url: `${SITE_URL}/clubes/entrevistas/${e.slug}`,
+    lastModified: e.publicadaEm ? new Date(e.publicadaEm) : undefined,
+    changeFrequency: 'monthly',
+    priority: 0.7,
   }))
 
   return [
@@ -153,6 +161,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.5,
     },
+    ...entrevistaUrls,
     ...modalidadesUrls,
     ...categoriaUrls,
     ...articleUrls,

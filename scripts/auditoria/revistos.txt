@@ -180,6 +180,7 @@ exercicio-aerobio-colesterol-hdl-ldl
 exercicio-aerobio-enxaqueca-prevencao
 exercicio-aerobio-pressao-arterial
 exercicio-diabetes-tipo-2-hba1c
+exercicio-figado-gordo-esteatose
 exercicios-unilaterais-assimetrias
 extensao-sono-performance-evidencia
 fadiga-altera-tecnica-corrida
@@ -481,6 +482,7 @@ sapatilhas-corrida-supinacao-guia-compra
 sapatilhas-placa-carbono-vale-a-pena-comparativo
 sapatilhas-recomendadas-reabilitacao-pos-lesao
 saucony-endorphin-pro-5-para-quem-e
+saucony-endorphin-speed-5-para-quem-e
 saucony-peregrine-16-para-quem-e
 sauna-calor-corrida-recuperacao
 saunas-portateis-corredores-vale
