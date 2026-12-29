@@ -55,16 +55,20 @@ export function ArticleTranslate({
     setError(null)
 
     try {
-      const pedir = async (p: number): Promise<{ traducoes: string[]; total: number }> => {
+      const pedacos = segmentar(originalContent)
+      const textos: string[] = []
+      // Cada parte aparece mal chega; o que falta fica em português até lá.
+      const pedir = async (p: number): Promise<number> => {
         const res = await fetch(`/api/traduzir/${slug}?l=${locale}&p=${p}`)
         if (!res.ok) throw new Error('Erro na tradução')
-        return res.json()
+        const r: { traducoes: string[]; inicio: number; total: number } = await res.json()
+        r.traducoes.forEach((t, i) => (textos[r.inicio + i] = t))
+        onTranslated(montar(pedacos, textos.slice(2)), textos[0], textos[1])
+        return r.total
       }
-      // A primeira parte diz quantas são; as outras seguem em paralelo.
-      const primeira = await pedir(0)
-      const restantes = await Promise.all(Array.from({ length: primeira.total - 1 }, (_, i) => pedir(i + 1)))
-      const [titulo, resumo, ...corpo] = [primeira, ...restantes].flatMap((r) => r.traducoes)
-      onTranslated(montar(segmentar(originalContent), corpo), titulo, resumo)
+      // A primeira parte (título, resumo e introdução) diz quantas são.
+      const total = await pedir(0)
+      await Promise.all(Array.from({ length: total - 1 }, (_, i) => pedir(i + 1)))
     } catch {
       setError(ERROS[locale] ?? ERROS.en)
     } finally {

@@ -1,5 +1,6 @@
 /**
- * GET /api/traduzir/<slug>?l=en&p=0 → { traducoes: string[], total }
+ * GET /api/traduzir/<slug>?l=en&p=0 → { traducoes: string[], inicio, total }
+ * (inicio = posição do primeiro texto desta parte no artigo)
  *
  * Traduz uma parte de um artigo com a Workers AI da Cloudflare (gratuita até
  * 10 000 neurónios por dia) e guarda o resultado no Redis. Substitui o
@@ -39,7 +40,7 @@ function mantemNumeros(original: string, traduzido: string): boolean {
   return resto.length <= 3
 }
 
-async function traduzir(env: EnvTraducao, textos: string[], lingua: string): Promise<(string | null)[]> {
+async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[]): Promise<(string | null)[]> {
   const res = (await env.AI.run(MODELO, {
     messages: [
       {
@@ -51,7 +52,8 @@ async function traduzir(env: EnvTraducao, textos: string[], lingua: string): Pro
     temperature: 0.1,
     max_completion_tokens: 3000,
     chat_template_kwargs: { enable_thinking: false },
-  })) as { choices?: { message?: { content?: string } }[]; response?: string }
+  })) as { choices?: { message?: { content?: string } }[]; response?: string; usage?: unknown }
+  uso.push(res.usage)
 
   const saida = res.choices?.[0]?.message?.content ?? res.response ?? ''
   const linhas: (string | null)[] = textos.map(() => null)
@@ -80,16 +82,18 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
 
   const cache = { 'Cache-Control': 'public, max-age=86400' }
   const total = artigo.partes.length
+  const inicio = artigo.partes.slice(0, p).reduce((n, x) => n + x.length, 0)
   const redis = getRedis(env)
   const chave = `traducao:1:${l}:${slug}:${artigo.versao}:${p}`
   const guardado = await redis.get<string[]>(chave).catch(() => null)
-  if (guardado) return json({ traducoes: guardado, total }, 200, cache)
+  if (guardado) return json({ traducoes: guardado, inicio, total }, 200, cache)
 
+  const uso: unknown[] = []
   try {
-    const traducoes = await traduzir(env, textos, LINGUAS[l])
+    const traducoes = await traduzir(env, textos, LINGUAS[l], uso)
     const emFalta = textos.flatMap((_, i) => (traducoes[i] === null ? [i] : []))
     if (emFalta.length > 0) {
-      const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l])
+      const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso)
       emFalta.forEach((i, k) => (traducoes[i] = segunda[k]))
     }
     const porTraduzir = traducoes.filter((t) => t === null).length
@@ -97,7 +101,7 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
     const final = traducoes.map((t, i) => t ?? textos[i])
     if (porTraduzir === textos.length) throw new Error('resposta sem nenhuma linha válida')
     if (porTraduzir === 0) await redis.set(chave, final, { ex: DIAS_90 }).catch(() => null)
-    return json({ traducoes: final, total, porTraduzir }, 200, porTraduzir === 0 ? cache : {})
+    return json({ traducoes: final, inicio, total, porTraduzir, uso: emProducao(env) ? undefined : uso }, 200, porTraduzir === 0 ? cache : {})
   } catch (err) {
     console.error('Tradução falhou:', err)
     return json({ error: 'Tradução indisponível', detalhe: emProducao(env) ? undefined : String(err) }, 503)
