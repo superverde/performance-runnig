@@ -80,7 +80,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             <Link
               href="/metodologias"
               className={`relative px-3.5 py-2 text-[0.92rem] font-bold rounded-full border border-transparent transition-all ${
@@ -165,7 +165,7 @@ export function Navbar() {
           <div className="flex items-center gap-2">
 
             {/* Language switcher */}
-            <div ref={langRef} className="relative hidden md:block">
+            <div ref={langRef} className="relative hidden xl:block">
               <button
                 onClick={() => setLangOpen(!langOpen)}
                 disabled={isPending}
@@ -202,7 +202,7 @@ export function Navbar() {
             </div>
 
             {/* Redes sociais desktop */}
-            <div className="hidden md:flex items-center gap-1.5">
+            <div className="hidden xl:flex items-center gap-1.5">
               <a
                 href="https://www.facebook.com/profile.php?id=61591235338834"
                 target="_blank"
@@ -231,13 +231,13 @@ export function Navbar() {
 
             <Link
               href="/consulta"
-              className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 text-[12px] font-black rounded-full bg-brand-green text-black hover:bg-white transition-all"
+              className="hidden xl:inline-flex items-center gap-1.5 px-4 py-2 text-[12px] font-black rounded-full bg-brand-green text-black hover:bg-white transition-all"
             >
               {t('nav', 'cta')}
             </Link>
 
             <button
-              className="md:hidden w-9 h-9 flex items-center justify-center rounded-lg border border-white/10 text-white/60 hover:text-white hover:border-white/20 transition-all"
+              className="xl:hidden w-9 h-9 flex items-center justify-center rounded-lg border border-white/10 text-white/60 hover:text-white hover:border-white/20 transition-all"
               onClick={() => setOpen(!open)}
               aria-label="Menu"
             >
@@ -248,7 +248,7 @@ export function Navbar() {
 
         {/* Mobile menu */}
         <div
-          className={`md:hidden overflow-hidden transition-all duration-300 ease-out ${
+          className={`xl:hidden overflow-hidden transition-all duration-300 ease-out ${
             open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
           }`}
         >

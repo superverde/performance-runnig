@@ -260,3 +260,17 @@ body {
 .prose-light code { background: #e9f8f1; color: #0a7a55; }
 .prose-light pre { background: #06110c; border-color: #dde6df; }
 .prose-light img { border-radius: 20px; }
+
+/* ── Menu do topo ── tem de caber inteiro em portáteis (1280 px), em todas as
+   línguas; abaixo disso passa a menu de telemóvel. Antes, em ecrãs até cerca de
+   1800 px, o seletor de idioma e o botão da consulta ficavam fora do ecrã. */
+@media (min-width: 1280px) {
+  header > nav { max-width: 1400px; }
+  header > nav a, header > nav button { white-space: nowrap; }
+  header > nav > div > div:nth-child(2) { gap: 0; }
+  header > nav > div > div:nth-child(2) > a,
+  header > nav > div > div:nth-child(2) > div > button { font-size: 0.76rem; padding-left: 0.38rem; padding-right: 0.38rem; }
+}
+/* Os caracteres chineses precisam de mais altura de linha. */
+html[lang='zh'] .font-display { line-height: 1.2 !important; }
+html[lang='zh'] header .font-display { line-height: 1 !important; }

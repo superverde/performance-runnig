@@ -114,12 +114,20 @@ export function criarProcura(dicionario: Record<string, string>): (chave: string
   const modelos = new Map<string, string>()
   for (const [pt, tr] of Object.entries(dicionario)) {
     const a = modelo(pt)
-    const b = a && modelo(tr)
-    if (!a || !b || a.valores.length !== b.valores.length) continue
-    // Os mesmos números podem aparecer por outra ordem (datas em inglês, chinês…).
-    const ordem = b.valores.map((v) => a.valores.indexOf(v))
-    if (ordem.includes(-1)) continue
-    modelos.set(a.m, b.m.replace(/\{(\d+)\}/g, (_, i) => `{${ordem[Number(i)]}}`))
+    if (!a) continue
+    // Os números podem trocar de ordem, e em chinês o mês também é um número:
+    // esse fica como está. Cada número do original tem de aparecer uma só vez.
+    const usados: number[] = []
+    const m = tr
+      .split(/(⟦\d+⟧)/)
+      .map((x) => (/^⟦\d+⟧$/.test(x) ? x : x.replace(NUMERO, (v) => {
+        const i = a.valores.indexOf(v)
+        if (i < 0) return v
+        usados.push(i)
+        return `{${i}}`
+      })))
+      .join('')
+    if (usados.length === a.valores.length && new Set(usados).size === usados.length) modelos.set(a.m, m)
   }
   return (chave) => {
     if (Object.hasOwn(dicionario, chave)) return dicionario[chave]
