@@ -88,7 +88,7 @@ A dieta mediterrânica, tão próxima da cozinha portuguesa, é um excelente pon
 
 ## Referências Científicas
 
-Baker, M. E., DeCesare, K. N., Johnson, A., Kress, K. S., Inman, C. L., & Weiss, E. P. (2019). Short-term Mediterranean diet improves endurance exercise performance: a randomized-sequence crossover trial. *Journal of the American College of Nutrition*.
+Baker, M. E., DeCesare, K. N., Johnson, A., Kress, K. S., Inman, C. L., & Weiss, E. P. (2019). Short-term Mediterranean diet improves endurance exercise performance: a randomized-sequence crossover trial. *Journal of the American College of Nutrition*. https://doi.org/10.1080/07315724.2019.1568322
 
 Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(sup1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
 

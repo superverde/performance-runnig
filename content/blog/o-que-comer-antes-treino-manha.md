@@ -97,5 +97,5 @@ Se treinaste em jejum ou só com um snack, o pequeno-almoço depois do treino é
 
 1. Aird, T. P., Davies, R. W., & Carson, B. P. (2018). Effects of fasted vs fed-state exercise on performance and post-exercise metabolism: a systematic review and meta-analysis. *Scandinavian Journal of Medicine & Science in Sports*, 28(5), 1476–1493. https://doi.org/10.1111/sms.13054
 2. Rothschild, J. A., Kilding, A. E., & Plews, D. J. (2020). What should I eat before exercise? Pre-exercise nutrition and the response to endurance exercise: current prospective and future directions. *Nutrients*, 12(11), 3473. https://doi.org/10.3390/nu12113473
-3. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568.
+3. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 4. de Oliveira, E. P., Burini, R. C., & Jeukendrup, A. (2014). Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. *Sports Medicine*, 44(Suppl 1), S79–S85. https://doi.org/10.1007/s40279-014-0153-2

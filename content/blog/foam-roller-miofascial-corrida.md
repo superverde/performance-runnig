@@ -86,7 +86,7 @@ O foam roller é uma ferramenta barata e segura que pode reduzir um pouco a dor 
 ## Referências Científicas
 
 1. Wiewelhove, T., Döweling, A., Schneider, C., Hottenrott, L., Meyer, T., Kellmann, M., Pfeiffer, M., & Ferrauti, A. (2019). A meta-analysis of the effects of foam rolling on performance and recovery. *Frontiers in Physiology*, 10, 376. https://doi.org/10.3389/fphys.2019.00376
-2. Pearcey, G. E., Bradbury-Squires, D. J., Kawamoto, J. E., Drinkwater, E. J., Behm, D. G., & Button, D. C. (2015). Foam rolling for delayed-onset muscle soreness and recovery of dynamic performance measures. *Journal of Athletic Training*, 50(1), 5–13.
+2. Pearcey, G. E., Bradbury-Squires, D. J., Kawamoto, J. E., Drinkwater, E. J., Behm, D. G., & Button, D. C. (2015). Foam rolling for delayed-onset muscle soreness and recovery of dynamic performance measures. *Journal of Athletic Training*, 50(1), 5–13. https://doi.org/10.4085/1062-6050-50.1.01
 3. Konrad, A., Nakamura, M., Tilp, M., Donti, O., & Behm, D. G. (2022). Foam rolling training effects on range of motion: a systematic review and meta-analysis. *Sports Medicine*, 52(10), 2523–2535. https://doi.org/10.1007/s40279-022-01699-8
-4. Behm, D. G., & Wilke, J. (2019). Do self-myofascial release devices release myofascia? Rolling mechanisms: a narrative review. *Sports Medicine*, 49(8), 1173–1181.
+4. Behm, D. G., & Wilke, J. (2019). Do self-myofascial release devices release myofascia? Rolling mechanisms: a narrative review. *Sports Medicine*, 49(8), 1173–1181. https://doi.org/10.1007/s40279-019-01149-y
 5. Dupuy, O., Douzi, W., Theurot, D., Bosquet, L., & Dugué, B. (2018). An evidence-based approach for choosing post-exercise recovery techniques to reduce markers of muscle damage, soreness, fatigue, and inflammation: a systematic review with meta-analysis. *Frontiers in Physiology*, 9, 403. https://doi.org/10.3389/fphys.2018.00403

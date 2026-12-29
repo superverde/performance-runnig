@@ -97,7 +97,7 @@ Burke, L. M., Ross, M. L., Garvican-Lewis, L. A., Welvaert, M., Heikura, I. A., 
 
 Impey, S. G., Hearris, M. A., Hammond, K. M., Bartlett, J. D., Louis, J., Close, G. L., & Morton, J. P. (2018). Fuel for the work required: a theoretical framework for carbohydrate periodization and the glycogen threshold hypothesis. *Sports Medicine*, 48(5), 1031–1048. https://doi.org/10.1007/s40279-018-0867-7
 
-Jeukendrup, A. E. (2017). Periodized nutrition for athletes. *Sports Medicine*, 47(Suppl 1), 51–63.
+Jeukendrup, A. E. (2017). Periodized nutrition for athletes. *Sports Medicine*, 47(Suppl 1), 51–63. https://doi.org/10.1007/s40279-017-0694-2
 
 Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
 

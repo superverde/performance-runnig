@@ -106,5 +106,5 @@ O EPOC é o preço metabólico que o corpo paga para regressar ao equilíbrio de
 
 1. Gaesser, G. A., & Brooks, G. A. (1984). Metabolic bases of excess post-exercise oxygen consumption: a review. *Medicine and Science in Sports and Exercise*, 16(1), 29–43.
 2. Børsheim, E., & Bahr, R. (2003). Effect of exercise intensity, duration and mode on post-exercise oxygen consumption. *Sports Medicine*, 33(14), 1037–1060. https://doi.org/10.2165/00007256-200333140-00002
-3. LaForgia, J., Withers, R. T., & Gore, C. J. (2006). Effects of exercise intensity and duration on the excess post-exercise oxygen consumption. *Journal of Sports Sciences*, 24(12), 1247–1264.
+3. LaForgia, J., Withers, R. T., & Gore, C. J. (2006). Effects of exercise intensity and duration on the excess post-exercise oxygen consumption. *Journal of Sports Sciences*, 24(12), 1247–1264. https://doi.org/10.1080/02640410600552064
 4. Panissa, V. L. G., Fukuda, D. H., Staibano, V., Marques, M., & Franchini, E. (2021). Magnitude and duration of excess of post-exercise oxygen consumption between high-intensity interval and moderate-intensity continuous exercise: a systematic review. *Obesity Reviews*, 22(1), e13099. https://doi.org/10.1111/obr.13099

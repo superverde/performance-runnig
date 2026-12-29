@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import EstudosReferidos from '@/components/EstudosReferidos'
 import Link from 'next/link'
 import { PartilharResultado } from '@/components/PartilharResultado'
 import { lerInteiro, lerPartilha } from '@/lib/partilha'
@@ -11,7 +12,7 @@ import { lerInteiro, lerPartilha } from '@/lib/partilha'
 // recomendado quando se conhece a FC de repouso.
 const ZONES = [
   { z: 'Z1', nome: 'Recuperação',     pctLo: 0.50, pctHi: 0.60, desc: 'Regeneração ativa, aquecimento e retorno à calma. Esforço quase imperceptível.' },
-  { z: 'Z2', nome: 'Base Aeróbia',    pctLo: 0.60, pctHi: 0.70, desc: 'A zona onde deve viver ~80% do teu volume. Conversa completa possível.' },
+  { z: 'Z2', nome: 'Base Aeróbia',    pctLo: 0.60, pctHi: 0.70, desc: 'Corrida fácil, com conversa completa. Nos atletas de alto nível, cerca de 80% das sessões são de baixa intensidade (Seiler, 2010).' },
   { z: 'Z3', nome: 'Aeróbio Intenso', pctLo: 0.70, pctHi: 0.80, desc: 'Ritmo de maratona/corrida "moderada". Frases curtas.' },
   { z: 'Z4', nome: 'Limiar',          pctLo: 0.80, pctHi: 0.90, desc: 'Tempo runs e ritmo de 10k-21k. Confortavelmente difícil.' },
   { z: 'Z5', nome: 'VO2max',          pctLo: 0.90, pctHi: 1.00, desc: 'Intervalos curtos e intensos. Insustentável por mais de alguns minutos.' },
@@ -145,8 +146,9 @@ export function ZonasFcClient() {
               />
 
               <p className="text-[#4c5d54] text-sm leading-relaxed">
-                A FC máxima estimada usa a fórmula de Tanaka (208 − 0,7 × idade), mais precisa que a clássica 220 − idade. O método de Karvonen calcula cada zona sobre a FC de reserva (FCmáx − FC repouso), refletindo melhor a tua condição física atual. Para valores exatos, mede a FCmáx num teste de terreno ou de laboratório.
+                A FC máxima estimada usa a fórmula de Tanaka (208 − 0,7 × idade), mais precisa que a clássica 220 − idade, que subestima a FC máxima nos adultos mais velhos. O método de Karvonen calcula cada zona sobre a FC de reserva (FCmáx − FC repouso), refletindo melhor a tua condição física atual. Para valores exatos, mede a FCmáx num teste de terreno ou de laboratório. As cinco zonas são uma convenção de treino para organizar os ritmos: não são fronteiras fisiológicas medidas em ti.
               </p>
+              <EstudosReferidos ids={['tanaka2001', 'seiler2010']} />
             </div>
           )}
         </div>

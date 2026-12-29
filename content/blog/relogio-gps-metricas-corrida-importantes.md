@@ -104,13 +104,13 @@ Foster, C. (1998). Monitoring training in athletes with reference to overtrainin
 
 Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: Instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118
 
-Gillinov, S., Etiwy, M., Wang, R., Blackburn, G., Phelan, D., Gillinov, A. M., Houghtaling, P., Javadikasgari, H., & Desai, M. Y. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703.
+Gillinov, S., Etiwy, M., Wang, R., Blackburn, G., Phelan, D., Gillinov, A. M., Houghtaling, P., Javadikasgari, H., & Desai, M. Y. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284
 
 Halson, S. L. (2014). Monitoring training load to understand fatigue in athletes. *Sports Medicine*, 44(Suppl 2), 139–147. https://doi.org/10.1007/s40279-014-0253-z
 
 Heiderscheit, B. C., Chumanov, E. S., Michalski, M. P., Wille, C. M., & Ryan, M. B. (2011). Effects of step rate manipulation on joint mechanics during running. *Medicine & Science in Sports & Exercise*, 43(2), 296–302. https://doi.org/10.1249/MSS.0b013e3181ebedf4
 
-Impellizzeri, F. M., Tenan, M. S., Kempton, T., Novak, A., & Coutts, A. J. (2020). Acute:chronic workload ratio: Conceptual issues and fundamental pitfalls. *International Journal of Sports Physiology and Performance*, 15(6), 907–913.
+Impellizzeri, F. M., Tenan, M. S., Kempton, T., Novak, A., & Coutts, A. J. (2020). Acute:chronic workload ratio: Conceptual issues and fundamental pitfalls. *International Journal of Sports Physiology and Performance*, 15(6), 907–913. https://doi.org/10.1123/ijspp.2019-0864
 
 Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4
 

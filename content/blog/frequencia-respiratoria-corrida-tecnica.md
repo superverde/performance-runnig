@@ -87,7 +87,7 @@ A respiração é, ao mesmo tempo, um indicador fiável do teu esforço e uma da
 ## Referências Científicas
 
 1. Nicolò, A., Massaroni, C., & Passfield, L. (2017). Respiratory frequency during exercise: the neglected physiological measure. *Frontiers in Physiology*, 8, 922. https://doi.org/10.3389/fphys.2017.00922
-2. Bramble, D. M., & Carrier, D. R. (1983). Running and breathing in mammals. *Science*, 219(4582), 251–256.
-3. Romer, L. M., & Polkey, M. I. (2008). Exercise-induced respiratory muscle fatigue: implications for performance. *Journal of Applied Physiology*, 104(3), 879–888.
-4. Illi, S. K., Held, U., Frank, I., & Spengler, C. M. (2012). Effect of respiratory muscle training on exercise performance in healthy individuals: a systematic review and meta-analysis. *Sports Medicine*, 42(8), 707–724.
-5. Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. *Medicine & Science in Sports & Exercise*, 32(1), 70–84.
+2. Bramble, D. M., & Carrier, D. R. (1983). Running and breathing in mammals. *Science*, 219(4582), 251–256. https://doi.org/10.1126/science.6849136
+3. Romer, L. M., & Polkey, M. I. (2008). Exercise-induced respiratory muscle fatigue: implications for performance. *Journal of Applied Physiology*, 104(3), 879–888. https://doi.org/10.1152/japplphysiol.01157.2007
+4. Illi, S. K., Held, U., Frank, I., & Spengler, C. M. (2012). Effect of respiratory muscle training on exercise performance in healthy individuals: a systematic review and meta-analysis. *Sports Medicine*, 42(8), 707–724. https://doi.org/10.1007/BF03262290
+5. Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. *Medicine & Science in Sports & Exercise*, 32(1), 70–84. https://doi.org/10.1097/00005768-200001000-00012

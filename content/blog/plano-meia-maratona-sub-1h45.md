@@ -116,6 +116,8 @@ Progride de 14 para 20 km. Corre-a fácil: a meia maratona é uma prova aeróbia
 3. **Mudar o ritmo-alvo sem dados.** Usa o teste da semana 8 para decidir.
 4. **Ignorar dores.** Uma dor que piora durante a corrida ou que altera a tua passada é motivo para parar e consultar um fisioterapeuta.
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: A meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0

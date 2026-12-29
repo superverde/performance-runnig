@@ -80,6 +80,6 @@ Lembra-te: nenhum destes aparelhos substitui o que sentes. Se o relógio diz que
 
 ## Referências Científicas
 
-1. de Zambotti, M., Rosas, L., Colrain, I. M., & Baker, F. C. (2019). The sleep of the ring: comparison of the ŌURA sleep tracker against polysomnography. *Behavioral Sleep Medicine*, 17(2), 124–136.
-2. Gillinov, S., Etiwy, M., Wang, R., Blackburn, G., Phelan, D., Gillinov, A. M., Houghtaling, P., Javadikasgari, H., & Desai, M. Y. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703.
-3. Plews, D. J., Laursen, P. B., Stanley, J., Kilding, A. E., & Buchheit, M. (2013). Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring. *Sports Medicine*, 43(9), 773–781.
+1. de Zambotti, M., Rosas, L., Colrain, I. M., & Baker, F. C. (2019). The sleep of the ring: comparison of the ŌURA sleep tracker against polysomnography. *Behavioral Sleep Medicine*, 17(2), 124–136. https://doi.org/10.1080/15402002.2017.1300587
+2. Gillinov, S., Etiwy, M., Wang, R., Blackburn, G., Phelan, D., Gillinov, A. M., Houghtaling, P., Javadikasgari, H., & Desai, M. Y. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284
+3. Plews, D. J., Laursen, P. B., Stanley, J., Kilding, A. E., & Buchheit, M. (2013). Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring. *Sports Medicine*, 43(9), 773–781. https://doi.org/10.1007/s40279-013-0071-8

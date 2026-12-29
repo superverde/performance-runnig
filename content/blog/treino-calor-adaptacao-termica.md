@@ -105,18 +105,18 @@ O calor aumenta o custo de cada quilómetro, mas o corpo adapta-se depressa: em 
 
 ## Referências Científicas
 
-Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O'Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers' Association position statement: Exertional heat illnesses. *Journal of Athletic Training*, 50(9), 986–1000.
+Casa, D. J., DeMartini, J. K., Bergeron, M. F., Csillan, D., Eichner, E. R., Lopez, R. M., Ferrara, M. S., Miller, K. C., O'Connor, F., Sawka, M. N., & Yeargin, S. W. (2015). National Athletic Trainers' Association position statement: Exertional heat illnesses. *Journal of Athletic Training*, 50(9), 986–1000. https://doi.org/10.4085/1062-6050-50.9.07
 
-Daanen, H. A. M., Racinais, S., & Périard, J. D. (2018). Heat acclimation decay and re-induction: A systematic review and meta-analysis. *Sports Medicine*, 48(2), 409–430.
+Daanen, H. A. M., Racinais, S., & Périard, J. D. (2018). Heat acclimation decay and re-induction: A systematic review and meta-analysis. *Sports Medicine*, 48(2), 409–430. https://doi.org/10.1007/s40279-017-0808-x
 
-Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147.
+Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147. https://doi.org/10.1152/japplphysiol.00495.2010
 
-Nybo, L., & Lundby, C. (2016). CrossTalk opposing view: Heat acclimatization does not improve exercise performance in a cool condition. *The Journal of Physiology*, 594(2), 245–247.
+Nybo, L., & Lundby, C. (2016). CrossTalk opposing view: Heat acclimatization does not improve exercise performance in a cool condition. *The Journal of Physiology*, 594(2), 245–247. https://doi.org/10.1113/JP270880
 
 Périard, J. D., Racinais, S., & Sawka, M. N. (2015). Adaptations and mechanisms of human heat acclimation: Applications for competitive athletes and sports. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl 1), 20–38. https://doi.org/10.1111/sms.12408
 
 Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O., González-Alonso, J., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
 
-Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand: Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390.
+Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand: Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
 
-Zurawlew, M. J., Walsh, N. P., Fortes, M. B., & Potter, C. (2016). Post-exercise hot water immersion induces heat acclimation and improves endurance exercise performance in the heat. *Scandinavian Journal of Medicine & Science in Sports*, 26(7), 745–754.
+Zurawlew, M. J., Walsh, N. P., Fortes, M. B., & Potter, C. (2016). Post-exercise hot water immersion induces heat acclimation and improves endurance exercise performance in the heat. *Scandinavian Journal of Medicine & Science in Sports*, 26(7), 745–754. https://doi.org/10.1111/sms.12638

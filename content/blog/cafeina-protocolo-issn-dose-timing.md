@@ -102,7 +102,7 @@ O protocolo da ISSN é simples: 3–6 mg/kg, em regra cerca de 60 minutos antes,
 
 ## Referências Científicas
 
-EFSA Panel on Dietetic Products, Nutrition and Allergies (2015). Scientific Opinion on the safety of caffeine. *EFSA Journal*, 13(5), 4102.
+EFSA Panel on Dietetic Products, Nutrition and Allergies (2015). Scientific Opinion on the safety of caffeine. *EFSA Journal*, 13(5), 4102. https://doi.org/10.2903/j.efsa.2015.4102
 
 Guest, N. S., VanDusseldorp, T. A., Nelson, M. T., Grgic, J., Schoenfeld, B. J., Jenkins, N. D. M., et al. (2021). International Society of Sports Nutrition position stand: caffeine and exercise performance. *Journal of the International Society of Sports Nutrition*, 18(1), 1. https://doi.org/10.1186/s12970-020-00383-4
 

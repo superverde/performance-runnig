@@ -80,8 +80,8 @@ O muro da maratona é a consequência previsível de reservas de glicogénio lim
 
 ## Referências Científicas
 
-1. Bergström, J., Hermansen, L., Hultman, E., & Saltin, B. (1967). Diet, muscle glycogen and physical performance. *Acta Physiologica Scandinavica*, 71(2–3), 140–150.
-2. Coyle, E. F., Coggan, A. R., Hemmert, M. K., & Ivy, J. L. (1986). Muscle glycogen utilization during prolonged strenuous exercise when fed carbohydrate. *Journal of Applied Physiology*, 61(1), 165–172.
+1. Bergström, J., Hermansen, L., Hultman, E., & Saltin, B. (1967). Diet, muscle glycogen and physical performance. *Acta Physiologica Scandinavica*, 71(2–3), 140–150. https://doi.org/10.1111/j.1748-1716.1967.tb03720.x
+2. Coyle, E. F., Coggan, A. R., Hemmert, M. K., & Ivy, J. L. (1986). Muscle glycogen utilization during prolonged strenuous exercise when fed carbohydrate. *Journal of Applied Physiology*, 61(1), 165–172. https://doi.org/10.1152/jappl.1986.61.1.165
 3. Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(Suppl 1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
 4. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 5. Smyth, B. (2021). How recreational marathon runners hit the wall: a large-scale data analysis of late-race pacing collapse in the marathon. *PLOS ONE*, 16(5), e0251513. https://doi.org/10.1371/journal.pone.0251513

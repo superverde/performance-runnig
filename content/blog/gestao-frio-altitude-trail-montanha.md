@@ -125,6 +125,6 @@ O frio em altitude trail é gerível. Com camadas bem escolhidas, energia consta
 
 ## Referências Científicas
 
-1. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: Prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029.
-2. Dow, J., Giesbrecht, G. G., Danzl, D. F., et al. (2019). Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update. *Wilderness & Environmental Medicine*, 30(4S), S47–S69.
-3. Luks, A. M., Auerbach, P. S., Freer, L., et al. (2019). Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Acute Altitude Illness: 2019 Update. *Wilderness & Environmental Medicine*, 30(4S), S3–S18.
+1. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: Prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029. https://doi.org/10.1249/01.mss.0000241641.75101.64
+2. Dow, J., Giesbrecht, G. G., Danzl, D. F., et al. (2019). Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update. *Wilderness & Environmental Medicine*, 30(4S), S47–S69. https://doi.org/10.1016/j.wem.2019.10.002
+3. Luks, A. M., Auerbach, P. S., Freer, L., et al. (2019). Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Acute Altitude Illness: 2019 Update. *Wilderness & Environmental Medicine*, 30(4S), S3–S18. https://doi.org/10.1016/j.wem.2019.04.006

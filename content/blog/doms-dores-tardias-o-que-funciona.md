@@ -91,7 +91,7 @@ As DOMS são uma consequência normal de exercício novo ou excêntrico e resolv
 
 ## Referências Científicas
 
-Cheung, K., Hume, P. A., & Maxwell, L. (2003). Delayed onset muscle soreness: treatment strategies and performance factors. *Sports Medicine*, 33(2), 145–164.
+Cheung, K., Hume, P. A., & Maxwell, L. (2003). Delayed onset muscle soreness: treatment strategies and performance factors. *Sports Medicine*, 33(2), 145–164. https://doi.org/10.2165/00007256-200333020-00005
 
 Dupuy, O., Douzi, W., Theurot, D., Bosquet, L., & Dugué, B. (2018). An evidence-based approach for choosing post-exercise recovery techniques to reduce markers of muscle damage, soreness, fatigue, and inflammation: a systematic review with meta-analysis. *Frontiers in Physiology*, 9, 403. https://doi.org/10.3389/fphys.2018.00403
 

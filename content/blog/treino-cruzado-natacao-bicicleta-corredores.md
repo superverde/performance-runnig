@@ -78,9 +78,9 @@ O treino cruzado é uma ferramenta de gestão de carga, não um substituto da co
 
 ## Referências Científicas
 
-Foster, C., Hector, L. L., Welsh, R., Schrager, M., Green, M. A., & Snyder, A. C. (1995). Effects of specific versus cross-training on running performance. *European Journal of Applied Physiology and Occupational Physiology*, 70, 367–372.
+Foster, C., Hector, L. L., Welsh, R., Schrager, M., Green, M. A., & Snyder, A. C. (1995). Effects of specific versus cross-training on running performance. *European Journal of Applied Physiology and Occupational Physiology*, 70, 367–372. https://doi.org/10.1007/BF00865035
 
-Loy, S. F., Hoffmann, J. J., & Holland, G. J. (1995). Benefits and practical use of cross-training in sports. *Sports Medicine*, 19, 1–8.
+Loy, S. F., Hoffmann, J. J., & Holland, G. J. (1995). Benefits and practical use of cross-training in sports. *Sports Medicine*, 19, 1–8. https://doi.org/10.2165/00007256-199519010-00001
 
 Mutton, D. L., Loy, S. F., Rogers, D. M., Holland, G. J., Vincent, W. J., & Heng, M. (1993). Effect of run vs combined cycle/run training on VO2max and running performance. *Medicine & Science in Sports & Exercise*, 25(12), 1393–1397.
 

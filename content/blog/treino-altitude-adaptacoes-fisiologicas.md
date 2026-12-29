@@ -88,7 +88,7 @@ A altitude não é um atalho: é um estímulo adicional, com custos e riscos, qu
 
 ## Referências Científicas
 
-Bonetti, D. L., & Hopkins, W. G. (2009). Sea-level exercise performance following adaptation to hypoxia: A meta-analysis. *Sports Medicine*, 39(2), 107–127.
+Bonetti, D. L., & Hopkins, W. G. (2009). Sea-level exercise performance following adaptation to hypoxia: A meta-analysis. *Sports Medicine*, 39(2), 107–127. https://doi.org/10.2165/00007256-200939020-00002
 
 Chapman, R. F., Laymon Stickford, A. S., Lundby, C., & Levine, B. D. (2014). Timing of return from altitude training for optimal sea level performance. *Journal of Applied Physiology*, 116(7), 837–843. https://doi.org/10.1152/japplphysiol.00663.2013
 
@@ -96,8 +96,8 @@ Gore, C. J., Clark, S. A., & Saunders, P. U. (2007). Nonhematological mechanisms
 
 Gore, C. J., Sharpe, K., Garvican-Lewis, L. A., Saunders, P. U., Humberstone, C. E., Robertson, E. Y., Wachsmuth, N. B., Clark, S. A., McLean, B. D., Friedmann-Bette, B., Neya, M., Pottgiesser, T., Schumacher, Y. O., & Schmidt, W. F. (2013). Altitude training and haemoglobin mass from the optimised carbon monoxide rebreathing method determined by a meta-analysis. *British Journal of Sports Medicine*, 47(Suppl 1), i31–i39. https://doi.org/10.1136/bjsports-2013-092840
 
-Levine, B. D., & Stray-Gundersen, J. (1997). «Living high–training low»: Effect of moderate-altitude acclimatization with low-altitude training on performance. *Journal of Applied Physiology*, 83(1), 102–112.
+Levine, B. D., & Stray-Gundersen, J. (1997). «Living high–training low»: Effect of moderate-altitude acclimatization with low-altitude training on performance. *Journal of Applied Physiology*, 83(1), 102–112. https://doi.org/10.1152/jappl.1997.83.1.102
 
 Lundby, C., Millet, G. P., Calbet, J. A., Bärtsch, P., & Subudhi, A. W. (2012). Does «altitude training» increase exercise performance in elite athletes? *British Journal of Sports Medicine*, 46(11), 792–795. https://doi.org/10.1136/bjsports-2012-091231
 
-Millet, G. P., Roels, B., Schmitt, L., Woorons, X., & Richalet, J. P. (2010). Combining hypoxic methods for peak performance. *Sports Medicine*, 40(1), 1–25.
+Millet, G. P., Roels, B., Schmitt, L., Woorons, X., & Richalet, J. P. (2010). Combining hypoxic methods for peak performance. *Sports Medicine*, 40(1), 1–25. https://doi.org/10.2165/11317920-000000000-00000

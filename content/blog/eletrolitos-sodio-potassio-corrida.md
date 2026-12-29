@@ -92,7 +92,7 @@ Os eletrólitos importam, mas sobretudo o sódio e sobretudo em esforços longos
 
 ## Referências Científicas
 
-1. Baker, L. B. (2017). Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. *Sports Medicine*, 47(Suppl 1), 111–128.
+1. Baker, L. B. (2017). Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. *Sports Medicine*, 47(Suppl 1), 111–128. https://doi.org/10.1007/s40279-017-0691-5
 2. Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand: exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
 3. Schwellnus, M. P., Nicol, J., Laubscher, R., & Noakes, T. D. (2004). Serum electrolyte concentrations and hydration status are not associated with exercise associated muscle cramping (EAMC) in distance runners. *British Journal of Sports Medicine*, 38(4), 488–492. https://doi.org/10.1136/bjsm.2003.007021
 4. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852

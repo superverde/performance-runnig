@@ -74,9 +74,9 @@ A pergunta certa não é "dói ou não dói?", mas "que tipo de dor é, como evo
 
 Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1098. https://doi.org/10.1136/bjsports-2023-106994
 
-Silbernagel, K. G., Thomeé, R., Eriksson, B. I., & Karlsson, J. (2007). Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: A randomized controlled study. *The American Journal of Sports Medicine*, 35(6), 897–906.
+Silbernagel, K. G., Thomeé, R., Eriksson, B. I., & Karlsson, J. (2007). Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: A randomized controlled study. *The American Journal of Sports Medicine*, 35(6), 897–906. https://doi.org/10.1177/0363546506298279
 
-Smith, B. E., Hendrick, P., Smith, T. O., Bateman, M., Moffatt, F., Rathleff, M. S., Selfe, J., & Logan, P. (2017). Should exercises be painful in the management of chronic musculoskeletal pain? A systematic review and meta-analysis. *British Journal of Sports Medicine*, 51(23), 1679–1687.
+Smith, B. E., Hendrick, P., Smith, T. O., Bateman, M., Moffatt, F., Rathleff, M. S., Selfe, J., & Logan, P. (2017). Should exercises be painful in the management of chronic musculoskeletal pain? A systematic review and meta-analysis. *British Journal of Sports Medicine*, 51(23), 1679–1687. https://doi.org/10.1136/bjsports-2016-097383
 
 Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749–765. https://doi.org/10.2519/jospt.2014.5334
 

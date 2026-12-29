@@ -96,6 +96,6 @@ Lanhers, C., Pereira, B., Naughton, G., Trousselard, M., Lesage, F. X., & Duthei
 
 Rawson, E. S., Gunn, B., & Clarkson, P. M. (2001). The effects of creatine supplementation on exercise-induced muscle damage. *Journal of Strength and Conditioning Research*, 15(2), 178–184.
 
-Santos, R. V. T., Bassit, R. A., Caperuto, E. C., & Costa Rosa, L. F. B. P. (2004). The effect of creatine supplementation upon inflammatory and muscle soreness markers after a 30km race. *Life Sciences*, 75(16), 1917–1924.
+Santos, R. V. T., Bassit, R. A., Caperuto, E. C., & Costa Rosa, L. F. B. P. (2004). The effect of creatine supplementation upon inflammatory and muscle soreness markers after a 30km race. *Life Sciences*, 75(16), 1917–1924. https://doi.org/10.1016/j.lfs.2003.11.036
 
 Hultman, E., Söderlund, K., Timmons, J. A., Cederblad, G., & Greenhaff, P. L. (1996). Muscle creatine loading in men. *Journal of Applied Physiology*, 81(1), 232–237. https://doi.org/10.1152/jappl.1996.81.1.232

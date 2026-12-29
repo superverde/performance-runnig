@@ -35,12 +35,12 @@ const CATEGORIAS: Record<string, { label: string; description: string; hero: str
   },
   fisiologia: {
     label: 'Fisiologia',
-    description: 'Fisiologia do exercício aplicada à corrida — VO2max, limiar anaeróbico, adaptações cardiovasculares e metabolismo energético.',
+    description: 'Fisiologia do exercício aplicada à corrida — VO2max, limiar de lactato, adaptações cardiovasculares e metabolismo energético.',
     hero: poolImg('photo-1727094141271-9bea5bc8c757'),
   },
   nutricao: {
     label: 'Nutrição',
-    description: 'Nutrição desportiva para corredores — estratégias de hidratação, carboidratos, proteína e suplementação baseadas em evidência científica.',
+    description: 'Nutrição desportiva para corredores — estratégias de hidratação, hidratos de carbono, proteína e suplementação baseadas em evidência científica.',
     hero: poolImg('photo-1490645935967-10de6ba17061'),
   },
   biomecanica: {

@@ -97,7 +97,7 @@ O colagénio com vitamina C é uma estratégia barata, segura para a maioria das
 ## Referências Científicas
 
 1. Shaw, G., Lee-Barthel, A., Ross, M. L., Wang, B., & Baar, K. (2017). Vitamin C–enriched gelatin supplementation before intermittent activity augments collagen synthesis. *The American Journal of Clinical Nutrition*, 105(1), 136–143. https://doi.org/10.3945/ajcn.116.138594
-2. Lis, D. M., & Baar, K. (2019). Effects of different vitamin C–enriched collagen derivatives on collagen synthesis. *International Journal of Sport Nutrition and Exercise Metabolism*, 29(5), 526–531.
+2. Lis, D. M., & Baar, K. (2019). Effects of different vitamin C–enriched collagen derivatives on collagen synthesis. *International Journal of Sport Nutrition and Exercise Metabolism*, 29(5), 526–531. https://doi.org/10.1123/ijsnem.2018-0385
 3. Praet, S. F. E., Purdam, C. R., Welvaert, M., Vlahovich, N., Lovell, G., Burke, L. M., et al. (2019). Oral supplementation of specific collagen peptides combined with calf-strengthening exercises enhances function and reduces pain in Achilles tendinopathy patients. *Nutrients*, 11(1), 76. https://doi.org/10.3390/nu11010076
 4. Khatri, M., Naughton, R. J., Clifford, T., Harper, L. D., & Corr, L. (2021). The effects of collagen peptide supplementation on body composition, collagen synthesis, and recovery from joint injury and exercise: a systematic review. *Amino Acids*, 53(10), 1493–1506. https://doi.org/10.1007/s00726-021-03072-x
 5. Maughan, R. J., Burke, L. M., Dvorak, J., Larson-Meyer, D. E., Peeling, P., Phillips, S. M., et al. (2018). IOC consensus statement: dietary supplements and the high-performance athlete. *British Journal of Sports Medicine*, 52(7), 439–455. https://doi.org/10.1136/bjsports-2018-099027

@@ -27,7 +27,7 @@ Se corres trail, a navegação é tão importante como as pernas. A pergunta que
 
 - **Relógios de trail topo de gama** chegam hoje a dezenas de horas com GPS, e alguns passam largamente as 100 horas em modo GPS simples.
 - **GPS portáteis** variam: alguns usam pilhas AA substituíveis — uma vantagem enorme em travessias de vários dias, porque basta levar pilhas suplentes; outros têm bateria interna recarregável com autonomias também muito longas.
-- Os modos multibanda e todos os sistemas de satélites dão mais precisão, mas gastam mais bateria. Em qualquer aparelho, confirma a autonomia no modo que vais realmente usar.
+- Os modos multibanda e todos os sistemas de satélites dão mais precisão, mas gastam mais bateria. Em qualquer aparelho, confirma a autonomia no modo que vais realmente usar. Num estudo com oito relógios de várias marcas, o erro médio na distância ficou entre 3,2% e 6,1%, e foi maior em cidade e em floresta do que em pista (Gilgen-Ammann et al., 2020).
 
 ### 3. Peso e forma de transporte
 
@@ -81,3 +81,7 @@ Em qualquer cenário, leva também um plano B: o traçado no telemóvel, um mapa
 - i-Run — COROS Vertix 2S (preço e especificações): https://i-run.com/watches-high-tech/watches/coros/Vertix-2S_fiche_141503.html
 - the5krunner — especificações do Garmin Enduro 3: https://the5krunner.com/specs/garmin/enduro-3/
 - Galaxus — Garmin Enduro 3 (preço): https://galaxus.fr/en/s1/product/garmin-enduro-3-51-mm-smartwatches-49002449
+
+## Referências Científicas
+
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118

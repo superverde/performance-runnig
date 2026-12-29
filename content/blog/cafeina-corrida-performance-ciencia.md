@@ -75,7 +75,7 @@ A cafeína é uma das poucas ajudas ergogénicas com evidência sólida, mas o g
 
 ## Referências Científicas
 
-EFSA Panel on Dietetic Products, Nutrition and Allergies (2015). Scientific Opinion on the safety of caffeine. *EFSA Journal*, 13(5), 4102.
+EFSA Panel on Dietetic Products, Nutrition and Allergies (2015). Scientific Opinion on the safety of caffeine. *EFSA Journal*, 13(5), 4102. https://doi.org/10.2903/j.efsa.2015.4102
 
 Grgic, J., Grgic, I., Pickering, C., Schoenfeld, B. J., Bishop, D. J., & Pedisic, Z. (2020). Wake up and smell the coffee: caffeine supplementation and exercise performance — an umbrella review of 21 published meta-analyses. *British Journal of Sports Medicine*, 54(11), 681–688. https://doi.org/10.1136/bjsports-2018-100278
 

@@ -82,20 +82,20 @@ A gestão de carga não é uma fórmula, é um hábito: registar, comparar com o
 
 ## Referências Científicas
 
-Bertelsen, M. L., Hulme, A., Petersen, J., Brund, R. K., Sørensen, H., Finch, C. F., Parner, E. T., & Nielsen, R. O. (2017). A framework for the etiology of running-related injuries. *Scandinavian Journal of Medicine & Science in Sports*, 27(11), 1170–1180.
+Bertelsen, M. L., Hulme, A., Petersen, J., Brund, R. K., Sørensen, H., Finch, C. F., Parner, E. T., & Nielsen, R. O. (2017). A framework for the etiology of running-related injuries. *Scandinavian Journal of Medicine & Science in Sports*, 27(11), 1170–1180. https://doi.org/10.1111/sms.12883
 
-Buist, I., Bredeweg, S. W., van Mechelen, W., Lemmink, K. A. P. M., Pepping, G. J., & Diercks, R. L. (2008). No effect of a graded training program on the number of running-related injuries in novice runners: A randomized controlled trial. *The American Journal of Sports Medicine*, 36(1), 33–39.
+Buist, I., Bredeweg, S. W., van Mechelen, W., Lemmink, K. A. P. M., Pepping, G. J., & Diercks, R. L. (2008). No effect of a graded training program on the number of running-related injuries in novice runners: A randomized controlled trial. *The American Journal of Sports Medicine*, 36(1), 33–39. https://doi.org/10.1177/0363546507307505
 
 Damsted, C., Glad, S., Nielsen, R. O., Sørensen, H., & Malisoux, L. (2018). Is there evidence for an association between changes in training load and running-related injuries? A systematic review. *International Journal of Sports Physical Therapy*, 13(6), 931–942.
 
 Gabbett, T. J. (2016). The training-injury prevention paradox: Should athletes be training smarter and harder? *British Journal of Sports Medicine*, 50(5), 273–280. https://doi.org/10.1136/bjsports-2015-095788
 
-Hulme, A., Nielsen, R. O., Timpka, T., Verhagen, E., & Finch, C. (2017). Risk and protective factors for middle- and long-distance running-related injury. *Sports Medicine*, 47(5), 869–886.
+Hulme, A., Nielsen, R. O., Timpka, T., Verhagen, E., & Finch, C. (2017). Risk and protective factors for middle- and long-distance running-related injury. *Sports Medicine*, 47(5), 869–886. https://doi.org/10.1007/s40279-016-0636-4
 
-Impellizzeri, F. M., Tenan, M. S., Kempton, T., Novak, A., & Coutts, A. J. (2020). Acute:chronic workload ratio: Conceptual issues and fundamental pitfalls. *International Journal of Sports Physiology and Performance*, 15(6), 907–913.
+Impellizzeri, F. M., Tenan, M. S., Kempton, T., Novak, A., & Coutts, A. J. (2020). Acute:chronic workload ratio: Conceptual issues and fundamental pitfalls. *International Journal of Sports Physiology and Performance*, 15(6), 907–913. https://doi.org/10.1123/ijspp.2019-0864
 
 Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: A systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 
-Nielsen, R. O., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: An association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747.
+Nielsen, R. O., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: An association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747. https://doi.org/10.2519/jospt.2014.5164
 
 van Gent, R. N., Siem, D., van Middelkoop, M., van Os, A. G., Bierma-Zeinstra, S. M. A., & Koes, B. W. (2007). Incidence and determinants of lower extremity running injuries in long distance runners: A systematic review. *British Journal of Sports Medicine*, 41(8), 469–480. https://doi.org/10.1136/bjsm.2006.033548

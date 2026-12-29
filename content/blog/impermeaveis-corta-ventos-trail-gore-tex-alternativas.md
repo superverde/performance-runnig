@@ -99,5 +99,5 @@ Num estudo de laboratório com mantas e sacos de resgate, Henriksson e colegas (
 
 ## Referências Científicas
 
-1. Castellani JW, Young AJ, Ducharme MB, et al. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012-2029.
+1. Castellani JW, Young AJ, Ducharme MB, et al. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012-2029. https://doi.org/10.1249/01.mss.0000241641.75101.64
 2. Henriksson O, Lundgren JP, Kuklane K, Holmér I, Bjornstig U (2009). Protection against cold in prehospital care: thermal insulation properties of blankets and rescue bags in different wind conditions. *Prehospital and Disaster Medicine*, 24(5), 408-415. https://doi.org/10.1017/S1049023X00007238

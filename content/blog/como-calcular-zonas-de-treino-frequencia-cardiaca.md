@@ -124,7 +124,7 @@ Treinar por zonas de FC não é complicado — exige sobretudo disciplina. Mede 
 
 ## Referências Científicas
 
-Faude, O., Kindermann, W., & Meyer, T. (2009). Lactate threshold concepts: how valid are they? *Sports Medicine*, 39(6), 469–490.
+Faude, O., Kindermann, W., & Meyer, T. (2009). Lactate threshold concepts: how valid are they? *Sports Medicine*, 39(6), 469–490. https://doi.org/10.2165/00007256-200939060-00003
 
 Karvonen, M. J., Kentala, E., & Mustala, O. (1957). The effects of training on heart rate: a longitudinal study. *Annales Medicinae Experimentalis et Biologiae Fenniae*, 35(3), 307–315.
 

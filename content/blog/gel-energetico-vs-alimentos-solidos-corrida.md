@@ -89,7 +89,7 @@ Pfeiffer, B., Stellingwerff, T., Zaltas, E., & Jeukendrup, A. E. (2010a). Oxidat
 
 Pfeiffer, B., Stellingwerff, T., Zaltas, E., & Jeukendrup, A. E. (2010b). CHO oxidation from a CHO gel compared with a drink during exercise. *Medicine & Science in Sports & Exercise*, 42(11), 2038–2045. https://doi.org/10.1249/MSS.0b013e3181e0efe6
 
-de Oliveira, E. P., Burini, R. C., & Jeukendrup, A. (2014). Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. *Sports Medicine*, 44(Suppl 1), S79–S85.
+de Oliveira, E. P., Burini, R. C., & Jeukendrup, A. (2014). Gastrointestinal complaints during exercise: prevalence, etiology, and nutritional recommendations. *Sports Medicine*, 44(Suppl 1), S79–S85. https://doi.org/10.1007/s40279-014-0153-2
 
 Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: Carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), 25–33. https://doi.org/10.1007/s40279-014-0148-z
 

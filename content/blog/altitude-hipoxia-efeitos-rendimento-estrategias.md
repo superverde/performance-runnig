@@ -52,7 +52,7 @@ Para a perspetiva de aclimatização em trail, lê também [aclimatação à alt
 
 Wehrlin, J. P., & Hallén, J. (2006). Linear decrease in VO2max and performance with increasing altitude in endurance athletes. *European Journal of Applied Physiology*, 96(4), 404–412. https://doi.org/10.1007/s00421-005-0081-9
 
-Bärtsch, P., & Saltin, B. (2008). General introduction to altitude adaptation and mountain sickness. *Scandinavian Journal of Medicine & Science in Sports*, 18(Suppl 1), 1–10.
+Bärtsch, P., & Saltin, B. (2008). General introduction to altitude adaptation and mountain sickness. *Scandinavian Journal of Medicine & Science in Sports*, 18(Suppl 1), 1–10. https://doi.org/10.1111/j.1600-0838.2008.00827.x
 
 Fulco, C. S., Rock, P. B., & Cymerman, A. (1998). Maximal and submaximal exercise performance at altitude. *Aviation, Space, and Environmental Medicine*, 69(8), 793–801.
 

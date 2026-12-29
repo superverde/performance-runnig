@@ -128,11 +128,11 @@ A nutrição em corrida é bioquímica aplicada. Conhecer os limites do teu inte
 
 Burke, L. M., Ross, M. L., Garvican-Lewis, L. A., Welvaert, M., Heikura, I. A., Forbes, S. G., Mirtschin, J. G., Cato, L. E., Strobel, N., Sharma, A. P., & Hawley, J. A. (2017). Low carbohydrate, high fat diet impairs exercise economy and negates the performance benefit from intensified training in elite race walkers. *The Journal of Physiology*, 595(9), 2785–2807. https://doi.org/10.1113/JP273230
 
-Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557.
+Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557. https://doi.org/10.1139/apnm-2016-0453
 
-Hawley, J. A., Schabort, E. J., Noakes, T. D., & Dennis, S. C. (1997). Carbohydrate-loading and exercise performance: an update. *Sports Medicine*, 24(2), 73–81.
+Hawley, J. A., Schabort, E. J., Noakes, T. D., & Dennis, S. C. (1997). Carbohydrate-loading and exercise performance: an update. *Sports Medicine*, 24(2), 73–81. https://doi.org/10.2165/00007256-199724020-00001
 
-Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33.
+Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
 
 Stellingwerff, T., & Cox, G. R. (2014). Systematic review: carbohydrate supplementation on exercise performance or capacity of varying durations. *Applied Physiology, Nutrition, and Metabolism*, 39(9), 998–1011. https://doi.org/10.1139/apnm-2014-0027
 

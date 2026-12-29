@@ -99,6 +99,6 @@ O retorno à calma não é obrigatório depois de todos os treinos, mas tem um p
 
 ## Referências Científicas
 
-1. Van Hooren, B., & Peake, J. M. (2018). Do we need a cool-down after exercise? A narrative review of the psychophysiological effects and the effects on performance, injuries and the long-term adaptive response. *Sports Medicine*, 48(7), 1575–1595.
+1. Van Hooren, B., & Peake, J. M. (2018). Do we need a cool-down after exercise? A narrative review of the psychophysiological effects and the effects on performance, injuries and the long-term adaptive response. *Sports Medicine*, 48(7), 1575–1595. https://doi.org/10.1007/s40279-018-0916-2
 2. Asplund, C. A., O'Connor, F. G., & Noakes, T. D. (2011). Exercise-associated collapse: an evidence-based review and primer for clinicians. *British Journal of Sports Medicine*, 45(14), 1157–1162. https://doi.org/10.1136/bjsports-2011-090378
 3. Halliwill, J. R., Buck, T. M., Lacewell, A. N., & Romero, S. A. (2013). Postexercise hypotension and sustained postexercise vasodilatation: what happens after we exercise? *Experimental Physiology*, 98(1), 7–18. https://doi.org/10.1113/expphysiol.2011.058065

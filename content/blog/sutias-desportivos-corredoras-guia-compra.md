@@ -79,7 +79,7 @@ Mais importante do que a marca é o tamanho certo. Se a dor mamária persistir c
 
 ## Referências Científicas
 
-1. Scurr, J., White, J., & Hedger, W. (2011). Supported and unsupported breast displacement in three dimensions during treadmill activity. *Journal of Sports Sciences*, 29(1), 55–61.
+1. Scurr, J., White, J., & Hedger, W. (2011). Supported and unsupported breast displacement in three dimensions across treadmill activity levels. *Journal of Sports Sciences*, 29(1), 55–61. https://doi.org/10.1080/02640414.2010.521944
 2. Scurr, J., White, J., & Hedger, W. (2010). The effect of breast support on the kinematics of the breast during the running gait cycle. *Journal of Sports Sciences*, 28(10), 1103–1109. https://doi.org/10.1080/02640414.2010.497542
 3. Brown, N., White, J., Brasher, A., & Scurr, J. (2014). The experience of breast pain (mastalgia) in female runners of the 2012 London Marathon and its effect on exercise behaviour. *British Journal of Sports Medicine*, 48(4), 320–325. https://doi.org/10.1136/bjsports-2013-092175
 4. McGhee, D. E., & Steele, J. R. (2020). Biomechanics of breast support for active women. *Exercise and Sport Sciences Reviews*, 48(3), 99–109. https://doi.org/10.1249/JES.0000000000000221

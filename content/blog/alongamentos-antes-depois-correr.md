@@ -88,6 +88,6 @@ Antes de correr, troca os alongamentos estáticos por um aquecimento dinâmico. 
 ## Referências Científicas
 
 1. Kay, A. D., & Blazevich, A. J. (2012). Effect of acute static stretch on maximal muscle performance: a systematic review. *Medicine & Science in Sports & Exercise*, 44(1), 154–164. https://doi.org/10.1249/MSS.0b013e318225cb27
-2. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11.
+2. Behm, D. G., Blazevich, A. J., Kay, A. D., & McHugh, M. (2016). Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review. *Applied Physiology, Nutrition, and Metabolism*, 41(1), 1–11. https://doi.org/10.1139/apnm-2015-0235
 3. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 4. Herbert, R. D., de Noronha, M., & Kamper, S. J. (2011). Stretching to prevent or reduce muscle soreness after exercise. *Cochrane Database of Systematic Reviews*, (7), CD004577. https://doi.org/10.1002/14651858.CD004577.pub3

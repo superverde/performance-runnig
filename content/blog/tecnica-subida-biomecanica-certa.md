@@ -75,8 +75,8 @@ A técnica de subida na corrida resume-se a passada curta, corpo inclinado a par
 
 ## Referências Científicas
 
-1. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J.-B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. *Sports Medicine*, 47(4), 615–629.
-2. Roberts, T. J., & Belliveau, R. A. (2005). Sources of mechanical power for uphill running in humans. *Journal of Experimental Biology*, 208(10), 1963–1970.
-3. Minetti, A. E., Moia, C., Roi, G. S., Susta, D., & Ferretti, G. (2002). Energy cost of walking and running at extreme uphill and downhill slopes. *Journal of Applied Physiology*, 93(3), 1039–1046.
-4. Giovanelli, N., Ortiz, A. L. R., Henninger, K., & Kram, R. (2016). Energetics of vertical kilometer foot races; is steeper cheaper? *Journal of Applied Physiology*, 120(3), 370–375.
+1. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J.-B., Samozino, P., Horvais, N., & Millet, G. Y. (2017). Biomechanics and physiology of uphill and downhill running. *Sports Medicine*, 47(4), 615–629. https://doi.org/10.1007/s40279-016-0605-y
+2. Roberts, T. J., & Belliveau, R. A. (2005). Sources of mechanical power for uphill running in humans. *Journal of Experimental Biology*, 208(10), 1963–1970. https://doi.org/10.1242/jeb.01555
+3. Minetti, A. E., Moia, C., Roi, G. S., Susta, D., & Ferretti, G. (2002). Energy cost of walking and running at extreme uphill and downhill slopes. *Journal of Applied Physiology*, 93(3), 1039–1046. https://doi.org/10.1152/japplphysiol.01177.2001
+4. Giovanelli, N., Ortiz, A. L. R., Henninger, K., & Kram, R. (2016). Energetics of vertical kilometer foot races; is steeper cheaper? *Journal of Applied Physiology*, 120(3), 370–375. https://doi.org/10.1152/japplphysiol.00546.2015
 5. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4

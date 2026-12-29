@@ -99,6 +99,6 @@ Se tens pouco cabelo ou cabelo fino, o boné é claramente melhor: o couro cabel
 
 ## Referências Científicas
 
-1. Backes, C., Religi, A., Moccozet, L., Vuilleumier, L., Vernez, D., & Bulliard, J.-L. (2018). Facial exposure to ultraviolet radiation: predicted sun protection effectiveness of various hat styles. *Photodermatology, Photoimmunology & Photomedicine*, 34(5), 330–337.
-2. Ambros-Rudolph, C. M., Hofmann-Wellenhof, R., Richtig, E., Müller-Fürstner, M., Soyer, H. P., & Kerl, H. (2006). Malignant melanoma in marathon runners. *Archives of Dermatology*, 142(11), 1471–1474.
+1. Backes, C., Religi, A., Moccozet, L., Vuilleumier, L., Vernez, D., & Bulliard, J.-L. (2018). Facial exposure to ultraviolet radiation: predicted sun protection effectiveness of various hat styles. *Photodermatology, Photoimmunology & Photomedicine*, 34(5), 330–337. https://doi.org/10.1111/phpp.12388
+2. Ambros-Rudolph, C. M., Hofmann-Wellenhof, R., Richtig, E., Müller-Fürstner, M., Soyer, H. P., & Kerl, H. (2006). Malignant melanoma in marathon runners. *Archives of Dermatology*, 142(11), 1471–1474. https://doi.org/10.1001/archderm.142.11.1471
 3. Wimer, G. S. (2009). Wearing a cap, thermoregulation, and thermal sensation during running in a hot environment. *The Journal of Sports Medicine and Physical Fitness*, 49(3), 272–277.

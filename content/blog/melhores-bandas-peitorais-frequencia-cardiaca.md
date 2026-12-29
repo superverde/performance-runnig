@@ -83,4 +83,4 @@ Se ainda estás a decidir o relógio, vê o nosso guia de [relógios GPS para co
 
 ## Referências Científicas
 
-1. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703.
+1. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284

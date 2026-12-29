@@ -13,7 +13,7 @@ const pillars = [
   {
     icon: <FlaskConical className="w-5 h-5 text-[#0a7a55]" />,
     title: 'Rigor Científico',
-    desc: 'Todos os artigos são fundamentados em investigação científica publicada em revistas peer-reviewed. Cada afirmação tem suporte em evidência — nunca em opinião.',
+    desc: 'Os artigos assentam em investigação publicada em revistas com revisão por pares, com preferência por revisões sistemáticas e meta-análises. Quando um conselho é só prática de treino, ou quando não há estudos, dizemo-lo.',
   },
   {
     icon: <BookOpen className="w-5 h-5 text-[#0a7a55]" />,
@@ -82,8 +82,9 @@ export default function SobrePage() {
               em português, de forma clara e rigorosa.
             </p>
             <p className="text-white/40 leading-relaxed max-w-2xl">
-              Cada artigo é fundamentado em estudos publicados em revistas científicas internacionais.
-              As referências estão sempre incluídas — para que possas verificar, aprofundar
+              Os artigos assentam em estudos publicados em revistas científicas internacionais,
+              com as referências no fim. A exceção são alguns guias de acessórios, para os quais
+              não há investigação: aí indicamos as fontes usadas. Tudo para que possas verificar, aprofundar
               e desenvolver o teu próprio pensamento crítico sobre treino e performance.
             </p>
           </div>
@@ -195,8 +196,8 @@ export default function SobrePage() {
             </h2>
             <div className="space-y-5 text-[#4c5d54] leading-relaxed">
               <p>
-                Todos os artigos publicados no Performance Running incluem uma secção de referências
-                bibliográficas no final. As referências seguem o formato APA e incluem sempre
+                Os artigos do Performance Running terminam com uma secção de referências
+                bibliográficas ou, nos guias de acessórios sem estudos publicados, com as fontes usadas. As referências seguem o formato APA e incluem sempre
                 o DOI (Digital Object Identifier) quando disponível, permitindo o acesso direto ao estudo original.
               </p>
               <p>

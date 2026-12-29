@@ -88,13 +88,13 @@ Melhorar o VO2max exige especificidade: acumular tempo a intensidades muito alta
 
 Bacon, A. P., Carter, R. E., Ogle, E. A., & Joyner, M. J. (2013). VO2max trainability and high intensity interval training in humans: a meta-analysis. *PLoS ONE*, 8(9), e73182. https://doi.org/10.1371/journal.pone.0073182
 
-Billat, L. V. (2001). Interval training for performance: a scientific and empirical practice. Special recommendations for middle- and long-distance running. Part I: aerobic interval training. *Sports Medicine*, 31(1), 13–31.
+Billat, L. V. (2001). Interval training for performance: a scientific and empirical practice. Special recommendations for middle- and long-distance running. Part I: aerobic interval training. *Sports Medicine*, 31(1), 13–31. https://doi.org/10.2165/00007256-200131010-00002
 
-Bouchard, C., An, P., Rice, T., Skinner, J. S., Wilmore, J. H., Gagnon, J., Pérusse, L., Leon, A. S., & Rao, D. C. (1999). Familial aggregation of VO2max response to exercise training: results from the HERITAGE Family Study. *Journal of Applied Physiology*, 87(3), 1003–1008.
+Bouchard, C., An, P., Rice, T., Skinner, J. S., Wilmore, J. H., Gagnon, J., Pérusse, L., Leon, A. S., & Rao, D. C. (1999). Familial aggregation of VO2max response to exercise training: results from the HERITAGE Family Study. *Journal of Applied Physiology*, 87(3), 1003–1008. https://doi.org/10.1152/jappl.1999.87.3.1003
 
-Helgerud, J., Høydal, K., Wang, E., Karlsen, T., Berg, P., Bjerkaas, M., Simonsen, T., Helgesen, C., Hjorth, N., Bach, R., & Hoff, J. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. *Medicine & Science in Sports & Exercise*, 39(4), 665–671.
+Helgerud, J., Høydal, K., Wang, E., Karlsen, T., Berg, P., Bjerkaas, M., Simonsen, T., Helgesen, C., Hjorth, N., Bach, R., & Hoff, J. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. *Medicine & Science in Sports & Exercise*, 39(4), 665–671. https://doi.org/10.1249/mss.0b013e3180304570
 
-Midgley, A. W., McNaughton, L. R., & Wilkinson, M. (2006). Is there an optimal training intensity for enhancing the maximal oxygen uptake of distance runners? Empirical research findings, current opinions, physiological rationale and practical recommendations. *Sports Medicine*, 36(2), 117–132.
+Midgley, A. W., McNaughton, L. R., & Wilkinson, M. (2006). Is there an optimal training intensity for enhancing the maximal oxygen uptake of distance runners? Empirical research findings, current opinions, physiological rationale and practical recommendations. *Sports Medicine*, 36(2), 117–132. https://doi.org/10.2165/00007256-200636020-00003
 
 Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
 

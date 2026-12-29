@@ -81,8 +81,8 @@ O álcool não é proibido para corredores, mas tem custos para a recuperação 
 ## Referências Científicas
 
 1. Vella, L. D., & Cameron-Smith, D. (2010). Alcohol, athletic performance and recovery. *Nutrients*, 2(8), 781–789. https://doi.org/10.3390/nu2080781
-2. Shirreffs, S. M., & Maughan, R. J. (1997). Restoration of fluid balance after exercise-induced dehydration: effects of alcohol consumption. *Journal of Applied Physiology*, 83(4), 1152–1158.
-3. Burke, L. M., Collier, G. R., Broad, E. M., Davis, P. G., Martin, D. T., Sanigorski, A. J., & Hargreaves, M. (2003). Effect of alcohol intake on muscle glycogen storage after prolonged exercise. *Journal of Applied Physiology*, 95(3), 983–990.
+2. Shirreffs, S. M., & Maughan, R. J. (1997). Restoration of fluid balance after exercise-induced dehydration: effects of alcohol consumption. *Journal of Applied Physiology*, 83(4), 1152–1158. https://doi.org/10.1152/jappl.1997.83.4.1152
+3. Burke, L. M., Collier, G. R., Broad, E. M., Davis, P. G., Martin, D. T., Sanigorski, A. J., & Hargreaves, M. (2003). Effect of alcohol intake on muscle glycogen storage after prolonged exercise. *Journal of Applied Physiology*, 95(3), 983–990. https://doi.org/10.1152/japplphysiol.00115.2003
 4. Parr, E. B., Camera, D. M., Areta, J. L., Burke, L. M., Phillips, S. M., Hawley, J. A., & Coffey, V. G. (2014). Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis following a single bout of concurrent training. *PLoS ONE*, 9(2), e88384. https://doi.org/10.1371/journal.pone.0088384
-5. Ebrahim, I. O., Shapiro, C. M., Williams, A. J., & Fenwick, P. B. (2013). Alcohol and sleep I: effects on normal sleep. *Alcoholism: Clinical and Experimental Research*, 37(4), 539–549.
+5. Ebrahim, I. O., Shapiro, C. M., Williams, A. J., & Fenwick, P. B. (2013). Alcohol and sleep I: effects on normal sleep. *Alcoholism: Clinical and Experimental Research*, 37(4), 539–549. https://doi.org/10.1111/acer.12006
 6. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: Nutrition and athletic performance. *Journal of the Academy of Nutrition and Dietetics*, 116(3), 501–528. https://doi.org/10.1016/j.jand.2015.12.006

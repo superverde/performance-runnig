@@ -63,6 +63,8 @@ Para comparar com outras formas de transportar água e material, vê [cintos de 
 
 ## Fontes
 
+Este artigo não tem referências científicas: não conhecemos investigação revista por pares sobre cintos porta-objetos para corrida. Os critérios são práticos e as características vêm das páginas dos fabricantes.
+
 - FlipBelt — ficha do produto no revendedor i-run (características: quatro aberturas, mosquetão para chaves, tabela de tamanhos; preço de referência da marca): https://www.i-run.com/accessories/belts/flipbelt/FlipBelt_fiche_36837.html
 - SPIbelt — página oficial do The SPIbelt: https://spibelt.com/products/the-spibelt
 - SPIbelt — gama e preços em euros no revendedor Varuste: https://varuste.net/en/b1127/spibelt

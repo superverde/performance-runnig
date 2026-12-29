@@ -86,9 +86,9 @@ Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., et al. (2015). Statement of the
 
 Lilja, M., Mandić, M., Apró, W., Melin, M., Olsson, K., Rosenborg, S., Gustafsson, T., & Lundberg, T. R. (2018). High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults. *Acta Physiologica*, 222(2), e12948. https://doi.org/10.1111/apha.12948
 
-Lipman, G. S., Shea, K., Christensen, M., Phillips, C., Burns, P., Higbee, R., Koskenoja, V., Eifling, K., & Krabak, B. J. (2017). Ibuprofen versus placebo effect on acute kidney injury in ultramarathons: A randomised controlled trial. *Emergency Medicine Journal*, 34(10), 637–642.
+Lipman, G. S., Shea, K., Christensen, M., Phillips, C., Burns, P., Higbee, R., Koskenoja, V., Eifling, K., & Krabak, B. J. (2017). Ibuprofen versus placebo effect on acute kidney injury in ultramarathons: A randomised controlled trial. *Emergency Medicine Journal*, 34(10), 637–642. https://doi.org/10.1136/emermed-2016-206353
 
-Mikkelsen, U. R., Langberg, H., Helmark, I. C., Skovgaard, D., Andersen, L. L., Kjaer, M., & Mackey, A. L. (2009). Local NSAID infusion inhibits satellite cell proliferation in human skeletal muscle after eccentric exercise. *Journal of Applied Physiology*, 107(5), 1600–1611.
+Mikkelsen, U. R., Langberg, H., Helmark, I. C., Skovgaard, D., Andersen, L. L., Kjaer, M., & Mackey, A. L. (2009). Local NSAID infusion inhibits satellite cell proliferation in human skeletal muscle after eccentric exercise. *Journal of Applied Physiology*, 107(5), 1600–1611. https://doi.org/10.1152/japplphysiol.00707.2009
 
 Nieman, D. C., Henson, D. A., Dumke, C. L., et al. (2006). Ibuprofen use, endotoxemia, inflammation, and plasma cytokines during ultramarathon competition. *Brain, Behavior, and Immunity*, 20(6), 578–584. https://doi.org/10.1016/j.bbi.2006.02.001
 

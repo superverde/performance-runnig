@@ -48,6 +48,7 @@ Os in-ear entram no canal auditivo com pontas de silicone ou espuma. Isolam o ru
 ## Segurança e saúde auditiva
 
 - **Volume moderado.** Música alta durante muito tempo pode danificar a audição — quanto mais alto o som e mais longa a exposição, maior o risco, segundo a Organização Mundial da Saúde, que sugere não passar de cerca de 60% do volume máximo do dispositivo. Um volume elevado reduz a tua atenção ao ambiente mesmo com auriculares de ouvido aberto. Se não consegues ouvir alguém a falar contigo ao lado, está demasiado alto.
+- **Trânsito e comboios.** Uma análise de casos nos Estados Unidos reuniu 116 acidentes com peões que usavam auriculares, entre 2004 e 2011; em 29% dos relatos houve um aviso sonoro antes do embate (Lichenstein et al., 2012). Não prova que os auriculares causaram os acidentes, mas mostra porque convém ouvir o que se passa à volta.
 - **Estrada e noite.** Combina sempre com boa visibilidade e atenção redobrada — vê [segurança na corrida noturna em trail](/blog/trail-night-running-seguranca).
 - **Regulamentos de prova.** Algumas provas proíbem ou restringem auriculares. Confirma antes de te inscreveres.
 - **Higiene.** Limpa as pontas dos in-ear com regularidade, sobretudo depois de treinos com muito suor.
@@ -67,3 +68,7 @@ Antes de comprar, confirma na ficha técnica do fabricante a classificação IP,
 - Shokz — tecnologia de condução óssea e de ouvido aberto (página do fabricante): https://shokz.com/pages/technology
 - Organização Mundial da Saúde — perguntas e respostas sobre audição segura (*Deafness and hearing loss: safe listening*): https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening
 - IEC — classificações de proteção IP (norma IEC 60529): https://www.iec.ch/ip-ratings
+
+## Referências Científicas
+
+1. Lichenstein, R., Smith, D. C., Ambrose, J. L., & Moody, L. A. (2012). Headphone use and pedestrian injury and death in the United States: 2004–2011. *Injury Prevention*, 18(5), 287–290. https://doi.org/10.1136/injuryprev-2011-040161

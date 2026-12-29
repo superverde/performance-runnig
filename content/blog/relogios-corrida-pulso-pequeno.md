@@ -31,7 +31,7 @@ Abaixo de cerca de 40–45 g, a maioria dos corredores deixa de dar pelo relógi
 
 ### 3. Contacto do sensor ótico
 
-O sensor de frequência cardíaca no pulso mede pela luz que atravessa a pele, por isso precisa de ficar bem encostado e sem folgas. Um relógio grande num pulso pequeno tende a deslizar, sobretudo em séries rápidas. Usa o relógio um dedo acima do osso do pulso e aperta um pouco mais durante o treino. Para treinos intervalados, uma banda peitoral continua a ser mais fiável — vê [que bandas peitorais escolher](/blog/melhores-bandas-peitorais-frequencia-cardiaca) e [a precisão dos monitores de frequência cardíaca](/blog/monitor-frequencia-cardiaca-precisao-aplicacoes).
+O sensor de frequência cardíaca no pulso mede pela luz que atravessa a pele, por isso precisa de ficar bem encostado e sem folgas. Um relógio grande num pulso pequeno tende a deslizar, sobretudo em séries rápidas. Usa o relógio um dedo acima do osso do pulso e aperta um pouco mais durante o treino. Para treinos intervalados, uma banda peitoral continua a ser mais fiável: num estudo com 50 adultos, foi a que melhor concordou com o eletrocardiograma, à frente de todos os relógios testados (Gillinov et al., 2017) — vê [que bandas peitorais escolher](/blog/melhores-bandas-peitorais-frequencia-cardiaca) e [a precisão dos monitores de frequência cardíaca](/blog/monitor-frequencia-cardiaca-precisao-aplicacoes).
 
 ### 4. Bracelete
 
@@ -82,3 +82,7 @@ Seja qual for o modelo, o que mais pesa no conforto é o ajuste: bracelete à me
 - 4gnews — preços em Portugal dos Forerunner 70 e 170: https://4gnews.pt/garmin-novos-smartwatches-ja-em-portugal-com-precos-acessiveis/
 - 4gnews — preços em Portugal dos Forerunner 570 e 970: https://4gnews.pt/ja-estao-ca-novos-smartwatches-garmin-para-corrida-com-funcoes-pro-e-precos-desde-549/
 - i-run — preço de referência do Coros Pace 3 na Europa: https://www.i-run.fr/electronique/Cardio-Gps_c59/COROS_m313/COROS-Pace-3_COROS_fiche_141663.html
+
+## Referências Científicas
+
+1. Gillinov, S., Etiwy, M., Wang, R., et al. (2017). Variable accuracy of wearable heart rate monitors during aerobic exercise. *Medicine & Science in Sports & Exercise*, 49(8), 1697–1703. https://doi.org/10.1249/MSS.0000000000001284

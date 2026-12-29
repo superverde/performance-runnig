@@ -37,6 +37,8 @@ As lentes de sol são classificadas em categorias de 0 (quase transparente) a 4 
 ### 2. Proteção UV e certificação
 A proteção UV é uma propriedade do material e dos tratamentos da lente, não do efeito fotocromático. Confirma a indicação de proteção UV e a marcação CE. Evita óculos sem informação técnica. Isto pesa mais na montanha: a radiação UV aumenta com a altitude e é refletida pela neve fresca, e a exposição pode causar fotoqueratite (uma «queimadura» da córnea) a curto prazo e contribuir para cataratas a longo prazo. A Organização Mundial da Saúde recomenda óculos envolventes com 99–100% de proteção UVA e UVB.
 
+Um estudo francês comparou 96 guias de montanha com 90 pessoas que viviam na planície: os guias tinham mais cataratas de um certo tipo (corticais anteriores) e, entre eles, usar lentes fotocromáticas esteve associado a menor risco (El Chehab et al., 2012). É uma associação em quem passa anos em altitude, não uma prova para quem corre ao fim de semana.
+
 ### 3. Ajuste e estabilidade
 Os óculos não podem saltar nem escorregar com o suor. Procura plaquetas nasais e pontas das hastes em borracha (de preferência ajustáveis) e experimenta abanar a cabeça e correr uns metros na loja.
 
@@ -74,3 +76,7 @@ Para os critérios gerais de óculos de sol desportivos, vê [óculos de sol par
 
 - ISO — norma ISO 12312-1:2022, *Eye and face protection — Sunglasses and related eyewear — Part 1: Sunglasses for general use* (categorias de filtro 0 a 4): https://www.iso.org/standard/77321.html
 - Organização Mundial da Saúde — ficha informativa sobre radiação ultravioleta (efeitos nos olhos, altitude, neve e recomendação de óculos): https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation
+
+## Referências Científicas
+
+1. El Chehab, H., Blein, J.-P., Herry, J.-P., et al. (2012). Phototoxicité oculaire et altitude chez des guides de haute montagne [Ocular phototoxicity and altitude among mountain guides]. *Journal Français d'Ophtalmologie*, 35(10), 809–815. https://doi.org/10.1016/j.jfo.2012.06.012

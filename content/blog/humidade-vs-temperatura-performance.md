@@ -83,6 +83,6 @@ A temperatura define quanto calor tens de perder; a humidade define se o consegu
 ## Referências Científicas
 
 1. Maughan, R. J., Otani, H., & Watson, P. (2012). Influence of relative humidity on prolonged exercise capacity in a warm environment. *European Journal of Applied Physiology*, 112(6), 2313–2321. https://doi.org/10.1007/s00421-011-2206-7
-2. Ely, M. R., Cheuvront, S. N., Roberts, W. O., & Montain, S. J. (2007). Impact of weather on marathon-running performance. *Medicine & Science in Sports & Exercise*, 39(3), 487–493.
-3. Racinais, S., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173.
-4. Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147.
+2. Ely, M. R., Cheuvront, S. N., Roberts, W. O., & Montain, S. J. (2007). Impact of weather on marathon-running performance. *Medicine & Science in Sports & Exercise*, 39(3), 487–493. https://doi.org/10.1249/mss.0b013e31802d3aba
+3. Racinais, S., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
+4. Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147. https://doi.org/10.1152/japplphysiol.00495.2010

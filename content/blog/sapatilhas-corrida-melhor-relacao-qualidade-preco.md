@@ -96,7 +96,7 @@ Se hesitas entre dois pares igualmente confortáveis, leva o mais barato. Com os
 
 ## Referências Científicas
 
-1. Clinghan, R., Arnold, G. P., Drew, T. S., Cochrane, L. A., & Abboud, R. J. (2008). Do you get value for money when you buy an expensive pair of running shoes? *British Journal of Sports Medicine*, 42(3), 189–193. https://pubmed.ncbi.nlm.nih.gov/17932096/
+1. Clinghan, R., Arnold, G. P., Drew, T. S., Cochrane, L. A., & Abboud, R. J. (2008). Do you get value for money when you buy an expensive pair of running shoes? *British Journal of Sports Medicine*, 42(3), 189–193. https://pubmed.ncbi.nlm.nih.gov/17932096/ https://doi.org/10.1136/bjsm.2007.038844
 2. Hoogkamer, W., Kipp, S., Frank, J. H., Farina, E. M., Luo, G., & Kram, R. (2018). A comparison of the energetic cost of running in marathon racing shoes. *Sports Medicine*, 48(4), 1009–1019. https://doi.org/10.1007/s40279-017-0811-2
 3. Nigg, B. M., Baltich, J., Hoerzer, S., & Enders, H. (2015). Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'. *British Journal of Sports Medicine*, 49(20), 1290–1294. https://doi.org/10.1136/bjsports-2015-095054
 4. Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *The American Journal of Sports Medicine*, 48(2), 473–480. https://doi.org/10.1177/0363546519892578
