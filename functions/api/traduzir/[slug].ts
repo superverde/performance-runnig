@@ -6,6 +6,7 @@
  * 10 000 neurónios por dia) e guarda o resultado no Redis. Substitui o
  * MyMemory, que recusa (HTTP 403) os pedidos vindos da Cloudflare.
  */
+import { limparMarcadores, mantemMarcadores } from '../../../lib/traducao'
 import { type Env, emProducao, getRedis, json } from '../../_shared'
 
 // O principal traduz melhor, mas nas horas de ponta pode demorar quase um minuto
@@ -50,7 +51,18 @@ function mantemNumeros(original: string, traduzido: string): boolean {
   return resto.length <= 3
 }
 
-async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[], modelo: string): Promise<(string | null)[]> {
+/** Frase devolvida tal e qual, em português (nomes curtos podem ficar iguais). */
+const ficouIgual = (original: string, traduzido: string) =>
+  original.toLowerCase() === traduzido.toLowerCase() && original.split(/\s+/).length > 2
+
+interface Linhas {
+  /** Traduções que passaram todas as verificações. */
+  boas: (string | null)[]
+  /** Números certos, mas formatação incompleta ou texto igual ao original. */
+  aceitaveis: (string | null)[]
+}
+
+async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[], modelo: string): Promise<Linhas> {
   const res = (await env.AI.run(modelo, {
     messages: [
       {
@@ -66,13 +78,16 @@ async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso:
   uso.push(res.usage)
 
   const saida = res.choices?.[0]?.message?.content ?? res.response ?? ''
-  const linhas: (string | null)[] = textos.map(() => null)
+  const boas: (string | null)[] = textos.map(() => null)
+  const aceitaveis = [...boas]
   for (const m of saida.matchAll(/^\s*\[\[(\d+)\]\][ \t]*(.+)$/gm)) {
     const i = Number(m[1])
-    const t = m[2].trim()
-    if (i < textos.length && t && mantemNumeros(textos[i], t)) linhas[i] = t
+    const t = limparMarcadores(m[2]).trim()
+    if (i >= textos.length || !t || !mantemNumeros(textos[i], t)) continue
+    aceitaveis[i] = t
+    if (mantemMarcadores(textos[i], t) && !ficouIgual(textos[i], t)) boas[i] = t
   }
-  return linhas
+  return { boas, aceitaveis }
 }
 
 export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params, env, waitUntil }) => {
@@ -94,7 +109,7 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
   const total = artigo.partes.length
   const inicio = artigo.partes.slice(0, p).reduce((n, x) => n + x.length, 0)
   const redis = getRedis(env)
-  const chave = `traducao:1:${l}:${slug}:${artigo.versao}:${p}${emProducao(env) ? '' : url.searchParams.get('m') ?? ''}`
+  const chave = `traducao:2:${l}:${slug}:${artigo.versao}:${p}${emProducao(env) ? '' : url.searchParams.get('m') ?? ''}`
   const guardado = await redis.get<string[]>(chave).catch(() => null)
   if (guardado) return json({ traducoes: guardado, inicio, total }, 200, cache)
 
@@ -102,14 +117,20 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
   // Só na cópia de teste: ?m= escolhe o modelo, para os comparar.
   const forcado = emProducao(env) ? null : url.searchParams.get('m')
 
-  /** Traduz com um modelo; o que falhar é pedido segunda vez. */
+  /** Traduz com um modelo; as linhas que falharem vão ao outro e voltam a este. */
   const tentar = async (modelo: string): Promise<(string | null)[]> => {
-    const linhas = await traduzir(env, textos, LINGUAS[l], uso, modelo)
-    const emFalta = textos.flatMap((_, i) => (linhas[i] === null ? [i] : []))
-    if (emFalta.length > 0) {
-      const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso, modelo)
-      emFalta.forEach((i, k) => (linhas[i] = segunda[k]))
+    const outro = forcado ?? (modelo === MODELO ? SUPLENTE : MODELO)
+    const { boas, aceitaveis } = await traduzir(env, textos, LINGUAS[l], uso, modelo)
+    for (const m of [outro, modelo]) {
+      const emFalta = textos.flatMap((_, i) => (boas[i] === null ? [i] : []))
+      if (emFalta.length === 0) break
+      const nova = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso, m).catch(() => null)
+      emFalta.forEach((i, k) => {
+        boas[i] = nova?.boas[k] ?? null
+        aceitaveis[i] ??= nova?.aceitaveis[k] ?? null
+      })
     }
+    const linhas = boas.map((t, i) => t ?? aceitaveis[i])
     if (linhas.every((t) => t === null)) throw new Error('resposta sem nenhuma linha válida')
     return linhas
   }
@@ -135,7 +156,7 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
     const porTraduzir = linhas.filter((t) => t === null).length
     return json(
       {
-        // O que falhou duas vezes fica em português.
+        // O que falhou em todas as tentativas fica em português.
         traducoes: linhas.map((t, i) => t ?? textos[i]),
         inicio,
         total,

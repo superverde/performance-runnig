@@ -93,12 +93,21 @@ export function agrupar(textos: string[]): string[][] {
   return partes
 }
 
+/** Tira os ⟦ ⟧ que o tradutor às vezes põe à volta de palavras (ex.: ⟦RM⟧). */
+export const limparMarcadores = (s: string) => s.replace(/⟦\d+⟧|[⟦⟧]/g, (m) => (m.length > 1 ? m : ''))
+
+/** Verdadeiro se os marcadores do original estão todos na tradução, uma vez cada. */
+export function mantemMarcadores(original: string, traduzido: string): boolean {
+  const lista = (s: string) => (s.match(/⟦\d+⟧/g) ?? []).sort().join()
+  return lista(original) === lista(traduzido)
+}
+
 /** Repõe as etiquetas originais; se os marcadores não baterem certo, só texto. */
 function montarBloco(bloco: Bloco, traduzido: string): string {
   const pilha: string[] = []
   const vistos = new Set<number>()
   let valido = true
-  const html = traduzido
+  const html = limparMarcadores(traduzido)
     .split(/(⟦\d+⟧)/)
     .map((x) => {
       const m = x.match(/^⟦(\d+)⟧$/)
@@ -121,7 +130,7 @@ function montarBloco(bloco: Bloco, traduzido: string): string {
     })
     .join('')
   if (valido && pilha.length === 0 && vistos.size === bloco.etiquetas.length) return html
-  return escapar(traduzido.replace(/⟦\d+⟧/g, ''))
+  return escapar(traduzido.replace(/⟦\d+⟧|[⟦⟧]/g, ''))
 }
 
 export function montar(pedacos: Pedaco[], traducoes: string[]): string {
