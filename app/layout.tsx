@@ -13,6 +13,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import { ScrollReveal } from '@/components/ScrollReveal'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import { LocaleProvider } from '@/components/LocaleProvider'
+import { TraduzirPagina } from '@/components/TraduzirPagina'
 import { DEFAULT_LOCALE, getMessages } from '@/lib/locale'
 
 const inter = Archivo({ variable: '--font-geist-sans', subsets: ['latin'] })
@@ -157,6 +158,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }} />
         <LocaleProvider locale={locale} messages={messages}>
+          {/* Só no site estático: usa os dicionários que o build da Cloudflare gera. */}
+          {process.env.STATIC_EXPORT && <TraduzirPagina />}
           <ScrollReveal />
           <BlackFridayBar href={blackFridayHref()} />
           <BlackFridayPopup />

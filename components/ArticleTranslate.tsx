@@ -4,7 +4,8 @@ import { useState } from 'react'
 import { Globe, RotateCcw, Loader2 } from 'lucide-react'
 import { useLocale } from '@/components/LocaleProvider'
 import { LOCALE_LABELS } from '@/lib/locale'
-import { agrupar, montar, segmentar, textosDoArtigo } from '@/lib/traducao'
+import { juntarTraducoes } from '@/components/TraduzirPagina'
+import { agrupar, montar, segmentar, textosDoArtigo, type Pergunta } from '@/lib/traducao'
 
 const AVISOS: Record<string, string> = {
   en: 'Translated automatically · May contain inaccuracies',
@@ -26,7 +27,8 @@ interface Props {
   originalContent: string
   originalTitle: string
   originalExcerpt: string
-  onTranslated: (content: string, title: string, excerpt: string) => void
+  perguntas?: Pergunta[]
+  onTranslated: (content: string) => void
   onReset: () => void
   isTranslated: boolean
 }
@@ -36,6 +38,7 @@ export function ArticleTranslate({
   originalContent,
   originalTitle,
   originalExcerpt,
+  perguntas,
   onTranslated,
   onReset,
   isTranslated,
@@ -60,17 +63,21 @@ export function ArticleTranslate({
 
     try {
       const pedacos = segmentar(originalContent)
+      const originais = textosDoArtigo(originalTitle, originalExcerpt, originalContent, perguntas)
       const textos: string[] = []
+      // Título, resumo e perguntas estão fora do corpo: traduz-os TraduzirPagina.
+      const foraDoCorpo = (i: number) => i < 2 || i >= originais.length - (perguntas?.length ?? 0) * 2
       // Cada parte aparece mal chega; o que falta fica em português até lá.
       const pedir = async (p: number) => {
         const res = await fetch(`/api/traduzir/${slug}?l=${locale}&p=${p}`)
         if (!res.ok) throw new Error('Erro na tradução')
         const r: { traducoes: string[]; inicio: number } = await res.json()
         r.traducoes.forEach((t, i) => (textos[r.inicio + i] = t))
-        onTranslated(montar(pedacos, textos.slice(2)), textos[0] ?? originalTitle, textos[1] ?? originalExcerpt)
+        onTranslated(montar(pedacos, textos.slice(2)))
+        juntarTraducoes(r.traducoes.flatMap((t, k): [string, string][] => (foraDoCorpo(r.inicio + k) ? [[originais[r.inicio + k], t]] : [])))
       }
       // O browser divide o artigo como o servidor, por isso sabe quantas são.
-      const total = agrupar(textosDoArtigo(originalTitle, originalExcerpt, originalContent)).length
+      const total = agrupar(originais).length
       const resultados = await Promise.allSettled(Array.from({ length: total }, (_, p) => pedir(p)))
       // Segunda tentativa só para as partes que falharam.
       await Promise.all(resultados.flatMap((r, p) => (r.status === 'rejected' ? [pedir(p)] : [])))

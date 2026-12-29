@@ -23,7 +23,7 @@ export interface Bloco {
 
 type Pedaco = string | Bloco
 
-const descodificar = (s: string) =>
+export const descodificar = (s: string) =>
   s
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
@@ -76,12 +76,12 @@ export function segmentar(html: string): Pedaco[] {
 export const blocosDe = (pedacos: Pedaco[]): Bloco[] => pedacos.filter((p): p is Bloco => typeof p !== 'string')
 
 /** Agrupa os textos em partes pequenas: cada uma é um pedido à tradução. */
-export function agrupar(textos: string[]): string[][] {
+export function agrupar(textos: string[], maximo = MAX_PARTE): string[][] {
   const partes: string[][] = []
   let atual: string[] = []
   let n = 0
   for (const t of textos) {
-    if (atual.length > 0 && n + t.length + CUSTO_POR_TEXTO > MAX_PARTE) {
+    if (atual.length > 0 && n + t.length + CUSTO_POR_TEXTO > maximo) {
       partes.push(atual)
       atual = []
       n = 0
@@ -97,8 +97,11 @@ export function agrupar(textos: string[]): string[][] {
 export const limparMarcadores = (s: string) => s.replace(/⟦\d+⟧|[⟦⟧]/g, (m) => (m.length > 1 ? m : ''))
 
 /** Verdadeiro se os marcadores do original estão todos na tradução, uma vez cada. */
-export function mantemMarcadores(original: string, traduzido: string): boolean {
-  const lista = (s: string) => (s.match(/⟦\d+⟧/g) ?? []).sort().join()
+export function mantemMarcadores(original: string, traduzido: string, mesmaOrdem = false): boolean {
+  const lista = (s: string) => {
+    const m: string[] = s.match(/⟦\d+⟧/g) ?? []
+    return (mesmaOrdem ? m : m.sort()).join()
+  }
   return lista(original) === lista(traduzido)
 }
 
@@ -138,7 +141,12 @@ export function montar(pedacos: Pedaco[], traducoes: string[]): string {
   return pedacos.map((p) => (typeof p === 'string' ? p : montarBloco(p, traducoes[i++] ?? p.texto))).join('')
 }
 
-/** Todos os textos de um artigo, por ordem: título, resumo e corpo. */
-export function textosDoArtigo(titulo: string, resumo: string, html: string): string[] {
-  return [titulo, resumo, ...blocosDe(segmentar(html)).map((b) => b.texto)]
+export interface Pergunta {
+  q: string
+  a: string
+}
+
+/** Todos os textos de um artigo, por ordem: título, resumo, corpo e perguntas frequentes. */
+export function textosDoArtigo(titulo: string, resumo: string, html: string, perguntas: Pergunta[] = []): string[] {
+  return [titulo, resumo, ...blocosDe(segmentar(html)).map((b) => b.texto), ...perguntas.flatMap((f) => [f.q, f.a])]
 }

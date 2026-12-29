@@ -14,8 +14,9 @@ export function ViewCounter({ slug, initialViews = 0 }: Props) {
   useEffect(() => {
     // Incrementa a contagem ao abrir o artigo
     fetch(`/api/views/${slug}`, { method: 'POST' })
-      .then((r) => r.json())
-      .then((data) => setViews(data.views))
+      .then((r) => (r.ok ? r.json() : null))
+      // Resposta sem contagem (ex.: limite atingido): sem isto a página do artigo ia abaixo.
+      .then((data) => typeof data?.views === 'number' && setViews(data.views))
       .catch(() => {}) // falha silenciosa
   }, [slug])
 

@@ -106,6 +106,8 @@ writeFileSync(
     '  Cache-Control: public, max-age=604800',
     '/messages/*',
     '  Cache-Control: public, max-age=3600',
+    '/traducoes/*',
+    '  Cache-Control: public, max-age=3600',
     '/videos/*',
     '  Cache-Control: public, max-age=604800',
     '/api/grupos-posts.json',
