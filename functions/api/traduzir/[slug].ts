@@ -8,7 +8,17 @@
  */
 import { type Env, emProducao, getRedis, json } from '../../_shared'
 
+// O principal traduz melhor, mas nas horas de ponta pode demorar quase um minuto
+// ou falhar. Passados ESPERA_MS, o suplente responde ao leitor; se o principal
+// ainda acabar, é a tradução dele que fica guardada para os seguintes.
 const MODELO = '@cf/google/gemma-4-26b-a4b-it'
+const SUPLENTE = '@cf/mistralai/mistral-small-3.1-24b-instruct'
+const ESPERA_MS = 12_000
+// Opções próprias de cada modelo (respostas diretas, sem raciocínio longo).
+const OPCOES: Record<string, Record<string, unknown>> = {
+  [MODELO]: { chat_template_kwargs: { enable_thinking: false } },
+  '@cf/openai/gpt-oss-20b': { reasoning_effort: 'low' },
+}
 const LINGUAS: Record<string, string> = {
   en: 'British English',
   es: 'European Spanish',
@@ -40,7 +50,7 @@ function mantemNumeros(original: string, traduzido: string): boolean {
   return resto.length <= 3
 }
 
-async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[], modelo = MODELO): Promise<(string | null)[]> {
+async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[], modelo: string): Promise<(string | null)[]> {
   const res = (await env.AI.run(modelo, {
     messages: [
       {
@@ -51,7 +61,7 @@ async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso:
     ],
     temperature: 0.1,
     max_completion_tokens: 3000,
-    chat_template_kwargs: { enable_thinking: false },
+    ...OPCOES[modelo],
   })) as { choices?: { message?: { content?: string } }[]; response?: string; usage?: unknown }
   uso.push(res.usage)
 
@@ -65,7 +75,7 @@ async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso:
   return linhas
 }
 
-export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params, env }) => {
+export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params, env, waitUntil }) => {
   const url = new URL(request.url)
   const slug = String(params.slug)
   const l = url.searchParams.get('l') ?? ''
@@ -89,22 +99,54 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
   if (guardado) return json({ traducoes: guardado, inicio, total }, 200, cache)
 
   const uso: unknown[] = []
-  const modelo = (!emProducao(env) && url.searchParams.get('m')) || MODELO
-  try {
-    const traducoes = await traduzir(env, textos, LINGUAS[l], uso, modelo)
-    const emFalta = textos.flatMap((_, i) => (traducoes[i] === null ? [i] : []))
+  // Só na cópia de teste: ?m= escolhe o modelo, para os comparar.
+  const forcado = emProducao(env) ? null : url.searchParams.get('m')
+
+  /** Traduz com um modelo; o que falhar é pedido segunda vez. */
+  const tentar = async (modelo: string): Promise<(string | null)[]> => {
+    const linhas = await traduzir(env, textos, LINGUAS[l], uso, modelo)
+    const emFalta = textos.flatMap((_, i) => (linhas[i] === null ? [i] : []))
     if (emFalta.length > 0) {
       const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso, modelo)
-      emFalta.forEach((i, k) => (traducoes[i] = segunda[k]))
+      emFalta.forEach((i, k) => (linhas[i] = segunda[k]))
     }
-    const porTraduzir = traducoes.filter((t) => t === null).length
-    // O que falhou duas vezes fica em português, e não se guarda.
-    const final = traducoes.map((t, i) => t ?? textos[i])
-    if (porTraduzir === textos.length) throw new Error('resposta sem nenhuma linha válida')
-    if (porTraduzir === 0) await redis.set(chave, final, { ex: DIAS_90 }).catch(() => null)
-    return json({ traducoes: final, inicio, total, porTraduzir, uso: emProducao(env) ? undefined : uso }, 200, porTraduzir === 0 ? cache : {})
+    if (linhas.every((t) => t === null)) throw new Error('resposta sem nenhuma linha válida')
+    return linhas
+  }
+  /** Só se guardam traduções completas. */
+  const guardar = async (linhas: (string | null)[]) => {
+    if (linhas.every((t) => t !== null)) await redis.set(chave, linhas, { ex: DIAS_90 }).catch(() => null)
+  }
+
+  try {
+    const principal = tentar(forcado ?? MODELO)
+    waitUntil(principal.then(guardar).catch((e) => console.error('Modelo principal falhou:', e)))
+    let porSuplente = false
+    let linhas = await Promise.race([
+      principal.catch(() => null),
+      new Promise<null>((r) => setTimeout(() => r(null), forcado ? 90_000 : ESPERA_MS)),
+    ])
+    if (!linhas && !forcado) {
+      porSuplente = true
+      // Quem acabar primeiro com uma tradução válida responde.
+      linhas = await Promise.any([principal, tentar(SUPLENTE)])
+    }
+    if (!linhas) linhas = await principal
+    const porTraduzir = linhas.filter((t) => t === null).length
+    return json(
+      {
+        // O que falhou duas vezes fica em português.
+        traducoes: linhas.map((t, i) => t ?? textos[i]),
+        inicio,
+        total,
+        porTraduzir,
+        ...(emProducao(env) ? {} : { uso, porSuplente }),
+      },
+      200,
+      porTraduzir === 0 && !porSuplente ? cache : {},
+    )
   } catch (err) {
     console.error('Tradução falhou:', err)
-    return json({ error: 'Tradução indisponível', detalhe: emProducao(env) ? undefined : String(err) }, 503)
+    return json({ error: 'Tradução indisponível', detalhe: emProducao(env) ? undefined : String(err instanceof AggregateError ? err.errors : err) }, 503)
   }
 }
