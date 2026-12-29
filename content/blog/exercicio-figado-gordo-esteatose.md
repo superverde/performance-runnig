@@ -2,11 +2,11 @@
 title: "Fígado Gordo e Exercício: Correr Reduz a Gordura no Fígado?"
 date: '2026-12-29'
 category: "Fisiologia"
-excerpt: "O exercício reduz a gordura no fígado, mesmo com pouca ou nenhuma perda de peso, e o HIIT e o treino contínuo rendem o mesmo. Vê o que dizem os estudos."
+excerpt: "O exercício reduz a gordura no fígado, mesmo com pouca ou nenhuma perda de peso, e o HIIT e o treino contínuo têm efeito semelhante. Vê os estudos."
 seoTitle: "Fígado Gordo e Exercício: Correr Ajuda?"
 keyword: "fígado gordo e exercício"
 keywords: ["esteatose hepática exercício", "correr fígado gordo", "gordura no fígado treino", "MASLD exercício", "HIIT fígado gordo"]
-readTime: 4
+readTime: 5
 faqs:
   - q: "O exercício reduz a gordura no fígado sem perder peso?"
     a: "Sim, segundo a meta-análise de Keating e colegas (2012). O benefício do exercício na gordura do fígado apareceu com pouca ou nenhuma perda de peso e com níveis de exercício abaixo das recomendações habituais para o controlo da obesidade."
@@ -18,7 +18,7 @@ faqs:
 
 O fígado gordo, ou esteatose hepática, é a acumulação excessiva de gordura no fígado. Durante anos chamou-se doença do fígado gordo não alcoólica (NAFLD, na sigla inglesa). Em 2023, um consenso internacional de várias sociedades científicas propôs um novo nome: **doença hepática esteatótica associada a disfunção metabólica** (MASLD), para sublinhar a ligação ao metabolismo.
 
-Os estudos que citamos aqui são anteriores a essa mudança e usam ainda o termo antigo. A pergunta que interessa a quem corre ou quer começar a correr é simples: **o exercício reduz a gordura no fígado?** Duas meta-análises ajudam a responder.
+As duas meta-análises que citamos aqui são anteriores a essa mudança e usam ainda o termo antigo. A pergunta que interessa a quem corre ou quer começar a correr é simples: **o exercício reduz a gordura no fígado?** É a elas que vamos buscar a resposta.
 
 ## Keating e colegas (2012): exercício mesmo sem perder peso
 
@@ -54,11 +54,11 @@ Os dois trabalhos mostram que o fígado responde ao exercício. Na meta-análise
 
 ### 2. Escolhe o formato que consegues manter
 
-Como o HIIT e o treino contínuo renderam o mesmo, o melhor programa é o que consegues cumprir. Corrida contínua a ritmo confortável é uma boa base; se tens pouco tempo, uma sessão de intervalos pode ser uma alternativa. Vê como aplicar o [HIIT na corrida](/blog/hiit-aplicacoes-corrida-performance).
+Como o HIIT e o treino contínuo tiveram efeitos semelhantes, o melhor programa é o que consegues cumprir. Corrida contínua a ritmo confortável é uma boa base; se tens pouco tempo, uma sessão de intervalos pode ser uma alternativa. Vê como aplicar o [HIIT na corrida](/blog/hiit-aplicacoes-corrida-performance).
 
 ### 3. Começa de forma progressiva
 
-Muitas pessoas com fígado gordo não fazem exercício regular. Se é o teu caso, o plano [do sofá aos 10 km](/blog/do-sofa-aos-10km-principiantes) dá uma progressão segura.
+Se ainda não fazes exercício regular, o plano [do sofá aos 10 km](/blog/do-sofa-aos-10km-principiantes) dá-te uma progressão gradual. Se já tens diagnóstico de fígado gordo, fala primeiro com o teu médico.
 
 ### 4. Não esqueças o resto
 
@@ -70,6 +70,8 @@ O fígado gordo pode evoluir para formas mais graves. O diagnóstico, a avaliaç
 
 ## Limitações
 
+- **Poucos ensaios testaram a corrida.** Na meta-análise de Sabag, a bicicleta ergométrica foi a modalidade mais usada; houve também passadeira e outros aparelhos. O que está demonstrado é o efeito do exercício aeróbio, e é razoável esperar o mesmo da corrida, mas não há aqui uma prova específica para ela.
+- **Nem todos os participantes tinham diagnóstico de fígado gordo.** Alguns ensaios da mesma meta-análise incluíram, por exemplo, pessoas com diabetes tipo 2, idosos saudáveis ou homens sedentários.
 - Os estudos incluídos são, em geral, **pequenos** e com programas de exercício diferentes.
 - A meta-análise de Keating é de **2012**; a de Sabag inclui estudos até dezembro de 2020.
 - Reduzir a gordura no fígado é um resultado importante, mas os estudos citados não medem diretamente a evolução da doença a longo prazo.
