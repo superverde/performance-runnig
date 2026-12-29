@@ -19,6 +19,14 @@ const STASH = path.join(ROOT, '.static-stash')
 // Partes que só existem com servidor: ficam de fora do export.
 const SERVER_ONLY = ['app/api', 'app/admin', 'middleware.ts']
 
+// O export do Next falha se uma rota [slug] não tiver nenhuma página. Enquanto
+// não houver entrevistas aprovadas, essa rota fica de fora.
+const semEntrevistas = spawnSync(
+  'npx',
+  ['tsx', '-e', "import('./lib/entrevistas.ts').then((m) => process.exit(m.ENTREVISTAS_APROVADAS.length === 0 ? 10 : 0))"],
+  { cwd: ROOT },
+).status === 10
+
 function stash() {
   mkdirSync(STASH, { recursive: true })
   for (const rel of SERVER_ONLY) {
@@ -39,7 +47,9 @@ function restore() {
 }
 
 // Se um build anterior foi interrompido a meio, repõe primeiro.
+SERVER_ONLY.push('app/clubes/entrevistas')
 restore()
+if (!semEntrevistas) SERVER_ONLY.pop()
 
 let status = 1
 try {

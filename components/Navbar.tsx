@@ -202,7 +202,7 @@ export function Navbar() {
             </div>
 
             {/* Redes sociais desktop */}
-            <div className="hidden xl:flex items-center gap-1.5">
+            <div className="hidden min-[1440px]:flex items-center gap-1.5">
               <a
                 href="https://www.facebook.com/profile.php?id=61591235338834"
                 target="_blank"
