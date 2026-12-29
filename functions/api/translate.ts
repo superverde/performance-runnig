@@ -41,10 +41,10 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
       const url = new URL(MYMEMORY_URL)
       url.searchParams.set('q', chunk)
       url.searchParams.set('langpair', `pt-PT|${langCode}`)
-      if (emProducao(env)) url.searchParams.set('de', 'performance.running0224@gmail.com') // aumenta limite diário
+      if (emProducao(env) || new URL(request.url).searchParams.get('contacto') === '1') url.searchParams.set('de', 'performance.running0224@gmail.com') // aumenta limite diário
 
       const res = await fetch(url.toString())
-      if (!res.ok) throw new Error('MyMemory API error')
+      if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`)
       const data = (await res.json()) as { responseStatus: number; responseDetails?: string; responseData: { translatedText: string } }
       if (data.responseStatus !== 200) throw new Error(data.responseDetails || 'Translation failed')
       translated.push(data.responseData.translatedText)
@@ -55,7 +55,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     return json({ translated: result })
   } catch (err) {
     console.error('Translation error:', err)
-    return json({ error: 'Erro na tradução. Tenta novamente.' }, 500)
+    // Só na cópia de teste: mostra a causa, para não a adivinhar.
+    const detalhe = emProducao(env) ? undefined : String(err)
+    return json({ error: 'Erro na tradução. Tenta novamente.', detalhe }, 500)
   }
 }
 
