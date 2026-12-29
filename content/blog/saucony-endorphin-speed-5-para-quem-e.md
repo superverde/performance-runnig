@@ -1,6 +1,6 @@
 ---
 title: "Saucony Endorphin Speed 5: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-29'
 category: "Equipamento"
 excerpt: "A Saucony Endorphin Speed 5 tem placa de nylon, espuma PWRRUN PB e 8 mm de drop. Vê para que treinos serve, para quem não é e o que dizem os estudos."
 seoTitle: "Saucony Endorphin Speed 5: Para Quem É"

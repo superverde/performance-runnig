@@ -1,6 +1,6 @@
 ---
 title: "Fígado Gordo e Exercício: Correr Reduz a Gordura no Fígado?"
-date: 'PENDENTE'
+date: '2026-12-29'
 category: "Fisiologia"
 excerpt: "O exercício reduz a gordura no fígado, mesmo com pouca ou nenhuma perda de peso, e o HIIT e o treino contínuo rendem o mesmo. Vê o que dizem os estudos."
 seoTitle: "Fígado Gordo e Exercício: Correr Ajuda?"
