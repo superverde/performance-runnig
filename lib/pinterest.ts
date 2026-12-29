@@ -1,3 +1,5 @@
+import { redis } from '@/lib/redis'
+
 /**
  * Helper de autenticação Pinterest.
  *
@@ -10,15 +12,28 @@
  *    troca o refresh token por um access token novo, para nunca expirar
  *    silenciosamente.
  *
+ * O refresh token também expira. Por isso o que o Pinterest devolve em cada
+ * renovação fica no Redis e passa a ser o usado; a variável de ambiente serve
+ * só de arranque. Para autorizar de novo: /api/pinterest-oauth-callback.
+ *
  * Ver: https://developers.pinterest.com/docs/api/v5/oauth-token/
  */
+
+const KEY = 'pinterest:refresh-token'
+
+/** Grava o refresh token mais recente e esquece o access token em memória. */
+export async function savePinterestRefreshToken(refreshToken: string): Promise<void> {
+  await redis.set(KEY, refreshToken)
+  cachedToken = null
+}
 
 let cachedToken: { token: string; expiresAt: number } | null = null
 
 async function refreshAccessToken(): Promise<string | null> {
   const appId = process.env.PINTEREST_APP_ID
   const appSecret = process.env.PINTEREST_APP_SECRET
-  const refreshToken = process.env.PINTEREST_REFRESH_TOKEN
+  const guardado = await redis.get<string>(KEY).catch(() => null)
+  const refreshToken = guardado || process.env.PINTEREST_REFRESH_TOKEN
 
   if (!appId || !appSecret || !refreshToken) return null
 
@@ -45,6 +60,9 @@ async function refreshAccessToken(): Promise<string | null> {
     if (!res.ok || !data.access_token) {
       console.error('Pinterest: falha ao renovar access token', data)
       return null
+    }
+    if (data.refresh_token && data.refresh_token !== refreshToken) {
+      await redis.set(KEY, data.refresh_token).catch((err) => console.error('Pinterest: refresh token novo não gravado', err))
     }
     cachedToken = {
       token: data.access_token,
