@@ -40,8 +40,8 @@ function mantemNumeros(original: string, traduzido: string): boolean {
   return resto.length <= 3
 }
 
-async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[]): Promise<(string | null)[]> {
-  const res = (await env.AI.run(MODELO, {
+async function traduzir(env: EnvTraducao, textos: string[], lingua: string, uso: unknown[], modelo = MODELO): Promise<(string | null)[]> {
+  const res = (await env.AI.run(modelo, {
     messages: [
       {
         role: 'system',
@@ -84,16 +84,17 @@ export const onRequestGet: PagesFunction<EnvTraducao> = async ({ request, params
   const total = artigo.partes.length
   const inicio = artigo.partes.slice(0, p).reduce((n, x) => n + x.length, 0)
   const redis = getRedis(env)
-  const chave = `traducao:1:${l}:${slug}:${artigo.versao}:${p}`
+  const chave = `traducao:1:${l}:${slug}:${artigo.versao}:${p}${emProducao(env) ? '' : url.searchParams.get('m') ?? ''}`
   const guardado = await redis.get<string[]>(chave).catch(() => null)
   if (guardado) return json({ traducoes: guardado, inicio, total }, 200, cache)
 
   const uso: unknown[] = []
+  const modelo = (!emProducao(env) && url.searchParams.get('m')) || MODELO
   try {
-    const traducoes = await traduzir(env, textos, LINGUAS[l], uso)
+    const traducoes = await traduzir(env, textos, LINGUAS[l], uso, modelo)
     const emFalta = textos.flatMap((_, i) => (traducoes[i] === null ? [i] : []))
     if (emFalta.length > 0) {
-      const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso)
+      const segunda = await traduzir(env, emFalta.map((i) => textos[i]), LINGUAS[l], uso, modelo)
       emFalta.forEach((i, k) => (traducoes[i] = segunda[k]))
     }
     const porTraduzir = traducoes.filter((t) => t === null).length
