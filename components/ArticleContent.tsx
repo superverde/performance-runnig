@@ -54,6 +54,8 @@ export function ArticleContent({ slug, originalContent, originalTitle, originalE
       <ArticleTranslate
         slug={slug}
         originalContent={originalContent}
+        originalTitle={originalTitle}
+        originalExcerpt={originalExcerpt}
         onTranslated={handleTranslated}
         onReset={handleReset}
         isTranslated={isTranslated}

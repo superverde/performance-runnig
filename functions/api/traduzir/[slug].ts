@@ -13,7 +13,7 @@ import { type Env, emProducao, getRedis, json } from '../../_shared'
 // ainda acabar, é a tradução dele que fica guardada para os seguintes.
 const MODELO = '@cf/google/gemma-4-26b-a4b-it'
 const SUPLENTE = '@cf/mistralai/mistral-small-3.1-24b-instruct'
-const ESPERA_MS = 12_000
+const ESPERA_MS = 6_000
 // Opções próprias de cada modelo (respostas diretas, sem raciocínio longo).
 const OPCOES: Record<string, Record<string, unknown>> = {
   [MODELO]: { chat_template_kwargs: { enable_thinking: false } },

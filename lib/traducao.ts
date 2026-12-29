@@ -9,7 +9,10 @@
  */
 const DE_LINHA = /^<\/?(?:a|strong|b|em|i|code|sup|sub|span|small|br)\b/i
 const TEM_PALAVRA = new RegExp('\\p{L}{2}', 'u')
-const MAX_PARTE = 1500
+// Partes pequenas chegam mais depressa ao leitor. Cada texto conta um pouco a
+// mais, porque as células de tabela gastam quase tanto no identificador.
+const MAX_PARTE = 900
+const CUSTO_POR_TEXTO = 12
 
 export interface Bloco {
   /** Texto com marcadores, pronto a traduzir. */
@@ -78,13 +81,13 @@ export function agrupar(textos: string[]): string[][] {
   let atual: string[] = []
   let n = 0
   for (const t of textos) {
-    if (atual.length > 0 && n + t.length > MAX_PARTE) {
+    if (atual.length > 0 && n + t.length + CUSTO_POR_TEXTO > MAX_PARTE) {
       partes.push(atual)
       atual = []
       n = 0
     }
     atual.push(t)
-    n += t.length
+    n += t.length + CUSTO_POR_TEXTO
   }
   if (atual.length > 0) partes.push(atual)
   return partes

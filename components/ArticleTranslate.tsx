@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Globe, RotateCcw, Loader2 } from 'lucide-react'
 import { useLocale } from '@/components/LocaleProvider'
 import { LOCALE_LABELS } from '@/lib/locale'
-import { montar, segmentar } from '@/lib/traducao'
+import { agrupar, montar, segmentar, textosDoArtigo } from '@/lib/traducao'
 
 const AVISOS: Record<string, string> = {
   en: 'Translated automatically · May contain inaccuracies',
@@ -24,6 +24,8 @@ const ERROS: Record<string, string> = {
 interface Props {
   slug: string
   originalContent: string
+  originalTitle: string
+  originalExcerpt: string
   onTranslated: (content: string, title: string, excerpt: string) => void
   onReset: () => void
   isTranslated: boolean
@@ -32,6 +34,8 @@ interface Props {
 export function ArticleTranslate({
   slug,
   originalContent,
+  originalTitle,
+  originalExcerpt,
   onTranslated,
   onReset,
   isTranslated,
@@ -58,17 +62,18 @@ export function ArticleTranslate({
       const pedacos = segmentar(originalContent)
       const textos: string[] = []
       // Cada parte aparece mal chega; o que falta fica em português até lá.
-      const pedir = async (p: number): Promise<number> => {
+      const pedir = async (p: number) => {
         const res = await fetch(`/api/traduzir/${slug}?l=${locale}&p=${p}`)
         if (!res.ok) throw new Error('Erro na tradução')
-        const r: { traducoes: string[]; inicio: number; total: number } = await res.json()
+        const r: { traducoes: string[]; inicio: number } = await res.json()
         r.traducoes.forEach((t, i) => (textos[r.inicio + i] = t))
-        onTranslated(montar(pedacos, textos.slice(2)), textos[0], textos[1])
-        return r.total
+        onTranslated(montar(pedacos, textos.slice(2)), textos[0] ?? originalTitle, textos[1] ?? originalExcerpt)
       }
-      // A primeira parte (título, resumo e introdução) diz quantas são.
-      const total = await pedir(0)
-      await Promise.all(Array.from({ length: total - 1 }, (_, i) => pedir(i + 1)))
+      // O browser divide o artigo como o servidor, por isso sabe quantas são.
+      const total = agrupar(textosDoArtigo(originalTitle, originalExcerpt, originalContent)).length
+      const resultados = await Promise.allSettled(Array.from({ length: total }, (_, p) => pedir(p)))
+      // Segunda tentativa só para as partes que falharam.
+      await Promise.all(resultados.flatMap((r, p) => (r.status === 'rejected' ? [pedir(p)] : [])))
     } catch {
       setError(ERROS[locale] ?? ERROS.en)
     } finally {
