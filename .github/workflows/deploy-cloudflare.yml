@@ -97,6 +97,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node scripts/amostra-temporaria.mjs https://performancerunning-teste.pages.dev fartlek-estruturado-vs-livre periostite-tibial-canelite-corredores
       - run: node scripts/recolher-traducoes.mjs https://performancerunning-teste.pages.dev
       - name: Gravar os dicionários
         run: |
