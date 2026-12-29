@@ -96,6 +96,17 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
     const pedirPagina = (passo: string, chave: string) =>
       lerMeta(passo, pageId, { fields: 'access_token', access_token: chave })
 
+    // Uma chave de utilizador já prolongada (botão «Extend» do Access Token Debugger)
+    // dá logo a chave permanente da página, sem precisar da troca.
+    const direta = await pedirPagina('página', ambiente).catch(() => null)
+    if (direta?.access_token) {
+      const estado = await inspecionar(direta.access_token, appId, appSecret).catch(() => null)
+      if (estado?.permanente) {
+        await redis.set(CHAVE_REDIS, { accessToken: direta.access_token, origem } satisfies ChaveGuardada).catch(() => null)
+        return { token: direta.access_token, estado: { ok: true, fonte: 'troca', ...estado } }
+      }
+    }
+
     // Caminho normal: prolongar a chave de utilizador e pedir com ela a da página.
     // Se a Meta falhar, tenta-se pela ordem inversa: pedir a da página e prolongá-la.
     const pagina = await trocar('troca', ambiente)
