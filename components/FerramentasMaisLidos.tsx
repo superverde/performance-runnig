@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { ArrowUpRight, Calculator, HeartPulse, Timer, Gauge, Footprints, CalendarDays, ShoppingBag, type LucideIcon } from 'lucide-react'
 import type { ArticleMeta } from '@/lib/articles'
@@ -10,28 +11,28 @@ import type { ArticleMeta } from '@/lib/articles'
  */
 
 export interface TextosFerramentas {
-  toolsLabel: string
-  toolsTitle: string
-  popularLabel: string
-  popularTitle: string
-  vdot: string
-  vdotDesc: string
-  zones: string
-  zonesDesc: string
-  splits: string
-  splitsDesc: string
-  age: string
-  ageDesc: string
-  shoes: string
-  shoesDesc: string
-  calendar: string
-  calendarDesc: string
-  shoesGuide: string
-  shoesGuideDesc: string
+  toolsLabel: ReactNode
+  toolsTitle: ReactNode
+  popularLabel: ReactNode
+  popularTitle: ReactNode
+  vdot: ReactNode
+  vdotDesc: ReactNode
+  zones: ReactNode
+  zonesDesc: ReactNode
+  splits: ReactNode
+  splitsDesc: ReactNode
+  age: ReactNode
+  ageDesc: ReactNode
+  shoes: ReactNode
+  shoesDesc: ReactNode
+  calendar: ReactNode
+  calendarDesc: ReactNode
+  shoesGuide: ReactNode
+  shoesGuideDesc: ReactNode
 }
 
 export function FerramentasMaisLidos({ t, maisLidos }: { t: TextosFerramentas; maisLidos: ArticleMeta[] }) {
-  const ferramentas: { href: string; titulo: string; desc: string; Icon: LucideIcon }[] = [
+  const ferramentas: { href: string; titulo: ReactNode; desc: ReactNode; Icon: LucideIcon }[] = [
     { href: '/ferramentas', titulo: t.vdot, desc: t.vdotDesc, Icon: Calculator },
     { href: '/ferramentas/zonas-fc', titulo: t.zones, desc: t.zonesDesc, Icon: HeartPulse },
     { href: '/ferramentas/splits', titulo: t.splits, desc: t.splitsDesc, Icon: Timer },

@@ -3,15 +3,24 @@
 // O destino é o slug de um artigo ou, se começar por «/», o caminho de uma página.
 const artigosFundidos = require('./lib/artigos-fundidos.json')
 
+// STATIC_EXPORT=1 gera o site como ficheiros estáticos (pasta `out/`) para a
+// Cloudflare Pages. Sem a variável (Vercel) nada muda. No export os
+// redirecionamentos vão para o ficheiro _redirects (scripts/build-static.mjs).
+const staticExport = process.env.STATIC_EXPORT === '1'
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  async redirects() {
-    return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
-      source: `/blog/${antigo}`,
-      destination: atual.startsWith('/') ? atual : `/blog/${atual}`,
-      statusCode: 301,
-    }))
-  },
+  ...(staticExport
+    ? { output: 'export' }
+    : {
+      async redirects() {
+        return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
+          source: `/blog/${antigo}`,
+          destination: atual.startsWith('/') ? atual : `/blog/${atual}`,
+          statusCode: 301,
+        }))
+      },
+      }),
   images: {
     // Desde 2026-11-29 o otimizador da Vercel (/_next/image) não é usado:
     // o plano Hobby só dá 5000 transformações/mês e esgotou. O loader próprio

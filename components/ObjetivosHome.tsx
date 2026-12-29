@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 
@@ -10,24 +11,24 @@ import { ArrowRight } from 'lucide-react'
  */
 
 export interface TextosObjetivos {
-  label: string
-  title: string
-  beginner: string
-  beginnerDesc: string
-  short: string
-  shortDesc: string
-  half: string
-  halfDesc: string
-  marathon: string
-  marathonDesc: string
-  trail: string
-  trailDesc: string
+  label: ReactNode
+  title: ReactNode
+  beginner: ReactNode
+  beginnerDesc: ReactNode
+  short: ReactNode
+  shortDesc: ReactNode
+  half: ReactNode
+  halfDesc: ReactNode
+  marathon: ReactNode
+  marathonDesc: ReactNode
+  trail: ReactNode
+  trailDesc: ReactNode
 }
 
 interface Bloco {
   numero: string
-  titulo: string
-  desc: string
+  titulo: ReactNode
+  desc: ReactNode
   href: string
   artigos: { slug: string; texto: string }[]
 }
@@ -100,7 +101,7 @@ export function ObjetivosHome({ t, slugs }: { t: TextosObjetivos; slugs: Set<str
         </h2>
         <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
           {blocos.map((b) => (
-            <div key={b.titulo} className="flex flex-col overflow-hidden rounded-[20px] bg-[#0b1d15] px-[18px] py-6 text-white transition-all hover:outline hover:outline-2 hover:outline-brand-green">
+            <div key={b.numero} className="flex flex-col overflow-hidden rounded-[20px] bg-[#0b1d15] px-[18px] py-6 text-white transition-all hover:outline hover:outline-2 hover:outline-brand-green">
               <Link href={b.href} className="group">
                 <span className="font-display block text-[2.4rem] leading-none text-brand-green">{b.numero}</span>
                 <h3 className="mt-2 inline-flex items-center gap-1.5 font-bold text-white group-hover:text-brand-green transition-colors">

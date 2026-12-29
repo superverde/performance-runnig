@@ -1,0 +1,74 @@
+name: Cópia de teste na Cloudflare
+
+# Publica uma CÓPIA DE TESTE do site no projeto «performancerunning-teste» da
+# Cloudflare Pages (endereço *.pages.dev). Não toca no site a sério: não recebe
+# as chaves do Redis, da Resend nem das redes sociais, e as funções correm em
+# modo de teste (functions/_shared.ts, emProducao()).
+#
+# Segredo necessário: CLOUDFLARE_API_TOKEN (Account → Cloudflare Pages → Edit).
+# CLOUDFLARE_ACCOUNT_ID é opcional: sem ele, a conta é descoberta pela chave.
+on:
+  push:
+    branches: [claude/project-thread-37ufxc]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-teste
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  PROJETO: performancerunning-teste
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Confirmar a chave e descobrir a conta
+        id: conta
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::Falta o segredo CLOUDFLARE_API_TOKEN. Nada foi publicado."
+            exit 0
+          fi
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            CLOUDFLARE_ACCOUNT_ID=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              https://api.cloudflare.com/client/v4/accounts | jq -r '.result[0].id // empty')
+          fi
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::A chave não deixa ver a conta. Cria também o segredo CLOUDFLARE_ACCOUNT_ID."
+            exit 1
+          fi
+          echo "::add-mask::$CLOUDFLARE_ACCOUNT_ID"
+          echo "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID" >> "$GITHUB_ENV"
+          echo "pronto=sim" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.conta.outputs.pronto == 'sim'
+
+      - uses: actions/setup-node@v4
+        if: steps.conta.outputs.pronto == 'sim'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Gerar o site estático
+        if: steps.conta.outputs.pronto == 'sim'
+        env:
+          COPIA_DE_TESTE: '1'
+        run: |
+          npm ci --no-audit --no-fund
+          node scripts/build-static.mjs
+
+      - name: Publicar a cópia de teste
+        if: steps.conta.outputs.pronto == 'sim'
+        run: |
+          npx wrangler pages project list --json | jq -e --arg p "$PROJETO" 'any(.[]; ."Project Name" == $p)' > /dev/null \
+            || npx wrangler pages project create "$PROJETO" --production-branch=main
+          npx wrangler pages deploy out --project-name="$PROJETO" --branch=main --commit-dirty=true

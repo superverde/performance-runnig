@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "prebuild": "node scripts/materializar-fotos-pool.js"
+    "prebuild": "node scripts/materializar-fotos-pool.js && node scripts/copiar-mensagens.js"
   },
   "dependencies": {
     "@next/third-parties": "latest",
@@ -28,6 +28,7 @@
     "twitter-api-v2": "^1.17.0"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
     "@types/node": "^20",
     "@types/pngjs": "^6.0.5",
     "@types/react": "^18",
@@ -37,6 +38,8 @@
     "eslint-config-next": "14.2.5",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "typescript": "^5"
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "wrangler": "^4.171.0"
   }
 }

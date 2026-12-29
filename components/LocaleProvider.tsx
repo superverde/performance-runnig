@@ -1,7 +1,23 @@
 'use client'
 
-import { createContext, useContext, useState, useCallback, useTransition } from 'react'
+import { createContext, useContext, useState, useCallback, useEffect, useTransition } from 'react'
+import { LOCALES, DEFAULT_LOCALE } from '@/lib/locale'
 import type { Locale } from '@/lib/locale'
+
+/** Idioma do visitante: cookie guardado > idioma do browser > português. */
+function detectLocale(): Locale {
+  try {
+    const m = document.cookie.match(/(?:^|; )NEXT_LOCALE=([^;]+)/)
+    if (m && (LOCALES as readonly string[]).includes(m[1])) return m[1] as Locale
+    for (const l of navigator.languages ?? [navigator.language]) {
+      const base = l.toLowerCase().split('-')[0]
+      if ((LOCALES as readonly string[]).includes(base)) return base as Locale
+    }
+  } catch {
+    /* sem acesso a cookies/navigator: fica o padrão */
+  }
+  return DEFAULT_LOCALE
+}
 
 interface LocaleContextValue {
   locale: Locale
@@ -47,7 +63,7 @@ export function LocaleProvider({ locale: initialLocale, messages: initialMessage
 
     startTransition(async () => {
       try {
-        const res = await fetch(`/api/messages?locale=${newLocale}`)
+        const res = await fetch(`/messages/${newLocale}.json`)
         const data = await res.json()
         setMessages(data)
         setLocale(newLocale)
@@ -55,6 +71,13 @@ export function LocaleProvider({ locale: initialLocale, messages: initialMessage
         // fallback silencioso
       }
     })
+  }, [])
+
+  // Na primeira visita (e nas seguintes) aplica o idioma detetado no browser.
+  useEffect(() => {
+    const detected = detectLocale()
+    if (detected !== initialLocale) void changeLocale(detected)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   return (
