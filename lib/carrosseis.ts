@@ -1,11 +1,16 @@
 /**
  * Carrosséis educativos para Instagram e Facebook, um por dia, publicados por
- * /api/cron/carrosseis-social. Os números vêm dos artigos ligados em `slug`.
+ * /api/cron/carrosseis-social. No Threads e no Pinterest só saem os que tiverem
+ * `tambemEm`. Os números vêm dos artigos ligados em `slug`.
  * Imagens (1080x1350, JPEG) em public/social-images/carrosseis/<nome>/1.jpg, 2.jpg...
  */
 const SITE_URL = 'https://www.performancerunning.pt'
 
-export type RedeCarrossel = 'facebook' | 'instagram'
+export const REDES_CARROSSEL = ['facebook', 'instagram', 'threads', 'pinterest'] as const
+export type RedeCarrossel = (typeof REDES_CARROSSEL)[number]
+
+/** O Pinterest aceita no máximo 5 imagens por pin de carrossel. */
+const MAX_IMAGENS_PINTEREST = 5
 
 export interface Carrossel {
   /** Primeiro dia (hora de Lisboa) em que pode ser publicado. */
@@ -18,6 +23,8 @@ export interface Carrossel {
   imagens: number
   texto: string
   hashtags: string
+  /** Redes além do Instagram e do Facebook. */
+  tambemEm?: RedeCarrossel[]
 }
 
 /** Depois deste dia não se publica mais nada, mesmo que algum tenha falhado. */
@@ -46,6 +53,7 @@ Guarda para o próximo treino e diz nos comentários: a tua zona 2 parece-te len
     slug: 'melhores-sapatilhas',
     caminho: '/equipamento/melhores-sapatilhas',
     imagens: 7,
+    tambemEm: ['threads', 'pinterest'],
     texto: `O que dizem os estudos sobre sapatilhas de corrida?
 
 O conforto é o melhor filtro que temos. Mais espuma nem sempre é melhor. E num estudo com 264 corredores, quem alternava mais do que um par teve cerca de 39% menos risco de lesão. É uma associação, não prova de causa, mas é um hábito fácil.
@@ -94,22 +102,31 @@ Que ultra tens na agenda?`,
   },
 ]
 
-/** Carrosséis cuja data já chegou, do mais antigo para o mais recente. */
-export function carrosseisDevidos(hoje: string): Carrossel[] {
+/** Carrosséis desta rede cuja data já chegou, do mais antigo para o mais recente. */
+export function carrosseisDevidos(hoje: string, rede: RedeCarrossel): Carrossel[] {
   if (hoje > FIM_CARROSSEIS) return []
-  return CARROSSEIS.filter((c) => c.data <= hoje)
+  const sempre = rede === 'facebook' || rede === 'instagram'
+  return CARROSSEIS.filter((c) => c.data <= hoje && (sempre || c.tambemEm?.includes(rede)))
 }
 
-export function imagensDoCarrossel(c: Carrossel): string[] {
-  return Array.from({ length: c.imagens }, (_, i) => `${SITE_URL}/social-images/carrosseis/${c.nome}/${i + 1}.jpg`)
+export function imagensDoCarrossel(c: Carrossel, rede: RedeCarrossel): string[] {
+  const total = rede === 'pinterest' ? Math.min(c.imagens, MAX_IMAGENS_PINTEREST) : c.imagens
+  return Array.from({ length: total }, (_, i) => `${SITE_URL}/social-images/carrosseis/${c.nome}/${i + 1}.jpg`)
 }
 
 export function linkDoCarrossel(c: Carrossel, rede: RedeCarrossel): string {
-  return `${SITE_URL}${c.caminho ?? `/blog/${c.slug}`}?utm_source=${rede}&utm_medium=carrossel&utm_campaign=${c.nome}`
+  const base = `${SITE_URL}${c.caminho ?? `/blog/${c.slug}`}?utm_source=${rede}&utm_medium=carrossel`
+  // No Threads o link conta para o limite de 500 caracteres.
+  return rede === 'threads' ? base : `${base}&utm_campaign=${c.nome}`
 }
 
-/** No Facebook o link vai no 1.º comentário; no Instagram não há links clicáveis na legenda. */
+/**
+ * No Facebook o link vai no 1.º comentário; no Instagram não há links clicáveis
+ * na legenda; no Threads vai no fim do texto; no Pinterest é o destino do pin.
+ */
 export function legendaDoCarrossel(c: Carrossel, rede: RedeCarrossel): string {
+  if (rede === 'threads') return `${c.texto}\n\n${linkDoCarrossel(c, rede)}`
+  if (rede === 'pinterest') return `${c.texto}\n\n${c.hashtags}`
   const convite = rede === 'facebook' ? 'Artigo completo no primeiro comentário.' : 'Artigo completo no link da bio.'
   return `${c.texto}\n\n${convite}\n\n${c.hashtags}`
 }

@@ -172,6 +172,18 @@ export async function refreshThreadsToken(force = false): Promise<RefreshOutcome
   }
 }
 
+/** Grava uma chave acabada de autorizar (ver app/api/threads-auth). Substitui a anterior, mesmo que esta já não sirva. */
+export async function saveThreadsToken(accessToken: string, expiresInSeconds: number): Promise<void> {
+  const next: StoredThreadsToken = {
+    accessToken,
+    expiresAt: Date.now() + expiresInSeconds * 1000,
+    refreshedAt: Date.now(),
+    lastError: null,
+    lastErrorAt: null,
+  }
+  await redis.set(KEY, next)
+}
+
 async function recordFailure(stored: StoredThreadsToken | null, message: string): Promise<void> {
   if (!stored) return
   try {

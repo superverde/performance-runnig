@@ -95,6 +95,14 @@
     {
       "path": "/api/cron/carrosseis-social?platform=facebook",
       "schedule": "45 13 1-5 1 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=threads",
+      "schedule": "0 21 29-31 12 *"
+    },
+    {
+      "path": "/api/cron/carrosseis-social?platform=pinterest",
+      "schedule": "15 21 29-31 12 *"
     }
   ]
 }
