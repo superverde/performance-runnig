@@ -52,7 +52,6 @@ export function Navbar() {
     { href: '/calendario', key: 'calendario' },
     { href: '/clubes', key: 'clubes' },
     { href: '/equipamento', key: 'equipamento' },
-    { href: '/reviews', key: 'testemunhos' },
     { href: '/sobre', key: 'sobre' },
   ]
 

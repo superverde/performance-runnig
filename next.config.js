@@ -6,11 +6,16 @@ const artigosFundidos = require('./lib/artigos-fundidos.json')
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async redirects() {
-    return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
+    const artigos = Object.entries(artigosFundidos).map(([antigo, atual]) => ({
       source: `/blog/${antigo}`,
       destination: atual.startsWith('/') ? atual : `/blog/${atual}`,
       statusCode: 301,
     }))
+    return [
+      ...artigos,
+      // Página de percursos fictícios, retirada a pedido do Pedro (29/12/2026).
+      { source: '/reviews', destination: '/consulta', statusCode: 301 },
+    ]
   },
   images: {
     // Desde 2026-11-29 o otimizador da Vercel (/_next/image) não é usado:
