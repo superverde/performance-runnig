@@ -152,11 +152,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${SITE_URL}/reviews`,
-      changeFrequency: 'monthly',
-      priority: 0.65,
-    },
-    {
       url: `${SITE_URL}/contacto`,
       changeFrequency: 'yearly',
       priority: 0.5,
