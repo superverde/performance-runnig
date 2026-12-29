@@ -4,12 +4,26 @@ import { useState } from 'react'
 import { Globe, RotateCcw, Loader2 } from 'lucide-react'
 import { useLocale } from '@/components/LocaleProvider'
 import { LOCALE_LABELS } from '@/lib/locale'
+import { montar, segmentar } from '@/lib/traducao'
+
+const AVISOS: Record<string, string> = {
+  en: 'Translated automatically · May contain inaccuracies',
+  es: 'Traducido automáticamente · Puede contener imprecisiones',
+  fr: 'Traduit automatiquement · Peut contenir des imprécisions',
+  de: 'Automatisch übersetzt · Kann Ungenauigkeiten enthalten',
+  zh: '自动翻译 · 可能存在不准确之处',
+}
+const ERROS: Record<string, string> = {
+  en: 'Translation is unavailable right now. Please try again later.',
+  es: 'La traducción no está disponible ahora. Inténtalo más tarde.',
+  fr: 'La traduction est indisponible pour le moment. Réessaie plus tard.',
+  de: 'Die Übersetzung ist gerade nicht verfügbar. Versuche es später erneut.',
+  zh: '翻译暂时不可用，请稍后再试。',
+}
 
 interface Props {
   slug: string
   originalContent: string
-  originalTitle: string
-  originalExcerpt: string
   onTranslated: (content: string, title: string, excerpt: string) => void
   onReset: () => void
   isTranslated: boolean
@@ -18,8 +32,6 @@ interface Props {
 export function ArticleTranslate({
   slug,
   originalContent,
-  originalTitle,
-  originalExcerpt,
   onTranslated,
   onReset,
   isTranslated,
@@ -43,50 +55,18 @@ export function ArticleTranslate({
     setError(null)
 
     try {
-      // Traduz título, excerpt e conteúdo em paralelo
-      const [titleRes, excerptRes, contentRes] = await Promise.all([
-        fetch('/api/translate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ text: originalTitle, targetLocale: locale, slug: `title-${slug}` }),
-        }),
-        fetch('/api/translate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ text: originalExcerpt, targetLocale: locale, slug: `excerpt-${slug}` }),
-        }),
-        fetch('/api/translate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          // Remove HTML tags para tradução, depois re-injeta
-          body: JSON.stringify({
-            text: originalContent.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
-            targetLocale: locale,
-            slug: `content-${slug}`,
-          }),
-        }),
-      ])
-
-      const [titleData, excerptData, contentData] = await Promise.all([
-        titleRes.json(),
-        excerptRes.json(),
-        contentRes.json(),
-      ])
-
-      if (titleData.error || excerptData.error || contentData.error) {
-        throw new Error('Erro na tradução')
+      const pedir = async (p: number): Promise<{ traducoes: string[]; total: number }> => {
+        const res = await fetch(`/api/traduzir/${slug}?l=${locale}&p=${p}`)
+        if (!res.ok) throw new Error('Erro na tradução')
+        return res.json()
       }
-
-      // Converte texto traduzido em HTML simples com parágrafos
-      const translatedHtml = contentData.translated
-        .split(/\n\n+/)
-        .filter((p: string) => p.trim())
-        .map((p: string) => `<p>${p.trim()}</p>`)
-        .join('\n')
-
-      onTranslated(translatedHtml, titleData.translated, excerptData.translated)
+      // A primeira parte diz quantas são; as outras seguem em paralelo.
+      const primeira = await pedir(0)
+      const restantes = await Promise.all(Array.from({ length: primeira.total - 1 }, (_, i) => pedir(i + 1)))
+      const [titulo, resumo, ...corpo] = [primeira, ...restantes].flatMap((r) => r.traducoes)
+      onTranslated(montar(segmentar(originalContent), corpo), titulo, resumo)
     } catch {
-      setError('Erro na tradução. Tenta novamente.')
+      setError(ERROS[locale] ?? ERROS.en)
     } finally {
       setLoading(false)
     }
@@ -127,7 +107,7 @@ export function ArticleTranslate({
 
       {isTranslated && (
         <p className="text-[10px] text-white/25 font-mono">
-          Traduzido automaticamente · Pode conter imprecisões
+          {AVISOS[locale] ?? AVISOS.en}
         </p>
       )}
     </div>

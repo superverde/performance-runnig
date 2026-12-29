@@ -85,6 +85,9 @@ if (gp.status !== 0) {
 }
 lines.push('/api/grupos-posts /api/grupos-posts.json 200')
 
+const tr = spawnSync('npx', ['tsx', 'scripts/gerar-traducao.ts'], { cwd: ROOT, stdio: 'inherit' })
+if (tr.status !== 0) process.exit(1)
+
 // Fontes em base64 das fotos: só servem para o build, não vão para o site.
 rmSync(path.join(ROOT, 'out', 'pool-images-src'), { recursive: true, force: true })
 

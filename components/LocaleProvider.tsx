@@ -80,6 +80,11 @@ export function LocaleProvider({ locale: initialLocale, messages: initialMessage
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  // O HTML vem sempre em português: diz ao browser e aos leitores de ecrã a língua escolhida.
+  useEffect(() => {
+    document.documentElement.lang = locale === 'pt' ? 'pt-PT' : locale
+  }, [locale])
+
   return (
     <LocaleContext.Provider value={{ locale, messages, t, changeLocale, isPending }}>
       {children}

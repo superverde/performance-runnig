@@ -2,3 +2,7 @@
 name = "performancerunning-teste"
 pages_build_output_dir = "out"
 compatibility_date = "2026-11-01"
+
+# Tradução dos artigos (functions/api/traduzir)
+[ai]
+binding = "AI"
