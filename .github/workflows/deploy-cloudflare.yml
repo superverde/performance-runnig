@@ -100,7 +100,7 @@ jobs:
           # Os números são identificadores públicos, não segredos.
           THREADS_APP_ID: '1349475543422520'
           THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
-          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_USER_ID: '27267373136238496'
           PINTEREST_APP_ID: '1592842'
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
           PINTEREST_BOARD_ID: '1138566418235956987'
