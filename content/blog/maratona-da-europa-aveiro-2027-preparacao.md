@@ -1,6 +1,6 @@
 ---
 title: "Maratona da Europa, em Aveiro: Como Preparar a Prova de 25 de Abril de 2027"
-date: 'PENDENTE'
+date: '2026-12-30'
 category: "Treino"
 excerpt: "Maratona da Europa em Aveiro, a 25 de abril de 2027: percurso, vento, tempos de corte, abastecimentos e as 16 semanas de treino que faltam até à partida."
 seoTitle: "Maratona da Europa Aveiro 2027: Como Preparar"
