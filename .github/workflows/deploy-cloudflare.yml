@@ -130,7 +130,9 @@ jobs:
 
       - name: Publicar o agendador de ensaio (sem horas marcadas)
         if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO == ''
-        run: npx wrangler deploy --config agendador/wrangler.toml --env teste
+        run: |
+          npx wrangler deploy --config agendador/wrangler.toml --env teste \
+            || echo "::warning::A chave da Cloudflare ainda não deixa publicar o agendador (falta Workers Scripts: Edit)."
 
   # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
   # O commit não lança outra publicação: entra na seguinte. Até lá o site pede

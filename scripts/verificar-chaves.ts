@@ -98,7 +98,8 @@ const VERIFICACOES: { nome: string; chaves: string[]; ver: () => Promise<Resulta
       const conta = env.CLOUDFLARE_ACCOUNT_ID!
       const falta: string[] = []
       if (!(await pedir(`${api}/accounts/${conta}/pages/projects`, h)).ok) falta.push('Cloudflare Pages: Edit')
-      if (!(await pedir(`${api}/accounts/${conta}/workers/scripts`, h)).ok) falta.push('Workers Scripts: Edit')
+      // Listar os Workers é permitido sem esta permissão; ler um em concreto não.
+      if ((await pedir(`${api}/accounts/${conta}/workers/scripts/performancerunning-agendador-teste/secrets`, h)).status === 403) falta.push('Workers Scripts: Edit')
       const ontem = new Date(Date.now() - 86_400_000).toISOString().slice(0, 10)
       const g = await pedir(`${api}/graphql`, h, {
         query: `query ($c: string) { viewer { accounts(filter: { accountTag: $c }) { rumPageloadEventsAdaptiveGroups(limit: 1, filter: { AND: [{ date: "${ontem}" }, { bot: 0 }] }) { count sum { visits } } } } }`,
