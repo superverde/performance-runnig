@@ -44,6 +44,18 @@ function selectArticle(slotIndex: number) {
   return articles[index]
 }
 
+/**
+ * Fora da Vercel não há servidor a gerar a imagem quando o Pinterest a pede:
+ * a tarefa gera-a aqui (run-route.ts responde por /api/*) e envia-a no pedido.
+ */
+async function imagemEmBase64(url: string) {
+  if (process.env.TAREFAS_NO_GITHUB !== '1') return null
+  const res = await fetch(url)
+  const tipo = res.headers.get('content-type') ?? ''
+  if (!res.ok || !/^image\/(png|jpeg)$/.test(tipo)) throw new Error(`imagem do pin não gerada (HTTP ${res.status})`)
+  return { source_type: 'image_base64', content_type: tipo, data: Buffer.from(await res.arrayBuffer()).toString('base64') }
+}
+
 async function createPin(article: {
   title: string; excerpt: string; slug: string; category: string
 }, slotIndex: number): Promise<{ success: boolean; pinId?: string; error?: string }> {
@@ -67,7 +79,7 @@ async function createPin(article: {
     description: buildDescription(article),
     link: articleUrl,
     board_id: boardId,
-    media_source: { source_type: 'image_url', url: imageUrl },
+    media_source: (await imagemEmBase64(imageUrl)) ?? { source_type: 'image_url', url: imageUrl },
   }
 
   try {

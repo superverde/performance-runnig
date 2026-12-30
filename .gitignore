@@ -6,7 +6,10 @@ node_modules
 /out
 /.static-stash
 /.next
-/.wrangler
+.wrangler
 
 # Gerados pelo prebuild
 /public/messages
+
+# Chaves locais do wrangler
+.dev.vars

@@ -1,29 +1,36 @@
-name: Cópia de teste na Cloudflare
+name: Publicar na Cloudflare
 
-# Publica uma CÓPIA DE TESTE do site no projeto «performancerunning-teste» da
-# Cloudflare Pages (endereço *.pages.dev). Não toca no site a sério: não recebe
-# as chaves do Redis, da Resend nem das redes sociais, e as funções correm em
-# modo de teste (functions/_shared.ts, emProducao()).
+# Gera o site estático e publica-o na Cloudflare Pages:
+#  - ramo da migração → «performancerunning-teste», a CÓPIA DE TESTE. Não recebe
+#    chaves e as funções correm em modo de teste (functions/_shared.ts);
+#  - main → «performancerunning», o site a sério. As chaves de que as funções
+#    precisam são copiadas dos segredos do GitHub para a Cloudflare a cada
+#    publicação, para só terem de ser postas num sítio.
 #
-# Segredo necessário: CLOUDFLARE_API_TOKEN (Account → Cloudflare Pages → Edit).
-# CLOUDFLARE_ACCOUNT_ID é opcional: sem ele, a conta é descoberta pela chave.
+# O agendador (pasta agendador/) só é publicado com a variável do repositório
+# AUTOMACAO_ATIVA igual a «sim». Lança também este workflow 4 vezes por dia, para
+# rodar os produtos e atualizar o «hoje».
+#
+# Chave CLOUDFLARE_API_TOKEN: Cloudflare Pages (Edit), Workers Scripts (Edit) e
+# Account Analytics (Read).
 on:
   push:
-    branches: [claude/project-thread-37ufxc]
+    branches: [main, claude/project-thread-37ufxc]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 env:
-  PROJETO: performancerunning-teste
+  PRODUCAO: ${{ github.ref == 'refs/heads/main' && 'sim' || '' }}
+  PROJETO: ${{ github.ref == 'refs/heads/main' && 'performancerunning' || 'performancerunning-teste' }}
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     concurrency:
-      group: cloudflare-teste
+      group: cloudflare-${{ github.ref_name }}
       cancel-in-progress: true
     outputs:
       pronto: ${{ steps.conta.outputs.pronto }}
@@ -65,17 +72,62 @@ jobs:
       - name: Gerar o site estático
         if: steps.conta.outputs.pronto == 'sim'
         env:
-          COPIA_DE_TESTE: '1'
+          COPIA_DE_TESTE: ${{ env.PRODUCAO == '' && '1' || '' }}
+          # Só o site a sério lê os cliques e as visualizações reais e conta visitas.
+          UPSTASH_REDIS_REST_URL: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_URL || '' }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_TOKEN || '' }}
+          NEXT_PUBLIC_GA_ID: ${{ env.PRODUCAO != '' && 'G-XVDZSEVMKV' || '' }}
         run: |
           npm ci --no-audit --no-fund
           node scripts/build-static.mjs
 
-      - name: Publicar a cópia de teste
+      - name: Criar o projeto, se ainda não existir
         if: steps.conta.outputs.pronto == 'sim'
         run: |
           npx wrangler pages project list --json | jq -e --arg p "$PROJETO" 'any(.[]; ."Project Name" == $p)' > /dev/null \
             || npx wrangler pages project create "$PROJETO" --production-branch=main
-          npx wrangler pages deploy out --project-name="$PROJETO" --branch=main --commit-dirty=true
+
+      - name: Copiar as chaves das funções para a Cloudflare
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != ''
+        env:
+          AMBIENTE: producao
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
+          THREADS_APP_ID: ${{ secrets.THREADS_APP_ID }}
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+        run: |
+          if [ -z "$UPSTASH_REDIS_REST_URL" ] || [ -z "$UPSTASH_REDIS_REST_TOKEN" ]; then
+            echo "::error::Faltam as chaves da base de dados nos segredos do GitHub."; exit 1
+          fi
+          # As que estiverem vazias ficam de fora. Os valores vão por stdin, nunca para o registo.
+          jq -n '[env | to_entries[] | select(.key | test("^(AMBIENTE|UPSTASH_REDIS_REST_(URL|TOKEN)|RESEND_API_KEY|GROQ_API_KEY|ADMIN_SECRET|INTERNAL_API_KEY|THREADS_(APP_ID|APP_SECRET|USER_ID)|PINTEREST_(APP_ID|APP_SECRET|BOARD_ID))$")) | select(.value != "")] | from_entries' \
+            | npx wrangler pages secret bulk --project-name="$PROJETO"
+
+      - name: Publicar
+        if: steps.conta.outputs.pronto == 'sim'
+        run: npx wrangler pages deploy out --project-name="$PROJETO" --branch=main --commit-dirty=true
+
+      - name: Publicar o agendador
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != '' && vars.AUTOMACAO_ATIVA == 'sim'
+        env:
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+        run: |
+          [ -n "$GH_ACTIONS_PAT" ] || { echo "::error::Falta GH_ACTIONS_PAT."; exit 1; }
+          npx wrangler deploy --config agendador/wrangler.toml
+          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml
+
+      # Compila o agendador sem o publicar: apanha erros antes do dia da mudança.
+      - name: Validar o agendador
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO == ''
+        run: npx wrangler deploy --dry-run --config agendador/wrangler.toml
 
   # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
   # O commit não lança outra publicação: entra na seguinte. Até lá o site pede
@@ -86,7 +138,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     concurrency:
-      group: cloudflare-teste-traducoes
+      group: cloudflare-traducoes-${{ github.ref_name }}
       cancel-in-progress: false
     permissions:
       contents: write
@@ -97,8 +149,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/amostra-temporaria.mjs https://performancerunning-teste.pages.dev fartlek-estruturado-vs-livre periostite-tibial-canelite-corredores
-      - run: node scripts/recolher-traducoes.mjs https://performancerunning-teste.pages.dev
+      - if: env.PRODUCAO == ''
+        run: node scripts/amostra-temporaria.mjs https://performancerunning-teste.pages.dev fartlek-estruturado-vs-livre periostite-tibial-canelite-corredores
+      - run: node scripts/recolher-traducoes.mjs "https://$PROJETO.pages.dev"
       - name: Gravar os dicionários
         run: |
           git add traducoes

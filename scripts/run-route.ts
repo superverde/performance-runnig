@@ -22,6 +22,11 @@
  * Opção `--out <ficheiro>`: grava só o corpo da resposta nesse ficheiro (usado
  * no build estático para gerar JSON de rotas como /api/grupos-posts).
  *
+ * Opção `--simular`: ensaio sem consequências. Usa um Redis em memória e
+ * respostas de faz de conta das redes, do email e da IA (scripts/simulacao.ts).
+ *
+ * As rotas .tsx (imagens) precisam de `--tsconfig scripts/tsconfig.json`.
+ *
  * Termina com código 1 se a rota devolver HTTP >= 400, para o GitHub marcar
  * a execução como falhada e enviar email.
  */
@@ -29,6 +34,7 @@ import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { NextRequest } from 'next/server'
+import { ativarSimulacao } from './simulacao'
 
 const SITE_HOSTS = new Set(['www.performancerunning.pt', 'performancerunning.pt'])
 const BASE_URL = 'https://www.performancerunning.pt'
@@ -54,8 +60,8 @@ function resolveRouteFile(pathname: string): { file: string; params: Record<stri
     params[dynamic.name.slice(1, -1)] = decodeURIComponent(seg)
     dir = path.join(dir, dynamic.name)
   }
-  const file = path.join(dir, 'route.ts')
-  return existsSync(file) ? { file, params } : null
+  const file = ['route.ts', 'route.tsx'].map((f) => path.join(dir, f)).find(existsSync)
+  return file ? { file, params } : null
 }
 
 /** Executa a rota localmente e devolve a Response. */
@@ -78,6 +84,11 @@ async function callRoute(url: URL, init: RequestInit = {}): Promise<Response> {
   const req = new NextRequest(url, { ...init, method, headers } as ConstructorParameters<typeof NextRequest>[1])
   return handler(req, { params: resolved.params })
 }
+
+// As rotas sabem por aqui que não têm um servidor do site a responder por elas.
+process.env.TAREFAS_NO_GITHUB = '1'
+// Antes de importar qualquer rota: as chaves são lidas no arranque dos módulos.
+const aSimular = process.argv.includes('--simular') ? ativarSimulacao() : null
 
 // Interceta chamadas ao próprio site e resolve-as localmente.
 const realFetch = globalThis.fetch
@@ -103,7 +114,8 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 }) as typeof fetch
 
 async function main() {
-  const args = process.argv.slice(2)
+  const simulacao = await aSimular
+  const args = process.argv.slice(2).filter((a) => a !== '--simular')
   const outIdx = args.indexOf('--out')
   const outFile = outIdx >= 0 ? args.splice(outIdx, 2)[1] : null
   let method = 'GET'
@@ -130,7 +142,9 @@ async function main() {
     return
   }
   console.log(text.length > 4000 ? `${text.slice(0, 4000)}…` : text)
-  if (res.status >= 400) process.exit(1)
+  if (simulacao) console.log(`[simulacao] ${JSON.stringify(simulacao.resumo())}`)
+  // Sair já: há ligações (e o servidor da simulação) que ficariam abertas.
+  process.exit(res.status >= 400 ? 1 : 0)
 }
 
 main().catch((err) => {

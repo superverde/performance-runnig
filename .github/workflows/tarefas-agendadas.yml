@@ -1,0 +1,131 @@
+name: Tarefas automáticas
+
+# Substitui os crons do vercel.json. O agendador da Cloudflare (pasta agendador/)
+# lança este workflow à hora certa com a rota a correr; scripts/run-route.ts
+# executa a mesma rota app/api/cron/* que a Vercel executava.
+#
+# Trava: só publica a sério quando a variável do repositório AUTOMACAO_ATIVA for
+# «sim» e o ramo for o main. Em qualquer outro caso corre em simulação. Não
+# ativar enquanto os crons da Vercel estiverem ligados: sairia tudo a dobrar.
+on:
+  workflow_dispatch:
+    inputs:
+      rota:
+        description: 'Rota a correr, ex. /api/cron/daily-social?platform=facebook'
+        required: true
+        type: string
+  # Ensaio completo sempre que o ramo da migração muda.
+  push:
+    branches: [claude/project-thread-37ufxc]
+
+permissions:
+  contents: read
+
+jobs:
+  correr:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # A mesma rota nunca corre duas vezes ao mesmo tempo.
+    concurrency:
+      group: tarefa-${{ inputs.rota }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Correr
+        env:
+          ROTA: ${{ inputs.rota }}
+          A_SERIO: ${{ vars.AUTOMACAO_ATIVA == 'sim' && github.ref == 'refs/heads/main' }}
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_ACCOUNT_ID: ${{ secrets.META_IG_ACCOUNT_ID }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          case "$ROTA" in /api/cron/*) ;; *) echo "::error::Só rotas /api/cron/*"; exit 1 ;; esac
+          # Só servem para a rota reconhecer quem a chama, dentro desta execução.
+          CRON_SECRET=$(openssl rand -hex 32); INTERNAL_API_KEY=$(openssl rand -hex 32)
+          export CRON_SECRET INTERNAL_API_KEY
+          SIMULAR=--simular
+          [ "$A_SERIO" = true ] && SIMULAR=
+          echo "${SIMULAR:-A sério}: $ROTA" >> "$GITHUB_STEP_SUMMARY"
+          npx tsx --tsconfig scripts/tsconfig.json scripts/run-route.ts $SIMULAR "$ROTA"
+
+  ensaio:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsx scripts/testar-agendador.ts
+      - run: npx tsx scripts/testar-funcoes.ts
+      # Sem nenhuma chave no ambiente: não há como publicar por engano.
+      - run: npx tsx scripts/ensaiar-tarefas.ts
+
+  chaves:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Verificar as chaves (só leitura)
+        env:
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_ACCOUNT_ID: ${{ secrets.META_IG_ACCOUNT_ID }}
+          THREADS_APP_ID: ${{ secrets.THREADS_APP_ID }}
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx tsx scripts/verificar-chaves.ts
+      - name: Registos atuais do domínio (públicos)
+        run: |
+          for r in "NS performancerunning.pt" "A performancerunning.pt" "CNAME www.performancerunning.pt" "MX performancerunning.pt" "TXT performancerunning.pt" "TXT _dmarc.performancerunning.pt" "TXT resend._domainkey.performancerunning.pt" "MX send.performancerunning.pt" "TXT send.performancerunning.pt"; do
+            echo "[dns] $r: $(dig +short $r | tr '\n' ' ')"
+          done

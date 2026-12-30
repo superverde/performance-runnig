@@ -97,6 +97,9 @@ if (gp.status !== 0) {
 }
 lines.push('/api/grupos-posts /api/grupos-posts.json 200')
 
+const img = spawnSync('npx', ['tsx', '--tsconfig', 'scripts/tsconfig.json', 'scripts/gerar-imagens.ts'], { cwd: ROOT, stdio: 'inherit' })
+if (img.status !== 0) process.exit(1)
+
 const tr = spawnSync('npx', ['tsx', 'scripts/gerar-traducao.ts'], { cwd: ROOT, stdio: 'inherit' })
 if (tr.status !== 0) process.exit(1)
 
@@ -112,6 +115,11 @@ writeFileSync(
   [
     // Cópia de teste: fora do Google (o conteúdo é igual ao do site a sério).
     ...(process.env.COPIA_DE_TESTE === '1' ? ['/*', '  X-Robots-Tag: noindex, nofollow'] : []),
+    // Os endereços *.pages.dev são cópias do site: nunca vão para o Google.
+    'https://:projeto.pages.dev/*',
+    '  X-Robots-Tag: noindex',
+    'https://:versao.:projeto.pages.dev/*',
+    '  X-Robots-Tag: noindex',
     '/_next/static/*',
     '  Cache-Control: public, max-age=31536000, immutable',
     '/pool-images/*',
