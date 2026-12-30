@@ -3,6 +3,8 @@ name: Publicar na Cloudflare
 # Gera o site estático e publica-o na Cloudflare Pages:
 #  - ramo da migração → «performancerunning-teste», a CÓPIA DE TESTE. Não recebe
 #    chaves e as funções correm em modo de teste (functions/_shared.ts);
+#  - ramo da migração, lançado à mão com «provisorio» → «performancerunning», com
+#    os dados reais, para o experimentar antes de mudar o domínio;
 #  - main → «performancerunning», o site a sério. As chaves de que as funções
 #    precisam são copiadas dos segredos do GitHub para a Cloudflare a cada
 #    publicação, para só terem de ser postas num sítio.
@@ -17,20 +19,25 @@ on:
   push:
     branches: [main, claude/project-thread-37ufxc]
   workflow_dispatch:
+    inputs:
+      provisorio:
+        description: 'Publicar este ramo no site a sério, com os dados reais (o domínio não muda)'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 env:
-  PRODUCAO: ${{ github.ref == 'refs/heads/main' && 'sim' || '' }}
-  PROJETO: ${{ github.ref == 'refs/heads/main' && 'performancerunning' || 'performancerunning-teste' }}
+  PRODUCAO: ${{ (github.ref == 'refs/heads/main' || inputs.provisorio) && 'sim' || '' }}
+  PROJETO: ${{ (github.ref == 'refs/heads/main' || inputs.provisorio) && 'performancerunning' || 'performancerunning-teste' }}
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     concurrency:
-      group: cloudflare-${{ github.ref_name }}
+      group: cloudflare-${{ github.ref_name }}${{ inputs.provisorio && '-provisorio' || '' }}
       cancel-in-progress: true
     outputs:
       pronto: ${{ steps.conta.outputs.pronto }}
@@ -76,7 +83,7 @@ jobs:
           # Só o site a sério lê os cliques e as visualizações reais e conta visitas.
           UPSTASH_REDIS_REST_URL: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_URL || '' }}
           UPSTASH_REDIS_REST_TOKEN: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_TOKEN || '' }}
-          NEXT_PUBLIC_GA_ID: ${{ env.PRODUCAO != '' && 'G-XVDZSEVMKV' || '' }}
+          NEXT_PUBLIC_GA_ID: ${{ github.ref == 'refs/heads/main' && 'G-XVDZSEVMKV' || '' }}
         run: |
           npm ci --no-audit --no-fund
           node scripts/build-static.mjs
@@ -121,7 +128,7 @@ jobs:
         run: node scripts/verificar-publicacao.mjs "https://$PROJETO.pages.dev" ${{ env.PRODUCAO == '' && 'teste' || '' }}
 
       - name: Publicar o agendador
-        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != '' && vars.AUTOMACAO_ATIVA == 'sim'
+        if: steps.conta.outputs.pronto == 'sim' && github.ref == 'refs/heads/main' && vars.AUTOMACAO_ATIVA == 'sim'
         env:
           GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
         run: |
@@ -129,18 +136,21 @@ jobs:
           npx wrangler deploy --config agendador/wrangler.toml --env=""
           printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env=""
 
-      - name: Publicar o agendador de ensaio (sem horas marcadas)
+      # Lança as tarefas às horas certas, só em simulação (ver agendador/wrangler.toml).
+      - name: Publicar o agendador de ensaio
         if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO == ''
+        env:
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
         run: |
-          npx wrangler deploy --config agendador/wrangler.toml --env teste \
-            || echo "::warning::O agendador de ensaio não ficou publicado; ver o erro acima."
+          npx wrangler deploy --config agendador/wrangler.toml --env teste
+          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env teste
 
   # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
   # O commit não lança outra publicação: entra na seguinte. Até lá o site pede
   # esses textos à função no momento.
   traduzir:
     needs: deploy
-    if: needs.deploy.outputs.pronto == 'sim'
+    if: needs.deploy.outputs.pronto == 'sim' && !inputs.provisorio
     runs-on: ubuntu-latest
     timeout-minutes: 35
     concurrency:
@@ -155,8 +165,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - if: env.PRODUCAO == ''
-        run: node scripts/amostra-temporaria.mjs https://performancerunning-teste.pages.dev fartlek-estruturado-vs-livre periostite-tibial-canelite-corredores
       - run: node scripts/recolher-traducoes.mjs "https://$PROJETO.pages.dev"
       - name: Gravar os dicionários
         run: |

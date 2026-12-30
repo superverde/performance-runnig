@@ -15,14 +15,18 @@ RAMO = "main"
 [observability]
 enabled = true
 
-# Versão de ensaio: prova que a chave da Cloudflare deixa publicar o agendador.
-# Sem horas marcadas, sem endereço público e sem acesso ao GitHub: não faz nada.
+# Versão de ensaio: às horas certas, lança as tarefas no ramo da migração. Fora
+# do main o workflow corre sempre em simulação, por isso nada é publicado.
 [env.teste]
 name = "performancerunning-agendador-teste"
 
 [env.teste.triggers]
-crons = []
+crons = ["* * * * *"]
 
 [env.teste.vars]
 REPOSITORIO = "superverde/performance-runnig"
-RAMO = "main"
+RAMO = "claude/project-thread-37ufxc"
+SO_ROTAS = "sim"
+
+[env.teste.observability]
+enabled = true

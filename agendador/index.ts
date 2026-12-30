@@ -12,6 +12,8 @@ interface Env {
   GH_ACTIONS_PAT: string
   REPOSITORIO: string
   RAMO: string
+  /** «sim» no agendador de ensaio: lança só rotas (que fora do main correm em simulação), nunca workflows inteiros. */
+  SO_ROTAS?: string
   /** Só nos testes: servidor que faz de GitHub. */
   API?: string
 }
@@ -51,7 +53,8 @@ async function lancar(t: Tarefa, env: Env): Promise<void> {
 
 export default {
   async scheduled(evento, env) {
-    const resultados = await Promise.allSettled(tarefasDoMinuto(new Date(evento.scheduledTime)).map((t) => lancar(t, env)))
+    const tarefas = tarefasDoMinuto(new Date(evento.scheduledTime)).filter((t) => t.rota || env.SO_ROTAS !== 'sim')
+    const resultados = await Promise.allSettled(tarefas.map((t) => lancar(t, env)))
     const falhas = resultados.flatMap((r) => (r.status === 'rejected' ? [String(r.reason)] : []))
     // O erro fica visível em Workers → performancerunning-agendador → Cron events.
     if (falhas.length) throw new Error(`[agendador] falhou: ${falhas.join('; ')}`)
