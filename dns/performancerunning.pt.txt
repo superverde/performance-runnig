@@ -1,0 +1,18 @@
+; Registos do performancerunning.pt lidos na Vercel a 30/12/2026, para importar na Cloudflare.
+; O site fica a apontar para a Vercel: trocar os servidores de nomes com estes
+; registos não muda nada para quem visita. A passagem para a Cloudflare faz-se depois.
+$ORIGIN performancerunning.pt.
+$TTL 300
+performancerunning.pt. 300 IN A 76.76.21.21 ; cf_tags=cf-proxied:false
+www.performancerunning.pt. 300 IN CNAME cname.vercel-dns.com. ; cf_tags=cf-proxied:false
+performancerunning.pt. 3600 IN MX 10 mx1.improvmx.com.
+performancerunning.pt. 3600 IN MX 20 mx2.improvmx.com.
+performancerunning.pt. 3600 IN TXT "v=spf1 include:spf.improvmx.com ~all"
+performancerunning.pt. 3600 IN TXT "google-site-verification=MVoRpGQYV_atkt-Qov_tf6NVxN4TRmRmK"
+performancerunning.pt. 3600 IN TXT "pinterest-site-verification=de6c425b62ea52e431396177e786e117"
+performancerunning.pt. 3600 IN CAA 0 issue "letsencrypt.org"
+performancerunning.pt. 3600 IN CAA 0 issue "pki.goog"
+performancerunning.pt. 3600 IN CAA 0 issue "sectigo.com"
+send.performancerunning.pt. 3600 IN MX 10 feedback-smtp.eu-west-1.amazonses.com.
+send.performancerunning.pt. 3600 IN TXT "v=spf1 include:amazonses.com ~all"
+resend._domainkey.performancerunning.pt. 3600 IN TXT "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCxALvuRMaD0hxjGg110aYmspRCUSyJISoVLluwhIcUL3MHFsoixdcaBLXgysIpkJcaSk5vzCnY8ZgQnI4AQwZCGnE+ft0JL1HOxAfpkl6J7gN7avhzFvnFyt/1q9oNKJI8iws/LyJ1Cg9euEJTQ2MDUJtppii6XbKq3ME4IcVkZwIDAQAB"

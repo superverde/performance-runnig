@@ -127,3 +127,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: scripts/ler-dns.sh ns1.vercel-dns.com
+      # Os endereços da Vercel escritos no ficheiro têm de servir este domínio.
+      - run: |
+          D=performancerunning.pt
+          sudo apt-get install -y -q bind9-utils > /dev/null 2>&1 || true
+          named-checkzone -i none -k ignore $D <( (echo '$TTL 300'; echo "$D. IN SOA a.b. c.d. 1 1 1 1 1"; echo "$D. IN NS a.b."; cat dns/$D.txt) ) || true
+          curl -sS -o /dev/null -w "$D em 76.76.21.21: %{http_code} %{redirect_url} certificado %{ssl_verify_result}\n" --resolve $D:443:76.76.21.21 https://$D/ || true
+          IP=$(dig +short A cname.vercel-dns.com | tail -1)
+          curl -sS -o /dev/null -w "www em cname.vercel-dns.com ($IP): %{http_code} certificado %{ssl_verify_result}\n" --resolve www.$D:443:$IP https://www.$D/ || true
