@@ -65,6 +65,14 @@ const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => 
       const graph = 'https://graph.facebook.com/v19.0'
       const app = await pedir(`${graph}/${env.META_APP_ID}?${new URLSearchParams({ fields: 'id', access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)
       const chave = await pedir(`${graph}/${env.META_PAGE_ID}?${new URLSearchParams({ fields: 'id', access_token: env.META_PAGE_ACCESS_TOKEN! })}`)
+      // A que app pertence a chave da página, e que forma tem o segredo (nunca o valor).
+      if (!app.ok) {
+        const dona = await pedir(`${graph}/app?${new URLSearchParams({ fields: 'id,name', access_token: env.META_PAGE_ACCESS_TOKEN! })}`)
+        const seg = env.META_APP_SECRET!
+        const forma = /^[0-9a-f]{32}$/.test(seg) ? 'tem a forma certa' : `não tem 32 letras e números (tem ${seg.length}${seg !== seg.trim() ? ', com espaços à volta' : ''})`
+        const troca = seg.trim() === env.THREADS_APP_SECRET?.trim() ? '; é igual ao THREADS_APP_SECRET' : ''
+        console.log(`Meta: a chave da página é da app ${dona.d.id ?? '?'} (${dona.d.name ?? dona.d.error?.message}); o segredo ${forma}${troca}`)
+      }
       const mas = [!app.ok && `META_APP_SECRET: ${app.d.error?.message ?? app.status}`, !chave.ok && `META_PAGE_ACCESS_TOKEN: ${chave.d.error?.message ?? chave.status}`].filter(Boolean)
       if (mas.length) return ['❌', [...mas, app.ok && 'META_APP_SECRET está bom', chave.ok && 'META_PAGE_ACCESS_TOKEN está boa'].filter(Boolean).join('; ')]
       const { d } = await pedir(`${graph}/debug_token?${new URLSearchParams({ input_token: env.META_PAGE_ACCESS_TOKEN!, access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)
@@ -82,11 +90,11 @@ const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => 
     ver: async () => {
       const g = lerJson(await redis('GET', 'threads:token'))
       if (!g?.accessToken) return ['⚠️', 'sem autorização guardada: abrir /api/threads-auth']
-      const r = await pedir(`https://graph.threads.net/v1.0/me?${new URLSearchParams({ fields: 'id', access_token: g.accessToken })}`)
+      const r = await pedir(`https://graph.threads.net/v1.0/me?${new URLSearchParams({ fields: 'id,username', access_token: g.accessToken })}`)
       if (!r.ok) return ['⚠️', 'autorização expirada: abrir /api/threads-auth']
       const dias = `válida mais ${Math.floor((g.expiresAt - Date.now()) / 86_400_000)} dias`
       if (!env.THREADS_USER_ID) return ['⚠️', `${dias}; falta pôr no workflow THREADS_USER_ID ${r.d.id}`]
-      return String(r.d.id) === env.THREADS_USER_ID ? ['✅', dias] : ['❌', 'THREADS_USER_ID é de outra conta']
+      return String(r.d.id) === env.THREADS_USER_ID ? ['✅', dias] : ['❌', `THREADS_USER_ID devia ser ${r.d.id} (@${r.d.username}, ${dias})`]
     },
   },
   { nome: 'Threads (renovar à mão)', chaves: ['THREADS_APP_SECRET'], depois: true, ver: async () => ['✅', 'definida'] },
