@@ -73,3 +73,15 @@ As fotos novas de 2026-12-28 estão codificadas em `public/pool-images-src/<id>.
 
 Notas: marcas de água das fotos do Pedro foram mantidas (sem recortes que as apaguem). Fotos Pexels são de terceiros — não são o Pedro. Licença Pexels: uso livre, atribuição não obrigatória mas registada acima.
 Duplicados omitidos: 3 ficheiros WhatsApp repetidos do lote anterior/entre si.
+
+## Maratona da Europa 2026 (Global Sport)
+
+Fotografias enviadas por Luís Fonseca (Global Sport) a 30 de dezembro de 2026, autorizadas para publicação com o crédito «GSX Portugal / Global Sport». Usadas no artigo de preparação para a Maratona da Europa 2027 (capa e texto).
+
+| id | uso | origem | crédito |
+|---|---|---|---|
+| maratona-europa-2026-partida-10km | artigo Maratona da Europa | Global Sport (enviada pela organização) | GSX Portugal / Global Sport |
+| maratona-europa-2026-10km-atletas | artigo Maratona da Europa | Global Sport (enviada pela organização) | GSX Portugal / Global Sport |
+| maratona-europa-2026-abraco-na-meta | artigo Maratona da Europa | Global Sport (enviada pela organização) | GSX Portugal / Global Sport |
+| maratona-europa-2026-chegada-maratona | artigo Maratona da Europa | Global Sport (enviada pela organização) | GSX Portugal / Global Sport |
+| maratona-europa-2026-emocao-na-meta | artigo Maratona da Europa | Global Sport (enviada pela organização) | GSX Portugal / Global Sport |
