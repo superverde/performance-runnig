@@ -71,8 +71,8 @@ O treino de endurance transforma o coração em três frentes: mais sangue em ci
 ## Referências Científicas
 
 1. Bassett, D. R., & Howley, E. T. (2000). Limiting factors for maximum oxygen uptake and determinants of endurance performance. *Medicine & Science in Sports & Exercise*, 32(1), 70–84. https://doi.org/10.1097/00005768-200001000-00012
-2. Lundby, C., Montero, D., & Joyner, M. (2017). Biology of VO2max: looking under the physiology lamp. *Acta Physiologica*, 220(2), 218–228.
-3. Montero, D., Cathomen, A., Jacobs, R. A., Flück, D., de Leur, J., Keiser, S., et al. (2015). Haematological rather than skeletal muscle adaptations contribute to the increase in peak oxygen uptake induced by moderate endurance training. *The Journal of Physiology*, 593(20), 4677–4688.
-4. Arbab-Zadeh, A., Perhonen, M., Howden, E., Peshock, R. M., Zhang, R., Adams-Huet, B., Haykowsky, M. J., & Levine, B. D. (2014). Cardiac remodeling in response to 1 year of intensive endurance training. *Circulation*, 130(24), 2152–2161.
-5. Prior, D. L., & La Gerche, A. (2012). The athlete's heart. *Heart*, 98(12), 947–955.
-6. D'Souza, A., Bucchi, A., Johnsen, A. B., Logantha, S. J. R. J., Monfredi, O., Yanni, J., et al. (2014). Exercise training reduces resting heart rate via downregulation of the funny channel HCN4. *Nature Communications*, 5, 3775.
+2. Lundby, C., Montero, D., & Joyner, M. (2017). Biology of VO2max: looking under the physiology lamp. *Acta Physiologica*, 220(2), 218–228. https://doi.org/10.1111/apha.12827
+3. Montero, D., Cathomen, A., Jacobs, R. A., Flück, D., de Leur, J., Keiser, S., et al. (2015). Haematological rather than skeletal muscle adaptations contribute to the increase in peak oxygen uptake induced by moderate endurance training. *The Journal of Physiology*, 593(20), 4677–4688. https://doi.org/10.1113/JP270250
+4. Arbab-Zadeh, A., Perhonen, M., Howden, E., Peshock, R. M., Zhang, R., Adams-Huet, B., Haykowsky, M. J., & Levine, B. D. (2014). Cardiac remodeling in response to 1 year of intensive endurance training. *Circulation*, 130(24), 2152–2161. https://doi.org/10.1161/CIRCULATIONAHA.114.010775
+5. Prior, D. L., & La Gerche, A. (2012). The athlete's heart. *Heart*, 98(12), 947–955. https://doi.org/10.1136/heartjnl-2011-301329
+6. D'Souza, A., Bucchi, A., Johnsen, A. B., Logantha, S. J. R. J., Monfredi, O., Yanni, J., et al. (2014). Exercise training reduces resting heart rate via downregulation of the funny channel HCN4. *Nature Communications*, 5, 3775. https://doi.org/10.1038/ncomms4775

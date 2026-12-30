@@ -21,7 +21,7 @@ Garmin Forerunner: qual escolher? Em 2026, a gama de corrida da Garmin ficou mai
 
 ### 1. Precisão do GPS
 
-Todos os Forerunner atuais têm GPS integrado e ligação a vários sistemas de satélites. A diferença está no **GPS multibanda** (dupla frequência), presente no 570 e no 970: tende a dar traçados mais limpos em zonas difíceis — entre prédios altos, em vales encaixados ou debaixo de árvores densas. Os modelos 70 e 170 usam GPS de frequência única, que chega perfeitamente para estrada aberta e pista, mas pode ser menos preciso nesses cenários.
+Todos os Forerunner atuais têm GPS integrado e ligação a vários sistemas de satélites. A diferença está no **GPS multibanda** (dupla frequência), presente no 570 e no 970: tende a dar traçados mais limpos em zonas difíceis — entre prédios altos, em vales encaixados ou debaixo de árvores densas. Os modelos 70 e 170 usam GPS de frequência única, que chega perfeitamente para estrada aberta e pista, mas pode ser menos preciso nesses cenários. Num estudo com oito relógios de várias marcas, o erro médio na distância ficou entre 3,2% e 6,1%, e foi maior em cidade e em floresta do que em pista (Gilgen-Ammann et al., 2020). O estudo é anterior aos modelos deste guia.
 
 ### 2. Autonomia
 
@@ -91,3 +91,7 @@ Se estás indeciso entre marcas, compara também no nosso guia [Garmin vs Coros 
 - 4gnews — preços em Portugal e autonomia dos Forerunner 570 e 970: https://4gnews.pt/ja-estao-ca-novos-smartwatches-garmin-para-corrida-com-funcoes-pro-e-precos-desde-549/
 - the5krunner — fichas técnicas do Forerunner 170, 570 e 970: https://the5krunner.com/specs/garmin/forerunner-170/ · https://the5krunner.com/specs/garmin/forerunner-570/ · https://the5krunner.com/specs/garmin/forerunner-970/
 - DC Rainmaker — análise do Forerunner 570 (sucessor do 265): https://dcrainmaker.com/2025/05/garmin-forerunner-everything.html
+
+## Referências Científicas
+
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118

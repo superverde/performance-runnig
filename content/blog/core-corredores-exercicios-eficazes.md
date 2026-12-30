@@ -120,7 +120,7 @@ O treino de core útil para corredores é curto, específico e progressivo: exer
 ## Referências Científicas
 
 1. Hibbs, A. E., Thompson, K. G., French, D., Wrigley, A., & Spears, I. (2008). Optimizing performance by improving core stability and core strength. *Sports Medicine*, 38(12), 995–1008. https://doi.org/10.2165/00007256-200838120-00004
-2. Sato, K., & Mokha, M. (2009). Does core strength training influence running kinetics, lower-extremity stability, and 5000-m performance in runners? *Journal of Strength and Conditioning Research*, 23(1), 133–140.
+2. Sato, K., & Mokha, M. (2009). Does core strength training influence running kinetics, lower-extremity stability, and 5000-m performance in runners? *Journal of Strength and Conditioning Research*, 23(1), 133–140. https://doi.org/10.1519/JSC.0b013e31818eb0c5
 3. Huxel Bliven, K. C., & Anderson, B. E. (2013). Core stability training for injury prevention. *Sports Health*, 5(6), 514–522. https://doi.org/10.1177/1941738113481200
 4. Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 5. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7

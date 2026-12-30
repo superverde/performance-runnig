@@ -78,4 +78,4 @@ Hew-Butler, T., et al. (2015). Statement of the third international exercise-ass
 
 Noakes, T. D. (2007). Drinking guidelines for exercise: What evidence is there that athletes should drink "as much as tolerable", "to replace the weight lost during exercise" or "ad libitum"? *Journal of Sports Sciences*, *25*(7), 781–796. https://doi.org/10.1080/02640410600875036
 
-Baker, L. B. (2017). Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. *Sports Medicine*, *47*(Suppl 1), 111–128.
+Baker, L. B. (2017). Sweating rate and sweat sodium concentration in athletes: a review of methodology and intra/interindividual variability. *Sports Medicine*, *47*(Suppl 1), 111–128. https://doi.org/10.1007/s40279-017-0691-5

@@ -99,7 +99,7 @@ A fratura de stress é uma lesão de sobrecarga com sinais de aviso claros. Nos 
 ## Referências Científicas
 
 1. Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749–765. https://doi.org/10.2519/jospt.2014.5334
-2. Hoenig, T., Ackerman, K. E., Beck, B. R., et al. (2022). Bone stress injuries. *Nature Reviews Disease Primers*, 8, 26.
-3. Hoenig, T., et al. (2023). Return to sport following low-risk and high-risk bone stress injuries: a systematic review and meta-analysis. *British Journal of Sports Medicine*, 57(7), 427.
-4. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097.
-5. Ridge, S. T., Johnson, A. W., Mitchell, U. H., Hunter, I., Robinson, E., Rich, B. S., & Brown, S. D. (2013). Foot bone marrow edema after a 10-wk transition to minimalist running shoes. *Medicine & Science in Sports & Exercise*, 45(7), 1363–1368.
+2. Hoenig, T., Ackerman, K. E., Beck, B. R., et al. (2022). Bone stress injuries. *Nature Reviews Disease Primers*, 8, 26. https://doi.org/10.1038/s41572-022-00352-y
+3. Hoenig, T., et al. (2023). Return to sport following low-risk and high-risk bone stress injuries: a systematic review and meta-analysis. *British Journal of Sports Medicine*, 57(7), 427. https://doi.org/10.1136/bjsports-2022-106328
+4. Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
+5. Ridge, S. T., Johnson, A. W., Mitchell, U. H., Hunter, I., Robinson, E., Rich, B. S., & Brown, S. D. (2013). Foot bone marrow edema after a 10-wk transition to minimalist running shoes. *Medicine & Science in Sports & Exercise*, 45(7), 1363–1368. https://doi.org/10.1249/MSS.0b013e3182874769

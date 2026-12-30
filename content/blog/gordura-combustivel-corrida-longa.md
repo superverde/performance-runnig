@@ -84,10 +84,10 @@ A fat adaptation aumenta a capacidade de usar gordura, mas a evidência atual mo
 
 ## Referências Científicas
 
-1. Burke, L. M. (2015). Re-examining high-fat diets for sports performance: did we call the 'nail in the coffin' too soon? *Sports Medicine*, 45(Suppl 1), S33–S49.
-2. Burke, L. M., Ross, M. L., Garvican-Lewis, L. A., et al. (2017). Low carbohydrate, high fat diet impairs exercise economy and negates the performance benefit from intensified training in elite race walkers. *The Journal of Physiology*, 595(9), 2785–2807.
+1. Burke, L. M. (2015). Re-examining high-fat diets for sports performance: did we call the 'nail in the coffin' too soon? *Sports Medicine*, 45(Suppl 1), S33–S49. https://doi.org/10.1007/s40279-015-0393-9
+2. Burke, L. M., Ross, M. L., Garvican-Lewis, L. A., et al. (2017). Low carbohydrate, high fat diet impairs exercise economy and negates the performance benefit from intensified training in elite race walkers. *The Journal of Physiology*, 595(9), 2785–2807. https://doi.org/10.1113/JP273230
 3. Burke, L. M., Sharma, A. P., Heikura, I. A., et al. (2020). Crisis of confidence averted: Impairment of exercise economy and performance in elite race walkers by ketogenic low carbohydrate, high fat (LCHF) diet is reproducible. *PLoS ONE*, 15(6), e0234027. https://doi.org/10.1371/journal.pone.0234027
-4. Havemann, L., West, S. J., Goedecke, J. H., et al. (2006). Fat adaptation followed by carbohydrate loading compromises high-intensity sprint performance. *Journal of Applied Physiology*, 100(1), 194–202.
-5. Impey, S. G., Hearris, M. A., Hammond, K. M., et al. (2018). Fuel for the work required: a theoretical framework for carbohydrate periodization and the glycogen threshold hypothesis. *Sports Medicine*, 48(5), 1031–1048.
+4. Havemann, L., West, S. J., Goedecke, J. H., et al. (2006). Fat adaptation followed by carbohydrate loading compromises high-intensity sprint performance. *Journal of Applied Physiology*, 100(1), 194–202. https://doi.org/10.1152/japplphysiol.00813.2005
+5. Impey, S. G., Hearris, M. A., Hammond, K. M., et al. (2018). Fuel for the work required: a theoretical framework for carbohydrate periodization and the glycogen threshold hypothesis. *Sports Medicine*, 48(5), 1031–1048. https://doi.org/10.1007/s40279-018-0867-7
 6. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 7. Volek, J. S., Freidenreich, D. J., Saenz, C., et al. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65(3), 100–110. https://doi.org/10.1016/j.metabol.2015.10.028

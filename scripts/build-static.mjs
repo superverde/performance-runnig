@@ -82,6 +82,8 @@ for (const [antigo, atual] of Object.entries(fundidos)) {
   lines.push(`/blog/${antigo} ${atual.startsWith('/') ? atual : `/blog/${atual}`} 301`)
 }
 
+for (const [antiga, atual] of Object.entries(lerJson('lib/paginas-retiradas.json'))) lines.push(`${antiga} ${atual} 301`)
+
 // /api/grupos-posts depende só do conteúdo (artigos de hoje, campanha): em vez
 // de uma função em runtime, gera-se o JSON no build e serve-se como ficheiro.
 const gp = spawnSync('npx', ['tsx', 'scripts/run-route.ts', '/api/grupos-posts', '--out', 'out/api/grupos-posts.json'], {

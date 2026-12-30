@@ -2,6 +2,8 @@
 // ficou. A mesma lista impede o gerador e a fila de voltarem a publicar o tema.
 // O destino é o slug de um artigo ou, se começar por «/», o caminho de uma página.
 const artigosFundidos = require('./lib/artigos-fundidos.json')
+// Páginas retiradas do site: endereço antigo → página que as substitui.
+const paginasRetiradas = require('./lib/paginas-retiradas.json')
 
 // STATIC_EXPORT=1 gera o site como ficheiros estáticos (pasta `out/`) para a
 // Cloudflare Pages. Sem a variável (Vercel) nada muda. No export os
@@ -14,11 +16,13 @@ const nextConfig = {
     ? { output: 'export' }
     : {
       async redirects() {
-        return Object.entries(artigosFundidos).map(([antigo, atual]) => ({
+        const artigos = Object.entries(artigosFundidos).map(([antigo, atual]) => ({
           source: `/blog/${antigo}`,
           destination: atual.startsWith('/') ? atual : `/blog/${atual}`,
           statusCode: 301,
         }))
+        const paginas = Object.entries(paginasRetiradas).map(([source, destination]) => ({ source, destination, statusCode: 301 }))
+        return [...artigos, ...paginas]
       },
       }),
   images: {

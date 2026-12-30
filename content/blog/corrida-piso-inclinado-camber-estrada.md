@@ -89,6 +89,6 @@ O camber altera a mecânica de cada perna de forma diferente: mais tempo de cont
 
 ## Referências Científicas
 
-1. Willwacher, S., Fischer, K. M., Benker, R., Dill, S., & Brüggemann, G.-P. (2013). Kinetics of cross-slope running. *Journal of Biomechanics*, 46(16), 2769–2777.
+1. Willwacher, S., Fischer, K. M., Benker, R., Dill, S., & Brüggemann, G.-P. (2013). Kinetics of cross-slope running. *Journal of Biomechanics*, 46(16), 2769–2777. https://doi.org/10.1016/j.jbiomech.2013.09.006
 2. Elmer, D. J., & Asbill, H. W. (2024). Effect of cross-slope angle on running economy and gait characteristics at moderate running velocity. *European Journal of Applied Physiology*, 124(4), 1259–1266. https://doi.org/10.1007/s00421-023-05358-2
 3. Aderem, J., & Louw, Q. A. (2015). Biomechanical risk factors associated with iliotibial band syndrome in runners: a systematic review. *BMC Musculoskeletal Disorders*, 16, 356. https://doi.org/10.1186/s12891-015-0808-7

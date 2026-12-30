@@ -96,6 +96,6 @@ O flow é o resultado de condições bem alinhadas: desafio à medida das tuas c
 
 1. Csikszentmihalyi, M. (1975). *Beyond Boredom and Anxiety*. Jossey-Bass.
 2. Jackson, S. A., & Csikszentmihalyi, M. (1999). *Flow in Sports: The Keys to Optimal Experiences and Performances*. Human Kinetics.
-3. Jackson, S. A. (1995). Factors influencing the occurrence of flow state in elite athletes. *Journal of Applied Sport Psychology*, 7, 138–166.
+3. Jackson, S. A. (1995). Factors influencing the occurrence of flow state in elite athletes. *Journal of Applied Sport Psychology*, 7, 138–166. https://doi.org/10.1080/10413209508406962
 4. Swann, C., Keegan, R. J., Piggott, D., & Crust, L. (2012). A systematic review of the experience, occurrence, and controllability of flow states in elite sport. *Psychology of Sport and Exercise*, 13(6), 807–819. https://doi.org/10.1016/j.psychsport.2012.05.006
 5. Brick, N., MacIntyre, T., & Campbell, M. (2014). Attentional focus in endurance activity: New paradigms and future directions. *International Review of Sport and Exercise Psychology*, 7(1), 106–134. https://doi.org/10.1080/1750984X.2014.885554

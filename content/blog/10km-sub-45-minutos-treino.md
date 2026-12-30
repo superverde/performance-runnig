@@ -106,10 +106,12 @@ Agachamento (ou *leg press*), peso morto romeno, *step-ups*, elevação de calca
 
 Um 10 km certificado e plano é o melhor teste para este objetivo — percursos com muitas curvas, subidas ou distâncias mal medidas tornam o resultado pouco fiável. Para encontrar provas de 10 km e fazer a inscrição, o [RaceFinder](https://racefinder.pt) permite pesquisar por distância e data em todo o país. Consulta também o nosso [calendário de provas](/calendario).
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
 2. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33. https://doi.org/10.3389/fphys.2014.00033
-3. Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance: can valid recommendations be given to runners and coaches based on current scientific knowledge? *Sports Medicine*, 37(10), 857–880.
+3. Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance: can valid recommendations be given to runners and coaches based on current scientific knowledge? *Sports Medicine*, 37(10), 857–880. https://doi.org/10.2165/00007256-200737100-00003
 4. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 5. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0

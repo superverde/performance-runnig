@@ -101,4 +101,4 @@ Se os dedos ficam brancos ou azulados e dormentes com frio moderado, fala com o 
 
 Castellani, J. W., Eglin, C. M., Ikäheimo, T. M., Montgomery, H., Paal, P., & Tipton, M. J. (2021). ACSM expert consensus statement: injury prevention and exercise performance during cold-weather exercise. *Current Sports Medicine Reports*, 20(11), 594–607. https://doi.org/10.1249/JSR.0000000000000907
 
-Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*.
+Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*. https://doi.org/10.1249/01.mss.0000241641.75101.64

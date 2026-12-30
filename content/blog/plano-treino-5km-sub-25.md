@@ -109,6 +109,8 @@ Se o percurso tiver subidas, gere o esforço e não o ritmo: perder alguns segun
 - **Aumentar o volume para compensar uma semana falhada.** Retoma onde estavas.
 - **Ignorar o sono e a alimentação:** a adaptação acontece na recuperação, não durante o treino.
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276

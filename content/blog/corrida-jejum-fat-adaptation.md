@@ -103,8 +103,8 @@ Mountjoy, M., Ackerman, K. E., Bailey, D. M., et al. (2023). 2023 International 
 
 Schoenfeld, B. J., Aragon, A. A., Wilborn, C. D., Krieger, J. W., & Sonmez, G. T. (2014). Body composition changes associated with fasted versus non-fasted aerobic exercise. *Journal of the International Society of Sports Nutrition*, 11, 54. https://doi.org/10.1186/s12970-014-0054-7
 
-Van Proeyen, K., Szlufcik, K., Nielens, H., Ramaekers, M., & Hespel, P. (2011). Beneficial metabolic adaptations due to endurance exercise training in the fasted state. *Journal of Applied Physiology*, 110(1), 236–245.
+Van Proeyen, K., Szlufcik, K., Nielens, H., Ramaekers, M., & Hespel, P. (2011). Beneficial metabolic adaptations due to endurance exercise training in the fasted state. *Journal of Applied Physiology*, 110(1), 236–245. https://doi.org/10.1152/japplphysiol.00907.2010
 
 Vieira, A. F., Costa, R. R., Macedo, R. C. O., Coconcelli, L., & Kruel, L. F. M. (2016). Effects of aerobic exercise performed in fasted v. fed state on fat and carbohydrate metabolism in adults: a systematic review and meta-analysis. *British Journal of Nutrition*, 116(7), 1153–1164. https://doi.org/10.1017/S0007114516003160
 
-Volek, J. S., Freidenreich, D. J., Saenz, C., Kunces, L. J., Creighton, B. C., Bartley, J. M., et al. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65(3), 100–110.
+Volek, J. S., Freidenreich, D. J., Saenz, C., Kunces, L. J., Creighton, B. C., Bartley, J. M., et al. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65(3), 100–110. https://doi.org/10.1016/j.metabol.2015.10.028

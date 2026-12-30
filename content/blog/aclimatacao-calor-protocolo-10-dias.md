@@ -81,7 +81,7 @@ Dez dias de corrida fácil a moderada no calor, com sessões de 60 a 90 minutos,
 
 1. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O., González-Alonso, J., et al. (2015). Consensus recommendations on training and competing in the heat. *British Journal of Sports Medicine*, 49(18), 1164–1173. https://doi.org/10.1136/bjsports-2015-094915
 2. Périard, J. D., Racinais, S., & Sawka, M. N. (2015). Adaptations and mechanisms of human heat acclimation: applications for competitive athletes and sports. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl 1), 20–38. https://doi.org/10.1111/sms.12408
-3. Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147.
-4. Nybo, L., & Lundby, C. (2016). CrossTalk opposing view: Heat acclimatization does not improve exercise performance in a cool condition. *The Journal of Physiology*, 594(2), 245–247.
-5. Daanen, H. A. M., Racinais, S., & Périard, J. D. (2018). Heat acclimation decay and re-induction: a systematic review and meta-analysis. *Sports Medicine*, 48(2), 409–430.
-6. Zurawlew, M. J., Walsh, N. P., Fortes, M. B., & Potter, C. (2016). Post-exercise hot water immersion induces heat acclimation and improves endurance exercise performance in the heat. *Scandinavian Journal of Medicine & Science in Sports*, 26(7), 745–754.
+3. Lorenzo, S., Halliwill, J. R., Sawka, M. N., & Minson, C. T. (2010). Heat acclimation improves exercise performance. *Journal of Applied Physiology*, 109(4), 1140–1147. https://doi.org/10.1152/japplphysiol.00495.2010
+4. Nybo, L., & Lundby, C. (2016). CrossTalk opposing view: Heat acclimatization does not improve exercise performance in a cool condition. *The Journal of Physiology*, 594(2), 245–247. https://doi.org/10.1113/JP270880
+5. Daanen, H. A. M., Racinais, S., & Périard, J. D. (2018). Heat acclimation decay and re-induction: a systematic review and meta-analysis. *Sports Medicine*, 48(2), 409–430. https://doi.org/10.1007/s40279-017-0808-x
+6. Zurawlew, M. J., Walsh, N. P., Fortes, M. B., & Potter, C. (2016). Post-exercise hot water immersion induces heat acclimation and improves endurance exercise performance in the heat. *Scandinavian Journal of Medicine & Science in Sports*, 26(7), 745–754. https://doi.org/10.1111/sms.12638

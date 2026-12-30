@@ -120,7 +120,7 @@ As séries piramidais não são mágicas, mas são uma forma inteligente de junt
 
 ## Referências Científicas
 
-1. Billat, L. V. (2001). Interval training for performance: a scientific and empirical practice. Special recommendations for middle- and long-distance running. Part I: aerobic interval training. *Sports Medicine*, 31(1), 13–31.
+1. Billat, L. V. (2001). Interval training for performance: a scientific and empirical practice. Special recommendations for middle- and long-distance running. Part I: aerobic interval training. *Sports Medicine*, 31(1), 13–31. https://doi.org/10.2165/00007256-200131010-00002
 2. Buchheit, M., & Laursen, P. B. (2013). High-intensity interval training, solutions to the programming puzzle: Part I: cardiopulmonary emphasis. *Sports Medicine*, 43(5), 313–338. https://doi.org/10.1007/s40279-013-0029-x
 3. Seiler, S., & Hetlelid, K. J. (2005). The impact of rest duration on work intensity and RPE during interval training. *Medicine & Science in Sports & Exercise*, 37(9), 1601–1607. https://doi.org/10.1249/01.mss.0000177560.18014.d8
 4. Filipas, L., Bonato, M., Gallo, G., & Codella, R. (2022). Effects of 16 weeks of pyramidal and polarized training intensity distributions in well-trained endurance runners. *Scandinavian Journal of Medicine & Science in Sports*, 32(3), 498–511. https://doi.org/10.1111/sms.14101

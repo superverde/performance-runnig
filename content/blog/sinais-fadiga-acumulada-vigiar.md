@@ -97,6 +97,6 @@ A fadiga acumulada raramente vem só do treino. Revê:
 ## Referências Científicas
 
 1. Halson, S. L. (2014). Monitoring training load to understand fatigue in athletes. *Sports Medicine*, 44(Suppl. 2), S139–S147. https://doi.org/10.1007/s40279-014-0253-z
-2. Le Meur, Y., Pichon, A., Schaal, K., Schmitt, L., Louis, J., Gueneron, J., Vidal, P. P., & Hausswirth, C. (2013). Evidence of parasympathetic hyperactivity in functionally overreached athletes. *Medicine & Science in Sports & Exercise*, 45(11), 2061–2071.
+2. Le Meur, Y., Pichon, A., Schaal, K., Schmitt, L., Louis, J., Gueneron, J., Vidal, P. P., & Hausswirth, C. (2013). Evidence of parasympathetic hyperactivity in functionally overreached athletes. *Medicine & Science in Sports & Exercise*, 45(11), 2061–2071. https://doi.org/10.1249/MSS.0b013e3182980125
 3. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis, and treatment of the overtraining syndrome: Joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *Medicine & Science in Sports & Exercise*, 45(1), 186–205. https://doi.org/10.1249/MSS.0b013e318279a10a
 4. Saw, A. E., Main, L. C., & Gastin, P. B. (2016). Monitoring the athlete training response: Subjective self-reported measures trump commonly used objective measures: A systematic review. *British Journal of Sports Medicine*, 50(5), 281–291. https://doi.org/10.1136/bjsports-2015-094758

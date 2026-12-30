@@ -78,7 +78,7 @@ O ACWR resume uma verdade útil — **o corpo tolera bem a carga para a qual foi
 
 ## Referências Científicas
 
-Gabbett, T. J. (2016). The training–injury prevention paradox: should athletes be training smarter and harder? *British Journal of Sports Medicine*, 50(5), 273–280.
+Gabbett, T. J. (2016). The training–injury prevention paradox: should athletes be training smarter and harder? *British Journal of Sports Medicine*, 50(5), 273–280. https://doi.org/10.1136/bjsports-2015-095788
 
 Hulin, B. T., Gabbett, T. J., Blanch, P., Chapman, P., Bailey, D., & Orchard, J. W. (2014). Spikes in acute workload are associated with increased injury risk in elite cricket fast bowlers. *British Journal of Sports Medicine*, 48(8), 708–712. https://doi.org/10.1136/bjsports-2013-092524
 

@@ -90,6 +90,6 @@ Força máxima e resistência muscular não são opções equivalentes para um c
 ## Referências Científicas
 
 1. Støren, Ø., Helgerud, J., Støa, E. M., & Hoff, J. (2008). Maximal strength training improves running economy in distance runners. *Medicine & Science in Sports & Exercise*, 40(6), 1087–1092. https://doi.org/10.1249/MSS.0b013e318168da2f
-2. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149.
+2. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 3. Rønnestad, B. R., & Mujika, I. (2014). Optimizing strength training for running and cycling endurance performance: a review. *Scandinavian Journal of Medicine & Science in Sports*, 24(4), 603–612. https://doi.org/10.1111/sms.12104
 4. Zanini, M., Folland, J. P., Wu, H., & Blagrove, R. C. (2025). Strength training improves running economy durability and fatigued high-intensity performance in well-trained male runners: a randomized control trial. *Medicine & Science in Sports & Exercise*, 57(7), 1546–1558. https://doi.org/10.1249/MSS.0000000000003685

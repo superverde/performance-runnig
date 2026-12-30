@@ -96,8 +96,8 @@ Nenhum tempo numa prova vale a tua saúde.
 
 ## Referências Científicas
 
-1. Garthe, I., Raastad, T., Refsnes, P. E., Koivisto, A., & Sundgot-Borgen, J. (2011). Effect of two different weight-loss rates on body composition and strength and power-related performance in elite athletes. *International Journal of Sport Nutrition and Exercise Metabolism*, 21(2), 97–104.
+1. Garthe, I., Raastad, T., Refsnes, P. E., Koivisto, A., & Sundgot-Borgen, J. (2011). Effect of two different weight-loss rates on body composition and strength and power-related performance in elite athletes. *International Journal of Sport Nutrition and Exercise Metabolism*, 21(2), 97–104. https://doi.org/10.1123/ijsnem.21.2.97
 2. Helms, E. R., Zinn, C., Rowlands, D. S., & Brown, S. R. (2014). A systematic review of dietary protein during caloric restriction in resistance trained lean athletes: A case for higher intakes. *International Journal of Sport Nutrition and Exercise Metabolism*, 24(2), 127–138. https://doi.org/10.1123/ijsnem.2013-0054
 3. Mettler, S., Mitchell, N., & Tipton, K. D. (2010). Increased protein intake reduces lean body mass loss during weight loss in athletes. *Medicine & Science in Sports & Exercise*, 42(2), 326–337. https://doi.org/10.1249/MSS.0b013e3181b2ef8e
 4. Mountjoy, M., Ackerman, K. E., Bailey, D. M., Burke, L. M., Constantini, N., et al. (2023). 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). *British Journal of Sports Medicine*, 57(17), 1073–1097. https://doi.org/10.1136/bjsports-2023-106994
-5. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: Nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568.
+5. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine joint position statement: Nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852

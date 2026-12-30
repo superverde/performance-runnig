@@ -84,6 +84,6 @@ Seja qual for o flask, o mais importante é o plano: testa em treino quanto bebe
 
 ## Referências Científicas
 
-1. Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand. Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390.
+1. Sawka, M. N., Burke, L. M., Eichner, E. R., Maughan, R. J., Montain, S. J., & Stachenfeld, N. S. (2007). American College of Sports Medicine position stand. Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
 2. Racinais, S., Alonso, J. M., Coutts, A. J., Flouris, A. D., Girard, O., González-Alonso, J., et al. (2015). Consensus recommendations on training and competing in the heat. *Sports Medicine*, 45(7), 925–938. https://doi.org/10.1007/s40279-015-0343-6
 3. Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., Dugas, J. P., Hoffman, M. D., Lewis, D. P., et al. (2015). Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. *Clinical Journal of Sport Medicine*, 25(4), 303–320. https://doi.org/10.1097/JSM.0000000000000221

@@ -78,8 +78,8 @@ A consistência não nasce de uma única decisão heroica. Nasce de um propósit
 
 ## Referências Científicas
 
-1. Anderson, D. F., & Cychosz, C. M. (1994). Development of an exercise identity scale. *Perceptual and Motor Skills*, 78(3), 747–751.
+1. Anderson, D. F., & Cychosz, C. M. (1994). Development of an exercise identity scale. *Perceptual and Motor Skills*, 78(3), 747–751. https://doi.org/10.1177/003151259407800313
 2. Brewer, B. W., Van Raalte, J. L., & Linder, D. E. (1993). Athletic identity: Hercules' muscles or Achilles heel? *International Journal of Sport Psychology*.
 3. Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009. https://doi.org/10.1002/ejsp.674
-4. Rhodes, R. E., Kaushal, N., & Quinlan, A. (2016). Is physical activity a part of who I am? A review and meta-analysis of identity, schema and physical activity. *Health Psychology Review*, 10(2), 204–225.
+4. Rhodes, R. E., Kaushal, N., & Quinlan, A. (2016). Is physical activity a part of who I am? A review and meta-analysis of identity, schema and physical activity. *Health Psychology Review*, 10(2), 204–225. https://doi.org/10.1080/17437199.2016.1143334
 5. Teixeira, P. J., Carraça, E. V., Markland, D., Silva, M. N., & Ryan, R. M. (2012). Exercise, physical activity, and self-determination theory: A systematic review. *International Journal of Behavioral Nutrition and Physical Activity*, 9, 78. https://doi.org/10.1186/1479-5868-9-78

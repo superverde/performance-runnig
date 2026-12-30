@@ -79,10 +79,10 @@ Associação e dissociação não são rivais: são ferramentas para momentos di
 
 ## Referências Científicas
 
-1. Morgan, W. P., & Pollock, M. L. (1977). Psychologic characterization of the elite distance runner. *Annals of the New York Academy of Sciences*, 301, 382–403.
-2. Masters, K. S., & Ogles, B. M. (1998). Associative and dissociative cognitive strategies in exercise and running: 20 years later, what do we know? *The Sport Psychologist*, 12(3), 253–270.
-3. Stevinson, C. D., & Biddle, S. J. H. (1998). Cognitive orientations in marathon running and «hitting the wall». *British Journal of Sports Medicine*, 32(3), 229–234.
-4. Brick, N., MacIntyre, T., & Campbell, M. (2014). Attentional focus in endurance activity: new paradigms and future directions. *International Review of Sport and Exercise Psychology*, 7(1), 106–134.
-5. Blanchfield, A. W., Hardy, J., de Morree, H. M., Staiano, W., & Marcora, S. M. (2014). Talking yourself out of exhaustion: the effects of self-talk on endurance performance. *Medicine & Science in Sports & Exercise*, 46(5), 998–1007.
-6. McCormick, A., Meijen, C., & Marcora, S. (2015). Psychological determinants of whole-body endurance performance. *Sports Medicine*, 45(7), 997–1015.
+1. Morgan, W. P., & Pollock, M. L. (1977). Psychologic characterization of the elite distance runner. *Annals of the New York Academy of Sciences*, 301, 382–403. https://doi.org/10.1111/j.1749-6632.1977.tb38215.x
+2. Masters, K. S., & Ogles, B. M. (1998). Associative and dissociative cognitive strategies in exercise and running: 20 years later, what do we know? *The Sport Psychologist*, 12(3), 253–270. https://doi.org/10.1123/tsp.12.3.253
+3. Stevinson, C. D., & Biddle, S. J. H. (1998). Cognitive orientations in marathon running and «hitting the wall». *British Journal of Sports Medicine*, 32(3), 229–234. https://doi.org/10.1136/bjsm.32.3.229
+4. Brick, N., MacIntyre, T., & Campbell, M. (2014). Attentional focus in endurance activity: new paradigms and future directions. *International Review of Sport and Exercise Psychology*, 7(1), 106–134. https://doi.org/10.1080/1750984X.2014.885554
+5. Blanchfield, A. W., Hardy, J., de Morree, H. M., Staiano, W., & Marcora, S. M. (2014). Talking yourself out of exhaustion: the effects of self-talk on endurance performance. *Medicine & Science in Sports & Exercise*, 46(5), 998–1007. https://doi.org/10.1249/MSS.0000000000000184
+6. McCormick, A., Meijen, C., & Marcora, S. (2015). Psychological determinants of whole-body endurance performance. *Sports Medicine*, 45(7), 997–1015. https://doi.org/10.1007/s40279-015-0319-6
 7. Noakes, T. D. (2012). Fatigue is a brain-derived emotion that regulates the exercise behavior to ensure the protection of whole body homeostasis. *Frontiers in Physiology*, 3, 82. https://doi.org/10.3389/fphys.2012.00082

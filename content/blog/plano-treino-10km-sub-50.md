@@ -29,7 +29,7 @@ Um 5 km a cerca de 23:30–24:00 é, para a maioria dos corredores, um bom indic
 
 ## Os ritmos de treino, derivados dos 5:00/km
 
-Todos os ritmos do plano partem do ritmo-alvo de prova. Trabalhar a ritmos muito mais rápidos do que precisas (por exemplo, séries a 3:00–4:00/km) não traz benefício adicional e aumenta o risco de lesão.
+Todos os ritmos do plano partem do ritmo-alvo de prova. Trabalhar a ritmos muito mais rápidos do que precisas (por exemplo, séries a 3:00–4:00/km) não prepara melhor para os 5:00/km e deixa-te mais cansado para as sessões seguintes.
 
 | Tipo de treino | Ritmo aproximado | Como deve sentir-se |
 |---|---|---|
@@ -124,10 +124,12 @@ A técnica vem antes da carga. Vê os detalhes no artigo sobre [treino de força
 
 O sub-50 aos 10 km constrói-se com uma estrutura simples: duas sessões de qualidade com ritmos derivados dos 5:00/km, corridas fáceis verdadeiramente fáceis, força duas vezes por semana e um afinamento curto antes da prova. Se quiseres um plano ajustado às tuas marcas e à tua disponibilidade, vê a nossa [consulta de treino](/consulta).
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
-2. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33.
+2. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33. https://doi.org/10.3389/fphys.2014.00033
 3. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
-4. Nielsen, R. O., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747.
+4. Nielsen, R. O., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747. https://doi.org/10.2519/jospt.2014.5164
 5. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0

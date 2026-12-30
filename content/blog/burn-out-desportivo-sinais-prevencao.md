@@ -113,6 +113,6 @@ O burnout desportivo é uma síndrome de exaustão, falta de realização e desi
 
 ## Referências Científicas
 
-1. Raedeke, T. D., & Smith, A. L. (2001). Development and preliminary validation of an athlete burnout measure. *Journal of Sport & Exercise Psychology*, 23(4), 281–306.
+1. Raedeke, T. D., & Smith, A. L. (2001). Development and preliminary validation of an athlete burnout measure. *Journal of Sport & Exercise Psychology*, 23(4), 281–306. https://doi.org/10.1123/jsep.23.4.281
 2. Gustafsson, H., Kenttä, G., & Hassmén, P. (2011). Athlete burnout: an integrated model and future research directions. *International Review of Sport and Exercise Psychology*, 4(1), 3–24. https://doi.org/10.1080/1750984X.2010.541927
-3. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *European Journal of Sport Science*, 13(1), 1–24.
+3. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. *European Journal of Sport Science*, 13(1), 1–24. https://doi.org/10.1080/17461391.2012.730061

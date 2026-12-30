@@ -34,7 +34,7 @@ O acolchoamento no assento de um trifato é **muito mais fino** do que o de uns 
 
 ### Tecido, compressão e secagem
 
-Procura um tecido que **seque depressa** depois da natação e que respire bem na corrida. Os painéis em malha nas costas e nas laterais ajudam a dissipar calor. A compressão é uma questão de conforto: a evidência sobre efeitos da compressão no desempenho em corrida é, no melhor dos casos, pequena — vê o artigo sobre [compressão em meias e calções](/blog/compressao-meias-calcoes-corrida).
+Procura um tecido que **seque depressa** depois da natação e que respire bem na corrida. Os painéis em malha nas costas e nas laterais ajudam a dissipar calor. A compressão é uma questão de conforto: uma revisão não encontrou efeito significativo da roupa de compressão nos tempos de prova em corrida (Engel et al., 2016) — vê o artigo sobre [compressão em meias e calções](/blog/compressao-meias-calcoes-corrida).
 
 ### Fecho e bolsos
 
@@ -75,4 +75,8 @@ Seja qual for a escolha, faz pelo menos um **treino combinado** (bicicleta + cor
 - Orca Athlex Aero Race Suit (i-Run): https://www.i-run.com/man/clothing/triathlon/orca/Athlex-Aero-Race-Suit-M_fiche_118191.html
 - 2XU Aero Sleeved Trisuit (Rose Bikes): https://www.rosebikes.com/2xu-aero-sleeved-trisuit-men-2706666
 
-Este artigo não inclui referências científicas porque não há investigação revista por pares que compare modelos de fatos de triatlo em corredores. Citar estudos de calçado ou de fisiologia para sustentar a escolha de um trifato daria uma falsa aparência de rigor.
+## Referências Científicas
+
+1. Engel, F. A., Holmberg, H.-C., & Sperlich, B. (2016). Is there evidence that runners can benefit from wearing compression clothing? *Sports Medicine*, 46(12), 1939–1952. https://doi.org/10.1007/s40279-016-0546-5
+
+A referência científica apoia só o que se diz sobre compressão. Não encontrámos investigação revista por pares que compare modelos de fatos de triatlo em corredores: a escolha entre modelos assenta nas fichas dos fabricantes e das lojas.

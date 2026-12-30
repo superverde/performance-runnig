@@ -82,5 +82,5 @@ Os preços variam muito entre marcas e lojas; nas barras e gomas comerciais comp
 
 ## Referências Científicas
 
-- Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement. Nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568.
+- Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement. Nutrition and athletic performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 - Tiller, N. B., Roberts, J. D., Beasley, L., Chapman, S., Pinto, J. M., Smith, L., … Bannock, L. (2019). International Society of Sports Nutrition Position Stand: nutritional considerations for single-stage ultra-marathon training and racing. *Journal of the International Society of Sports Nutrition*, 16(1), 50. https://doi.org/10.1186/s12970-019-0312-9

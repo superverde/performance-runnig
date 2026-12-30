@@ -21,7 +21,7 @@ As sapatilhas com mais amortecimento — as chamadas maximalistas — têm uma e
 ## O que o amortecimento faz (e o que não faz)
 
 - **Conforto percebido:** é o benefício mais claro. Uma espuma macia e espessa reduz a sensação de impacto, o que ajuda em treinos longos, em dias de pernas pesadas e em quem corre muitas horas por semana.
-- **Prevenção de lesões:** não há evidência sólida de que mais amortecimento, por si só, reduza o risco de lesão. As lesões de corrida dependem sobretudo de quanto, como e com que progressão treinas. Escolher a sapatilha em que te sentes confortável é um critério razoável; esperar que ela compense erros de carga não é.
+- **Prevenção de lesões:** a evidência é mista. Num ensaio com 848 corredores amadores, quem recebeu sapatilhas mais rígidas teve mais lesões do que quem recebeu sapatilhas mais macias, mas a diferença só apareceu nos corredores mais leves (Malisoux et al., 2020). Já a revisão Cochrane, que junta os ensaios disponíveis, conclui que uma entressola macia pode fazer pouca ou nenhuma diferença face a uma dura, com certeza baixa (Relph et al., 2022). E num estudo de laboratório, um modelo maximalista aumentou o impacto no solo em vez de o reduzir, sobretudo a ritmos rápidos (Kulmala et al., 2018). As lesões de corrida dependem sobretudo de quanto, como e com que progressão treinas. Escolher a sapatilha em que te sentes confortável é um critério razoável; esperar que ela compense erros de carga não é.
 - **Estabilidade:** quanto mais alta a entressola, maior pode ser a sensação de instabilidade, sobretudo em curvas e terreno irregular. Por isso muitas maximalistas usam bases largas e geometria em balancim (rocker).
 - **Peso:** mais espuma costuma significar mais peso. Os modelos deste guia andam entre cerca de 280 e 310 g (tamanho de homem), mais do que uma sapatilha de treino rápido.
 
@@ -71,3 +71,9 @@ Para comparar modelos de estrada, competição e trail, começa pelo guia das [m
 - SportsShoes — New Balance Fresh Foam X More v6 (preço): https://www.sportsshoes.com/it-it/product/new696878/fresh-foam-x-more-v6-uomo-scarpe-da-running---aw26
 - Carreras de Montaña — Nike Vomero Plus (PVP e especificações): https://carrerasdemontana.com/2025/07/31/nike-vomero-plus-mayayo/
 - SportsShoes — Nike Vomero Plus (preço): https://www.sportsshoes.com/es-es/product/nik24582/vomero-plus-hombre-zapatillas-running
+
+## Referências Científicas
+
+1. Malisoux, L., Delattre, N., Urhausen, A., & Theisen, D. (2020). Shoe cushioning influences the running injury risk according to body mass: a randomized controlled trial involving 848 recreational runners. *American Journal of Sports Medicine*, 48(2), 473–480. https://doi.org/10.1177/0363546519892578
+2. Kulmala, J.-P., Kosonen, J., Nurminen, J., & Avela, J. (2018). Running in highly cushioned shoes increases leg stiffness and amplifies impact loading. *Scientific Reports*, 8, 17496. https://doi.org/10.1038/s41598-018-35980-6
+3. Relph, N., Greaves, H., Armstrong, R., et al. (2022). Running shoes for preventing lower limb running injuries in adults. *Cochrane Database of Systematic Reviews*, 8, CD013368. https://doi.org/10.1002/14651858.CD013368.pub2

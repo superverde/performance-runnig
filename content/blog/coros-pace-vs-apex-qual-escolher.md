@@ -27,7 +27,7 @@ A COROS tem duas famílias de relógios que interessam à maioria dos corredores
 
 **Construção.** Titânio e vidro de safira resistem melhor a pancadas e riscos em montanha; polímero e vidro mineral tornam o relógio mais leve e barato.
 
-**Precisão do GPS.** Os modos multibanda tendem a comportar-se melhor em vales encaixados, floresta densa e ruas estreitas entre prédios altos; em estrada aberta, a diferença é pequena.
+**Precisão do GPS.** Os modos multibanda tendem a comportar-se melhor em vales encaixados, floresta densa e ruas estreitas entre prédios altos; em estrada aberta, a diferença é pequena. Num estudo com oito relógios de várias marcas, o erro médio na distância ficou entre 3,2% e 6,1%, e foi maior em cidade e em floresta do que em pista (Gilgen-Ammann et al., 2020).
 
 **Preço.** A diferença entre o Pace mais barato e o Apex mais caro é grande. Paga pelo que vais mesmo usar.
 
@@ -62,4 +62,8 @@ Nenhum relógio te faz correr mais depressa — o que um bom relógio faz é dar
 - Galaxus — ficha do COROS Pace 4 (autonomia em GPS e em uso diário, preço em euros): https://www.galaxus.de/en/s1/product/coros-pace-4-4340-mm-without-a-sim-card-smartwatches-70579502
 - Decathlon Itália — gama COROS com preços em euros (Pace 4, Pace Pro, Apex 4): https://www.decathlon.it/brands/coros
 
-Este artigo não cita literatura científica porque não existe investigação revista por pares sobre estes modelos concretos.
+## Referências Científicas
+
+1. Gilgen-Ammann, R., Schweizer, T., & Wyss, T. (2020). Accuracy of distance recordings in eight positioning-enabled sport watches: instrument validation study. *JMIR mHealth and uHealth*, 8(6), e17118. https://doi.org/10.2196/17118
+
+O estudo citado avaliou relógios anteriores a estes: não encontrámos investigação revista por pares sobre os modelos concretos deste guia.

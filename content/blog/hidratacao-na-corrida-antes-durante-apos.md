@@ -102,7 +102,7 @@ Shirreffs, S. M., & Sawka, M. N. (2011). Fluid and electrolyte needs for trainin
 Maughan, R. J., Watson, P., Cordery, P. A., Walsh, N. P., Oliver, S. J., Dolci, A., Rodriguez-Sanchez, N., & Galloway, S. D. (2016). A randomized trial to assess the potential of different beverages to affect hydration status: Development of a beverage hydration index. *American Journal of Clinical Nutrition*, 103(3), 717–723. https://doi.org/10.3945/ajcn.115.114769
 
 
-Noakes, T. D. (2007). Drinking guidelines for exercise: What evidence is there that athletes should drink "as much as tolerable", "to replace the weight lost during exercise" or "ad libitum"? *Journal of Sports Sciences*, 25(7), 781–796.
+Noakes, T. D. (2007). Drinking guidelines for exercise: What evidence is there that athletes should drink "as much as tolerable", "to replace the weight lost during exercise" or "ad libitum"? *Journal of Sports Sciences*, 25(7), 781–796. https://doi.org/10.1080/02640410600875036
 
 Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 

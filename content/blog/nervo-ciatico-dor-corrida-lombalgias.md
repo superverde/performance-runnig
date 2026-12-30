@@ -91,6 +91,6 @@ A dor lombar não é das lesões mais frequentes nos corredores, e a corrida pod
 
 1. Maselli, F., Storari, L., Barbari, V., Colombi, A., Turolla, A., Gianola, S., Rossettini, G., & Testa, M. (2020). Prevalence and incidence of low back pain among runners: a systematic review. *BMC Musculoskeletal Disorders*, 21, 343. https://doi.org/10.1186/s12891-020-03357-4
 2. Belavý, D. L., Quittner, M., Ridgers, N., et al. (2017). Running exercise strengthens the intervertebral disc. *Scientific Reports*, 7, 45975. https://doi.org/10.1038/srep45975
-3. Konstantinou, K., & Dunn, K. M. (2008). Sciatica: review of epidemiological studies and prevalence estimates. *Spine*, 33, 2464–2472.
+3. Konstantinou, K., & Dunn, K. M. (2008). Sciatica: review of epidemiological studies and prevalence estimates. *Spine*, 33, 2464–2472. https://doi.org/10.1097/BRS.0b013e318183a4a2
 4. Foster, N. E., Anema, J. R., Cherkin, D., et al. (2018). Prevention and treatment of low back pain: evidence, challenges, and promising directions. *The Lancet*, 391(10137), 2368–2383. https://doi.org/10.1016/S0140-6736(18)30489-6
 5. National Institute for Health and Care Excellence (2016, atualizada em 2020). *Low back pain and sciatica in over 16s: assessment and management* (NICE guideline NG59).

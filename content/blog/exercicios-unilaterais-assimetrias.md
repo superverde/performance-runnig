@@ -95,7 +95,7 @@ Bishop, C., Turner, A., & Read, P. (2018). Effects of inter-limb asymmetries on 
 
 Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 
-Helme, M., Tee, J., Emmonds, S., & Low, C. (2021). Does lower-limb asymmetry increase injury risk in sport? A systematic review. *Physical Therapy in Sport*, 49, 204–213.
+Helme, M., Tee, J., Emmonds, S., & Low, C. (2021). Does lower-limb asymmetry increase injury risk in sport? A systematic review. *Physical Therapy in Sport*, 49, 204–213. https://doi.org/10.1016/j.ptsp.2021.03.001
 
 Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 

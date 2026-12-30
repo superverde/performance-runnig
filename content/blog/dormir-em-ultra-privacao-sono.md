@@ -106,9 +106,9 @@ Em ultras de mais de 24 horas, o sono faz parte da estratégia de prova. Chega �
 
 ## Referências Científicas
 
-Arnal, P. J., Lapole, T., Erblang, M., et al. (2016). Sleep extension before sleep loss: effects on performance and neuromuscular function. *Medicine & Science in Sports & Exercise*, 48(8), 1595–1603.
+Arnal, P. J., Lapole, T., Erblang, M., et al. (2016). Sleep extension before sleep loss: effects on performance and neuromuscular function. *Medicine & Science in Sports & Exercise*, 48(8), 1595–1603. https://doi.org/10.1249/MSS.0000000000000925
 
-Brooks, A., & Lack, L. (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? *Sleep*, 29(6), 831–840.
+Brooks, A., & Lack, L. (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? *Sleep*, 29(6), 831–840. https://doi.org/10.1093/sleep/29.6.831
 
 Guest, N. S., VanDusseldorp, T. A., Nelson, M. T., Grgic, J., Schoenfeld, B. J., Jenkins, N. D. M., et al. (2021). International Society of Sports Nutrition position stand: caffeine and exercise performance. *Journal of the International Society of Sports Nutrition*, 18(1), 1. https://doi.org/10.1186/s12970-020-00383-4
 

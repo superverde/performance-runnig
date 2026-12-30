@@ -91,4 +91,4 @@ Jeukendrup, A. E. (2017). Periodized nutrition for athletes. *Sports Medicine*, 
 
 Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: Nutrition and athletic performance. *Journal of the Academy of Nutrition and Dietetics*, 116(3), 501–528. https://doi.org/10.1016/j.jand.2015.12.006
 
-Volek, J. S., Freidenreich, D. J., Saenz, C., Kunces, L. J., Creighton, B. C., Bartley, J. M., et al. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65, 100–110.
+Volek, J. S., Freidenreich, D. J., Saenz, C., Kunces, L. J., Creighton, B. C., Bartley, J. M., et al. (2016). Metabolic characteristics of keto-adapted ultra-endurance runners. *Metabolism*, 65, 100–110. https://doi.org/10.1016/j.metabol.2015.10.028

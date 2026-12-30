@@ -59,12 +59,12 @@ A sede é um bom guia na maioria das situações e protege contra beber demasiad
 
 ## Referências Científicas
 
-Sawka, M. N., et al. (2007). American College of Sports Medicine position stand: Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390.
+Sawka, M. N., et al. (2007). American College of Sports Medicine position stand: Exercise and fluid replacement. *Medicine & Science in Sports & Exercise*, 39(2), 377–390. https://doi.org/10.1249/mss.0b013e31802ca597
 
-Noakes, T. D. (2007). Drinking guidelines for exercise: What evidence is there that athletes should drink "as much as tolerable", "to replace the weight lost during exercise" or "ad libitum"? *Journal of Sports Sciences*, 25(7), 781–796.
+Noakes, T. D. (2007). Drinking guidelines for exercise: What evidence is there that athletes should drink "as much as tolerable", "to replace the weight lost during exercise" or "ad libitum"? *Journal of Sports Sciences*, 25(7), 781–796. https://doi.org/10.1080/02640410600875036
 
-Cheuvront, S. N., & Haymes, E. M. (2001). Thermoregulation and marathon running: Biological and environmental influences. *Sports Medicine*, 31(10), 743–762.
+Cheuvront, S. N., & Haymes, E. M. (2001). Thermoregulation and marathon running: Biological and environmental influences. *Sports Medicine*, 31(10), 743–762. https://doi.org/10.2165/00007256-200131100-00004
 
-Maughan, R. J., & Shirreffs, S. M. (2010). Dehydration and rehydration in competitive sport. *Scandinavian Journal of Medicine & Science in Sports*, 20(Suppl 3), 40–47.
+Maughan, R. J., & Shirreffs, S. M. (2010). Dehydration and rehydration in competitive sport. *Scandinavian Journal of Medicine & Science in Sports*, 20(Suppl 3), 40–47. https://doi.org/10.1111/j.1600-0838.2010.01207.x
 
-Vrijens, D. M., & Rehrer, N. J. (1999). Sodium-free fluid ingestion decreases plasma sodium during exercise in the heat. *Journal of Applied Physiology*, 86(6), 1847–1851.
+Vrijens, D. M., & Rehrer, N. J. (1999). Sodium-free fluid ingestion decreases plasma sodium during exercise in the heat. *Journal of Applied Physiology*, 86(6), 1847–1851. https://doi.org/10.1152/jappl.1999.86.6.1847

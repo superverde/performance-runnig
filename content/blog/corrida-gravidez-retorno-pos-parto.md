@@ -115,4 +115,4 @@ American College of Obstetricians and Gynecologists (2020). Physical activity an
 
 Goom, T., Donnelly, G., & Brockwell, E. (2019). *Returning to running postnatal — guidelines for medical, health and fitness professionals managing this population*.
 
-Mottola, M. F., Davenport, M. H., Ruchat, S.-M., Davies, G. A., Poitras, V. J., Gray, C. E., et al. (2018). 2019 Canadian guideline for physical activity throughout pregnancy. *British Journal of Sports Medicine*, 52(21), 1339–1346.
+Mottola, M. F., Davenport, M. H., Ruchat, S.-M., Davies, G. A., Poitras, V. J., Gray, C. E., et al. (2018). 2019 Canadian guideline for physical activity throughout pregnancy. *British Journal of Sports Medicine*, 52(21), 1339–1346. https://doi.org/10.1136/bjsports-2018-100056

@@ -124,6 +124,6 @@ O inverno não é uma época para parar, mas para treinar de forma diferente. Co
 ## Referências Científicas
 
 1. Castellani, J. W., & Tipton, M. J. (2016). Cold Stress Effects on Exposure Tolerance and Exercise Performance. *Comprehensive Physiology*, 6(1), 443–469. https://doi.org/10.1002/cphy.c140081
-2. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029.
+2. Castellani, J. W., Young, A. J., Ducharme, M. B., Giesbrecht, G. G., Glickman, E., & Sallis, R. E. (2006). American College of Sports Medicine position stand: prevention of cold injuries during exercise. *Medicine & Science in Sports & Exercise*, 38(11), 2012–2029. https://doi.org/10.1249/01.mss.0000241641.75101.64
 3. Parsons, J. P., Hallstrand, T. S., Mastronarde, J. G., et al. (2013). An Official American Thoracic Society Clinical Practice Guideline: Exercise-induced Bronchoconstriction. *American Journal of Respiratory and Critical Care Medicine*, 187(9), 1016–1027. https://doi.org/10.1164/rccm.201303-0437ST
 4. Gatterer, H., Dünnwald, T., Turner, R., Csapo, R., Schobersberger, W., Burtscher, M., Faulhaber, M., & Kennedy, M. D. (2021). Practicing Sport in Cold Environments: Practical Recommendations to Improve Sport Performance and Reduce Negative Health Outcomes. *International Journal of Environmental Research and Public Health*, 18(18), 9700. https://doi.org/10.3390/ijerph18189700

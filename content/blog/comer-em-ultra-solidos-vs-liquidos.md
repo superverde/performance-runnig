@@ -91,14 +91,14 @@ Sólidos e líquidos não competem: complementam-se. A ciência mostra que ambos
 
 ## Referências Científicas
 
-Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557.
+Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557. https://doi.org/10.1139/apnm-2016-0453
 
 Hew-Butler, T., Rosner, M. H., Fowkes-Godek, S., Dugas, J. P., Hoffman, M. D., Lewis, D. P., et al. (2015). Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. *Clinical Journal of Sport Medicine*, 25(4), 303–320. https://doi.org/10.1097/JSM.0000000000000221
 
-Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33.
+Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
 
 Pfeiffer, B., Stellingwerff, T., Zaltas, E., & Jeukendrup, A. E. (2010a). Oxidation of solid versus liquid CHO sources during exercise. *Medicine & Science in Sports & Exercise*, 42(11), 2030–2037. https://doi.org/10.1249/MSS.0b013e3181e0efc9
 
-Pfeiffer, B., Stellingwerff, T., Zaltas, E., & Jeukendrup, A. E. (2010b). CHO oxidation from a CHO gel compared with a drink during exercise. *Medicine & Science in Sports & Exercise*, 42(11), 2038–2045.
+Pfeiffer, B., Stellingwerff, T., Zaltas, E., & Jeukendrup, A. E. (2010b). CHO oxidation from a CHO gel compared with a drink during exercise. *Medicine & Science in Sports & Exercise*, 42(11), 2038–2045. https://doi.org/10.1249/MSS.0b013e3181e0efe6
 
 Tiller, N. B., Roberts, J. D., Beasley, L., et al. (2019). International Society of Sports Nutrition Position Stand: nutritional considerations for single-stage ultra-marathon training and racing. *Journal of the International Society of Sports Nutrition*, 16(1), 50. https://doi.org/10.1186/s12970-019-0312-9

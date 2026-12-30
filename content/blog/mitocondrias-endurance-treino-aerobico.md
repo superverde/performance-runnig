@@ -67,7 +67,7 @@ A boa notícia é que voltar ao nível anterior é normalmente mais rápido para
 
 Coffey, V. G., & Hawley, J. A. (2007). The molecular bases of training adaptation. *Sports Medicine*, 37(9), 737–763. https://doi.org/10.2165/00007256-200737090-00001
 
-Granata, C., Jamnick, N. A., & Bishop, D. J. (2018). Training-induced changes in mitochondrial content and respiratory function in human skeletal muscle. *Sports Medicine*, 48(8), 1809–1828.
+Granata, C., Jamnick, N. A., & Bishop, D. J. (2018). Training-induced changes in mitochondrial content and respiratory function in human skeletal muscle. *Sports Medicine*, 48(8), 1809–1828. https://doi.org/10.1007/s40279-018-0936-y
 
 Holloszy, J. O. (1967). Biochemical adaptations in muscle: effects of exercise on mitochondrial oxygen uptake and respiratory enzyme activity in skeletal muscle. *Journal of Biological Chemistry*, 242(9), 2278–2282.
 

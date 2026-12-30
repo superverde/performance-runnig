@@ -117,5 +117,5 @@ A off-season é uma fase de treino, não uma ausência dele. Umas semanas de car
 
 1. Mujika, I., & Padilla, S. (2000a). Detraining: Loss of Training-Induced Physiological and Performance Adaptations. Part I: Short Term Insufficient Training Stimulus. *Sports Medicine*, 30(2), 79–87. https://doi.org/10.2165/00007256-200030020-00002
 2. Mujika, I., & Padilla, S. (2000b). Detraining: Loss of Training-Induced Physiological and Performance Adaptations. Part II: Long Term Insufficient Training Stimulus. *Sports Medicine*, 30(3), 145–154. https://doi.org/10.2165/00007256-200030030-00001
-3. Issurin, V. B. (2010). New Horizons for the Methodology and Physiology of Training Periodization. *Sports Medicine*, 40(3), 189–206.
+3. Issurin, V. B. (2010). New Horizons for the Methodology and Physiology of Training Periodization. *Sports Medicine*, 40(3), 189–206. https://doi.org/10.2165/11319770-000000000-00000
 4. Meeusen, R., Duclos, M., Foster, C., Fry, A., Gleeson, M., Nieman, D., Raglin, J., Rietjens, G., Steinacker, J., & Urhausen, A. (2013). Prevention, diagnosis and treatment of the overtraining syndrome: Joint consensus statement of the European College of Sport Science (ECSS) and the American College of Sports Medicine (ACSM). *European Journal of Sport Science*, 13(1), 1–24. https://doi.org/10.1080/17461391.2012.730061

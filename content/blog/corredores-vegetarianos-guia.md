@@ -97,4 +97,4 @@ Uma dieta vegetariana bem planeada é compatível com a corrida de alto nível. 
 
 1. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement: Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543-568. https://doi.org/10.1249/MSS.0000000000000852
 2. Rogerson, D. (2017). Vegan diets: practical advice for athletes and exercisers. *Journal of the International Society of Sports Nutrition*, 14, 36. https://doi.org/10.1186/s12970-017-0192-9
-3. Craddock, J. C., Probst, Y. C., & Peoples, G. E. (2016). Vegetarian and omnivorous nutrition – comparing physical performance. *International Journal of Sport Nutrition and Exercise Metabolism*, 26(3), 212-220.
+3. Craddock, J. C., Probst, Y. C., & Peoples, G. E. (2016). Vegetarian and omnivorous nutrition – comparing physical performance. *International Journal of Sport Nutrition and Exercise Metabolism*, 26(3), 212-220. https://doi.org/10.1123/ijsnem.2015-0231

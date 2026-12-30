@@ -95,6 +95,6 @@ O rendimento na corrida desce com a idade, devagar até aos 60–70 anos e mais 
 ## Referências Científicas
 
 1. Tanaka, H., & Seals, D. R. (2008). Endurance exercise performance in Masters athletes: age-associated changes and underlying physiological mechanisms. *The Journal of Physiology*, 586(1), 55–63. https://doi.org/10.1113/jphysiol.2007.141879
-2. Fleg, J. L., Morrell, C. H., Bos, A. G., Brant, L. J., Talbot, L. A., Wright, J. G., & Lakatta, E. G. (2005). Accelerated longitudinal decline of aerobic capacity in healthy older adults. *Circulation*, 112(5), 674–682.
-3. Tanaka, H., Monahan, K. D., & Seals, D. R. (2001). Age-predicted maximal heart rate revisited. *Journal of the American College of Cardiology*, 37(1), 153–156.
+2. Fleg, J. L., Morrell, C. H., Bos, A. G., Brant, L. J., Talbot, L. A., Wright, J. G., & Lakatta, E. G. (2005). Accelerated longitudinal decline of aerobic capacity in healthy older adults. *Circulation*, 112(5), 674–682. https://doi.org/10.1161/CIRCULATIONAHA.105.545459
+3. Tanaka, H., Monahan, K. D., & Seals, D. R. (2001). Age-predicted maximal heart rate revisited. *Journal of the American College of Cardiology*, 37(1), 153–156. https://doi.org/10.1016/s0735-1097(00)01054-8
 4. Joyner, M. J., & Coyle, E. F. (2008). Endurance exercise performance: the physiology of champions. *The Journal of Physiology*, 586(1), 35–44. https://doi.org/10.1113/jphysiol.2007.143834

@@ -92,4 +92,4 @@ A inclinação ideal do tronco é, para a maioria dos corredores, uma ligeira in
 ## Referências Científicas
 
 1. Moore, I. S. (2016). Is there an economical running technique? A review of modifiable biomechanical factors affecting running economy. *Sports Medicine*, 46(6), 793–807. https://doi.org/10.1007/s40279-016-0474-4
-2. Teng, H. L., & Powers, C. M. (2014). Sagittal plane trunk posture influences patellofemoral joint stress during running. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10).
+2. Teng, H. L., & Powers, C. M. (2014). Sagittal plane trunk posture influences patellofemoral joint stress during running. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10). https://doi.org/10.2519/jospt.2014.5249

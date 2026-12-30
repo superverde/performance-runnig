@@ -90,7 +90,7 @@ As fibras tipo I e II ajudam a explicar porque uns corredores se dão melhor no 
 
 ## Referências Científicas
 
-* Costill, D. L., Daniels, J., Evans, W., Fink, W., Krahenbuhl, G., & Saltin, B. (1976). Skeletal muscle enzymes and fiber composition in male and female track athletes. *Journal of Applied Physiology*, 40(2), 149–154.
+* Costill, D. L., Daniels, J., Evans, W., Fink, W., Krahenbuhl, G., & Saltin, B. (1976). Skeletal muscle enzymes and fiber composition in male and female track athletes. *Journal of Applied Physiology*, 40(2), 149–154. https://doi.org/10.1152/jappl.1976.40.2.149
 * Simoneau, J. A., & Bouchard, C. (1995). Genetic determinism of fiber type proportion in human skeletal muscle. *The FASEB Journal*, 9(11), 1091–1095. https://doi.org/10.1096/fasebj.9.11.7649409
 * Plotkin, D. L., Roberts, M. D., Haun, C. T., & Schoenfeld, B. J. (2021). Muscle fiber type transitions with exercise training: Shifting perspectives. *Sports*, 9(9), 127. https://doi.org/10.3390/sports9090127
 * Trappe, S., Harber, M., Creer, A., Gallagher, P., Slivka, D., Minchev, K., & Whitsett, D. (2006). Single muscle fiber adaptations with marathon training. *Journal of Applied Physiology*, 101(3), 721–727. https://doi.org/10.1152/japplphysiol.01595.2005

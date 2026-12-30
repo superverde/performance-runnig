@@ -93,6 +93,6 @@ A tristeza depois da maratona é compreensível: perdes de uma vez um objetivo, 
 
 Kellmann, M., Bertollo, M., Bosquet, L., Brink, M., Coutts, A. J., Duffield, R., et al. (2018). Recovery and performance in sport: consensus statement. *International Journal of Sports Physiology and Performance*, 13(2), 240–245. https://doi.org/10.1123/ijspp.2017-0759
 
-Reardon, C. L., Hainline, B., Aron, C. M., Baron, D., Baum, A. L., Bindra, A., et al. (2019). Mental health in elite athletes: International Olympic Committee consensus statement (2019). *British Journal of Sports Medicine*, 53(11), 667–699.
+Reardon, C. L., Hainline, B., Aron, C. M., Baron, D., Baum, A. L., Bindra, A., et al. (2019). Mental health in elite athletes: International Olympic Committee consensus statement (2019). *British Journal of Sports Medicine*, 53(11), 667–699. https://doi.org/10.1136/bjsports-2019-100715
 
 Weinstein, A. A., Koehmstedt, C., & Kop, W. J. (2017). Mental health consequences of exercise withdrawal: a systematic review. *General Hospital Psychiatry*, 49, 11–18. https://doi.org/10.1016/j.genhosppsych.2017.06.001

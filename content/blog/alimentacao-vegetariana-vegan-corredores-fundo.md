@@ -111,7 +111,7 @@ Ser vegetariano ou vegano não te impede de correr bem — impede-te de comer se
 
 ## Referências Científicas
 
-1. Craddock, J. C., Probst, Y. C., & Peoples, G. E. (2016). Vegetarian and Omnivorous Nutrition – Comparing Physical Performance. *International Journal of Sport Nutrition and Exercise Metabolism*, 26(3), 212–220.
+1. Craddock, J. C., Probst, Y. C., & Peoples, G. E. (2016). Vegetarian and Omnivorous Nutrition – Comparing Physical Performance. *International Journal of Sport Nutrition and Exercise Metabolism*, 26(3), 212–220. https://doi.org/10.1123/ijsnem.2015-0231
 2. Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance. *Medicine & Science in Sports & Exercise*, 48(3), 543–568. https://doi.org/10.1249/MSS.0000000000000852
 3. Rogerson, D. (2017). Vegan diets: practical advice for athletes and exercisers. *Journal of the International Society of Sports Nutrition*, 14, 36. https://doi.org/10.1186/s12970-017-0192-9
 4. Gorissen, S. H. M., Crombag, J. J. R., Senden, J. M. G., Waterval, W. A. H., Bierau, J., Verdijk, L. B., & van Loon, L. J. C. (2018). Protein content and amino acid composition of commercially available plant-based protein isolates. *Amino Acids*, 50(12), 1685–1695. https://doi.org/10.1007/s00726-018-2640-5

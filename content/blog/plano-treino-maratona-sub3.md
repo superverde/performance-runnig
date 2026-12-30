@@ -112,6 +112,8 @@ O GPS costuma marcar mais distância do que a oficial. Controla os tempos de pas
 
 São 18 semanas, 5 a 6 corridas por semana, um pico de 92 km e um longo máximo de 34 km. Cerca de 80 % fácil, um treino rápido a meio da semana e um longo bem feito. O sub-3 raramente sai de um treino épico; sai de semanas sensatas cumpridas quase sem falhas. Para escolher uma maratona plana, consulta o [calendário de provas](/calendario). Se ainda estás a construir a base, começa pelo [plano de maratona sub-4](/blog/plano-treino-maratona-sub4).
 
+> **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
+
 ## Referências Científicas
 
 1. Doherty, C., Keogh, A., Davenport, J., Lawlor, A., Smyth, B., & Caulfield, B. (2020). An evaluation of the training determinants of marathon performance: A meta-analysis with meta-regression. *Journal of Science and Medicine in Sport*, 23(2), 182–188. https://doi.org/10.1016/j.jsams.2019.09.013

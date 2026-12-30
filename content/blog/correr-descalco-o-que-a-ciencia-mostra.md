@@ -90,9 +90,9 @@ O calçado minimalista (pouco amortecimento, drop baixo ou nulo, sola flexível)
 
 ## Referências Científicas
 
-1. Franz, J. R., Wierzbinski, C. M., & Kram, R. (2012). Metabolic cost of running barefoot versus shod: Is lighter better? *Medicine & Science in Sports & Exercise*, 44(8), 1519–1525.
+1. Franz, J. R., Wierzbinski, C. M., & Kram, R. (2012). Metabolic cost of running barefoot versus shod: Is lighter better? *Medicine & Science in Sports & Exercise*, 44(8), 1519–1525. https://doi.org/10.1249/MSS.0b013e3182514a88
 2. Fuller, J. T., Thewlis, D., Buckley, J. D., Brown, N. A. T., Hamill, J., & Tsiros, M. D. (2017). Body mass and weekly training distance influence the pain and injuries experienced by runners using minimalist shoes: A randomized controlled trial. *The American Journal of Sports Medicine*, 45(5), 1162–1170. https://doi.org/10.1177/0363546516682497
-3. Hall, J. P. L., Barton, C., Jones, P. R., & Morrissey, D. (2013). The biomechanical differences between barefoot and shod distance running: A systematic review and preliminary meta-analysis. *Sports Medicine*, 43(12), 1335–1353.
+3. Hall, J. P. L., Barton, C., Jones, P. R., & Morrissey, D. (2013). The biomechanical differences between barefoot and shod distance running: A systematic review and preliminary meta-analysis. *Sports Medicine*, 43(12), 1335–1353. https://doi.org/10.1007/s40279-013-0084-3
 4. Lieberman, D. E., Venkadesan, M., Werbel, W. A., Daoud, A. I., D'Andrea, S., Davis, I. S., Mang'Eni, R. O., & Pitsiladis, Y. (2010). Foot strike patterns and collision forces in habitually barefoot versus shod runners. *Nature*, 463(7280), 531–535. https://doi.org/10.1038/nature08723
 5. Perkins, K. P., Hanney, W. J., & Rothschild, C. E. (2014). The risks and benefits of running barefoot or in minimalist shoes: A systematic review. *Sports Health*, 6(6), 475–480. https://doi.org/10.1177/1941738114546846
-6. Ridge, S. T., Johnson, A. W., Mitchell, U. H., Hunter, I., Robinson, E., Rich, B. S. E., & Brown, S. D. (2013). Foot bone marrow edema after a 10-wk transition to minimalist running shoes. *Medicine & Science in Sports & Exercise*, 45(7), 1363–1368.
+6. Ridge, S. T., Johnson, A. W., Mitchell, U. H., Hunter, I., Robinson, E., Rich, B. S. E., & Brown, S. D. (2013). Foot bone marrow edema after a 10-wk transition to minimalist running shoes. *Medicine & Science in Sports & Exercise*, 45(7), 1363–1368. https://doi.org/10.1249/MSS.0b013e3182874769

@@ -93,5 +93,5 @@ A altitude reduz o rendimento a partir de altitudes moderadas e a aclimatação 
 ## Referências Científicas
 
 1. Wehrlin, J. P., & Hallén, J. (2006). Linear decrease in VO2max and performance with increasing altitude in endurance athletes. *European Journal of Applied Physiology*, 96, 404–412. https://doi.org/10.1007/s00421-005-0081-9
-2. Levine, B. D., & Stray-Gundersen, J. (1997). «Living high-training low»: effect of moderate-altitude acclimatization with low-altitude training on performance. *Journal of Applied Physiology*, 83(1), 102–112.
-3. Luks, A. M., Auerbach, P. S., Freer, L., et al. (2019). Wilderness Medical Society clinical practice guidelines for the prevention and treatment of acute altitude illness: 2019 update. *Wilderness & Environmental Medicine*, 30(4S), S3–S18.
+2. Levine, B. D., & Stray-Gundersen, J. (1997). «Living high-training low»: effect of moderate-altitude acclimatization with low-altitude training on performance. *Journal of Applied Physiology*, 83(1), 102–112. https://doi.org/10.1152/jappl.1997.83.1.102
+3. Luks, A. M., Auerbach, P. S., Freer, L., et al. (2019). Wilderness Medical Society clinical practice guidelines for the prevention and treatment of acute altitude illness: 2019 update. *Wilderness & Environmental Medicine*, 30(4S), S3–S18. https://doi.org/10.1016/j.wem.2019.04.006

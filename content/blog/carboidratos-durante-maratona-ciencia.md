@@ -92,11 +92,11 @@ Para o plano completo do dia, lê [dia de prova na maratona](/blog/dia-de-prova-
 
 ## Referências Científicas
 
-Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557.
+Costa, R. J. S., Miall, A., Khoo, A., Rauch, C., Snipe, R., Camões-Costa, V., & Gibson, P. (2017). Gut-training: the impact of two weeks repetitive gut-challenge during exercise on gastrointestinal status, glucose availability, fuel kinetics, and running performance. *Applied Physiology, Nutrition, and Metabolism*, 42(5), 547–557. https://doi.org/10.1139/apnm-2016-0453
 
-Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33.
+Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: carbohydrate intake during exercise. *Sports Medicine*, 44(Suppl 1), S25–S33. https://doi.org/10.1007/s40279-014-0148-z
 
-Pfeiffer, B., Stellingwerff, T., Hodgson, A. B., Randell, R., Pöttgen, K., Res, P., & Jeukendrup, A. E. (2012). Nutritional intake and gastrointestinal problems during competitive endurance events. *Medicine & Science in Sports & Exercise*, 44(2), 344–351.
+Pfeiffer, B., Stellingwerff, T., Hodgson, A. B., Randell, R., Pöttgen, K., Res, P., & Jeukendrup, A. E. (2012). Nutritional intake and gastrointestinal problems during competitive endurance events. *Medicine & Science in Sports & Exercise*, 44(2), 344–351. https://doi.org/10.1249/MSS.0b013e31822dc809
 
 Thomas, D. T., Erdman, K. A., & Burke, L. M. (2016). Position of the Academy of Nutrition and Dietetics, Dietitians of Canada, and the American College of Sports Medicine: nutrition and athletic performance. *Journal of the Academy of Nutrition and Dietetics*, 116(3), 501–528. https://doi.org/10.1016/j.jand.2015.12.006
 
