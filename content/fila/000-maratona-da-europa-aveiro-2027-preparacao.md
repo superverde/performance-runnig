@@ -7,7 +7,7 @@ seoTitle: "Maratona da Europa Aveiro 2027: Como Preparar"
 keyword: "maratona da europa aveiro 2027"
 keywords: ["maratona de aveiro", "maratona da europa percurso", "maratona aveiro abril 2027", "preparar maratona de aveiro"]
 readTime: 10
-coverImage: "https://www.performancerunning.pt/pool-images/pexels-estrada-29840322.jpg"
+coverImage: "https://www.performancerunning.pt/pool-images/maratona-europa-2026-partida-10km.jpg"
 faqs:
   - q: "Quando é a Maratona da Europa 2027, em Aveiro?"
     a: "A maratona e a meia maratona partem no domingo, 25 de abril de 2027, às 8h00, e a caminhada de 5 km às 8h15. A corrida de 10 km é no sábado, 24 de abril, também às 8h00."
@@ -18,6 +18,11 @@ faqs:
 ---
 
 A Maratona da Europa, em Aveiro, corre-se no domingo, 25 de abril de 2027, com partida às 8h00. Se começares a preparação na segunda-feira, 4 de janeiro, tens 16 semanas certas até à prova. Chega para um bom ciclo, desde que já corras com regularidade. Este guia junta o que a organização já confirmou, o que o clima de Aveiro costuma trazer e a forma de encaixar tudo no treino.
+
+![Multidão de corredores na partida dos 10 km da Maratona da Europa 2026, em Aveiro](/pool-images/maratona-europa-2026-partida-10km.jpg)
+
+*Partida dos 10 km da edição de 2026, em Aveiro. Foto: GSX Portugal / Global Sport*
+
 
 ## O que está confirmado para 2027
 
@@ -31,6 +36,11 @@ Os dados são do regulamento oficial da 7.ª edição e do site da prova, consul
 | Caminhada (5 km) | domingo, 25 de abril, 8h15 | 1h30 | 31 m |
 
 Quem quiser correr nos dois dias tem o Desafio dos Canais, que junta os 10 km de sábado a uma das provas de domingo. Se o teu objetivo é um tempo na maratona, deixa os 10 km para outro ano.
+
+![Três atletas sorridentes com dorsais dos 10 km da Maratona da Europa 2026](/pool-images/maratona-europa-2026-10km-atletas.jpg)
+
+*Atletas dos 10 km na edição de 2026. Foto: GSX Portugal / Global Sport*
+
 
 **Inscrição.** A maratona custa 65 € até 31 de dezembro de 2026, 75 € até 18 de abril e 130 € até 22 de abril. Na meia, os valores são 35 €, 45 € e 70 €. A todos somam-se taxas de processamento.
 
@@ -61,6 +71,11 @@ O que fazer com isto:
 - **Treina com vento.** Escolhe de propósito dois ou três treinos em dias ventosos, para aprenderes a controlar o esforço sem olhar para o relógio.
 
 Quanto à temperatura, a normal climatológica de Aveiro para abril (IPMA, 1981 a 2000) é de 10,1 °C de mínima e 18,0 °C de máxima. São valores simpáticos para correr. Mas há exceções: em abril de 2026, a máxima chegou aos 27,3 °C num dos dias. O desempenho na maratona piora progressivamente à medida que o calor aumenta, e os corredores mais lentos são os mais afetados (Ely et al., 2007; Vihma, 2010). Vê a previsão três dias antes e, se vier calor, revê o objetivo antes da partida.
+
+![Duas atletas abraçadas na meta da Maratona da Europa 2026](/pool-images/maratona-europa-2026-abraco-na-meta.jpg)
+
+*Abraço na meta, edição de 2026. Foto: GSX Portugal / Global Sport*
+
 
 ## As 16 semanas até Aveiro
 
@@ -108,9 +123,19 @@ Se nunca treinaste o estômago, começa com 30 a 40 g por hora nos longos de fev
 
 Para acertar os tempos de passagem, vê a [estratégia de ritmo na maratona](/blog/pacing-estrategia-ritmo-maratona). Se for a tua estreia, começa por [gerir as expectativas](/blog/primeira-maratona-gerir-expectativas).
 
+![Corredor a chegar à meta da maratona com o relógio a marcar 3:08:33](/pool-images/maratona-europa-2026-chegada-maratona.jpg)
+
+*Chegada da maratona na edição de 2026. Foto: GSX Portugal / Global Sport*
+
+
 ## O que ainda falta saber
 
 À data de consulta, a organização ainda não tinha anunciado o local de levantamento dos dorsais, os produtos em cada posto nem o guia do atleta de 2027. A certificação do percurso, segundo o regulamento, é comunicada até 60 dias antes. Volta ao site oficial em março e no início de abril, e consulta o nosso [calendário de provas](/calendario) para encaixares os testes pelo caminho.
+
+![Atleta emocionada na meta da Maratona da Europa 2026](/pool-images/maratona-europa-2026-emocao-na-meta.jpg)
+
+*Emoção na meta, edição de 2026. Foto: GSX Portugal / Global Sport*
+
 
 ## Fontes
 
