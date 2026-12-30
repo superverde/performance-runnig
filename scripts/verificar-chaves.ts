@@ -4,7 +4,6 @@
  * Uso: npx tsx scripts/verificar-chaves.ts (corre no workflow tarefas-agendadas.yml)
  */
 import { appendFileSync } from 'node:fs'
-import { TwitterApi } from 'twitter-api-v2'
 
 const env = process.env
 type Resultado = [estado: '✅' | '⚠️' | '❌', nota: string]
@@ -21,7 +20,7 @@ const redis = async (...comando: string[]) => {
 }
 const lerJson = (v: unknown) => { try { return typeof v === 'string' ? JSON.parse(v) : v } catch { return v } }
 
-const VERIFICACOES: { nome: string; chaves: string[]; ver: () => Promise<Resultado> }[] = [
+const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => Promise<Resultado> }[] = [
   {
     nome: 'Base de dados (Upstash)', chaves: ['UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN'],
     ver: async () => (await redis('SCARD', 'newsletter:subscribers')) > 0 ? ['✅', 'é a base de dados do site'] : ['❌', 'responde, mas está vazia: não é a do site'],
@@ -56,31 +55,23 @@ const VERIFICACOES: { nome: string; chaves: string[]; ver: () => Promise<Resulta
     },
   },
   {
-    nome: 'Threads', chaves: ['THREADS_APP_ID', 'THREADS_APP_SECRET', 'THREADS_USER_ID'],
+    // O número da conta é público: serve para o escrever no workflow, em vez de o pedir.
+    nome: 'Threads (publicar)', chaves: ['UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN'],
     ver: async () => {
       const g = lerJson(await redis('GET', 'threads:token'))
       if (!g?.accessToken) return ['⚠️', 'sem autorização guardada: abrir /api/threads-auth']
       const r = await pedir(`https://graph.threads.net/v1.0/me?${new URLSearchParams({ fields: 'id', access_token: g.accessToken })}`)
       if (!r.ok) return ['⚠️', 'autorização expirada: abrir /api/threads-auth']
-      return String(r.d.id) === env.THREADS_USER_ID ? ['✅', `válida mais ${Math.floor((g.expiresAt - Date.now()) / 86_400_000)} dias`] : ['❌', 'THREADS_USER_ID é de outra conta']
+      const dias = `válida mais ${Math.floor((g.expiresAt - Date.now()) / 86_400_000)} dias`
+      if (!env.THREADS_USER_ID) return ['⚠️', `${dias}; falta pôr no workflow THREADS_USER_ID ${r.d.id}`]
+      return String(r.d.id) === env.THREADS_USER_ID ? ['✅', dias] : ['❌', 'THREADS_USER_ID é de outra conta']
     },
   },
+  { nome: 'Threads (renovar à mão)', chaves: ['THREADS_APP_SECRET'], depois: true, ver: async () => ['✅', 'definida'] },
   {
     // Pedir uma chave nova gastaria a guardada, por isso só se vê se existe.
-    nome: 'Pinterest', chaves: ['PINTEREST_APP_ID', 'PINTEREST_APP_SECRET', 'PINTEREST_BOARD_ID'],
+    nome: 'Pinterest', depois: true, chaves: ['PINTEREST_APP_ID', 'PINTEREST_APP_SECRET', 'PINTEREST_BOARD_ID'],
     ver: async () => (await redis('EXISTS', 'pinterest:refresh-token')) ? ['✅', 'autorização guardada (não testada)'] : ['⚠️', 'sem autorização guardada: abrir /api/pinterest-oauth-callback'],
-  },
-  {
-    nome: 'X', chaves: ['X_API_KEY', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_TOKEN_SECRET'],
-    ver: async () => {
-      try {
-        await new TwitterApi({ appKey: env.X_API_KEY!, appSecret: env.X_API_SECRET!, accessToken: env.X_ACCESS_TOKEN!, accessSecret: env.X_ACCESS_TOKEN_SECRET! }).v2.me()
-        return ['✅', '']
-      } catch (err) {
-        const codigo = (err as { code?: number }).code
-        return codigo === 402 ? ['⚠️', 'chave aceite, mas sem créditos no X (erro 402)'] : ['❌', `recusada (${codigo ?? 'erro de rede'})`]
-      }
-    },
   },
   {
     nome: 'Agendador → GitHub', chaves: ['GH_ACTIONS_PAT'],
@@ -110,7 +101,7 @@ const VERIFICACOES: { nome: string; chaves: string[]; ver: () => Promise<Resulta
     },
   },
   { nome: 'Página dos afiliados e votos das sondagens', chaves: ['INTERNAL_API_KEY'], ver: async () => ['✅', 'definida'] },
-  { nome: 'Lista de subscritores (administração)', chaves: ['ADMIN_SECRET'], ver: async () => ['✅', 'definida'] },
+  { nome: 'Lista de subscritores (administração)', chaves: ['ADMIN_SECRET'], depois: true, ver: async () => ['✅', 'definida'] },
 ]
 
 async function main() {
@@ -119,7 +110,7 @@ async function main() {
   for (const v of VERIFICACOES) {
     const faltam = v.chaves.filter((c) => !env[c])
     const [estado, nota] = faltam.length
-      ? (['❌', `por definir: ${faltam.join(', ')}`] as Resultado)
+      ? ([v.depois ? '⚠️' : '❌', `por definir${v.depois ? ', pode ficar para depois' : ''}: ${faltam.join(', ')}`] as Resultado)
       : await v.ver().catch((err): Resultado => ['❌', err instanceof Error ? err.name : 'erro'])
     if (estado === '❌') falhas++
     linhas.push(`| ${estado} | ${v.nome} | ${nota} |`)

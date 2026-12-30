@@ -45,19 +45,16 @@ jobs:
           UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          META_APP_ID: ${{ secrets.META_APP_ID }}
+          # Os números são identificadores públicos, não segredos.
+          META_APP_ID: '2797151053976456'
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
-          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ID: '1153609294504327'
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
-          META_IG_ACCOUNT_ID: ${{ secrets.META_IG_ACCOUNT_ID }}
+          META_IG_ACCOUNT_ID: '17841409538022079'
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_ID: '1592842'
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
-          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          PINTEREST_BOARD_ID: '1138566418235956987'
           CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
@@ -103,21 +100,18 @@ jobs:
           UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          META_APP_ID: ${{ secrets.META_APP_ID }}
+          # Os números são identificadores públicos, não segredos.
+          META_APP_ID: '2797151053976456'
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
-          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ID: '1153609294504327'
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
-          META_IG_ACCOUNT_ID: ${{ secrets.META_IG_ACCOUNT_ID }}
-          THREADS_APP_ID: ${{ secrets.THREADS_APP_ID }}
+          META_IG_ACCOUNT_ID: '17841409538022079'
+          THREADS_APP_ID: '1349475543422520'
           THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_ID: '1592842'
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
-          PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
+          PINTEREST_BOARD_ID: '1138566418235956987'
           INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
           ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
           GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}

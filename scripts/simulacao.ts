@@ -15,7 +15,6 @@ const CHAVES = [
   'CRON_SECRET', 'INTERNAL_API_KEY', 'ADMIN_SECRET', 'GROQ_API_KEY', 'RESEND_API_KEY', 'GH_ACTIONS_PAT',
   'META_APP_ID', 'META_APP_SECRET', 'META_PAGE_ID', 'META_PAGE_ACCESS_TOKEN', 'META_IG_ACCOUNT_ID',
   'THREADS_APP_ID', 'THREADS_APP_SECRET', 'THREADS_USER_ID', 'THREADS_ACCESS_TOKEN',
-  'X_API_KEY', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_TOKEN_SECRET', 'X_ACCESS_SECRET',
   'PINTEREST_APP_ID', 'PINTEREST_APP_SECRET', 'PINTEREST_ACCESS_TOKEN', 'PINTEREST_REFRESH_TOKEN', 'PINTEREST_BOARD_ID',
   'CLOUDFLARE_ANALYTICS_TOKEN', 'CLOUDFLARE_ACCOUNT_ID', 'UPSTASH_REDIS_REST_TOKEN',
 ]
@@ -27,7 +26,8 @@ interface Envio { destino: string; texto?: string; imagens: string[] }
 export async function ativarSimulacao() {
   for (const c of CHAVES) process.env[c] = `simulacao-${c.toLowerCase()}`
   process.env.UPSTASH_REDIS_REST_URL = REDIS
-  for (const c of ['VERCEL_ANALYTICS_TOKEN', 'VERCEL_PROJECT_ID', 'VERCEL_TEAM_ID']) delete process.env[c]
+  // Tal como a sério: sem chaves da Vercel nem do X.
+  for (const c of ['VERCEL_ANALYTICS_TOKEN', 'VERCEL_PROJECT_ID', 'VERCEL_TEAM_ID', 'X_API_KEY', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_TOKEN_SECRET']) delete process.env[c]
 
   const publicacoes: Envio[] = []
   const problemas: string[] = []

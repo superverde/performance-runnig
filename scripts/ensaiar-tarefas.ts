@@ -13,9 +13,8 @@ const ESPERADO: Record<string, string[]> = {
   '/api/cron/threads-refresh': [],
   '/api/cron/daily-report': ['api.resend.com/emails'],
   '/api/cron/weekly-newsletter': ['api.resend.com/emails'],
-  '/api/cron/midday-tip': ['page_id/feed', 'ig_account_id/media_publish', 'api.x.com/2/tweets'],
+  '/api/cron/midday-tip': ['page_id/feed', 'ig_account_id/media_publish'],
   pinterest: ['api.pinterest.com/v5/pins'],
-  x: ['api.x.com/2/tweets'],
   facebook: ['page_id/'],
   instagram: ['ig_account_id/media_publish'],
   threads: ['user_id/threads_publish'],
@@ -39,6 +38,7 @@ for (const rota of comData) {
   if (/"success":false/.test(r.stdout)) erros.push('a rota deu a publicação como falhada')
   const destinos = resumo?.publicacoes.map((p) => p.destino) ?? []
   for (const d of ESPERADO[rede] ?? [`(sem regra para ${rede})`]) if (!destinos.some((x) => x.includes(d))) erros.push(`não tentou ${d}`)
+  if (destinos.some((x) => x.includes('api.x.com'))) erros.push('tentou publicar no X')
   if (ESPERADO[rede]?.length === 0 && destinos.length) erros.push(`publicou sem dever: ${destinos}`)
   if (erros.length) {
     falhas++

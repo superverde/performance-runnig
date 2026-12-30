@@ -156,7 +156,7 @@ async function getSocialStats(date: string): Promise<SocialLine[]> {
 
 function socialSectionHtml(lines: SocialLine[]): string {
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  const platforms = ['Facebook', 'Instagram', 'Threads', 'X']
+  const platforms = ['Facebook', 'Instagram', 'Threads']
   const rows = platforms.map(pf => {
     const mine = lines.filter(l => l.platform.toLowerCase() === pf.toLowerCase())
     const ok = mine.filter(l => l.success).length

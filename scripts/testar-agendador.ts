@@ -8,7 +8,8 @@ import { TAREFAS, coincide, tarefasDoMinuto } from '../agendador/horario'
 
 const vercel: { path: string; schedule: string }[] = JSON.parse(readFileSync('vercel.json', 'utf8')).crons
 // ensure-articles tem dois crons na Vercel, um por estação; aqui é um, na hora de Lisboa.
-const daVercel = vercel.filter((c) => c.path !== '/api/cron/ensure-articles')
+// O X ficou de fora: a API é paga e o Pedro decidiu não pagar (30/12/2026).
+const daVercel = vercel.filter((c) => c.path !== '/api/cron/ensure-articles' && !c.path.endsWith('platform=x'))
 
 const erros: string[] = []
 const artigos: Record<string, number> = {}
