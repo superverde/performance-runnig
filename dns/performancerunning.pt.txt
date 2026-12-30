@@ -16,3 +16,4 @@ performancerunning.pt. 3600 IN CAA 0 issue "sectigo.com"
 send.performancerunning.pt. 3600 IN MX 10 feedback-smtp.eu-west-1.amazonses.com.
 send.performancerunning.pt. 3600 IN TXT "v=spf1 include:amazonses.com ~all"
 resend._domainkey.performancerunning.pt. 3600 IN TXT "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCxALvuRMaD0hxjGg110aYmspRCUSyJISoVLluwhIcUL3MHFsoixdcaBLXgysIpkJcaSk5vzCnY8ZgQnI4AQwZCGnE+ft0JL1HOxAfpkl6J7gN7avhzFvnFyt/1q9oNKJI8iws/LyJ1Cg9euEJTQ2MDUJtppii6XbKq3ME4IcVkZwIDAQAB"
+; Já está na Cloudflare desde 30/12/2026 (laura e lewis.ns.cloudflare.com).
