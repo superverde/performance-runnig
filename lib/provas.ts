@@ -14,7 +14,7 @@
  *   3. Nunca inventar datas ou distâncias — se não houver confirmação,
  *      deixar de fora até confirmar.
  *
- * Dados verificados via pesquisa em 2026-07-04 (época 2027: 2026-12-28). Datas podem sofrer
+ * Dados verificados via pesquisa em 2026-07-04 (época 2027: 2026-12-28; provas da Global Sport: 2026-12-30). Datas podem sofrer
  * pequenos ajustes por parte da organização — o link oficial (quando
  * disponível) é sempre a fonte de verdade final.
  */
@@ -725,6 +725,18 @@ export const PROVAS: Prova[] = [
     desc: 'Maratona pelo centro histórico de Roma, no domingo, 14 de março de 2027.',
   },
   {
+    // Fonte: regulamento e site oficiais (Global Sport), lidos a 2026-12-30.
+    // Locais de partida e chegada ainda por anunciar.
+    nome: 'Meia Maratona de Gaia',
+    dataInicio: '2027-03-14',
+    local: 'Vila Nova de Gaia',
+    regiao: 'Norte',
+    tipo: 'Estrada',
+    distancias: ['21km', '10km'],
+    link: 'https://gaia-half-marathon.com',
+    desc: 'Meia maratona junto ao Atlântico, no domingo, 14 de março de 2027, às 9h00, com mini maratona de 10 km e caminhada solidária de 5 km. Fica seis semanas antes da Maratona da Europa, em Aveiro.',
+  },
+  {
     // Fonte: Stadion (imprensa desportiva, 09/09/2026) e Sortir à Paris
     nome: 'Maratona de Paris (50.ª edição)',
     dataInicio: '2027-04-04',
@@ -755,8 +767,9 @@ export const PROVAS: Prova[] = [
     regiao: 'Centro',
     tipo: 'Estrada',
     distancias: ['42km', '21km', '10km'],
+    destaque: true,
     link: 'https://europemarathon.eu',
-    desc: '7.ª edição: 10 km a 24 de abril; maratona e meia maratona a 25 de abril de 2027.',
+    desc: '7.ª edição, entre Aveiro e o concelho de Ílhavo: 10 km no sábado, 24 de abril; maratona, meia maratona e caminhada de 5 km no domingo, 25 de abril de 2027. Partidas às 8h00. A maratona tem 146 m de subida acumulada.',
   },
   {
     // Fonte: DN Madeira (13/10/2026), citando a organização
@@ -827,6 +840,18 @@ export const PROVAS: Prova[] = [
     desc: 'Ultra trail na ilha do Faial, de 30 de abril a 2 de maio de 2027. As distâncias da edição de 2027 ainda não estão publicadas; confirma junto da organização.',
   },
   {
+    // Fonte: regulamento oficial (Global Sport), lido a 2026-12-30
+    nome: 'Meia Maratona do Douro Vinhateiro',
+    dataInicio: '2027-05-30',
+    local: 'Peso da Régua',
+    regiao: 'Norte',
+    tipo: 'Estrada',
+    distancias: ['21km'],
+    destaque: true,
+    link: 'https://douro-half-marathon.com',
+    desc: '20.ª edição, no domingo, 30 de maio de 2027, às 9h00. Parte da Barragem de Bagaúste e termina na Avenida do Douro, em Peso da Régua, pela paisagem do Alto Douro Vinhateiro, Património Mundial. Há também uma caminhada de 5 km.',
+  },
+  {
     // Fonte: site oficial (Valencia Ciudad del Running)
     nome: 'Meia Maratona de Valência (Medio Maratón Valencia Trinidad Alfonso)',
     dataInicio: '2027-10-24',
@@ -836,6 +861,18 @@ export const PROVAS: Prova[] = [
     distancias: ['21km'],
     link: 'https://www.valenciaciudaddelrunning.com',
     desc: 'Uma das meias maratonas mais rápidas do mundo, a 24 de outubro de 2027.',
+  },
+  {
+    // Fonte: site oficial (Global Sport), lido a 2026-12-30. O regulamento
+    // publicado ainda é o de 2026: só a distância da maratona é certa.
+    nome: 'Maratona do Algarve',
+    dataInicio: '2027-12-05',
+    local: 'Vilamoura, Loulé',
+    regiao: 'Algarve',
+    tipo: 'Estrada',
+    distancias: ['42km'],
+    link: 'https://algarvemarathon.com',
+    desc: '2.ª edição, no domingo, 5 de dezembro de 2027, com base na Marina de Vilamoura. O regulamento de 2027 ainda não está publicado; confirma as restantes distâncias e os horários no site da organização.',
   },
 ]
 
