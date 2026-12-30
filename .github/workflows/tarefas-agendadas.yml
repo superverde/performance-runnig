@@ -129,15 +129,16 @@ jobs:
       # Os registos que têm de ser iguais nos dois lados, antes de trocar os servidores de nomes.
       - run: |
           for n in ns1.vercel-dns.com laura.ns.cloudflare.com lewis.ns.cloudflare.com; do
-            scripts/ler-dns.sh $n | grep -E 'IN\s+(MX|TXT|CAA)\s' | awk '{$2=""; print}' | tr -s ' ' | sort > "$n.txt"
+            scripts/ler-dns.sh $n | grep -E 'IN\s+(MX|TXT)\s' | awk '{$2=""; print}' | tr -s ' ' | sort > "$n.txt"
             echo "$n: $(wc -l < $n.txt) registos"
           done
           for n in laura lewis; do
-            diff ns1.vercel-dns.com.txt $n.ns.cloudflare.com.txt && echo "✅ $n igual à Vercel (email, verificações e certificados)"
+            diff ns1.vercel-dns.com.txt $n.ns.cloudflare.com.txt && echo "✅ $n igual à Vercel (email e verificações)"
           done
+          # Os CAA não se comparam: a Cloudflare junta os das autoridades que usa.
           D=performancerunning.pt
           for h in $D www.$D; do
             IP=$(dig +short A $h @laura.ns.cloudflare.com | tail -1)
-            [ -n "$IP" ] || IP=$(dig +short A "$(dig +short CNAME $h @laura.ns.cloudflare.com)" | tail -1)
+            [[ "$IP" =~ ^[0-9.]+$ ]] || IP=$(dig +short A "$IP" | tail -1)
             curl -sS -o /dev/null -w "$h pela Cloudflare ($IP): %{http_code} %{redirect_url}\n" --resolve $h:443:$IP https://$h/
           done
