@@ -125,6 +125,9 @@ jobs:
 
       - name: Conferir a publicação
         if: steps.conta.outputs.pronto == 'sim'
+        env:
+          INTERNAL_API_KEY: ${{ env.PRODUCAO != '' && secrets.INTERNAL_API_KEY || '' }}
+          ADMIN_SECRET: ${{ env.PRODUCAO != '' && secrets.ADMIN_SECRET || '' }}
         run: node scripts/verificar-publicacao.mjs "https://$PROJETO.pages.dev" ${{ env.PRODUCAO == '' && 'teste' || '' }}
 
       - name: Publicar o agendador

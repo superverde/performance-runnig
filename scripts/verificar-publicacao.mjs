@@ -8,6 +8,11 @@ const teste = modo === 'teste'
 const pagina = (r) => r.status === 200 && r.tipo.startsWith('text/html')
 const vaiPara = (destino) => (r) => [301, 302].includes(r.status) && (r.destino ?? '').endsWith(destino)
 
+// Um projeto acabado de criar pode dar 522 no primeiro minuto.
+for (let i = 0; i < 9; i++) {
+  if ((await fetch(base).catch(() => null))?.status === 200) break
+  await new Promise((r) => setTimeout(r, 10_000))
+}
 const feed = await (await fetch(`${base}/feed-pinterest.xml`)).text()
 const imagemDoFeed = feed.match(/\/api\/pinterest-pin-image\?slug=[^"&]+/)?.[0] ?? '/falta-imagem-no-feed'
 
@@ -50,5 +55,18 @@ for (const [caminho, certo] of VERIFICACOES) {
   if (!ok) falhas++
   console.log(`${ok ? '✅' : '❌'} ${caminho} (${nota.trim()})`)
 }
-console.log(`${VERIFICACOES.length - falhas} de ${VERIFICACOES.length} verificações passaram.`)
+// Páginas de administração com as chaves verdadeiras. Só se escreve se abriram.
+let extra = 0
+for (const [nome, caminho, param, chave, texto] of [
+  ['cliques de afiliado', '/admin/afiliados', 'key', process.env.INTERNAL_API_KEY, 'Desde sempre'],
+  ['lista de subscritores', '/api/newsletter', 'secret', process.env.ADMIN_SECRET, '"count"'],
+]) {
+  if (teste || !chave) continue
+  extra++
+  const res = await fetch(`${base}${caminho}?${new URLSearchParams({ [param]: chave })}`).catch(() => null)
+  const ok = res?.status === 200 && (await res.text()).includes(texto)
+  if (!ok) falhas++
+  console.log(`${ok ? '✅' : '❌'} ${nome}, com a chave (${res?.status ?? 'sem resposta'})`)
+}
+console.log(`${VERIFICACOES.length + extra - falhas} de ${VERIFICACOES.length + extra} verificações passaram.`)
 process.exit(falhas ? 1 : 0)
