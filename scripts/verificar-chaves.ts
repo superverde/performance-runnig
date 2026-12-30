@@ -13,10 +13,28 @@ async function pedir(url: string, headers: Record<string, string> = {}, corpo?: 
   const d = await res.json().catch(() => ({}))
   return { ok: res.ok, status: res.status, d, res }
 }
+/** Diz o que está mal no endereço da base de dados, sem o mostrar. */
+function erroNoEndereco(v: string): string {
+  if (/^UPSTASH|=/.test(v)) return 'tem o nome da variável colado; deve ter só o endereço'
+  if (/["'\s]/.test(v.trim())) return 'tem aspas ou espaços a mais'
+  if (/^rediss?:/.test(v)) return 'é o endereço redis://; tem de ser o da REST API, que começa por https://'
+  if (!/^https:\/\//.test(v)) return /upstash\.io/.test(v) ? 'falta https:// no início' : 'não é um endereço: tem de começar por https:// e acabar em .upstash.io'
+  if (!/\.upstash\.io\/?$/.test(v.trim())) return 'não acaba em .upstash.io'
+  return ''
+}
 const redis = async (...comando: string[]) => {
+  const mal = erroNoEndereco(env.UPSTASH_REDIS_REST_URL!)
+  if (mal) throw new Error(`UPSTASH_REDIS_REST_URL: ${mal}`)
   const r = await pedir(env.UPSTASH_REDIS_REST_URL!, { Authorization: `Bearer ${env.UPSTASH_REDIS_REST_TOKEN}` }, comando)
   if (!r.ok) throw new Error(`HTTP ${r.status}`)
   return r.d.result
+}
+/** Só erros escritos aqui ou códigos de rede: outros textos podiam trazer o valor de uma chave. */
+const motivo = (err: unknown) => {
+  if (!(err instanceof Error)) return 'erro'
+  if (err.constructor === Error) return err.message
+  const codigo = (err.cause as { code?: string } | undefined)?.code
+  return codigo === 'ENOTFOUND' ? 'o endereço não existe' : codigo ?? err.name
 }
 const lerJson = (v: unknown) => { try { return typeof v === 'string' ? JSON.parse(v) : v } catch { return v } }
 
@@ -45,6 +63,10 @@ const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => 
     chaves: ['META_APP_ID', 'META_APP_SECRET', 'META_PAGE_ID', 'META_PAGE_ACCESS_TOKEN', 'META_IG_ACCOUNT_ID'],
     ver: async () => {
       const graph = 'https://graph.facebook.com/v19.0'
+      const app = await pedir(`${graph}/${env.META_APP_ID}?${new URLSearchParams({ fields: 'id', access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)
+      const chave = await pedir(`${graph}/${env.META_PAGE_ID}?${new URLSearchParams({ fields: 'id', access_token: env.META_PAGE_ACCESS_TOKEN! })}`)
+      const mas = [!app.ok && `META_APP_SECRET: ${app.d.error?.message ?? app.status}`, !chave.ok && `META_PAGE_ACCESS_TOKEN: ${chave.d.error?.message ?? chave.status}`].filter(Boolean)
+      if (mas.length) return ['❌', [...mas, app.ok && 'META_APP_SECRET está bom', chave.ok && 'META_PAGE_ACCESS_TOKEN está boa'].filter(Boolean).join('; ')]
       const { d } = await pedir(`${graph}/debug_token?${new URLSearchParams({ input_token: env.META_PAGE_ACCESS_TOKEN!, access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)
       if (!d.data?.is_valid) return ['❌', d.error?.message ?? d.data?.error?.message ?? 'chave inválida']
       const p = await pedir(`${graph}/${env.META_PAGE_ID}?${new URLSearchParams({ fields: 'instagram_business_account', access_token: env.META_PAGE_ACCESS_TOKEN! })}`)
@@ -76,9 +98,16 @@ const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => 
   {
     nome: 'Agendador → GitHub', chaves: ['GH_ACTIONS_PAT'],
     ver: async () => {
-      const r = await pedir('https://api.github.com/repos/superverde/performance-runnig/actions/workflows', { Authorization: `Bearer ${env.GH_ACTIONS_PAT}`, 'User-Agent': 'verificar-chaves' })
+      const h = { Authorization: `Bearer ${env.GH_ACTIONS_PAT}`, 'User-Agent': 'verificar-chaves' }
+      const wf = 'https://api.github.com/repos/superverde/performance-runnig/actions/workflows'
+      const r = await pedir(wf, h)
+      if (!r.ok) return ['❌', `recusada (HTTP ${r.status})`]
+      // Um ramo que não existe: nada arranca. 422 = pode lançar tarefas; 403/404 = não pode.
+      const l = await pedir(`${wf}/daily-articles.yml/dispatches`, h, { ref: 'ramo-que-nao-existe' })
+      if (l.status !== 422) return ['❌', `válida, mas sem Actions «Read and write» (HTTP ${l.status})`]
       const fim = r.res.headers.get('github-authentication-token-expiration')
-      return r.ok ? ['✅', fim ? `expira a ${fim.slice(0, 10)}` : 'não expira'] : ['❌', `recusada (HTTP ${r.status})`]
+      const ambitos = r.res.headers.get('x-oauth-scopes')
+      return ['✅', `pode lançar tarefas; ${fim ? `expira a ${fim.slice(0, 10)}` : 'não expira'}${ambitos ? `; token clássico (${ambitos})` : ''}`]
     },
   },
   {
@@ -111,7 +140,7 @@ async function main() {
     const faltam = v.chaves.filter((c) => !env[c])
     const [estado, nota] = faltam.length
       ? ([v.depois ? '⚠️' : '❌', `por definir${v.depois ? ', pode ficar para depois' : ''}: ${faltam.join(', ')}`] as Resultado)
-      : await v.ver().catch((err): Resultado => ['❌', err instanceof Error ? err.name : 'erro'])
+      : await v.ver().catch((err): Resultado => ['❌', motivo(err)])
     if (estado === '❌') falhas++
     linhas.push(`| ${estado} | ${v.nome} | ${nota} |`)
     console.log(linhas[linhas.length - 1])
