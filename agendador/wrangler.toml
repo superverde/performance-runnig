@@ -14,3 +14,15 @@ RAMO = "main"
 
 [observability]
 enabled = true
+
+# Versão de ensaio: prova que a chave da Cloudflare deixa publicar o agendador.
+# Sem horas marcadas, sem endereço público e sem acesso ao GitHub: não faz nada.
+[env.teste]
+name = "performancerunning-agendador-teste"
+
+[env.teste.triggers]
+crons = []
+
+[env.teste.vars]
+REPOSITORIO = "superverde/performance-runnig"
+RAMO = "main"

@@ -115,19 +115,22 @@ jobs:
         if: steps.conta.outputs.pronto == 'sim'
         run: npx wrangler pages deploy out --project-name="$PROJETO" --branch=main --commit-dirty=true
 
+      - name: Conferir a publicação
+        if: steps.conta.outputs.pronto == 'sim'
+        run: node scripts/verificar-publicacao.mjs "https://$PROJETO.pages.dev" ${{ env.PRODUCAO == '' && 'teste' || '' }}
+
       - name: Publicar o agendador
         if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != '' && vars.AUTOMACAO_ATIVA == 'sim'
         env:
           GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
         run: |
           [ -n "$GH_ACTIONS_PAT" ] || { echo "::error::Falta GH_ACTIONS_PAT."; exit 1; }
-          npx wrangler deploy --config agendador/wrangler.toml
-          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml
+          npx wrangler deploy --config agendador/wrangler.toml --env=""
+          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env=""
 
-      # Compila o agendador sem o publicar: apanha erros antes do dia da mudança.
-      - name: Validar o agendador
+      - name: Publicar o agendador de ensaio (sem horas marcadas)
         if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO == ''
-        run: npx wrangler deploy --dry-run --config agendador/wrangler.toml
+        run: npx wrangler deploy --config agendador/wrangler.toml --env teste
 
   # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
   # O commit não lança outra publicação: entra na seguinte. Até lá o site pede
