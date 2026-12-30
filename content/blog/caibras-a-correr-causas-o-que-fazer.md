@@ -1,6 +1,6 @@
 ---
 title: "Cãibras a Correr: Porque Aparecem e o Que Fazer"
-date: 'PENDENTE'
+date: '2026-12-30'
 category: "Lesões"
 excerpt: "Tens cãibras a correr? Vê o que os estudos dizem sobre sal, água e fadiga, como aliviar uma cãibra em segundos e o que mudar no treino para as evitar."
 seoTitle: "Cãibras a Correr: Causas e o Que Fazer"

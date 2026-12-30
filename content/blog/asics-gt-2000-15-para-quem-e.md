@@ -1,6 +1,6 @@
 ---
 title: "ASICS GT-2000 15: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-30'
 category: "Equipamento"
 excerpt: "A ASICS GT-2000 15 é uma sapatilha de estabilidade moderada com 8 mm de drop. Vê para quem serve, para quem não é ideal e o que dizem os estudos."
 seoTitle: "ASICS GT-2000 15: Para Quem É e Para Que Treinos"
