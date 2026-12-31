@@ -168,6 +168,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - if: env.PRODUCAO == ''
+        run: node scripts/amostra-temporaria.mjs "https://$PROJETO.pages.dev"
       - run: node scripts/recolher-traducoes.mjs "https://$PROJETO.pages.dev"
       - name: Gravar os dicionários
         run: |
