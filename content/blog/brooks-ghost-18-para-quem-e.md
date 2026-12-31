@@ -1,6 +1,6 @@
 ---
 title: "Brooks Ghost 18: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2026-12-31'
 category: "Equipamento"
 excerpt: "A Brooks Ghost 18 é uma sapatilha neutra de treino diário com DNA LOFT v3 e 10 mm de drop. Vê para quem serve, para quem não é e o que dizem os estudos."
 seoTitle: "Brooks Ghost 18: Para Quem É e Para Que Treinos"
