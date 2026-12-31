@@ -1,6 +1,6 @@
 ---
 title: "Quanto Tempo Parado Até Perderes a Forma na Corrida?"
-date: 'PENDENTE'
+date: '2026-12-31'
 category: "Fisiologia"
 excerpt: "Uma semana sem correr pouco te tira; a partir de duas semanas já se medem perdas. Vê o que perdes primeiro e o mínimo de treino para manteres a forma."
 seoTitle: "Quanto Tempo Parado Até Perder a Forma?"

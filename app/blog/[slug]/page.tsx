@@ -95,6 +95,16 @@ const categoryOgImages: Record<string, string> = {
 }
 const defaultOgImage = poolImg('photo-1571008887538-b36bb32f4571')
 
+/**
+ * Capa do artigo: a do campo `coverImage` quando é uma foto local da pool,
+ * senão a da categoria. Só aceita fotos locais para nunca depender de imagens
+ * externas, que podem desaparecer sem aviso.
+ */
+function capaDoArtigo(article: { category: string; coverImage?: string }): string {
+  if (article.coverImage?.startsWith(`${SITE_URL}/pool-images/`)) return article.coverImage
+  return categoryOgImages[article.category] ?? defaultOgImage
+}
+
 interface Props {
   params: { slug: string }
 }
@@ -157,7 +167,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImage =
     params.slug === BLACK_FRIDAY.artigoSlug
       ? `${SITE_URL}/api/black-friday-imagem?formato=og`
-      : categoryOgImages[article.category] ?? defaultOgImage
+      : capaDoArtigo(article)
   const canonicalUrl = `${SITE_URL}/blog/${params.slug}`
 
   return {
@@ -246,7 +256,7 @@ export default async function BlogSlugPage({ params }: Props) {
 
   const related = getRelacionados(article.slug)
 
-  const ogImage = categoryOgImages[article.category] ?? defaultOgImage
+  const ogImage = capaDoArtigo(article)
   // Caminho relativo (mesmo ficheiro local em public/pool-images/) para o
   // <Image> do Next: sem isto, o Next trata o URL absoluto como uma imagem
   // remota e não a passa pelo otimizador (resize + AVIF/WebP automáticos).
