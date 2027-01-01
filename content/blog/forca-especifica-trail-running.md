@@ -78,7 +78,7 @@ Algumas regras simples:
 
 ## Erros comuns
 
-1. **Treinar só a subida.** O trabalho excêntrico é o que mais protege as pernas nas descidas longas.
+1. **Treinar só a subida.** As descidas longas pedem força excêntrica, e essa não se treina a subir.
 2. **Confundir força com cardio.** Circuitos rápidos e ofegantes treinam pouco a força máxima e acrescentam fadiga.
 3. **Parar a força nas semanas de mais volume.** Uma sessão de manutenção chega para não perder o que ganhaste.
 4. **Introduzir pliometria intensa de repente.** Saltos repetidos são uma carga elevada para o tendão de Aquiles; começa com pouco volume.
