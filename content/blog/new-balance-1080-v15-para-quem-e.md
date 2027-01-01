@@ -1,6 +1,6 @@
 ---
 title: "New Balance 1080 v15: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2027-01-01'
 category: "Equipamento"
 excerpt: "A New Balance 1080 v15 é uma sapatilha neutra muito macia, com espuma Infinion e 6 mm de drop. Vê para quem serve, para quem não é e o que dizem os estudos."
 seoTitle: "New Balance 1080 v15: Para Quem É e Para Que Treinos"

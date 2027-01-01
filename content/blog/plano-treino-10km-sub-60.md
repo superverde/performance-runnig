@@ -1,6 +1,6 @@
 ---
 title: "10 km em Menos de 1 Hora: Plano de 10 Semanas"
-date: 'PENDENTE'
+date: '2027-01-01'
 category: "Treino"
 excerpt: "Plano de 10 semanas para correres 10 km em menos de 1 hora, com 3 treinos por semana: ritmos, sessões explicadas, estratégia de prova e erros a evitar."
 seoTitle: "10 km em Menos de 1 Hora: Plano de 10 Semanas"
