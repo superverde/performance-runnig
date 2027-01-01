@@ -73,6 +73,12 @@ const VERIFICACOES: { nome: string; chaves: string[]; depois?: true; ver: () => 
         const troca = seg.trim() === env.THREADS_APP_SECRET?.trim() ? '; é igual ao THREADS_APP_SECRET' : ''
         console.log(`Meta: a chave da página é da app ${dona.d.id ?? '?'} (${dona.d.name ?? dona.d.error?.message}); o segredo ${forma}${troca}`)
       }
+      // Tal como lib/meta-token.ts: se a do segredo expirou, vale a permanente que o site guardou.
+      if (app.ok && !chave.ok) {
+        const g = lerJson(await redis('GET', 'meta:page-token'))
+        const { d } = await pedir(`${graph}/debug_token?${new URLSearchParams({ input_token: g?.accessToken ?? '', access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)
+        if (d.data?.is_valid && d.data.type === 'PAGE' && d.data.expires_at === 0) return ['✅', 'a do segredo expirou; usa-se a da página guardada pelo site, que não expira']
+      }
       const mas = [!app.ok && `META_APP_SECRET: ${app.d.error?.message ?? app.status}`, !chave.ok && `META_PAGE_ACCESS_TOKEN: ${chave.d.error?.message ?? chave.status}`].filter(Boolean)
       if (mas.length) return ['❌', [...mas, app.ok && 'META_APP_SECRET está bom', chave.ok && 'META_PAGE_ACCESS_TOKEN está boa'].filter(Boolean).join('; ')]
       const { d } = await pedir(`${graph}/debug_token?${new URLSearchParams({ input_token: env.META_PAGE_ACCESS_TOKEN!, access_token: `${env.META_APP_ID}|${env.META_APP_SECRET}` })}`)

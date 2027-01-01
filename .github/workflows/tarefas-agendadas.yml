@@ -14,6 +14,10 @@ on:
         description: 'Rota a correr, ex. /api/cron/daily-social?platform=facebook'
         required: true
         type: string
+      prova:
+        description: 'Correr a sério uma única vez a partir deste ramo (provas de 1/1/2027, pedidas pelo Pedro)'
+        type: boolean
+        default: false
   # Ensaio completo sempre que o ramo da migração muda.
   push:
     branches: [claude/project-thread-37ufxc]
@@ -40,7 +44,7 @@ jobs:
       - name: Correr
         env:
           ROTA: ${{ inputs.rota }}
-          A_SERIO: ${{ vars.AUTOMACAO_ATIVA == 'sim' && github.ref == 'refs/heads/main' }}
+          A_SERIO: ${{ inputs.prova || (vars.AUTOMACAO_ATIVA == 'sim' && github.ref == 'refs/heads/main') }}
           UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
           UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
