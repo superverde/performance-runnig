@@ -71,7 +71,7 @@ Se tens mais de 35 a 40 anos, fatores de risco cardiovascular (tensão alta, col
 
 ## O que fazer na prática
 
-- **Usa a frequência cardíaca de repouso como indicador de tendência.** Se acordares de forma consistente com 5–10 bpm acima do teu valor habitual, pode ser sinal de fadiga, doença ou falta de sono. Lê mais em [FC de repouso como indicador](/blog/fc-repouso-indicador-simples).
+- **Usa a frequência cardíaca de repouso como indicador de tendência.** Se acordares vários dias seguidos com valores claramente acima do teu habitual, pode ser sinal de fadiga, doença ou falta de sono. Lê mais em [FC de repouso como indicador](/blog/fc-repouso-indicador-simples).
 - **Não treines com febre ou infeção sistémica.** Exercício intenso durante uma infeção viral é uma das situações em que o risco de inflamação do músculo cardíaco aumenta.
 - **Combina volume e intensidade.** As adaptações do coração de atleta constroem-se com meses de volume aeróbio consistente e trabalho intervalado bem doseado — não com treino máximo todos os dias.
 - **Guarda os teus exames.** Um ECG de referência ajuda o médico a perceber se uma alteração futura é nova ou se sempre esteve lá.
