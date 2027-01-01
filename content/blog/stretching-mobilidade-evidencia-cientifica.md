@@ -53,7 +53,7 @@ Este tipo de rotina, executada durante 8-12 minutos antes do treino, substitui c
 
 ## Mobilidade Específica para Corredores: Áreas Prioritárias
 
-A corrida impõe exigências específicas de amplitude de movimento em determinadas articulações. Défices nestas áreas podem comprometer a economia de corrida e aumentar o risco de determinadas lesões:
+A corrida impõe exigências específicas de amplitude de movimento em determinadas articulações. Estas são as que costumam merecer atenção na prática. Os estudos citados aqui não mostram que aumentar a amplitude previna lesões:
 
 **Tornozelo — dorsiflexão:** A capacidade de levar o joelho à frente sobre o pé durante o apoio é importante para a passada e para absorver o impacto, sobretudo em descidas. Uma dorsiflexão muito limitada pode obrigar a compensações no pé e no joelho. O teste do afundo à parede (*knee-to-wall*) é uma forma simples de comparar os dois lados e acompanhar a evolução.
 

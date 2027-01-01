@@ -52,7 +52,7 @@ Ou seja, para a corrida em concreto temos boas indicações, mas as provas mais 
 O que se segue são sugestões minhas, não conclusões das revisões:
 
 1. **Começa com o que consegues manter.** Se estás a começar, vê [como criar o hábito de correr](/blog/como-criar-habito-de-correr).
-2. **Escolhe um plano que goste de ti.** A motivação a longo prazo é um tema à parte, que tratamos em [motivação e adesão ao treino](/blog/motivacao-adesao-treino-longo-prazo).
+2. **Escolhe um plano de que gostes.** A motivação a longo prazo é um tema à parte, que tratamos em [motivação e adesão ao treino](/blog/motivacao-adesao-treino-longo-prazo).
 3. **Não uses a corrida como único apoio** se estás a passar um mau momento.
 4. **Respeita o descanso.** Fica atento ao cansaço acumulado e ao sono, e ajusta o plano quando for preciso.
 
