@@ -85,7 +85,7 @@ Ajusta a distância e os ritmos ao teu nível. O princípio é sempre o mesmo: d
 
 1. **Treinar só devagar «por causa da idade»** — tira-te precisamente o estímulo de que o VO₂max mais precisa.
 2. **Treinar como aos 25 anos** — encadear treinos duros sem recuperação é o caminho mais curto para tendinopatias e lesões musculares.
-3. **Saltar a força** — é o investimento com melhor retorno a partir dos 40.
+3. **Saltar a força** — perdes uma das poucas ferramentas que contrariam a descida de força e de potência.
 4. **Ignorar dores persistentes** — dores que duram mais de alguns dias ou alteram a tua passada merecem avaliação por um fisioterapeuta ou médico.
 5. **Começar sem avaliação médica** — se voltas ao treino depois de anos parado, tens fatores de risco cardiovascular ou sintomas durante o esforço (dor no peito, falta de ar desproporcionada, palpitações), fala com o teu médico antes de aumentar a intensidade.
 

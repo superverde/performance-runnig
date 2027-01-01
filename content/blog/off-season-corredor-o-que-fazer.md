@@ -11,7 +11,7 @@ faqs:
   - q: "Quanto tempo deve durar a off-season de um corredor?"
     a: "Não há um número único validado. Na prática, a maioria dos treinadores usa 2 a 4 semanas de transição depois da prova principal: alguns dias a uma ou duas semanas de pausa ou corrida muito leve, seguidos de um regresso gradual."
   - q: "Perco a forma se parar de correr duas semanas?"
-    a: "Perdes alguma coisa: em atletas treinados, o VO2max e o volume sanguíneo começam a descer em poucas semanas sem treino. Mas a perda é parcial e recupera-se depressa, e o descanso compensa o custo quando a época foi longa."
+    a: "Perdes alguma coisa: em atletas treinados, o VO2max e o volume sanguíneo começam a descer em poucas semanas sem treino. Mas a perda é parcial, e o descanso compensa o custo quando a época foi longa."
   - q: "Posso fazer outros desportos na off-season?"
     a: "Sim, e é uma boa ideia. Bicicleta, natação, caminhada ou treino de força mantêm alguma condição aeróbia e muscular, com menos impacto e com a novidade de que a cabeça precisa."
 ---
@@ -70,7 +70,7 @@ A off-season é a melhor altura do ano para trabalhar o que a época não te dei
 
 ### Treino de força
 
-Com menos corrida, há energia e tempo para construir força. O treino de força melhora a economia de corrida e é uma das peças mais consistentes na prevenção de lesões. Usa este período para aprender a técnica dos exercícios e ganhar base, porque é mais difícil começar a meio de um bloco de treino exigente. Vê o artigo sobre [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
+Com menos corrida, há energia e tempo para construir força. O treino de força melhora a economia de corrida e pode ajudar a tolerar melhor a carga. Usa este período para aprender a técnica dos exercícios e ganhar base, porque é mais difícil começar a meio de um bloco de treino exigente. Vê o artigo sobre [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
 
 ### Tratar as queixas que foste adiando
 

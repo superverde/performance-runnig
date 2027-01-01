@@ -79,7 +79,7 @@ Passar de 3 para 4 corridas mais curtas reparte a carga melhor do que tornar as 
 
 ### 5. Ajusta ao teu contexto
 
-Quem volta a um volume que já tolerava há pouco tempo pode, em geral, recuperá-lo mais depressa do que quem o faz pela primeira vez. Já quem tem historial de fraturas de stress, tendinopatias ou mais idade beneficia de progressões mais conservadoras. As lesões ósseas da tíbia, por exemplo, estão muito ligadas a aumentos rápidos de carga — vê [canelite em corredores](/blog/periostite-tibial-canelite-corredores).
+Quem volta a um volume que já tolerava há pouco tempo pode, em geral, recuperá-lo mais depressa do que quem o faz pela primeira vez. Já quem tem historial de fraturas de stress, tendinopatias ou mais idade beneficia de progressões mais conservadoras. Se já tiveste dores na tíbia, vê [canelite em corredores](/blog/periostite-tibial-canelite-corredores).
 
 ### 6. Ouve os sinais
 
