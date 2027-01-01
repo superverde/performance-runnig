@@ -23,7 +23,7 @@ O sistema nervoso autónomo tem dois ramos principais. O **simpático** prepara-
 
 Depois de um treino intenso, a atividade simpática mantém-se elevada durante algum tempo e a atividade parassimpática recupera de forma progressiva. É por isso que a HRV costuma descer depois de sessões duras e subir de novo com a recuperação. Se usas esta métrica, o artigo sobre [HRV na recuperação de atletas de endurance](/blog/hrv-recuperacao-atletas-endurance) explica como a interpretar.
 
-Ainda assim, convém pôr as coisas em perspetiva. O consenso sobre recuperação e desempenho de Kellmann et al. (2018) coloca o **sono**, a gestão da carga de treino, a nutrição e a monitorização regular como pilares da recuperação. A respiração é, no máximo, um complemento a estes pilares.
+Ainda assim, convém pôr as coisas em perspetiva. O consenso sobre recuperação e desempenho de Kellmann et al. (2018) põe no centro o equilíbrio entre stress e recuperação e a monitorização regular. Na prática, isso começa pelo **sono**, pela carga de treino e pela alimentação. A respiração é, no máximo, um complemento.
 
 ## O que diz a ciência
 

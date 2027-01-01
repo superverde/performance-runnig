@@ -68,7 +68,7 @@ Um fartlek leve — por exemplo, 6×1 minuto a ritmo vivo com 2 minutos fáceis 
 
 ## O que ajuda (e o que não ajuda)
 
-Uma meta-análise sobre técnicas de recuperação concluiu que a massagem foi a mais eficaz para reduzir a dor muscular de início tardio e a perceção de fadiga, e que a compressão e a imersão em água também tiveram efeitos positivos em alguns marcadores (Dupuy et al., 2018). Estas técnicas aliviam sintomas, mas não substituem o tempo. O consenso sobre recuperação e desempenho no desporto sublinha que a recuperação deve ser individualizada e que o sono e a alimentação são a base (Kellmann et al., 2018). Para comparar as várias opções, lê o nosso [ranking de métodos de recuperação](/blog/metodos-recuperacao-ranking-meta-analise).
+Uma meta-análise sobre técnicas de recuperação concluiu que a massagem foi a mais eficaz para reduzir a dor muscular de início tardio e a perceção de fadiga, e que a compressão e a imersão em água também tiveram efeitos positivos em alguns marcadores (Dupuy et al., 2018). Estas técnicas aliviam sintomas, mas não substituem o tempo. O consenso sobre recuperação e desempenho no desporto defende o equilíbrio entre stress e recuperação e o acompanhamento regular de cada atleta (Kellmann et al., 2018). Na prática, começa pelo sono e pela alimentação. Para comparar as várias opções, lê o nosso [ranking de métodos de recuperação](/blog/metodos-recuperacao-ranking-meta-analise).
 
 **O que não ajuda:**
 
