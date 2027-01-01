@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Redis } from '@upstash/redis'
 import { getStoredThreadsToken } from '@/lib/threads-token'
+import { lerVisitasCloudflare, visitasCloudflareConfiguradas } from '@/lib/visitas-cloudflare'
 
 // ── Constantes ────────────────────────────────────────────────────────────────
 const REPORT_TO       = 'pedronunes5556@gmail.com'
@@ -24,6 +25,16 @@ interface AnalyticsStats {
   pageviews: number
   visitors: number
   topPages: { path: string; views: number }[]
+  /** De onde vêm os números e o que conta a primeira coluna. */
+  fonte: string
+  etiqueta: string
+}
+
+/** Fora da Vercel (chaves da Cloudflare definidas) as visitas vêm da Cloudflare. */
+async function getAnalyticsStats(yesterday: string): Promise<AnalyticsStats | null> {
+  if (!visitasCloudflareConfiguradas()) return getVercelAnalyticsStats(yesterday)
+  const v = await lerVisitasCloudflare(yesterday)
+  return v && { pageviews: v.pageviews, visitors: v.visits, topPages: v.topPages, fonte: 'Cloudflare Web Analytics', etiqueta: 'Visitas' }
 }
 
 async function vercelAnalyticsQuery(endpoint: string, params: Record<string, string>) {
@@ -92,7 +103,7 @@ async function getVercelAnalyticsStats(yesterday: string): Promise<AnalyticsStat
       views: row.pageviews ?? 0,
     }))
 
-    return { pageviews, visitors, topPages }
+    return { pageviews, visitors, topPages, fonte: 'Vercel Analytics', etiqueta: 'Visitantes' }
   } catch (err) {
     console.error('[daily-report] Erro Vercel Analytics:', err)
     return null
@@ -145,7 +156,7 @@ async function getSocialStats(date: string): Promise<SocialLine[]> {
 
 function socialSectionHtml(lines: SocialLine[]): string {
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  const platforms = ['Facebook', 'Instagram', 'Threads', 'X']
+  const platforms = ['Facebook', 'Instagram', 'Threads']
   const rows = platforms.map(pf => {
     const mine = lines.filter(l => l.platform.toLowerCase() === pf.toLowerCase())
     const ok = mine.filter(l => l.success).length
@@ -215,11 +226,11 @@ function buildEmailHtml(params: {
 
   const gaSection = analytics ? `
     <div style="margin-bottom:32px;">
-      <h2 style="font-size:14px;font-weight:900;letter-spacing:0.2em;color:#00ff87;text-transform:uppercase;margin:0 0 16px;">📊 Vercel Analytics</h2>
+      <h2 style="font-size:14px;font-weight:900;letter-spacing:0.2em;color:#00ff87;text-transform:uppercase;margin:0 0 16px;">📊 ${analytics.fonte}</h2>
       <div style="display:flex;gap:12px;margin-bottom:16px;">
         <div style="flex:1;background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:16px;text-align:center;">
           <div style="font-size:28px;font-weight:900;color:#fff;">${analytics.visitors.toLocaleString('pt-PT')}</div>
-          <div style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:0.1em;">Visitantes</div>
+          <div style="font-size:11px;color:#555;text-transform:uppercase;letter-spacing:0.1em;">${analytics.etiqueta}</div>
         </div>
         <div style="flex:1;background:#111;border:1px solid #1e1e1e;border-radius:8px;padding:16px;text-align:center;">
           <div style="font-size:28px;font-weight:900;color:#fff;">${analytics.pageviews.toLocaleString('pt-PT')}</div>
@@ -238,7 +249,7 @@ function buildEmailHtml(params: {
       </table>` : ''}
     </div>` : `
     <div style="margin-bottom:32px;padding:16px;background:#111;border:1px solid #1e1e1e;border-radius:8px;">
-      <p style="margin:0;color:#555;font-size:13px;">⚠️ Vercel Analytics não disponível — configura <code>VERCEL_ANALYTICS_TOKEN</code> e <code>VERCEL_PROJECT_ID</code> no Vercel para ativar.</p>
+      <p style="margin:0;color:#555;font-size:13px;">⚠️ Visitas de ontem não disponíveis: a leitura das estatísticas falhou ou faltam as chaves.</p>
     </div>`
 
   const clicksSection = `
@@ -351,7 +362,7 @@ export async function GET(req: NextRequest) {
   const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10)
 
   const [analytics, clicks, subscribers, threadsToken, social] = await Promise.all([
-    getVercelAnalyticsStats(yesterday),
+    getAnalyticsStats(yesterday),
     getClickStats(yesterday),
     redis.scard('newsletter:subscribers'),
     getStoredThreadsToken(),

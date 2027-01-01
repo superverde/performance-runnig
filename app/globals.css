@@ -260,3 +260,7 @@ body {
 .prose-light code { background: #e9f8f1; color: #0a7a55; }
 .prose-light pre { background: #06110c; border-color: #dde6df; }
 .prose-light img { border-radius: 20px; }
+
+/* Os caracteres chineses precisam de mais altura de linha. */
+html[lang='zh'] .font-display { line-height: 1.2 !important; }
+html[lang='zh'] header .font-display { line-height: 1 !important; }

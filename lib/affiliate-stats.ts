@@ -1,7 +1,5 @@
 import { Redis } from '@upstash/redis'
 
-const redis = Redis.fromEnv()
-
 export interface ProductStat { product: string; total: number }
 export interface DayData { date: string; clicks: number }
 export interface TodayStat { product: string; count: number }
@@ -22,7 +20,9 @@ export interface AffiliateStats {
  * o que significava que a chave ia dentro do JavaScript enviado ao browser de
  * quem abrisse a pagina.
  */
-export async function getAffiliateStats(): Promise<AffiliateStats> {
+export async function getAffiliateStats(
+  redis: Pick<Redis, 'hgetall'> = Redis.fromEnv(),
+): Promise<AffiliateStats> {
   const days: string[] = []
   for (let i = 0; i < 7; i++) {
     const d = new Date()

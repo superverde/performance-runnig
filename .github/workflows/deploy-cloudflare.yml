@@ -1,0 +1,189 @@
+name: Publicar na Cloudflare
+
+# Gera o site estático e publica-o na Cloudflare Pages:
+#  - ramo da migração → «performancerunning-teste», a CÓPIA DE TESTE. Não recebe
+#    chaves e as funções correm em modo de teste (functions/_shared.ts);
+#  - ramo da migração, lançado à mão com «provisorio» → «performancerunning», com
+#    os dados reais, para o experimentar antes de mudar o domínio;
+#  - main → «performancerunning», o site a sério. As chaves de que as funções
+#    precisam são copiadas dos segredos do GitHub para a Cloudflare a cada
+#    publicação, para só terem de ser postas num sítio.
+#
+# O agendador (pasta agendador/) só é publicado com a variável do repositório
+# AUTOMACAO_ATIVA igual a «sim». Lança também este workflow 4 vezes por dia, para
+# rodar os produtos e atualizar o «hoje».
+#
+# Chave CLOUDFLARE_API_TOKEN: Cloudflare Pages (Edit), Workers Scripts (Edit) e
+# Account Analytics (Read).
+on:
+  push:
+    branches: [main, claude/project-thread-37ufxc]
+  workflow_dispatch:
+    inputs:
+      provisorio:
+        description: 'Publicar este ramo no site a sério, com os dados reais (o domínio não muda)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  PRODUCAO: ${{ (github.ref == 'refs/heads/main' || inputs.provisorio) && 'sim' || '' }}
+  PROJETO: ${{ (github.ref == 'refs/heads/main' || inputs.provisorio) && 'performancerunning' || 'performancerunning-teste' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: cloudflare-${{ github.ref_name }}${{ inputs.provisorio && '-provisorio' || '' }}
+      cancel-in-progress: true
+    outputs:
+      pronto: ${{ steps.conta.outputs.pronto }}
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Confirmar a chave e descobrir a conta
+        id: conta
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::notice::Falta o segredo CLOUDFLARE_API_TOKEN. Nada foi publicado."
+            exit 0
+          fi
+          # Diz se a chave é válida, sem a mostrar.
+          curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            https://api.cloudflare.com/client/v4/user/tokens/verify | jq -c '{valida: .success, estado: .result.status, erros: [.errors[]? | {code, message}]}'
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            CLOUDFLARE_ACCOUNT_ID=$(curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              https://api.cloudflare.com/client/v4/accounts | jq -r '.result[0].id // empty')
+          fi
+          if [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::A chave não deixa ver a conta. Cria também o segredo CLOUDFLARE_ACCOUNT_ID."
+            exit 1
+          fi
+          echo "::add-mask::$CLOUDFLARE_ACCOUNT_ID"
+          echo "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID" >> "$GITHUB_ENV"
+          echo "pronto=sim" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.conta.outputs.pronto == 'sim'
+
+      - uses: actions/setup-node@v4
+        if: steps.conta.outputs.pronto == 'sim'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Gerar o site estático
+        if: steps.conta.outputs.pronto == 'sim'
+        env:
+          COPIA_DE_TESTE: ${{ env.PRODUCAO == '' && '1' || '' }}
+          # Só o site a sério lê os cliques e as visualizações reais e conta visitas.
+          UPSTASH_REDIS_REST_URL: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_URL || '' }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ env.PRODUCAO != '' && secrets.UPSTASH_REDIS_REST_TOKEN || '' }}
+          NEXT_PUBLIC_GA_ID: ${{ github.ref == 'refs/heads/main' && 'G-XVDZSEVMKV' || '' }}
+        run: |
+          npm ci --no-audit --no-fund
+          node scripts/build-static.mjs
+
+      - name: Criar o projeto, se ainda não existir
+        if: steps.conta.outputs.pronto == 'sim'
+        run: |
+          npx wrangler pages project list --json | jq -e --arg p "$PROJETO" 'any(.[]; ."Project Name" == $p)' > /dev/null \
+            || npx wrangler pages project create "$PROJETO" --production-branch=main
+
+      - name: Copiar as chaves das funções para a Cloudflare
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != ''
+        env:
+          AMBIENTE: producao
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
+          # Os números são identificadores públicos, não segredos.
+          THREADS_APP_ID: '1349475543422520'
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_USER_ID: '27267373136238496'
+          PINTEREST_APP_ID: '1592842'
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: '1138566418235956987'
+        run: |
+          if [ -z "$UPSTASH_REDIS_REST_URL" ] || [ -z "$UPSTASH_REDIS_REST_TOKEN" ]; then
+            echo "::error::Faltam as chaves da base de dados nos segredos do GitHub."; exit 1
+          fi
+          # As que estiverem vazias ficam de fora. Os valores vão por stdin, nunca para o registo.
+          jq -n '[env | to_entries[] | select(.key | test("^(AMBIENTE|UPSTASH_REDIS_REST_(URL|TOKEN)|RESEND_API_KEY|GROQ_API_KEY|ADMIN_SECRET|INTERNAL_API_KEY|THREADS_(APP_ID|APP_SECRET|USER_ID)|PINTEREST_(APP_ID|APP_SECRET|BOARD_ID))$")) | select(.value != "")] | from_entries' \
+            | npx wrangler pages secret bulk --project-name="$PROJETO"
+
+      - name: Publicar
+        if: steps.conta.outputs.pronto == 'sim'
+        run: npx wrangler pages deploy out --project-name="$PROJETO" --branch=main --commit-dirty=true
+
+      - name: Conferir a publicação
+        if: steps.conta.outputs.pronto == 'sim'
+        env:
+          INTERNAL_API_KEY: ${{ env.PRODUCAO != '' && secrets.INTERNAL_API_KEY || '' }}
+          ADMIN_SECRET: ${{ env.PRODUCAO != '' && secrets.ADMIN_SECRET || '' }}
+        run: node scripts/verificar-publicacao.mjs "https://$PROJETO.pages.dev" ${{ env.PRODUCAO == '' && 'teste' || '' }}
+
+      # O DNS do domínio está na Vercel: um CNAME de www para o projeto .pages.dev.
+      - name: Garantir o domínio www no projeto
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != ''
+        run: |
+          U="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$PROJETO/domains"
+          D=www.performancerunning.pt
+          api() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' "$@"; }
+          api "$U/$D" | jq -e .success > /dev/null || api -X POST "$U" -d "{\"name\":\"$D\"}" | jq -c '{success, errors}'
+          api "$U/$D" | tee dominio.json | jq -c '{success, errors, estado: .result.status, validacao: .result.validation_data, verificacao: .result.verification_data}'
+          jq -e .success dominio.json > /dev/null
+
+      - name: Publicar o agendador
+        if: steps.conta.outputs.pronto == 'sim' && github.ref == 'refs/heads/main' && vars.AUTOMACAO_ATIVA == 'sim'
+        env:
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+        run: |
+          [ -n "$GH_ACTIONS_PAT" ] || { echo "::error::Falta GH_ACTIONS_PAT."; exit 1; }
+          npx wrangler deploy --config agendador/wrangler.toml --env=""
+          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env=""
+
+      # O de ensaio lançava as mesmas tarefas em simulação até à mudança de 1/1/2027.
+      - name: Retirar o agendador de ensaio
+        if: steps.conta.outputs.pronto == 'sim' && github.ref == 'refs/heads/main' && vars.AUTOMACAO_ATIVA == 'sim'
+        run: |
+          U="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/performancerunning-agendador-teste"
+          curl -sS -X DELETE -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$U?force=true" | jq -c '{success, errors}'
+
+  # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
+  # O commit não lança outra publicação: entra na seguinte. Até lá o site pede
+  # esses textos à função no momento.
+  traduzir:
+    needs: deploy
+    if: needs.deploy.outputs.pronto == 'sim' && !inputs.provisorio
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    concurrency:
+      group: cloudflare-traducoes-${{ github.ref_name }}
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/recolher-traducoes.mjs "https://$PROJETO.pages.dev"
+      - name: Gravar os dicionários
+        run: |
+          git add traducoes
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(traducao): novos textos das páginas'
+          git pull --rebase
+          git push

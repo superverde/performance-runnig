@@ -1,0 +1,16 @@
+# Agendador das tarefas automáticas (ver index.ts). Um só cron trigger: o plano
+# grátis tem 5 por conta, e a lista de horas está em horario.json.
+name = "performancerunning-agendador"
+main = "index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+REPOSITORIO = "superverde/performance-runnig"
+RAMO = "main"
+
+[observability]
+enabled = true

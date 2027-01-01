@@ -4,7 +4,7 @@ import { getAllArticles } from '@/lib/articles'
 // Mesma razao de app/blog/page.tsx e app/sitemap.ts: sem isto, este route
 // handler e gerado como estatico no build e fica com os artigos de nesse
 // momento em vez dos artigos publicados diariamente.
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 const SITE_URL = 'https://www.performancerunning.pt'
 const SITE_NAME = 'Performance Running'

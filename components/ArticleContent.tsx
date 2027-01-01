@@ -2,12 +2,15 @@
 
 import { useState, type ReactNode } from 'react'
 import { ArticleTranslate } from '@/components/ArticleTranslate'
+import type { Pergunta } from '@/lib/traducao'
 
 interface Props {
   slug: string
   originalContent: string
   originalTitle: string
   originalExcerpt: string
+  /** Perguntas frequentes: aparecem fora do corpo, mas traduzem-se com ele. */
+  perguntas?: Pergunta[]
   /** Bloco inserido a meio do artigo (ex.: parceiro i-Run). */
   midSlot?: ReactNode
 }
@@ -28,23 +31,17 @@ function dividirAMeio(html: string): [string, string] | null {
   return [html.slice(0, corte), html.slice(corte)]
 }
 
-export function ArticleContent({ slug, originalContent, originalTitle, originalExcerpt, midSlot }: Props) {
+export function ArticleContent({ slug, originalContent, originalTitle, originalExcerpt, perguntas, midSlot }: Props) {
   const [content, setContent] = useState(originalContent)
-  const [title, setTitle] = useState(originalTitle)
-  const [excerpt, setExcerpt] = useState(originalExcerpt)
   const [isTranslated, setIsTranslated] = useState(false)
 
-  function handleTranslated(newContent: string, newTitle: string, newExcerpt: string) {
+  function handleTranslated(newContent: string) {
     setContent(newContent)
-    setTitle(newTitle)
-    setExcerpt(newExcerpt)
     setIsTranslated(true)
   }
 
   function handleReset() {
     setContent(originalContent)
-    setTitle(originalTitle)
-    setExcerpt(originalExcerpt)
     setIsTranslated(false)
   }
 
@@ -56,18 +53,11 @@ export function ArticleContent({ slug, originalContent, originalTitle, originalE
         originalContent={originalContent}
         originalTitle={originalTitle}
         originalExcerpt={originalExcerpt}
+        perguntas={perguntas}
         onTranslated={handleTranslated}
         onReset={handleReset}
         isTranslated={isTranslated}
       />
-
-      {/* Título e excerpt traduzíveis */}
-      {isTranslated && (
-        <div className="mb-8 p-4 rounded-xl border border-brand-green/15 bg-brand-green/3">
-          <h2 className="text-xl font-black text-white mb-2">{title}</h2>
-          <p className="text-white/55 text-sm leading-relaxed">{excerpt}</p>
-        </div>
-      )}
 
       {/* Conteúdo do artigo */}
       {(() => {
@@ -75,16 +65,16 @@ export function ArticleContent({ slug, originalContent, originalTitle, originalE
         if (!partes) {
           return (
             <>
-              <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: content }} />
+              <div data-traducao="nao" className="prose prose-light" dangerouslySetInnerHTML={{ __html: content }} />
               {midSlot}
             </>
           )
         }
         return (
           <>
-            <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[0] }} />
+            <div data-traducao="nao" className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[0] }} />
             {midSlot}
-            <div className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[1] }} />
+            <div data-traducao="nao" className="prose prose-light" dangerouslySetInnerHTML={{ __html: partes[1] }} />
           </>
         )
       })()}

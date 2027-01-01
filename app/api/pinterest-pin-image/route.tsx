@@ -61,9 +61,11 @@ async function loadInterFont(weight: 400 | 700): Promise<ArrayBuffer | null> {
       }
     )
     const css = await cssRes.text()
-    const match = css.match(/src: url\(([^)]+)\)/)
-    if (!match) return null
-    const fontRes = await fetch(match[1])
+    // O CSS traz um ficheiro por alfabeto e o latino básico vem em último. Usar o
+    // primeiro deixava o título noutra fonte, só com algumas letras a negrito.
+    const url = Array.from(css.matchAll(/src: url\(([^)]+)\)/g), (m) => m[1]).pop()
+    if (!url) return null
+    const fontRes = await fetch(url)
     if (!fontRes.ok) return null
     return await fontRes.arrayBuffer()
   } catch {

@@ -124,6 +124,12 @@ async function obter(): Promise<{ token?: string; estado: EstadoChaveMeta }> {
   } catch (err) {
     const erro = err instanceof Error ? err.message : 'erro desconhecido'
     console.error(`[meta-token] troca falhou: ${erro}`)
+    // A chave do ambiente já não serve, mas a da página que o site guardou pode servir.
+    // É o caso do GitHub, cujo segredo é uma cópia da chave de utilizador, que expira.
+    if (guardada?.accessToken) {
+      const estado = await inspecionar(guardada.accessToken, appId, appSecret).catch(() => null)
+      if (estado?.permanente) return { token: guardada.accessToken, estado: { ok: true, fonte: 'redis', ...estado } }
+    }
     // Recurso: a chave da página pedida sem a troca. Dura pouco, por isso não se guarda.
     const pagina = await lerMeta('recurso', pageId, { fields: 'access_token', access_token: ambiente }).catch(() => null)
     return { token: pagina?.access_token ?? ambiente, estado: { ok: false, fonte: 'ambiente', erro } }

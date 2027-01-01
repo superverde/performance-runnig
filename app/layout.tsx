@@ -13,7 +13,8 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import { ScrollReveal } from '@/components/ScrollReveal'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import { LocaleProvider } from '@/components/LocaleProvider'
-import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
+import { TraduzirPagina } from '@/components/TraduzirPagina'
+import { DEFAULT_LOCALE, getMessages } from '@/lib/locale'
 
 const inter = Archivo({ variable: '--font-geist-sans', subsets: ['latin'] })
 const jetbrainsMono = JetBrains_Mono({ variable: '--font-geist-mono', subsets: ['latin'] })
@@ -142,7 +143,11 @@ function blackFridayHref(): string | null {
 }
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const locale = getLocaleFromCookie()
+  // Site estático: o HTML é sempre gerado em português. O LocaleProvider
+  // deteta o idioma do visitante no browser (cookie ou navigator.language) e
+  // carrega /messages/<locale>.json. Assim a página é cacheável e não gasta
+  // CPU por visita.
+  const locale = DEFAULT_LOCALE
   const messages = await getMessages(locale)
 
   return (
@@ -153,6 +158,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }} />
         <LocaleProvider locale={locale} messages={messages}>
+          {/* Só no site estático: usa os dicionários que o build da Cloudflare gera. */}
+          {process.env.STATIC_EXPORT && <TraduzirPagina />}
           <ScrollReveal />
           <BlackFridayBar href={blackFridayHref()} />
           <BlackFridayPopup />
@@ -161,8 +168,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <main>{children}</main>
           <Footer />
         </LocaleProvider>
-        <Analytics />
-        <SpeedInsights />
+        {/* Analytics da Vercel só quando o site corre na Vercel (no export estático da Cloudflare o script não existe). */}
+        {!process.env.STATIC_EXPORT && <Analytics />}
+        {!process.env.STATIC_EXPORT && <SpeedInsights />}
+        {process.env.NEXT_PUBLIC_CF_BEACON_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: process.env.NEXT_PUBLIC_CF_BEACON_TOKEN })}
+          />
+        )}
         {process.env.NEXT_PUBLIC_GA_ID && (
           <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
         )}

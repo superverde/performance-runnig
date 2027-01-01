@@ -5,7 +5,7 @@ import { ENTREVISTAS_APROVADAS } from '@/lib/entrevistas'
 // Mesma razao do app/blog/page.tsx: sem isto, o sitemap fica congelado com os
 // artigos que existiam no ultimo build/deploy em vez de refletir os artigos
 // publicados diariamente pelo GitHub Action.
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 const SITE_URL = 'https://www.performancerunning.pt'
 

@@ -1,3 +1,15 @@
 node_modules
 .env.local
 .env*.local
+
+# Build estático (Cloudflare Pages)
+/out
+/.static-stash
+/.next
+.wrangler
+
+# Gerados pelo prebuild
+/public/messages
+
+# Chaves locais do wrangler
+.dev.vars

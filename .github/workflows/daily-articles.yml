@@ -37,6 +37,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write   # necessário para fazer commit e push
+      actions: write    # para lançar a publicação na Cloudflare
 
     steps:
       - name: Confirmar que este é o cron certo para a estação atual
@@ -130,6 +131,14 @@ jobs:
           git commit -m "feat(artigos): artigos novos para $TODAY [skip ci]"
           git push origin main
           echo "✅ Push feito — Vercel irá fazer deploy automaticamente"
+
+      # Os pushes feitos com o GITHUB_TOKEN não lançam outros workflows, por isso
+      # a publicação na Cloudflare é pedida aqui.
+      - name: Publicar o site na Cloudflare
+        if: steps.check.outputs.changed != '0' && steps.check.outputs.changed != '' && vars.AUTOMACAO_ATIVA == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-cloudflare.yml --repo "$GITHUB_REPOSITORY" --ref main
 
       - name: Sem artigos novos
         if: steps.check.outputs.changed == '0'

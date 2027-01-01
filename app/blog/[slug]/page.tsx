@@ -388,6 +388,7 @@ export default async function BlogSlugPage({ params }: Props) {
           originalContent={article.content}
           originalTitle={article.title}
           originalExcerpt={article.excerpt}
+          perguntas={article.faqs}
           midSlot={
             produtosIrunPara(article.category, 2, params.slug).length > 0
               ? <IrunBloco categoria={article.category} semente={params.slug} />
@@ -433,7 +434,7 @@ export default async function BlogSlugPage({ params }: Props) {
         {article.faqs && article.faqs.length > 0 && (
           <section className="mt-14 border-t border-[#dde6df] pt-8">
             <p className="mb-6 text-[0.78rem] font-extrabold uppercase tracking-[0.18em] text-[#0a7a55]">Perguntas Frequentes</p>
-            <div className="space-y-4">
+            <div className="space-y-4" data-traducao="artigo">
               {article.faqs.map((f) => (
                 <div key={f.q} className="rounded-[20px] border border-[#dde6df] bg-white p-6">
                   <h3 className="mb-3 font-bold text-[#14201a]">{f.q}</h3>

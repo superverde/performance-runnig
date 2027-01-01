@@ -1,0 +1,145 @@
+name: Tarefas automáticas
+
+# Substitui os crons do vercel.json. O agendador da Cloudflare (pasta agendador/)
+# lança este workflow à hora certa com a rota a correr; scripts/run-route.ts
+# executa a mesma rota app/api/cron/* que a Vercel executava.
+#
+# Trava: só publica a sério quando a variável do repositório AUTOMACAO_ATIVA for
+# «sim» e o ramo for o main. Em qualquer outro caso corre em simulação. Não
+# ativar enquanto os crons da Vercel estiverem ligados: sairia tudo a dobrar.
+on:
+  workflow_dispatch:
+    inputs:
+      rota:
+        description: 'Rota a correr, ex. /api/cron/daily-social?platform=facebook'
+        required: true
+        type: string
+  # Ensaio completo sempre que o ramo da migração muda.
+  push:
+    branches: [claude/project-thread-37ufxc]
+
+permissions:
+  contents: read
+
+jobs:
+  correr:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # A mesma rota nunca corre duas vezes ao mesmo tempo.
+    concurrency:
+      group: tarefa-${{ inputs.rota }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Correr
+        env:
+          ROTA: ${{ inputs.rota }}
+          A_SERIO: ${{ vars.AUTOMACAO_ATIVA == 'sim' && github.ref == 'refs/heads/main' }}
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          # Os números são identificadores públicos, não segredos.
+          META_APP_ID: '2797151053976456'
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_PAGE_ID: '1153609294504327'
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_ACCOUNT_ID: '17841409538022079'
+          THREADS_USER_ID: '27267373136238496'
+          PINTEREST_APP_ID: '1592842'
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: '1138566418235956987'
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          case "$ROTA" in /api/cron/*) ;; *) echo "::error::Só rotas /api/cron/*"; exit 1 ;; esac
+          # Só servem para a rota reconhecer quem a chama, dentro desta execução.
+          CRON_SECRET=$(openssl rand -hex 32); INTERNAL_API_KEY=$(openssl rand -hex 32)
+          export CRON_SECRET INTERNAL_API_KEY
+          SIMULAR=--simular
+          [ "$A_SERIO" = true ] && SIMULAR=
+          echo "${SIMULAR:-A sério}: $ROTA" >> "$GITHUB_STEP_SUMMARY"
+          npx tsx --tsconfig scripts/tsconfig.json scripts/run-route.ts $SIMULAR "$ROTA"
+
+  ensaio:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx tsx scripts/testar-agendador.ts
+      - run: npx tsx scripts/testar-funcoes.ts
+      # Sem nenhuma chave no ambiente: não há como publicar por engano.
+      - run: npx tsx scripts/ensaiar-tarefas.ts
+
+  chaves:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Verificar as chaves (só leitura)
+        env:
+          UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+          UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          # Os números são identificadores públicos, não segredos.
+          META_APP_ID: '2797151053976456'
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_PAGE_ID: '1153609294504327'
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_ACCOUNT_ID: '17841409538022079'
+          THREADS_APP_ID: '1349475543422520'
+          THREADS_APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          THREADS_USER_ID: '27267373136238496'
+          PINTEREST_APP_ID: '1592842'
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_BOARD_ID: '1138566418235956987'
+          INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx tsx scripts/verificar-chaves.ts
+
+  # Registos públicos do domínio, para os copiar sem falhas para a Cloudflare.
+  dns:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      # Os registos que têm de ser iguais nos dois lados, antes de trocar os servidores de nomes.
+      - run: |
+          for n in ns1.vercel-dns.com laura.ns.cloudflare.com lewis.ns.cloudflare.com; do
+            scripts/ler-dns.sh $n | grep -E 'IN\s+(MX|TXT)\s' | awk '{$2=""; print}' | tr -s ' ' | sort > "$n.txt"
+            echo "$n: $(wc -l < $n.txt) registos"
+          done
+          for n in laura lewis; do
+            diff ns1.vercel-dns.com.txt $n.ns.cloudflare.com.txt && echo "✅ $n igual à Vercel (email e verificações)"
+          done
+          echo "Nameservers no registo .pt:"; dig +noall +authority +answer NS performancerunning.pt @a.dns.pt
+          # Os CAA não se comparam: a Cloudflare junta os das autoridades que usa.
+          D=performancerunning.pt
+          for h in $D www.$D; do
+            IP=$(dig +short A $h @laura.ns.cloudflare.com | tail -1)
+            [[ "$IP" =~ ^[0-9.]+$ ]] || IP=$(dig +short A "$IP" | tail -1)
+            curl -sS -o /dev/null -w "$h pela Cloudflare ($IP): %{http_code} %{redirect_url}\n" --resolve $h:443:$IP https://$h/
+          done

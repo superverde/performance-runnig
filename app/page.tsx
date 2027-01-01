@@ -1,4 +1,4 @@
-export const dynamic = 'force-dynamic'
+export const dynamic = 'force-static'
 
 import { NatalDestaque } from '@/components/NatalDestaque'
 import Link from 'next/link'
@@ -14,7 +14,7 @@ import { ArrowRight, ArrowUpRight, Zap, Play } from 'lucide-react'
 import { IrunDestaques } from '@/components/IrunDestaques'
 import { BlackFridayDestaque } from '@/components/BlackFridayDestaque'
 import { anoNovoAtivo } from '@/lib/irun-config'
-import { getLocaleFromCookie, getMessages } from '@/lib/locale-server'
+import { Tx, TopicText, TodayLabel, AnoNovoTexto } from '@/components/Tx'
 import type { Metadata } from 'next'
 
 // O canonical da homepage vive aqui (e nao no root layout) para nao ser
@@ -45,9 +45,8 @@ const topicImages = [
 const categoryNames = ['Treino', 'Fisiologia', 'Nutrição', 'Biomecânica', 'Recuperação', 'Psicologia', 'Trail Running', 'Lesões']
 
 export default async function HomePage() {
-  const locale = getLocaleFromCookie()
-  const messages = await getMessages(locale)
-  const t = (section: string, key: string) => (messages as Record<string, Record<string, string>>)?.[section]?.[key] ?? key
+  // O HTML é gerado uma só vez, em português; <Tx> traduz no browser.
+  const t = (section: string, key: string) => <Tx s={section} k={key} />
 
   const articles = await getLatestArticles(7)
   const allArticles = getAllArticles()
@@ -82,19 +81,7 @@ export default async function HomePage() {
     count: allArticles.filter((a) => a.category === name).length,
   }))
 
-  const dateLocale = locale === 'zh' ? 'zh-CN' : locale === 'pt' ? 'pt-PT' : locale === 'es' ? 'es-ES' : locale === 'fr' ? 'fr-FR' : locale === 'de' ? 'de-DE' : 'en-GB'
-  const todayLabel = new Date().toLocaleDateString(dateLocale, { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Lisbon' })
-
-  const topicLocales: Record<string, { topics: string[]; tags: string[] }> = {
-    pt: { topics: ['5 km','10 km','Meia Maratona','Maratona','Trail Running','Ultra Trail','Corrida Montanha','Meio Fundo'], tags: ['Velocidade','Resistência','21 km','42 km','Montanha','> 60 km','Vertical','Pista'] },
-    en: { topics: ['5 km','10 km','Half Marathon','Marathon','Trail Running','Ultra Trail','Mountain Running','Middle Distance'], tags: ['Speed','Endurance','21 km','42 km','Mountain','> 60 km','Vertical','Track'] },
-    es: { topics: ['5 km','10 km','Media Maratón','Maratón','Trail Running','Ultra Trail','Carrera Montaña','Medio Fondo'], tags: ['Velocidad','Resistencia','21 km','42 km','Montaña','> 60 km','Vertical','Pista'] },
-    fr: { topics: ['5 km','10 km','Semi-Marathon','Marathon','Trail Running','Ultra Trail','Course Montagne','Demi-Fond'], tags: ['Vitesse','Endurance','21 km','42 km','Montagne','> 60 km','Vertical','Piste'] },
-    de: { topics: ['5 km','10 km','Halbmarathon','Marathon','Trail Running','Ultra Trail','Berglauf','Mittelstrecke'], tags: ['Geschwindigkeit','Ausdauer','21 km','42 km','Berg','> 60 km','Vertikal','Bahn'] },
-    zh: { topics: ['5公里','10公里','半程马拉松','马拉松','越野跑','超级越野','山地跑','中长跑'], tags: ['速度','耐力','21公里','42公里','山地','> 60公里','垂直','田径'] },
-  }
-  const tl = topicLocales[locale] ?? topicLocales['en']
-  const topics = tl.topics.map((name, i) => ({ name, tag: tl.tags[i], num: String(i + 1).padStart(2, '0'), img: topicImages[i] }))
+  const topics = topicImages.map((img, i) => ({ i, num: String(i + 1).padStart(2, '0'), img }))
 
   return (
     <div className="bg-[#f6f8f5] text-[#14201a]">
@@ -126,20 +113,13 @@ export default async function HomePage() {
         <div className="relative z-[2] mx-auto w-full max-w-[1180px] px-5 pb-16 pt-[144px]">
           {anoNovoAtivo() && (
             <p className="mb-5 max-w-xl text-lg sm:text-2xl font-black text-white">
-              {{
-                pt: '🎆 Bom Ano 2027! Que seja um ano de muitos quilómetros, com saúde.',
-                en: '🎆 Happy New Year 2027! Here’s to many healthy miles.',
-                es: '🎆 ¡Feliz Año 2027! Que sea un año de muchos kilómetros, con salud.',
-                fr: '🎆 Bonne année 2027 ! Beaucoup de kilomètres et une bonne santé.',
-                de: '🎆 Frohes neues Jahr 2027! Viele gesunde Kilometer.',
-                zh: '🎆 2027新年快乐！祝你健康地跑过每一公里。',
-              }[locale] ?? '🎆 Happy New Year 2027!'}
+              <AnoNovoTexto />
             </p>
           )}
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-brand-green/30 bg-black/40 backdrop-blur-md mb-10 animate-fade-up">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-green animate-pulse-dot" />
             <span className="text-brand-green text-[10px] font-mono font-bold tracking-[0.2em] uppercase">
-              {t('hp', 'badge_updated').replace('{n}', String(totalArticles))}
+              <Tx s="hp" k="badge_updated" n={totalArticles} />
             </span>
           </div>
 
@@ -164,12 +144,12 @@ export default async function HomePage() {
 
           <div className="mt-14 grid grid-cols-2 gap-3 lg:grid-cols-4 animate-fade-up delay-400" style={{ opacity: 0 }}>
             {[
-              { value: `${totalArticles}`, label: t('hp', 'stat_articles') },
-              { value: t('hp', 'stat_publish_value'), label: t('hp', 'stat_publish') },
-              { value: '9', label: t('hp', 'stat_categories') },
-              { value: '100%', label: t('hp', 'stat_free') },
+              { id: 'artigos', value: `${totalArticles}`, label: t('hp', 'stat_articles') },
+              { id: 'ritmo', value: t('hp', 'stat_publish_value'), label: t('hp', 'stat_publish') },
+              { id: 'categorias', value: '9', label: t('hp', 'stat_categories') },
+              { id: 'gratis', value: '100%', label: t('hp', 'stat_free') },
             ].map((s) => (
-              <div key={s.label} className="rounded-2xl border border-white/[0.16] bg-white/[0.07] p-[18px] backdrop-blur-[10px]">
+              <div key={s.id} className="rounded-2xl border border-white/[0.16] bg-white/[0.07] p-[18px] backdrop-blur-[10px]">
                 <div className="font-display leading-none text-brand-green" style={{ fontSize: '2.2rem' }}>{s.value}</div>
                 <div className="mt-1 text-[0.88rem] font-semibold text-[#cfe3d8]">{s.label}</div>
               </div>
@@ -201,7 +181,7 @@ export default async function HomePage() {
                 </div>
                 <div>
                   <h2 className="font-display leading-[0.95] text-[#14201a]" style={{ fontSize: 'clamp(2.2rem, 5vw, 3.4rem)' }}>{t('hp', 'today_section')}</h2>
-                  <p className="mt-1 text-sm font-semibold capitalize text-[#71837a]">{todayLabel}</p>
+                  <p className="mt-1 text-sm font-semibold capitalize text-[#71837a]"><TodayLabel /></p>
                 </div>
               </div>
             </div>
@@ -279,7 +259,7 @@ export default async function HomePage() {
             </div>
             <div className="mt-10 text-center" data-reveal>
               <Link href="/blog" className="inline-flex items-center gap-2 rounded-full bg-[#06110c] px-[26px] py-[15px] font-extrabold text-white transition-all hover:bg-[#0b1d15]">
-                {t('hp', 'see_all').replace('{n}', String(totalArticles))} <ArrowRight size={14} />
+                <Tx s="hp" k="see_all" n={totalArticles} /> <ArrowRight size={14} />
               </Link>
             </div>
           </div>
@@ -351,9 +331,9 @@ export default async function HomePage() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {topics.map((m, i) => (
-              <Link key={m.name} href="/metodologias" data-reveal data-delay={String(Math.min(i * 50, 400))}
+              <Link key={m.i} href="/metodologias" data-reveal data-delay={String(Math.min(i * 50, 400))}
                 className="group relative overflow-hidden rounded-[20px] border border-[#dde6df] transition-all hover:border-[#0a7a55] hover:shadow-[0_16px_40px_rgba(6,17,12,0.10)]" style={{ aspectRatio: '3/4' }}>
-                <Image src={m.img} alt={`Metodologia de treino: ${m.name}`} fill sizes="(max-width: 640px) 50vw, 25vw" className="photo-card-img object-cover" />
+                <Image src={m.img} alt="" fill sizes="(max-width: 640px) 50vw, 25vw" className="photo-card-img object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10" />
                 <div className="absolute inset-0 bg-brand-green/0 group-hover:bg-brand-green/8 transition-colors duration-500" />
                 <div className="absolute inset-0 p-4 flex flex-col justify-between">
@@ -362,8 +342,8 @@ export default async function HomePage() {
                     <ArrowUpRight size={14} className="text-white/0 group-hover:text-brand-green transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </div>
                   <div>
-                    <span className="text-[9px] font-bold uppercase tracking-widest text-brand-green/70 group-hover:text-brand-green transition-colors">{m.tag}</span>
-                    <h3 className="text-sm font-black text-white leading-tight mt-1">{m.name}</h3>
+                    <span className="text-[9px] font-bold uppercase tracking-widest text-brand-green/70 group-hover:text-brand-green transition-colors"><TopicText i={m.i} field="tag" /></span>
+                    <h3 className="text-sm font-black text-white leading-tight mt-1"><TopicText i={m.i} field="name" /></h3>
                   </div>
                 </div>
               </Link>
@@ -393,7 +373,7 @@ export default async function HomePage() {
             <div className="relative text-center">
               <p className="text-brand-green text-[10px] font-mono font-bold tracking-[0.3em] uppercase mb-6">{t('hp', 'cta_label')}</p>
               <h2 className="font-display text-white leading-none mb-6" style={{ fontSize: 'clamp(3rem, 8vw, 7rem)' }}>
-                {totalArticles} {t('hp', 'stat_articles').toUpperCase()}.<br />
+                {totalArticles} <Tx s="hp" k="stat_articles" upper />.<br />
                 <span className="text-brand-green">{t('hp', 'cta_section_free')}</span>
               </h2>
               <p className="text-white/65 max-w-md mx-auto mb-10 text-sm leading-relaxed">{t('hp', 'cta_desc')}</p>
