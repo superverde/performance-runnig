@@ -27,7 +27,7 @@ Uma boa avaliação não se limita à passada: inclui historial de treino e de l
 
 Uma revisão sistemática de estudos prospetivos — os que medem a biomecânica antes de as lesões aparecerem — concluiu que a evidência que liga variáveis biomecânicas ao risco de lesão é escassa e inconsistente. Houve evidência limitada de que maior adução da anca se associa a dor patelofemoral e síndrome da banda iliotibial em mulheres, e resultados contraditórios quanto à taxa de carga vertical (Ceyssens et al., 2019).
 
-Isto significa que uma análise de corrida não consegue «prever» se te vais lesionar. O que consegue é identificar padrões que aparecem com frequência em corredores já lesionados. Bramah et al. (2018) compararam 72 corredores com lesões comuns (dor patelofemoral, banda iliotibial, canelite e tendinopatia de Aquiles) com 36 saudáveis e encontraram nos lesionados maior queda contralateral da bacia, maior inclinação do tronco para a frente e, no contacto inicial, joelho mais estendido e pé mais à frente do corpo. A queda da bacia foi a variável que melhor distinguiu os dois grupos.
+Isto significa que uma análise de corrida não consegue «prever» se te vais lesionar. O que consegue é identificar padrões que aparecem com frequência em corredores já lesionados. Bramah et al. (2018) compararam 72 corredores com lesões comuns (dor patelofemoral, banda iliotibial, canelite e tendinopatia de Aquiles) com 36 saudáveis e encontraram nos lesionados maior queda contralateral da bacia, maior inclinação do tronco para a frente e, no contacto inicial, joelho mais estendido e tornozelo mais em dorsiflexão. A queda da bacia foi a variável que melhor distinguiu os dois grupos.
 
 ### Biomecânica e economia de corrida
 

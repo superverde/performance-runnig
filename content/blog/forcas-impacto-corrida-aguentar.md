@@ -39,7 +39,7 @@ Lieberman et al. (2010) mostraram que corredores habitualmente descalços, que a
 A ideia de que mais impacto significa mais lesões é intuitiva, mas a evidência é mista:
 
 - Uma meta-análise encontrou taxas de carga vertical mais altas em corredores com historial de fraturas de stress do que em corredores sem lesão, mas não conseguiu tirar conclusões firmes para outras lesões (van der Worp et al., 2016).
-- Num estudo prospetivo com mulheres corredoras, a taxa de carga média foi mais baixa nas que nunca tinham tido lesões diagnosticadas medicamente (Davis et al., 2016).
+- Num estudo prospetivo com mulheres corredoras, a taxa de carga média foi mais baixa nas que nunca se tinham lesionado do que nas que precisaram de ir ao médico. No conjunto das corredoras, porém, lesionadas e não lesionadas não diferiram (Davis et al., 2016).
 - Uma revisão de estudos prospetivos concluiu que a relação entre taxa de carga e lesão é inconsistente (Ceyssens et al., 2019).
 
 Ou seja, a taxa de carga pode ser relevante sobretudo para lesões ósseas, mas não explica, sozinha, a maioria das lesões de corrida.

@@ -80,7 +80,7 @@ Se a tua passada aterra muito à frente do corpo, aumentar ligeiramente a cadên
 ## Erros comuns
 
 1. **Perseguir um número de graus** – não há um valor ótimo demonstrado.
-2. **Dobrar pela cintura em vez de inclinar o corpo** – sobrecarrega a lombar.
+2. **Dobrar pela cintura em vez de inclinar o corpo** – a inclinação deve vir do corpo todo, a partir dos tornozelos.
 3. **Mudar tudo de uma vez** – altera uma variável de cada vez e dá tempo de adaptação.
 4. **Ignorar a fadiga** – a postura do quilómetro 2 não é a do quilómetro 25.
 5. **Mudar a técnica com dor sem orientação** – com dor no joelho ou nas costas, faz as alterações com um fisioterapeuta.

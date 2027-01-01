@@ -10,7 +10,7 @@ faqs:
   - q: "O que é overstriding?"
     a: "É correr com uma passada demasiado longa para a velocidade: o pé toca no chão bem à frente da anca, muitas vezes com o joelho quase esticado. O efeito mais direto é uma travagem maior em cada apoio."
   - q: "O overstriding causa lesões?"
-    a: "Não está provado. Corredores lesionados mostraram com mais frequência um joelho mais esticado e o pé mais à frente do corpo, mas isso é uma associação. Aumentar a cadência reduz a carga no joelho e na anca, e ainda falta demonstrar que isso evita lesões."
+    a: "Não está provado. Corredores lesionados mostraram com mais frequência um joelho mais esticado no contacto com o solo, mas isso é uma associação. Aumentar a cadência reduz a carga no joelho e na anca, e ainda falta demonstrar que isso evita lesões."
   - q: "Aterrar de calcanhar é o mesmo que overstriding?"
     a: "Não. Podes aterrar de calcanhar com o pé perto do corpo, e podes aterrar de antepé com a perna demasiado adiantada. O que conta aqui é a distância entre o apoio e a anca, não a parte do pé que toca primeiro."
 ---
@@ -27,7 +27,7 @@ Isto é diferente da discussão sobre calcanhar ou antepé. Podes tocar primeiro
 
 Aqui é preciso cuidado, porque se promete demais.
 
-- **Há uma associação.** Num estudo que comparou 72 corredores lesionados com 36 saudáveis, os lesionados aterravam com o joelho mais esticado e o pé mais à frente do corpo. Ainda assim, o que melhor separou os dois grupos foi a queda da bacia (Bramah et al., 2018).
+- **Há uma associação.** Num estudo que comparou 72 corredores lesionados com 36 saudáveis, os lesionados aterravam com o joelho mais esticado e o tornozelo mais em dorsiflexão. Ainda assim, o que melhor separou os dois grupos foi a queda da bacia (Bramah et al., 2018).
 - **Não há prova de causa.** Os lesionados já estavam lesionados quando foram medidos. Uma revisão de estudos prospetivos concluiu que a evidência que liga a biomecânica ao risco de lesão é escassa e inconsistente (Ceyssens et al., 2019).
 
 Conclusão prática: uma passada longa é algo a corrigir se tens queixas que combinam com ela, não um defeito a eliminar a todo o custo. Se corres há anos sem dor, talvez não precises de mudar nada.
