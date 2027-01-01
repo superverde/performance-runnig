@@ -15,6 +15,8 @@ const nextConfig = {
       ...artigos,
       // Página de percursos fictícios, retirada a pedido do Pedro (29/12/2026).
       { source: '/reviews', destination: '/consulta', statusCode: 301 },
+      // Não há página /servicos e o endereço dava 404; quem procura serviços vai para a consulta.
+      { source: '/servicos', destination: '/consulta', statusCode: 301 },
     ]
   },
   images: {
