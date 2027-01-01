@@ -80,7 +80,7 @@ Num ensaio clínico aleatorizado com 48 doentes, Rathleff e colegas (2015) compa
 - ritmo lento: 3 segundos a subir, 2 segundos parado em cima, 3 segundos a descer;
 - começo com 12 repetições máximas por série, a progredir para 10 e depois 8, com mais carga (peso numa mochila).
 
-Aos três meses, o grupo de força tinha melhores resultados funcionais; a longo prazo, ambos os grupos melhoraram. Se tens dor, começa sem peso extra e com orientação de um fisioterapeuta: a carga do ensaio não é o ponto de partida para toda a gente.
+Os dois grupos usaram também palmilhas. Aos três meses, o grupo de força tinha melhores resultados na escala de dor e função do pé; aos 6 e 12 meses já não havia diferença entre os grupos. Se tens dor, começa sem peso extra e com orientação de um fisioterapeuta: a carga do ensaio não é o ponto de partida para toda a gente.
 
 ### E o esporão?
 

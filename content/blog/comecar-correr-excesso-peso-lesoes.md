@@ -57,7 +57,7 @@ Nielsen e colegas (2014) seguiram **749 principiantes** durante as primeiras 3 s
 
 ### Porque é que isto acontece
 
-Bertelsen e colegas (2018) acompanharam **914 principiantes** com relógio GPS durante a primeira semana. Os corredores com excesso de peso e com obesidade correram **mais devagar**, mas ao longo da semana fizeram **distâncias e durações semelhantes** às dos corredores com peso normal. Os autores sugerem que esta escolha de uma dose de treino igual, apesar de uma carga maior por passada, pode explicar em parte o risco de lesão mais alto.
+Bertelsen e colegas (2018) acompanharam **914 principiantes** com relógio GPS durante a primeira semana. Os corredores com excesso de peso e com obesidade correram **mais devagar** (cerca de 0,5 e 1,7 km/h a menos) e com uma **duração semelhante** à dos corredores com peso normal. A distância foi também parecida: só o grupo com obesidade correu um pouco menos, cerca de 0,4 km. Os autores sugerem que esta escolha de uma dose de treino parecida, apesar de uma carga maior por passada, pode explicar em parte o risco de lesão mais alto.
 
 Em linguagem de treinador: o teu corpo não sabe quantos quilómetros o teu colega faz. Começa pela dose que os teus tendões, ossos e articulações aguentam hoje, não pela que te parece normal.
 

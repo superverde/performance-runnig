@@ -42,7 +42,7 @@ Para muitas pessoas, a regra «corro todos os dias, nem que sejam 20 minutos» e
 
 ### Lesões por sobrecarga
 
-As lesões relacionadas com a corrida são frequentes. Numa meta-análise, a incidência foi de cerca de 18 lesões por cada 1000 horas de corrida em principiantes e de cerca de 8 por 1000 horas em corredores recreativos (Videbæk et al., 2015). Um dos fatores de risco mais consistentes é a progressão rápida do volume: num estudo com principiantes, aumentos semanais superiores a cerca de 30 % estiveram associados a mais lesões de determinados tipos (Nielsen et al., 2014).
+As lesões relacionadas com a corrida são frequentes. Numa meta-análise, a incidência foi de cerca de 18 lesões por cada 1000 horas de corrida em principiantes e de cerca de 8 por 1000 horas em corredores recreativos (Videbæk et al., 2015). A progressão rápida do volume é um suspeito habitual, mas a prova é fraca: num estudo com 874 principiantes, quem aumentou a distância semanal mais de 30 % mostrou apenas uma tendência, sem significado estatístico, para mais lesões ligadas à distância (Nielsen et al., 2014).
 
 Quem passa de três corridas por semana para sete, mantendo a duração de cada uma, está a mais do que duplicar o volume de uma vez — exatamente o tipo de salto que convém evitar.
 

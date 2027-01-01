@@ -30,7 +30,7 @@ Daí a prioridade do plano:
 3. **VO₂máx** — manter o «teto» aeróbio, com uma sessão de intervalos a cada 7–10 dias.
 4. **Economia** — força e acelerações curtas.
 
-Em atletas de resistência, a distribuição de intensidade mais comum é cerca de 80 % das sessões a intensidade baixa e cerca de 20 % a intensidade alta (Seiler, 2010). Em estudos de intervenção, esta estrutura deu resultados iguais ou superiores aos de programas centrados no limiar ou no volume (Stöggl & Sperlich, 2014).
+Em atletas de resistência, a distribuição de intensidade mais comum é cerca de 80 % das sessões a intensidade baixa e cerca de 20 % a intensidade alta (Seiler, 2010). Num ensaio de 9 semanas com 48 atletas bem treinados, esta estrutura melhorou mais o VO₂ de pico e o tempo até à exaustão do que programas centrados no limiar ou no volume (Stöggl & Sperlich, 2014). Uma meta-análise mais recente não encontrou, contudo, um vencedor geral entre o modelo polarizado e o piramidal (muito fácil, algum limiar, pouco intenso), e os corredores recreativos poderão até ganhar mais com o segundo (Rosenblat et al., 2025).
 
 ## Os teus ritmos de treino
 
@@ -82,7 +82,7 @@ Volume: cerca de 55–70 km.
 
 ### Fase 3 — Afinamento (semanas 10–12)
 
-A meta-análise de Bosquet et al. (2007) concluiu que reduzir o volume em cerca de 40–60 % durante aproximadamente duas semanas, mantendo a intensidade e a frequência dos treinos, é a forma mais eficaz de chegar fresco à prova.
+A meta-análise de Bosquet et al. (2007) concluiu que reduzir o volume em 41–60 % durante aproximadamente duas semanas, mantendo a intensidade e a frequência dos treinos, é a forma mais eficaz de chegar fresco à prova.
 
 - **Semana 10:** último bloco duro — 2 × 6 km a ritmo de meia; longa de 18 km.
 - **Semana 11:** volume a cerca de 70 % do pico; 3 × 3 km a ritmo de meia; longa de 14 km.
@@ -104,7 +104,7 @@ Mais detalhe no artigo sobre [treino de força e economia de corrida](/blog/trei
 
 ## Nutrição para a prova
 
-Para provas de 60 a 90 minutos, as recomendações apontam para cerca de 7–12 g de hidratos de carbono por kg nas 24 horas anteriores; para provas acima de 90 minutos, 10–12 g/kg por dia nas 36–48 horas anteriores (Burke et al., 2011). Como o sub-1h30 fica precisamente nesse limite, uma abordagem prudente é aumentar os hidratos no dia anterior, sem exageros nem alimentos novos.
+Para provas até 90 minutos, as recomendações apontam para cerca de 7–12 g de hidratos de carbono por kg nas 24 horas anteriores; para provas acima de 90 minutos, 10–12 g/kg por dia nas 36–48 horas anteriores (Burke et al., 2011). Como o sub-1h30 fica precisamente nesse limite, uma abordagem prudente é aumentar os hidratos no dia anterior, sem exageros nem alimentos novos.
 
 - **Pequeno-almoço:** 2–3 horas antes, uma refeição já testada, rica em hidratos e pobre em fibra e gordura.
 - **Durante a prova:** um gel por volta dos 40–50 minutos é útil para muitos corredores; as recomendações para esforços de 1 a 2,5 horas situam-se em 30–60 g de hidratos por hora (Burke et al., 2011). Testa sempre nos treinos longos.
@@ -140,3 +140,4 @@ O sub-1h30 é um objetivo de limiar e de resistência específica: corridas fác
 4. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 5. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
 6. Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(Suppl 1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
+7. Rosenblat, M. A., Watt, J. A., Arnold, J. I., et al. (2025). Which training intensity distribution intervention will produce the greatest improvements in maximal oxygen uptake and time-trial performance in endurance athletes? A systematic review and network meta-analysis of individual participant data. *Sports Medicine*, 55(3), 655–673. https://doi.org/10.1007/s40279-024-02149-3

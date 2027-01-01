@@ -2,21 +2,21 @@
 title: "Dor no Joelho na Corrida: Força Como Tratamento"
 date: '2026-10-23'
 category: "Lesões"
-excerpt: "Na dor no joelho da corrida, o exercício de força é o tratamento com melhor evidência. Vê que exercícios fazer, quantas vezes e como voltar a correr."
+excerpt: "Na dor no joelho da corrida, o exercício de anca e joelho é o tratamento central recomendado. Vê o que fazer, quantas vezes e como voltar a correr."
 seoTitle: "Dor no Joelho na Corrida: Força Como Tratamento"
 keyword: "dor no joelho corrida"
 keywords: ["força para dor no joelho", "exercícios dor no joelho", "joelho de corredor"]
 readTime: 7
 faqs:
   - q: "Que exercícios ajudam na dor no joelho de corredor?"
-    a: "Os programas com melhor evidência combinam exercícios para a anca (abdução, extensão) e para o joelho (agachamento parcial, step-down, prensa). Combinar os dois parece reduzir mais a dor do que trabalhar só o joelho."
+    a: "Os programas recomendados combinam exercícios para a anca (abdução, extensão) e para o joelho (agachamento parcial, step-down, prensa). Combinar os dois parece reduzir mais a dor do que trabalhar só o joelho."
   - q: "Posso continuar a correr com dor no joelho?"
     a: "Muitas vezes sim, reduzindo o volume e evitando o que agrava a dor, desde que a dor durante a corrida seja ligeira e passe até ao dia seguinte. Inchaço, bloqueios ou falhas do joelho exigem avaliação médica."
   - q: "Quanto tempo demora a resolver a dor no joelho com força?"
     a: "Os programas estudados duram normalmente entre 6 e 12 semanas. Muitas pessoas sentem melhoria nas primeiras semanas, mas a dor patelofemoral pode ser persistente e beneficia de acompanhamento por um fisioterapeuta."
 ---
 
-Na dor no joelho associada à corrida — sobretudo a dor à volta ou atrás da rótula, chamada dor patelofemoral — o exercício de força é o tratamento com melhor evidência científica. Os programas mais eficazes combinam exercícios para a anca e para o joelho, feitos 2 a 3 vezes por semana durante pelo menos 6 semanas, junto com uma gestão inteligente da carga de corrida.
+Na dor no joelho associada à corrida — sobretudo a dor à volta ou atrás da rótula, chamada dor patelofemoral — o exercício é o tratamento central recomendado pelo consenso internacional de peritos (Crossley et al., 2016). Os programas recomendados combinam exercícios para a anca e para o joelho, feitos 2 a 3 vezes por semana durante pelo menos 6 semanas, junto com uma gestão inteligente da carga de corrida.
 
 ## Que dor no joelho é esta?
 
@@ -46,7 +46,7 @@ A dor patelofemoral é, em grande parte, um problema de **capacidade vs. carga**
 
 ### O que diz a evidência
 
-- Uma revisão Cochrane concluiu que o exercício reduz a dor a curto prazo e melhora a função a curto e a longo prazo em pessoas com dor patelofemoral, e que os programas que combinam anca e joelho parecem reduzir mais a dor do que os que trabalham só o joelho — embora a qualidade da evidência tenha sido classificada como muito baixa (van der Heijden et al., 2015).
+- Uma revisão Cochrane juntou 31 ensaios com 1690 participantes e concluiu que o exercício pode reduzir a dor e melhorar a função em pessoas com dor patelofemoral, e favorecer a recuperação a longo prazo, e que os programas que combinam anca e joelho parecem reduzir mais a dor do que os que trabalham só o joelho — embora a qualidade da evidência tenha sido classificada como muito baixa (van der Heijden et al., 2015).
 - O consenso internacional de peritos em dor patelofemoral recomenda o exercício como tratamento central e dá preferência aos programas combinados de anca e joelho (Crossley et al., 2016).
 - As orientações clínicas norte-americanas de fisioterapia recomendam exercícios de anca e joelho e, nos corredores, consideram a reeducação da corrida e a educação sobre a gestão da carga como complementos (Willy et al., 2019).
 

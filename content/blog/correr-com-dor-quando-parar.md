@@ -27,7 +27,7 @@ Nem toda a dor significa lesão, e nem toda a lesão obriga a parar. Mas há dor
 
 ## O modelo de monitorização da dor
 
-Para as dores de sobrecarga, sobretudo nos tendões, a ferramenta com melhor suporte é o **modelo de monitorização da dor** de Silbernagel et al. (2007). No ensaio original, doentes com tendinopatia de Aquiles que continuaram a correr e a saltar guiados por este modelo tiveram resultados semelhantes aos que pararam essas atividades. As regras são:
+Para as dores de sobrecarga, sobretudo nos tendões, uma ferramenta já testada num ensaio aleatorizado é o **modelo de monitorização da dor** de Silbernagel et al. (2007). No ensaio original, com 38 doentes com tendinopatia de Aquiles, quem continuou a correr e a saltar guiado por este modelo teve, ao fim de um ano, resultados sem diferença significativa face a quem parou essas atividades nas primeiras 6 semanas. Os dois grupos fizeram o mesmo programa de exercícios. As regras são:
 
 - Durante o treino, a dor pode chegar a **5 em 10** (0 = nenhuma, 10 = pior imaginável). Muitos clínicos preferem um teto mais prudente de 3.
 - A dor depois do treino deve **acalmar até à manhã seguinte**.
@@ -79,5 +79,3 @@ Silbernagel, K. G., Thomeé, R., Eriksson, B. I., & Karlsson, J. (2007). Continu
 Smith, B. E., Hendrick, P., Smith, T. O., Bateman, M., Moffatt, F., Rathleff, M. S., Selfe, J., & Logan, P. (2017). Should exercises be painful in the management of chronic musculoskeletal pain? A systematic review and meta-analysis. *British Journal of Sports Medicine*, 51(23), 1679–1687. https://doi.org/10.1136/bjsports-2016-097383
 
 Warden, S. J., Davis, I. S., & Fredericson, M. (2014). Management and prevention of bone stress injuries in long-distance runners. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 749–765. https://doi.org/10.2519/jospt.2014.5334
-
-Beyer, R., Kongsgaard, M., Hougs Kjær, B., Øhlenschlæger, T., Kjær, M., & Magnusson, S. P. (2015). Heavy slow resistance versus eccentric training as treatment for Achilles tendinopathy: A randomized controlled trial. *The American Journal of Sports Medicine*, 43(7), 1704–1711. https://doi.org/10.1177/0363546515584760

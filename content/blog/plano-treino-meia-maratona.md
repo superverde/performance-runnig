@@ -17,9 +17,9 @@ Este plano cobre 12 semanas. Não é um plano genérico de "terminar e sobrevive
 
 Antes de olhar para o plano, convém perceber o que está em jogo.
 
-A meia maratona é disputada a uma intensidade perto do limiar de lactato — em corredores treinados, tipicamente acima de 80% do VO2max — muito perto do limiar anaeróbio. Isso significa que não é uma prova "só aeróbia". Exige que o teu limiar de lactato esteja bem desenvolvido, que a tua economia de corrida seja eficiente, e que tenhas reservas de glicogénio suficientes para aguentar até ao fim sem "bater na parede".
+A meia maratona é disputada a uma intensidade próxima do limiar de lactato, sobretudo nos corredores mais treinados. Isso significa que não é uma prova "só aeróbia". Exige que o teu limiar de lactato esteja bem desenvolvido, que a tua economia de corrida seja eficiente, e que tenhas reservas de glicogénio suficientes para aguentar até ao fim sem "bater na parede".
 
-Os três pilares fisiológicos são:
+O rendimento em provas de fundo depende do VO2max, do limiar de lactato e da economia de corrida (Midgley et al., 2007). Para quem prepara uma meia maratona, estes são os três pilares a trabalhar, sobre uma boa base de VO2max:
 
 **Limiar de lactato elevado** — conseguir correr ao ritmo de prova sem acumular lactato de forma descontrolada. Treina-se com tempo runs e cruzeiros.
 
@@ -232,7 +232,7 @@ Hidratação: bebe de acordo com a sede nos abastecimentos, sem forçar. Beber m
 
 **3. Não respeitar os dias de recuperação** — o corpo melhora durante o descanso, não durante o treino.
 
-**4. Fazer as corridas fáceis demasiado rápido** — a maioria dos corredores corre as corridas fáceis demasiado rápido e as sessões de qualidade demasiado devagar. Inverte isto.
+**4. Fazer as corridas fáceis demasiado rápido** — é um erro que os treinadores veem muitas vezes: as corridas fáceis saem demasiado rápidas e as sessões de qualidade demasiado lentas. Inverte isto.
 
 **5. Negligenciar o taper** — a última semana é tão importante como qualquer sessão. Respeita-a.
 
@@ -253,12 +253,6 @@ Um plano de 12 semanas só funciona se a prova estiver bem escolhida: data compa
 > **O que vem dos estudos e o que não vem:** os princípios deste plano apoiam-se nos estudos citados no fim. Os ritmos, as repetições e as tabelas semana a semana são uma aplicação prática desses princípios: não conhecemos nenhum estudo que tenha testado este calendário exato. Ajusta-o à tua resposta ao treino.
 
 ## Referências
-
-Pfitzinger, P., & Douglas, S. (2009). *Advanced Marathoning* (2nd ed.). Human Kinetics.
-
-Daniels, J. (2005). *Daniels' Running Formula* (2nd ed.). Human Kinetics.
-
-Helgerud, J., et al. (2007). Aerobic high-intensity intervals improve VO2max more than moderate training. *Medicine & Science in Sports & Exercise*, 39(4), 665–671. https://doi.org/10.1249/mss.0b013e3180304570
 
 Midgley, A. W., McNaughton, L. R., & Jones, A. M. (2007). Training to enhance the physiological determinants of long-distance running performance. *Sports Medicine*, 37(10), 857–880. https://doi.org/10.2165/00007256-200737100-00003
 
