@@ -23,7 +23,7 @@ Uma revisão sobre álcool, rendimento e recuperação resume os principais efei
 
 ### 1. Reidratação
 
-O álcool inibe a hormona antidiurética, o que aumenta a produção de urina. Num estudo em que voluntários desidratados pelo exercício beberam cerveja com diferentes teores alcoólicos, a bebida com 4 % de álcool atrasou a recuperação do balanço de líquidos, enquanto as bebidas com 0 a 2 % tiveram efeitos semelhantes entre si (Shirreffs & Maughan, 1997). Ou seja: cervejas mais fortes, bebidas destiladas e grandes quantidades são as que mais atrapalham a reidratação.
+O álcool inibe a hormona antidiurética, o que aumenta a produção de urina. Num estudo em que voluntários desidratados pelo exercício beberam cerveja com diferentes teores alcoólicos, a bebida com 4 % de álcool tendeu a atrasar a recuperação do balanço de líquidos, enquanto as bebidas com 0 a 2 % tiveram efeitos semelhantes entre si (Shirreffs & Maughan, 1997). Ou seja: cervejas mais fortes, bebidas destiladas e grandes quantidades são as que mais atrapalham a reidratação.
 
 ### 2. Glicogénio
 
@@ -39,7 +39,7 @@ O álcool ajuda a adormecer mais depressa, mas perturba a segunda metade da noit
 
 ### 5. Força e dor muscular
 
-A revisão de Vella e Cameron-Smith (2010) descreve um estudo em que cerca de 1 g de álcool por kg, ingerido depois de exercício excêntrico intenso, aumentou a perda de força nas 36 horas seguintes. A corrida, sobretudo em descidas e provas longas, tem uma componente excêntrica importante.
+A revisão de Vella e Cameron-Smith (2010) descreve um estudo em que cerca de 1 g de álcool por kg, ingerido depois de exercício excêntrico intenso, agravou a perda de força medida 36 horas depois. A corrida, sobretudo em descidas e provas longas, tem uma componente excêntrica importante.
 
 ## O que significa na prática
 

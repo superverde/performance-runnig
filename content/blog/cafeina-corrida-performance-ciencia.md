@@ -35,7 +35,7 @@ Aqui é preciso rigor, porque os números variam muito consoante o tipo de teste
 
 - **Tempo até à exaustão** (correr a um ritmo fixo até não aguentar): numa meta-análise de 21 ensaios em corredores, a cafeína prolongou o esforço em cerca de 17 % em média (Wang et al., 2023). Este tipo de teste exagera as diferenças e não representa uma prova real.
 - **Contrarrelógio** (cobrir uma distância o mais depressa possível, como numa prova): na mesma meta-análise, o tempo baixou em média **cerca de 0,7 %**. Numa maratona de 3h30, isso corresponde a aproximadamente 1 minuto e meio — um ganho pequeno, mas que muitos corredores consideram relevante.
-- **Rede de meta-análises mais recente:** Xue et al. (2025), com 48 estudos e 612 participantes em várias modalidades de resistência, estimaram melhorias de cerca de 1,6–2,2 % no tempo de contrarrelógio com cápsulas de dose baixa a moderada ou pastilha elástica com cafeína, com grande variabilidade individual.
+- **Rede de meta-análises mais recente:** Xue et al. (2025), com 48 estudos e 612 participantes em várias modalidades de resistência, estimaram melhorias de cerca de 1,6–2,2 % no tempo de contrarrelógio com cápsulas de dose baixa a moderada ou pastilha elástica com cafeína.
 
 A mensagem é clara: a cafeína ajuda, mas o efeito numa prova real é de pequena magnitude. Promessas de "4 a 8 minutos a menos na maratona" não têm suporte na literatura específica de corrida.
 

@@ -41,7 +41,7 @@ O diagnóstico é sobretudo clínico, feito por um médico ou fisioterapeuta:
 - **dor localizada** no tendão, logo abaixo da rótula;
 - dor **relacionada com a carga**: aparece em atividades que exigem muito do tendão (agachar, saltar, descer escadas, correr em descida) e tende a aumentar com a intensidade;
 - muitas vezes há rigidez ou dor ao arrancar, que melhora ao aquecer e volta depois do esforço;
-- testes funcionais, como o **agachamento unipodal em plano inclinado**, costumam reproduzir a dor e servem para monitorizar a evolução (Reinking, 2016).
+- testes funcionais, como o **agachamento unipodal em plano inclinado**, costumam reproduzir a dor. No ensaio de Breda et al. (2021), a dor num agachamento unipodal serviu para decidir quando avançar de fase.
 
 A ecografia e a ressonância magnética podem mostrar alterações do tendão, mas há alterações na imagem em pessoas sem dor; por isso, os exames complementam a avaliação clínica e não a substituem.
 
