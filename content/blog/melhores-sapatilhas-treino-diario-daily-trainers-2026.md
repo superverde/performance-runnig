@@ -21,7 +21,7 @@ A daily trainer é a sapatilha que faz o trabalho pesado. É com ela que fazes a
 
 ### O conforto é o melhor filtro
 
-Nigg e colegas (2015) reviram décadas de investigação e concluíram que nem as forças de impacto nem a pronação do tornozelo provaram ser bons preditores de lesão. Propuseram o «filtro de conforto»: o corredor tende a escolher, de forma intuitiva, a sapatilha que respeita o seu movimento natural. É o critério mais apoiado pela evidência e o mais fácil de aplicar.
+Nigg e colegas (2015) reviram décadas de investigação e concluíram que nem as forças de impacto nem a pronação do tornozelo provaram ser bons preditores de lesão. Propuseram o «filtro de conforto»: o corredor tende a escolher, de forma intuitiva, a sapatilha que respeita o seu movimento natural. É uma proposta dos autores, ainda por confirmar em ensaios, mas é o critério mais fácil de aplicar.
 
 ### Amortecimento: ajuda, mas não é linear
 

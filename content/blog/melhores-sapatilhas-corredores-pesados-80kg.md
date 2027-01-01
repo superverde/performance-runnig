@@ -37,7 +37,7 @@ Malisoux e colegas (2016) deram a 372 corredores uma versão de controlo de movi
 
 ### O filtro do conforto
 
-Nigg e colegas (2015) concluíram que nem o impacto nem a pronação provaram ser bons preditores de lesão, e propuseram que o corredor escolha a sapatilha que sente como mais confortável. É um critério simples e apoiado pela evidência disponível.
+Nigg e colegas (2015) concluíram que nem o impacto nem a pronação provaram ser bons preditores de lesão, e propuseram que o corredor escolha a sapatilha que sente como mais confortável. É uma proposta dos autores, não um resultado de ensaios, mas é um critério simples e fácil de aplicar.
 
 ## Como Escolher: Critérios Que Importam
 

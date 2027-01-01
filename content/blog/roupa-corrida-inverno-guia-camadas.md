@@ -33,7 +33,7 @@ A declaração de posição da National Athletic Trainers' Association sobre les
 2. **Camada intermédia** isolante (por exemplo, polar ou lã).
 3. **Camada exterior** amovível, que corte o vento e a água mas deixe sair a humidade, idealmente com zonas de ventilação como fechos.
 
-O mesmo documento recomenda tirar a roupa molhada logo que possível, proteger dedos, orelhas e pele exposta quando o risco de queimadura pelo frio é real, e cobrir a cabeça, porque isso reduz de forma significativa a perda de calor.
+O mesmo documento recomenda tirar a roupa molhada logo que possível, proteger dedos, orelhas e pele exposta quando o risco de queimadura pelo frio é real e cobrir a cabeça.
 
 ### Vento e chuva contam tanto como a temperatura
 

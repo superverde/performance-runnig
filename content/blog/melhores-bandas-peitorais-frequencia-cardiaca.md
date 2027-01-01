@@ -22,7 +22,7 @@ Se treinas por zonas de frequência cardíaca, a qualidade do sinal importa. Um 
 
 As bandas peitorais medem a **atividade elétrica do coração** através de elétrodos em contacto com a pele, tal como um eletrocardiograma simplificado. Os relógios usam **fotopletismografia (PPG)**: um LED ilumina a pele e o sensor estima o pulso a partir das variações do fluxo sanguíneo. A PPG é afetada por movimento do pulso, aperto da bracelete, frio, tatuagens e contrações musculares do antebraço.
 
-No estudo de Gillinov e colegas (2017), adultos saudáveis fizeram vários tipos de exercício aeróbio (incluindo passadeira) com vários aparelhos em simultâneo, comparados com ECG. A banda peitoral (Polar H7) foi a que mais se aproximou do ECG em todas as modalidades, com uma correlação de cerca de 0,99. Os sensores óticos foram menos precisos e a precisão variou conforme o tipo de exercício e a intensidade.
+No estudo de Gillinov e colegas (2017), adultos saudáveis fizeram vários tipos de exercício aeróbio (incluindo passadeira) com vários aparelhos em simultâneo, comparados com ECG. A banda peitoral (Polar H7) foi a que mais se aproximou do ECG em todas as modalidades, com uma correlação de cerca de 0,99. Os sensores óticos foram menos precisos e a precisão variou conforme o aparelho e o tipo de exercício.
 
 Na prática, o sensor de pulso chega muitas vezes para rodagens fáceis e estáveis. A banda faz diferença em:
 
