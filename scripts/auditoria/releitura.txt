@@ -580,8 +580,8 @@ saucony-endorphin-pro-5-para-quem-e | OK 2027-01-01
 saucony-endorphin-speed-5-para-quem-e | OK 2027-01-01
 saucony-peregrine-16-para-quem-e | OK 2027-01-01
 saunas-portateis-corredores-vale | OK 2027-01-01
-smartwatches-baratos-comecar-correr-ate-250 | POR FAZER
-spikes-atletismo-como-escolher-guia | POR FAZER
-sutias-desportivos-corredoras-guia-compra | POR FAZER
-tendas-hipoxicas-domesticas-vale-a-pena | POR FAZER
+smartwatches-baratos-comecar-correr-ate-250 | OK 2027-01-01
+spikes-atletismo-como-escolher-guia | OK 2027-01-01
+sutias-desportivos-corredoras-guia-compra | OK 2027-01-01
+tendas-hipoxicas-domesticas-vale-a-pena | OK 2027-01-01
 maratona-da-europa-aveiro-2027-preparacao | OK 2026-12-30 (escrito a partir dos resumos no PubMed e das páginas oficiais)
