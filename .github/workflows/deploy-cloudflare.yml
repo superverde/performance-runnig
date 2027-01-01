@@ -150,14 +150,12 @@ jobs:
           npx wrangler deploy --config agendador/wrangler.toml --env=""
           printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env=""
 
-      # Lança as tarefas às horas certas, só em simulação (ver agendador/wrangler.toml).
-      - name: Publicar o agendador de ensaio
-        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO == ''
-        env:
-          GH_ACTIONS_PAT: ${{ secrets.GH_ACTIONS_PAT }}
+      # O de ensaio lançava as mesmas tarefas em simulação até à mudança de 1/1/2027.
+      - name: Retirar o agendador de ensaio
+        if: steps.conta.outputs.pronto == 'sim' && github.ref == 'refs/heads/main' && vars.AUTOMACAO_ATIVA == 'sim'
         run: |
-          npx wrangler deploy --config agendador/wrangler.toml --env teste
-          printf %s "$GH_ACTIONS_PAT" | npx wrangler secret put GH_ACTIONS_PAT --config agendador/wrangler.toml --env teste
+          U="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/performancerunning-agendador-teste"
+          curl -sS -X DELETE -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$U?force=true" | jq -c '{success, errors}'
 
   # Traduz os textos das páginas ainda sem tradução e grava-os em traducoes/.
   # O commit não lança outra publicação: entra na seguinte. Até lá o site pede

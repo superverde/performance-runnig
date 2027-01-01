@@ -14,19 +14,3 @@ RAMO = "main"
 
 [observability]
 enabled = true
-
-# Versão de ensaio: às horas certas, lança as tarefas no ramo da migração. Fora
-# do main o workflow corre sempre em simulação, por isso nada é publicado.
-[env.teste]
-name = "performancerunning-agendador-teste"
-
-[env.teste.triggers]
-crons = ["* * * * *"]
-
-[env.teste.vars]
-REPOSITORIO = "superverde/performance-runnig"
-RAMO = "claude/project-thread-37ufxc"
-SO_ROTAS = "sim"
-
-[env.teste.observability]
-enabled = true
