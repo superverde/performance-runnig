@@ -13,7 +13,7 @@ faqs:
   - q: "Preciso de mapas no relógio para fazer trail?"
     a: "Para provas bem marcadas, um traçado GPX sem mapa chega. Para treinos em zonas que não conheces, mapas topográficos no relógio aumentam muito a segurança, sobretudo com nevoeiro ou de noite. Todos os modelos desta lista têm mapas offline."
   - q: "O sensor de pulso é fiável para treinar por frequência cardíaca?"
-    a: "Em ritmo constante costuma ser razoável, mas os estudos mostram erros maiores em mudanças rápidas de intensidade e em terreno técnico. Se treinas por zonas de frequência cardíaca, uma banda peitoral continua a ser a referência."
+    a: "Em passadeira costuma ser razoável, mas os estudos mostram que a precisão varia com o aparelho e com o tipo de exercício. Se treinas por zonas de frequência cardíaca, uma banda peitoral continua a ser a referência."
 ---
 
 Quem procura um relógio GPS para trail depara-se quase sempre com três marcas: **Garmin**, **Coros** e **Suunto**. Todas oferecem modelos com grande autonomia, mapas offline e métricas de treino, mas diferem no ecossistema, na interface, no preço e na filosofia de produto. Este comparativo ajuda-te a escolher primeiro a marca e depois o modelo, com especificações e preços confirmados em fabricantes e lojas.
@@ -38,7 +38,7 @@ Antes de comprar, confirma se o relógio exporta para as plataformas que já usa
 
 ### 4. Precisão dos sensores
 
-A precisão da distância por GPS varia entre relógios e entre ambientes (pista, cidade, floresta), como mostrou um estudo de validação com oito relógios desportivos (Gilgen-Ammann et al., 2020). O sensor ótico de pulso tem mais erro do que uma banda peitoral, sobretudo com mudanças rápidas de intensidade (Gillinov et al., 2017). Já uma banda peitoral de qualidade regista os intervalos entre batimentos com uma qualidade de sinal próxima de um Holter, também em exercício (Gilgen-Ammann et al., 2019). Se treinas por frequência cardíaca, considera uma [banda peitoral](/blog/monitor-cardiaco-treino-zonas-polar-h10).
+A precisão da distância por GPS varia entre relógios e entre ambientes (pista, cidade, floresta), como mostrou um estudo de validação com oito relógios desportivos (Gilgen-Ammann et al., 2020). O sensor ótico de pulso tem mais erro do que uma banda peitoral, e esse erro varia com o aparelho e com o tipo de exercício (Gillinov et al., 2017). Já uma banda peitoral de qualidade regista os intervalos entre batimentos com uma qualidade de sinal próxima de um Holter, também em exercício (Gilgen-Ammann et al., 2019). Se treinas por frequência cardíaca, considera uma [banda peitoral](/blog/monitor-cardiaco-treino-zonas-polar-h10).
 
 ### 5. Peso, ecrã e robustez
 

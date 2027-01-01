@@ -24,7 +24,7 @@ Este guia percorre o processo pela ordem que interessa: do critério com mais im
 
 Durante duas décadas a indústria organizou-se à volta de um pressuposto: identifica-se o grau de pronação do corredor e prescreve-se a sapatilha correspondente — neutra, de estabilidade ou de controlo de movimento. É simples, é vendável, e a evidência nunca o sustentou de forma convincente.
 
-O estudo de referência é o de Nielsen e colaboradores (2014), publicado no *British Journal of Sports Medicine*: 927 corredores principiantes receberam todos a **mesma sapatilha neutra** e foram seguidos durante um ano. Se o dogma estivesse certo, os pronadores teriam acumulado lesões. Aconteceu o contrário — os corredores com pronação moderada registaram **menos lesões por cada 1000 km corridos** do que os de pé neutro. Os autores são prudentes quanto aos casos de pronação muito acentuada, onde os dados ainda são escassos, mas a conclusão central é inequívoca: a pronação moderada não é, por si, um fator de risco.
+O estudo de referência é o de Nielsen e colaboradores (2014), publicado no *British Journal of Sports Medicine*: 927 corredores principiantes receberam todos a **mesma sapatilha neutra** e foram seguidos durante um ano. Se o dogma estivesse certo, os pronadores teriam acumulado lesões. Aconteceu o contrário — os corredores com pronação moderada registaram **menos lesões por cada 1000 km corridos** do que os de pé neutro. Os autores são prudentes quanto aos casos de pronação muito acentuada, onde os dados ainda são escassos, mas os resultados contradizem a ideia de que a pronação moderada, por si só, aumente o risco.
 
 Isto não significa que a construção da sapatilha seja irrelevante. Malisoux e colegas (2016) conduziram um ensaio aleatorizado com corredores recreativos, com ocultação do participante e do avaliador, e encontraram **menor incidência de lesão no grupo com sapatilhas de controlo de movimento**. Os dois resultados não se anulam: dizem-nos que a relação entre calçado e lesão existe, mas que não é mediada pelo tipo de pisada da forma linear que se ensinou a toda a gente.
 
@@ -78,7 +78,7 @@ A **altura de entressola** (stack) determina quanto material existe entre o pé 
 2. **Reduz a duas ou três hipóteses** dentro dessa função e do teu orçamento. O [comparador de sapatilhas](/ferramentas/comparador-sapatilhas) foi construído para esta fase: compara peso, drop, stack e preço lado a lado.
 3. **Experimenta ao fim do dia**, com as tuas meias, os dois pés calçados.
 4. **Corre com elas.** Nem que sejam 60 segundos no passeio à porta da loja. Uma sapatilha confortável parada pode ser desconfortável a 5:00/km.
-5. **Escolhe a mais confortável em movimento** — é o critério com melhor suporte científico de todos (Nigg et al., 2015).
+5. **Escolhe a mais confortável em movimento** — é o critério proposto por Nigg e colegas (2015), ainda com evidência limitada, mas simples e sensato.
 6. **Introduz progressivamente**: dois ou três treinos curtos antes de a levar a um treino longo ou a uma prova.
 
 ## Cinco erros que se pagam caro

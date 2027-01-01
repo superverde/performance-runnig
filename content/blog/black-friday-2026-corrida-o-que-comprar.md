@@ -96,7 +96,7 @@ Para ver tudo o que está em promoção, [entra diretamente na i-Run](https://sl
 
 ## Fontes
 
-- i-Run Portugal — fichas de produto e condições de entrega e devolução: https://www.i-run.pt (consultado a 18/11/2026)
+- i-Run Portugal — fichas de produto e condições de entrega e devolução: https://www.i-run.pt (preços vistos a 28/11/2026)
 
 ## Referências Científicas
 

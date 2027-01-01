@@ -10,7 +10,7 @@ faqs:
   - q: "Qual a diferença principal entre o COROS Pace e o COROS Apex?"
     a: "O Pace é a linha leve, pensada para corrida e treino diário; o Apex é a linha de montanha, com materiais mais resistentes como titânio e vidro de safira, mais autonomia e mapas com navegação. O Pace Pro fica no meio: ecrã AMOLED e mapas offline num relógio leve."
   - q: "O COROS Pace 4 tem mapas?"
-    a: "Não tem mapas offline; permite seguir percursos em modo de trilho (breadcrumb). Se precisas de mapas no pulso, as opções na COROS são o Pace Pro ou o Apex 4."
+    a: "Sim. Foi lançado só com o modo de trilho (breadcrumb), mas a página atual da COROS já indica mapas de paisagem e topográficos. Nem todos os mapas do mundo cabem no relógio ao mesmo tempo. Se navegas muito em montanha, compara com o Pace Pro e o Apex 4."
   - q: "Posso usar estes relógios com o meu telemóvel e com o Strava?"
     a: "Sim. Sincronizam por Bluetooth com a app COROS, a partir da qual podes ligar plataformas como o Strava. Confirma na app as integrações disponíveis no momento da compra."
 ---
@@ -35,7 +35,7 @@ A COROS tem duas famílias de relógios que interessam à maioria dos corredores
 
 | Produto | Para quem é | Pontos fortes | Pontos fracos | Preço indicativo |
 |---|---|---|---|---|
-| **COROS Pace 4** | Corrida em estrada e pista, treino diário | Muito leve (cerca de 32 g com bracelete de nylon), ecrã AMOLED de 1,2", até 41 h em GPS e até 19 dias em uso diário segundo os revendedores, microfone para notas de voz | Sem mapas offline (só trilho), sem altifalante nem música | cerca de 270–310 € |
+| **COROS Pace 4** | Corrida em estrada e pista, treino diário | Muito leve (cerca de 32 g com bracelete de nylon), ecrã AMOLED de 1,2", até 41 h em GPS e até 19 dias em uso diário segundo os revendedores, microfone para notas de voz | Mapas acrescentados depois do lançamento, e nem todas as regiões cabem ao mesmo tempo; sem altifalante | cerca de 270–310 € |
 | **COROS Pace Pro** | Quem corre em estrada mas quer mapas no pulso | Ecrã AMOLED de 1,3", mapas offline globais e topográficos, até 38 h com todos os sistemas de satélites ou 31 h em multibanda | Mais pesado do que o Pace 4 (cerca de 49 g com bracelete de silicone); funções smartwatch básicas | cerca de 350–400 € |
 | **COROS Apex 4 (42 mm)** | Trail e montanha, pulsos mais pequenos | Titânio grau 5, vidro de safira, ecrã MIP legível ao sol, mapas topográficos com navegação curva a curva, até 41 h com todos os sistemas de satélites | Mais caro; ecrã menos vistoso do que um AMOLED | cerca de 450–500 € |
 | **COROS Apex 4 (46 mm)** | Ultra trail e provas muito longas | A mesma construção do 42 mm, com mais autonomia: até 65 h com todos os sistemas de satélites | O mais caro e volumoso desta comparação | cerca de 500 € |
@@ -47,7 +47,7 @@ Para comparar com outras marcas, vê [Garmin vs COROS vs Suunto para trail](/blo
 ## Veredicto: qual comprar
 
 - **Corres sobretudo em estrada e queres o melhor por menos dinheiro:** **COROS Pace 4**. Leve, com bom ecrã e autonomia de sobra para treinos e maratonas.
-- **Corres em estrada mas fazes trail de vez em quando e queres mapas:** **COROS Pace Pro**. Dá-te mapas offline sem o preço nem o peso de um relógio de montanha.
+- **Corres em estrada mas fazes trail de vez em quando e queres mapas num ecrã maior:** **COROS Pace Pro**. Dá-te mapas offline sem o preço nem o peso de um relógio de montanha.
 - **O teu calendário é trail, montanha e ultra:** **COROS Apex 4**. Escolhe o **46 mm** se fazes provas muito longas ou precisas de margem de bateria; o **42 mm** se tens pulso pequeno ou preferes um relógio mais discreto.
 
 Nenhum relógio te faz correr mais depressa — o que um bom relógio faz é dar-te dados fiáveis para tomares melhores decisões de treino. Lê também [as métricas do relógio GPS que importam](/blog/relogio-gps-metricas-corrida-importantes).
@@ -57,7 +57,8 @@ Nenhum relógio te faz correr mais depressa — o que um bom relógio faz é dar
 ## Fontes
 
 - COROS — anúncio oficial do APEX 4 (tamanhos, materiais, ecrã, mapas, autonomia, preço em USD): https://coros.com/stories/press-release/c/coros-announces-apex-4
-- DC Rainmaker — análise do COROS Pace 4 (peso, ecrã, ausência de mapas offline, preços de lançamento do Pace 4, Pace Pro e Pace 3): https://www.dcrainmaker.com/2025/11/coros-pace-4-in-depth-sports-review.html
+- COROS — página do PACE 4 (mapas de paisagem e topográficos, peso, autonomia): https://coros.com/fr/pace4
+- DC Rainmaker — análise do COROS Pace 4 (peso, ecrã, ausência de mapas offline à data do lançamento, preços de lançamento do Pace 4, Pace Pro e Pace 3): https://www.dcrainmaker.com/2025/11/coros-pace-4-in-depth-sports-review.html
 - T3 — análise do COROS Pace Pro (ecrã, peso, autonomia, mapas offline): https://www.t3.com/active/fitness-trackers/coros-pace-pro-review
 - Galaxus — ficha do COROS Pace 4 (autonomia em GPS e em uso diário, preço em euros): https://www.galaxus.de/en/s1/product/coros-pace-4-4340-mm-without-a-sim-card-smartwatches-70579502
 - Decathlon Itália — gama COROS com preços em euros (Pace 4, Pace Pro, Apex 4): https://www.decathlon.it/brands/coros
