@@ -52,7 +52,7 @@ Ou seja, a evidência é limitada e inconsistente. Não contes com a creatina co
 
 ### Limitações reais para corredores de fundo
 
-A creatina não melhora diretamente o VO2max, a economia de corrida nem o desempenho em esforços aeróbios contínuos acima de 2-3 minutos. Uma meta-análise de Branch (2003) mostrou que os benefícios são robustos em exercícios de alta intensidade de curta duração, mas as provas para endurance puro são fracas ou inexistentes.
+A creatina não melhora diretamente o VO2max, a economia de corrida nem o desempenho em esforços aeróbios contínuos acima de 2-3 minutos. Uma meta-análise de Branch (2003) encontrou efeitos pequenos no conjunto dos testes, maiores nos exercícios de braços e em séries repetidas, e concluiu que a creatina não parece melhorar o rendimento em corrida nem em natação.
 
 Outro ponto a considerar: a suplementação de creatina pode aumentar o peso corporal em cerca de 1–2 kg na fase inicial, sobretudo com a fase de carga, principalmente por retenção de água dentro dos músculos (Kreider et al., 2017). Para corredores em que a relação peso/potência é crítica (como em trail de montanha), este aumento de peso — mesmo que temporário — pode ser contraproducente durante períodos competitivos.
 
