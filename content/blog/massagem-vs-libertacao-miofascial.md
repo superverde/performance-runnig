@@ -37,7 +37,7 @@ Na meta-análise de Dupuy e colegas (2018), que comparou técnicas de recuperaç
 
 Wiewelhove e colegas (2019) juntaram 21 estudos. Usado antes do exercício, o rolo melhorou a flexibilidade em cerca de 4%. Usado depois, reduziu a dor percebida em cerca de 6% e atenuou um pouco a quebra no sprint e na força. Os autores consideram os efeitos pequenos e acham que o rolo se justifica mais no aquecimento do que na recuperação.
 
-Com uso regular durante semanas, há também ganhos de amplitude de movimento, entre pequenos e moderados (Konrad et al., 2022).
+Com uso regular durante semanas, há também ganhos de amplitude de movimento, sobretudo ao fim de mais de 4 semanas e nos músculos da coxa; no tornozelo não houve melhoria (Konrad et al., 2022).
 
 ### Pistolas de massagem
 
