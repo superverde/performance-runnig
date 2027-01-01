@@ -9,7 +9,7 @@ keywords: ["ibuprofeno corrida", "aines e recuperação", "anti-inflamatórios d
 readTime: 6
 faqs:
   - q: "Posso tomar ibuprofeno antes de uma maratona ou de um ultra trail?"
-    a: "Não é recomendado. Num ensaio aleatorizado em ultramaratonistas, o ibuprofeno durante a prova aumentou a incidência de lesão renal aguda, e outros estudos associam-no a mais lesão intestinal e inflamação, sem reduzir a dor muscular."
+    a: "Não é recomendado. Num ensaio aleatorizado em ultramaratonistas, houve mais casos de lesão renal aguda com ibuprofeno do que com placebo (52% contra 34%), embora a diferença não fosse estatisticamente significativa, e outros estudos associam-no a mais lesão intestinal e inflamação, sem reduzir a dor muscular."
   - q: "Os anti-inflamatórios atrasam a recuperação muscular?"
     a: "Não aceleram a recuperação da dor muscular tardia de forma relevante e, em doses altas e uso prolongado, podem reduzir os ganhos de força e de massa muscular induzidos pelo treino. Uma toma pontual por indicação médica é outra situação."
   - q: "O que devo fazer em vez de tomar anti-inflamatórios depois de um treino duro?"
@@ -42,7 +42,7 @@ Atenção às nuances: os estudos são, na maioria, pequenos, usam protocolos de
 
 ### Lesão renal aguda
 
-Num esforço prolongado, o fluxo sanguíneo para os rins já está reduzido, sobretudo com calor e desidratação. As prostaglandinas ajudam a manter esse fluxo — e os AINEs bloqueiam-nas. Lipman et al. (2017) fizeram um ensaio aleatorizado em ultramaratonistas de provas por etapas: os atletas que tomaram ibuprofeno (400 mg a cada 4 horas durante a etapa) tiveram lesão renal aguda em 52% dos casos, contra 34% com placebo. Os autores estimaram que, por cada 5 a 6 corredores a tomar ibuprofeno, um caso adicional de lesão renal aguda.
+Num esforço prolongado, o fluxo sanguíneo para os rins já está reduzido, sobretudo com calor e desidratação. As prostaglandinas ajudam a manter esse fluxo — e os AINEs bloqueiam-nas. Lipman et al. (2017) fizeram um ensaio aleatorizado em ultramaratonistas de provas por etapas: os atletas que tomaram ibuprofeno (400 mg a cada 4 horas durante a etapa) tiveram lesão renal aguda em 52% dos casos, contra 34% com placebo. Foram só 89 corredores e a diferença não chegou a ser estatisticamente significativa, mas o ensaio não conseguiu mostrar que o ibuprofeno fosse tão seguro como o placebo, e os casos mais graves também foram mais frequentes com o fármaco. Se a diferença for real, corresponde a cerca de um caso adicional por cada 5 a 6 corredores medicados.
 
 ### Intestino e inflamação
 
@@ -78,7 +78,7 @@ O consenso internacional sobre hiponatremia associada ao exercício (Hew-Butler 
 
 ## Conclusão
 
-Os anti-inflamatórios têm o seu lugar na medicina, mas não são uma ferramenta de recuperação para corredores saudáveis. Não aceleram a recuperação da dor muscular de forma relevante, podem interferir com as adaptações quando usados em doses altas e repetidas, e em provas longas aumentam o risco de lesão renal e intestinal. A melhor estratégia de recuperação continua a ser a menos glamorosa: carga bem gerida, sono, comida e paciência.
+Os anti-inflamatórios têm o seu lugar na medicina, mas não são uma ferramenta de recuperação para corredores saudáveis. Não aceleram a recuperação da dor muscular de forma relevante, podem interferir com as adaptações quando usados em doses altas e repetidas, e em provas longas podem aumentar o risco de lesão renal e intestinal. A melhor estratégia de recuperação continua a ser a menos glamorosa: carga bem gerida, sono, comida e paciência.
 
 ## Referências Científicas
 

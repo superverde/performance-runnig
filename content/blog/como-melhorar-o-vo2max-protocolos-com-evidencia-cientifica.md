@@ -10,7 +10,7 @@ faqs:
   - q: "Quanto tempo demora a melhorar o VO2max?"
     a: "Em estudos controlados, programas de 6 a 8 semanas com intervalos de alta intensidade já produzem melhorias mensuráveis. No estudo de Helgerud e colegas, o protocolo 4 × 4 minutos, três vezes por semana durante 8 semanas, aumentou o VO2max em cerca de 7 %."
   - q: "O VO2max é genético?"
-    a: "Em parte. No estudo HERITAGE, a resposta do VO2max ao mesmo programa de treino variou muito entre pessoas, e estimou-se que até cerca de 47 % dessa variação tinha base familiar. Mas praticamente toda a gente melhora com treino adequado."
+    a: "Em parte. No estudo HERITAGE, a resposta do VO2max ao mesmo programa de treino variou muito entre pessoas, e estimou-se que até cerca de 47 % dessa variação tinha base familiar. Em média o VO2max subiu, mas houve quem quase não melhorasse com aquele programa."
   - q: "Quantas sessões de VO2max devo fazer por semana?"
     a: "Para a maioria dos corredores amadores, uma sessão por semana integrada num plano com bastante treino fácil é suficiente. Duas sessões podem fazer sentido em blocos curtos, com boa base e recuperação."
 ---
@@ -29,7 +29,7 @@ Em pessoas saudáveis, o principal limitador do VO2max é geralmente o transport
 
 ## Quanto pode melhorar?
 
-A resposta ao treino varia muito de pessoa para pessoa. O estudo HERITAGE, com famílias inteiras submetidas ao mesmo programa de treino aeróbio de 20 semanas, mostrou uma enorme variabilidade de resposta, e estimou-se que até cerca de 47 % dessa variação tinha base familiar (Bouchard et al., 1999). Ou seja, a genética influencia quanto melhoras — mas não decide se melhoras.
+A resposta ao treino varia muito de pessoa para pessoa. O estudo HERITAGE, com famílias inteiras submetidas ao mesmo programa de treino aeróbio de 20 semanas, mostrou uma enorme variabilidade de resposta, e estimou-se que até cerca de 47 % dessa variação tinha base familiar (Bouchard et al., 1999). Ou seja, a família de onde vens pesa em quanto melhoras, mas não explica tudo.
 
 Na prática:
 - quem parte de um nível de condição física baixo costuma ter ganhos maiores;
