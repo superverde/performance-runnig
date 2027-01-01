@@ -1,7 +1,7 @@
 /**
  * Que tarefas estão marcadas para um dado minuto. A lista está em horario.json,
  * no formato dos crons da Vercel: UTC, salvo as que indicam `fuso`.
- * scripts/testar-agendador.ts confirma que nada do vercel.json ficou de fora.
+ * scripts/testar-agendador.ts confirma que nada dos crons antigos da Vercel (crons-da-vercel.json) ficou de fora.
  */
 import horario from './horario.json'
 

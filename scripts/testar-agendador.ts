@@ -6,7 +6,7 @@
 import { readFileSync } from 'node:fs'
 import { TAREFAS, coincide, tarefasDoMinuto } from '../agendador/horario'
 
-const vercel: { path: string; schedule: string }[] = JSON.parse(readFileSync('vercel.json', 'utf8')).crons
+const vercel: { path: string; schedule: string }[] = JSON.parse(readFileSync('agendador/crons-da-vercel.json', 'utf8'))
 // ensure-articles tem dois crons na Vercel, um por estação; aqui é um, na hora de Lisboa.
 // O X ficou de fora: a API é paga e o Pedro decidiu não pagar (30/12/2026).
 const daVercel = vercel.filter((c) => c.path !== '/api/cron/ensure-articles' && !c.path.endsWith('platform=x'))
@@ -35,4 +35,4 @@ if (erros.length) {
   console.error(erros.slice(0, 20).join('\n'))
   process.exit(1)
 }
-console.log(`Agendador igual ao vercel.json durante 366 dias: ${TAREFAS.length} entradas, ${disparos} disparos.`)
+console.log(`Agendador igual aos crons antigos da Vercel durante 366 dias: ${TAREFAS.length} entradas, ${disparos} disparos.`)

@@ -130,6 +130,17 @@ jobs:
           ADMIN_SECRET: ${{ env.PRODUCAO != '' && secrets.ADMIN_SECRET || '' }}
         run: node scripts/verificar-publicacao.mjs "https://$PROJETO.pages.dev" ${{ env.PRODUCAO == '' && 'teste' || '' }}
 
+      # O DNS do domínio está na Vercel: um CNAME de www para o projeto .pages.dev.
+      - name: Garantir o domínio www no projeto
+        if: steps.conta.outputs.pronto == 'sim' && env.PRODUCAO != ''
+        run: |
+          U="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$PROJETO/domains"
+          D=www.performancerunning.pt
+          api() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' "$@"; }
+          api "$U/$D" | jq -e .success > /dev/null || api -X POST "$U" -d "{\"name\":\"$D\"}" | jq -c '{success, errors}'
+          api "$U/$D" | tee dominio.json | jq -c '{success, errors, estado: .result.status, validacao: .result.validation_data, verificacao: .result.verification_data}'
+          jq -e .success dominio.json > /dev/null
+
       - name: Publicar o agendador
         if: steps.conta.outputs.pronto == 'sim' && github.ref == 'refs/heads/main' && vars.AUTOMACAO_ATIVA == 'sim'
         env:
