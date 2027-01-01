@@ -3,6 +3,8 @@
  * Confere uma publicação na Cloudflare, só com leituras: páginas, endereços
  * antigos, imagens e funções. Uso: node scripts/verificar-publicacao.mjs <url> [teste]
  */
+import { existsSync } from 'node:fs'
+
 const [base, modo] = process.argv.slice(2)
 const teste = modo === 'teste'
 const pagina = (r) => r.status === 200 && r.tipo.startsWith('text/html')
@@ -26,6 +28,9 @@ const VERIFICACOES = [
   ['/sitemap.xml', (r) => r.status === 200 && r.corpo.includes('/blog/')],
   ['/nao-existe-mesmo', (r) => r.status === 404],
   ['/reviews', vaiPara('/consulta')],
+  ['/servicos', vaiPara('/consulta')],
+  // O favicon chega ao juntar o main com o PR 45; a partir daí tem de abrir.
+  ...(existsSync('app/favicon.ico') ? [['/favicon.ico', (r) => r.status === 200 && r.tipo.startsWith('image/')]] : []),
   ['/api/grupos-posts', (r) => r.status === 200 && r.tipo.includes('json')],
   ['/api/newsletter/count', (r) => r.status === 200 && Number.isInteger(JSON.parse(r.corpo).count) && (teste || JSON.parse(r.corpo).count > 0)],
   [imagemDoFeed, (r) => r.status === 200 && r.tipo === 'image/png'],
