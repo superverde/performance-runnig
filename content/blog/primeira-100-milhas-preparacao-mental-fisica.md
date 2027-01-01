@@ -41,7 +41,7 @@ Para as 100 milhas, a progressão faz-se sobretudo em horas e desnível, não em
 
 ### Longões em blocos consecutivos
 
-Os **back-to-back** (dois longões em dias seguidos) ensinam-te a correr com as pernas já cansadas sem o risco de um único treino de 8 ou 10 horas. Um exemplo de fim de semana no pico do ciclo seria um sábado de 5–6 horas em terreno parecido com o da prova e um domingo de 3–4 horas. Ajusta à tua experiência: não é um treino para as primeiras semanas.
+Os **back-to-back** (dois longões em dias seguidos) ensinam-te a correr com as pernas já cansadas sem teres de fazer um único treino de 8 ou 10 horas. Um exemplo de fim de semana no pico do ciclo seria um sábado de 5–6 horas em terreno parecido com o da prova e um domingo de 3–4 horas. Ajusta à tua experiência: não é um treino para as primeiras semanas.
 
 ### Desnível e descidas
 
