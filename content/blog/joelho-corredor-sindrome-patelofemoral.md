@@ -47,7 +47,7 @@ Os corredores com dor patelofemoral têm, em média, menos força nos músculos 
 
 **3. Mecânica da corrida**
 
-A ideia de que o joelho «cai para dentro» porque a anca falha é popular, mas a evidência prospetiva é escassa: há evidência limitada de maior adução da anca em corredoras que desenvolveram a lesão (Ceyssens et al., 2019). E, num estudo com corredores, um programa de fortalecimento da anca aumentou a força mas não alterou a mecânica da anca e do joelho durante a corrida (Willy & Davis, 2011). Força e padrão de movimento não são a mesma coisa.
+A ideia de que o joelho «cai para dentro» porque a anca falha é popular, mas a evidência prospetiva é escassa: há evidência limitada de maior adução da anca em corredoras que desenvolveram a lesão (Ceyssens et al., 2019). E, num ensaio com 20 corredoras que corriam com a anca muito aduzida, um programa de fortalecimento da anca aumentou a força mas não alterou a mecânica da anca e do joelho durante a corrida (Willy & Davis, 2011). Força e padrão de movimento não são a mesma coisa.
 
 **4. Pisada e calçado**
 

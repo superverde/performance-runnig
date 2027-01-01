@@ -33,17 +33,17 @@ O estudo da coorte checa 4HAIE (Plesek et al., 2025) acompanhou 1206 adultos —
 - **Volume semanal**: entre os corredores, quem corria **mais de 40 km por semana** teve uma probabilidade cerca de seis vezes maior de desenvolver fascite plantar do que quem corria 6–20 km por semana. Entre 21 e 40 km semanais não houve diferença significativa face ao grupo de menor volume.
 - **Biomecânica**: os corredores que desenvolveram fascite plantar tinham, em média, menor abdução do tornozelo durante o apoio — ou seja, o pé «virado para fora» em relação à perna parecia associar-se a menor risco. Os autores apresentam isto como uma interpretação preliminar.
 
-Atenção às limitações: com apenas 28 casos (e 14 corredores na comparação biomecânica), as estimativas são imprecisas e o estudo mostra associações, não causalidade. Não é motivo para mudares deliberadamente a posição do pé ao correr.
+Atenção às limitações: com apenas 28 casos, as estimativas são imprecisas e o estudo mostra associações, não causalidade. Não é motivo para mudares deliberadamente a posição do pé ao correr.
 
 ## Fatores de risco: o que diz a meta-análise
 
-Uma revisão sistemática com meta-análise em pessoas fisicamente ativas, a maioria corredores (Hamstra-Wright et al., 2021), juntou seis estudos e concluiu:
+Uma revisão sistemática com meta-análise em pessoas fisicamente ativas, a maioria corredores (Hamstra-Wright et al., 2021), reuniu 16 estudos, seis deles na meta-análise, e concluiu:
 
 - **Índice de massa corporal mais elevado** associou-se a fascite plantar (diferença média de cerca de 2 kg/m²).
-- **Amplitude de dorsiflexão do tornozelo**: não se confirmou como fator de risco nos estudos agregados.
+- **Amplitude de dorsiflexão do tornozelo**: não se confirmou como fator de risco nos estudos agregados. Já uma maior amplitude de **flexão plantar** (esticar o pé para baixo) associou-se à lesão.
 - **Volume de treino**: não houve diferença clara entre grupos, e os autores consideram o seu papel incerto.
 
-Juntando as duas fontes, a mensagem prática é prudente: carga elevada ou aumentada de forma rápida, e maior massa corporal, são os fatores com mais apoio; a evidência para outros fatores biomecânicos é ainda fraca.
+Juntando as duas fontes, a mensagem prática é prudente: a maior massa corporal é o fator com mais apoio; o volume elevado é suspeito, mas as duas fontes não coincidem; a evidência para outros fatores biomecânicos é ainda fraca.
 
 ## Tratamento: o que tem mais evidência
 
@@ -56,7 +56,7 @@ A guideline clínica da Academia de Fisioterapia Ortopédica norte-americana (Ko
 - **Fortalecimento** da musculatura do pé e do tornozelo, com evidência moderada.
 - **Palmilhas** (pré-fabricadas ou feitas por medida) podem integrar um plano combinado, mas não devem ser usadas como tratamento isolado.
 
-O treino de força com carga elevada também tem apoio: num ensaio clínico aleatorizado, elevações do calcanhar com uma toalha enrolada debaixo dos dedos (para tensionar a fáscia), feitas com carga progressiva em dias alternados, mais alongamento, deram melhores resultados aos 3 meses do que apenas alongamento (Rathleff et al., 2015).
+O treino de força com carga elevada também tem apoio: num ensaio clínico aleatorizado, elevações do calcanhar com uma toalha enrolada debaixo dos dedos (para tensionar a fáscia), feitas com carga progressiva em dias alternados, deram melhores resultados aos 3 meses do que o alongamento diário da fáscia (Rathleff et al., 2015). Os dois grupos usaram também palmilhas, e aos 6 e 12 meses já não havia diferença entre eles.
 
 As **ondas de choque extracorporais** são uma opção usada em casos persistentes que não respondem ao tratamento conservador inicial, por indicação médica ou do fisioterapeuta. As **injeções de corticosteroides** podem aliviar a dor a curto prazo, mas o efeito tende a não se manter e há riscos descritos (como rotura da fáscia ou atrofia da almofada de gordura do calcanhar) — são uma decisão médica, não uma solução rápida para voltares a treinar.
 
@@ -81,7 +81,7 @@ Junta-lhe o alongamento dos gémeos e do solear contra uma parede. Para aprofund
 
 ## Conclusão
 
-A fascite plantar responde bem ao tratamento conservador, mas exige paciência: em muitos casos a recuperação demora vários meses. Alongamento específico, fortalecimento progressivo, ajuste da carga e, quando necessário, apoio de um fisioterapeuta são a base. A evidência mais recente sugere que volumes semanais elevados aumentam o risco — mais uma razão para progredires com cabeça.
+A fascite plantar responde bem ao tratamento conservador, mas exige paciência: em muitos casos a recuperação demora vários meses. Alongamento específico, fortalecimento progressivo, ajuste da carga e, quando necessário, apoio de um fisioterapeuta são a base. O estudo mais recente associou volumes semanais elevados a mais casos, embora com poucos doentes: mais uma razão para progredires com cabeça.
 
 ## Referências Científicas
 
