@@ -13,7 +13,7 @@ faqs:
   - q: "Se tenho pouco tempo, devo fazer só treinos intensos?"
     a: "Não. O treino intervalado é eficiente, mas mais de duas sessões duras por semana aumenta a fadiga e o risco de lesão. Mantém a maior parte do tempo em ritmo fácil e uma ou duas sessões de qualidade."
   - q: "Vale a pena gastar parte das 4 horas em treino de força?"
-    a: "Sim. Duas sessões curtas de força por semana melhoram a economia de corrida e ajudam a prevenir lesões. 20 a 30 minutos por sessão são suficientes."
+    a: "Sim. Duas sessões curtas de força por semana melhoram a economia de corrida. 20 a 30 minutos por sessão são suficientes."
 ---
 
 Com 4 horas por semana consegues treinar bem: chegam para melhorar nos 5 e 10 km, preparar uma meia maratona e manter a forma durante semanas mais cheias. O segredo não é fazer tudo depressa, é dar a cada minuto uma função — base aeróbia, intensidade, resistência e força.
@@ -32,7 +32,7 @@ A tentação de quem tem pouco tempo é transformar cada saída num treino duro.
 
 ### 2. Uma ou duas doses de intensidade
 
-O treino intervalado dá muito retorno por minuto. Numa meta-análise de ensaios controlados, tanto o treino intervalado de alta intensidade como o treino contínuo melhoraram o VO₂max, com uma vantagem pequena para o intervalado (Milanović et al., 2015). Mas mais intensidade não é sempre melhor: acima de duas sessões duras por semana, a fadiga cresce mais depressa do que o benefício. Para perceber como equilibrar as duas coisas, lê o artigo sobre [volume vs intensidade](/blog/volume-vs-intensidade-corrida).
+O treino intervalado dá muito retorno por minuto. Numa meta-análise de ensaios controlados, tanto o treino intervalado de alta intensidade como o treino contínuo melhoraram o VO₂max, com uma vantagem pequena para o intervalado (Milanović et al., 2015). Mas mais intensidade não é sempre melhor: como referência de treino, duas sessões duras por semana são o teto sensato para a maioria dos amadores. Para perceber como equilibrar as duas coisas, lê o artigo sobre [volume vs intensidade](/blog/volume-vs-intensidade-corrida).
 
 ### 3. Uma corrida mais longa
 
@@ -78,7 +78,7 @@ Os progressivos da quinta (acelerações de 15–20 segundos, com recuperação 
 
 ## Semanas em que nem 4 horas tens
 
-Há semanas de trabalho, de doença na família ou de viagens. A boa notícia é que a forma se perde mais devagar do que se ganha. Numa revisão sobre a dose mínima de exercício, Spiering et al. (2021) concluíram que a capacidade de resistência se pode manter até cerca de 15 semanas com apenas duas sessões semanais, ou com o volume de cada sessão reduzido entre um e dois terços, desde que a intensidade se mantenha. Em adultos mais novos, a força mantém-se com uma sessão por semana; em pessoas mais velhas, manter a massa muscular pode exigir duas.
+Há semanas de trabalho, de doença na família ou de viagens. A boa notícia é que manter a forma exige menos treino do que construí-la. Numa revisão sobre a dose mínima de exercício, Spiering et al. (2021) concluíram que a capacidade de resistência se pode manter até cerca de 15 semanas com apenas duas sessões semanais, ou com o volume de cada sessão reduzido entre um e dois terços, desde que a intensidade se mantenha. Em adultos mais novos, a força mantém-se com uma sessão por semana; em pessoas mais velhas, manter a massa muscular pode exigir duas.
 
 Na prática: numa semana difícil, guarda a sessão de qualidade (mais curta) e a corrida longa (reduzida para 50–60 min). Corta primeiro os treinos fáceis.
 
@@ -98,8 +98,8 @@ Para ver como encaixar estes princípios noutras estruturas, lê o guia do [micr
 1. **Tudo a ritmo médio.** Treinos «nem fáceis nem duros» cansam sem dar um estímulo claro.
 2. **Saltar o aquecimento para poupar 10 minutos.** Os intervalos saem piores e o risco de lesão aumenta.
 3. **Tentar compensar ao fim de semana.** Duas horas seguidas ao sábado e ao domingo, depois de uma semana parada, é uma receita para lesões.
-4. **Cortar a força primeiro.** É das coisas com melhor retorno por minuto.
-5. **Ignorar o sono.** Com agenda cheia, dormir pouco é o que mais compromete a recuperação.
+4. **Cortar a força primeiro.** São 20 minutos que melhoram a economia de corrida.
+5. **Ignorar o sono.** Com agenda cheia, é fácil roubar horas à noite, e a recuperação ressente-se.
 
 ## Referências Científicas
 

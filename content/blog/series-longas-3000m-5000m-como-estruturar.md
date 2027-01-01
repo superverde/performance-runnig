@@ -16,7 +16,7 @@ faqs:
     a: "Sim. Feitas ao ritmo de maratona ou ligeiramente mais rápidas, permitem acumular muito tempo à intensidade da prova com menos desgaste do que um bloco contínuo, sobretudo na fase específica."
 ---
 
-As séries longas de 3000m a 5000m são repetições de 10 a 30 minutos feitas perto do limiar ou do ritmo de prova, separadas por recuperações curtas. Para estruturá-las bem precisas de três decisões: o ritmo (entre o de maratona e o limiar, conforme o objetivo), o volume total de qualidade (tipicamente 6 a 12 km em séries, ajustado ao teu volume semanal) e a recuperação (1 a 3 minutos de trote). Bem doseadas, são das sessões mais rentáveis para quem prepara 10 km, meia maratona ou maratona.
+As séries longas de 3000m a 5000m são repetições de 10 a 30 minutos feitas perto do limiar ou do ritmo de prova, separadas por recuperações curtas. Para estruturá-las bem precisas de três decisões: o ritmo (entre o de maratona e o limiar, conforme o objetivo), o volume total de qualidade (tipicamente 6 a 12 km em séries, ajustado ao teu volume semanal) e a recuperação (1 a 3 minutos de trote). Bem doseadas, são sessões muito úteis para quem prepara 10 km, meia maratona ou maratona.
 
 ## O que treinam as séries longas
 
@@ -115,7 +115,7 @@ Para um amador com 4 a 5 treinos por semana:
 - Separa-a da outra sessão de qualidade (intervalos curtos ou longo com ritmo) por pelo menos um dia fácil.
 - Não a coloques na véspera da corrida longa.
 
-Se a dúvida é entre séries e um bloco contínuo, compara com o [tempo run](/blog/tempo-run-beneficios-como-fazer): o bloco contínuo treina melhor a resistência mental, as séries permitem mais volume total ao mesmo ritmo. Para trabalhar o VO2max, as séries devem ser mais curtas e rápidas, como explica o artigo sobre [intervalos longos vs curtos](/blog/intervalos-longos-vs-curtos-vo2max).
+Se a dúvida é entre séries e um bloco contínuo, compara com o [tempo run](/blog/tempo-run-beneficios-como-fazer): o bloco contínuo pede mais concentração, as séries permitem mais volume total ao mesmo ritmo. Para trabalhar o VO2max, as séries devem ser mais curtas e rápidas, como explica o artigo sobre [intervalos longos vs curtos](/blog/intervalos-longos-vs-curtos-vo2max).
 
 ## Erros comuns
 

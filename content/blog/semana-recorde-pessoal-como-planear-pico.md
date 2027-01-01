@@ -66,7 +66,7 @@ Na prática:
 
 ## Sono: a noite que conta não é a última
 
-É comum dormir mal na véspera, por nervos ou por acordar cedo. Não entres em pânico: o que mais pesa é o sono acumulado nas noites anteriores. Nos cinco dias antes da prova, protege as horas de sono, deita-te um pouco mais cedo e evita ecrãs até tarde. Se a véspera correr mal, lê o que fazer em [noite mal dormida antes da prova](/blog/noite-mal-dormida-antes-da-prova).
+É comum dormir mal na véspera, por nervos ou por acordar cedo. Não entres em pânico: uma noite má não apaga o treino feito. Nos cinco dias antes da prova, protege as horas de sono, deita-te um pouco mais cedo e evita ecrãs até tarde. Se a véspera correr mal, lê o que fazer em [noite mal dormida antes da prova](/blog/noite-mal-dormida-antes-da-prova).
 
 ## O dia da prova
 
