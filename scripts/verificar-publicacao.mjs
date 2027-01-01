@@ -68,5 +68,21 @@ for (const [nome, caminho, param, chave, texto] of [
   if (!ok) falhas++
   console.log(`${ok ? '✅' : '❌'} ${nome}, com a chave (${res?.status ?? 'sem resposta'})`)
 }
+// A consulta, com uma pergunta verdadeira à IA (na cópia de teste não há chave).
+if (!teste) {
+  extra++
+  const res = await fetch(`${base}/api/consulta`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ messages: [{ role: 'user', content: 'Corro 30 km por semana. Quantas vezes devo fazer séries?' }] }),
+    signal: AbortSignal.timeout(60_000),
+  }).catch(() => null)
+  const d = await res?.json().catch(() => null)
+  const ok = res?.status === 200 && d?.reply?.length > 40
+  if (!ok) falhas++
+  console.log(`${ok ? '✅' : '❌'} consulta (${res?.status ?? 'sem resposta'}): ${String(d?.reply ?? d?.error ?? '').replace(/\s+/g, ' ').slice(0, 400)}`)
+}
+const mapa = await (await fetch(`${base}/sitemap.xml`)).text()
+console.log(`Artigos no mapa do site: ${new Set(mapa.match(/\/blog\/[a-z0-9-]+(?=<)/g)).size}`)
 console.log(`${VERIFICACOES.length + extra - falhas} de ${VERIFICACOES.length + extra} verificações passaram.`)
 process.exit(falhas ? 1 : 0)
