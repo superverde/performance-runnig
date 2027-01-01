@@ -89,7 +89,7 @@ Se jogas futebol, padel ou outro desporto coletivo além de correr, podes fazer 
 - **Tratar cada repetição como um sprint.** O 30/15 é um treino de potência aeróbia, não de velocidade máxima.
 - **Fazê-lo várias vezes por semana.** É um treino exigente; uma vez por semana, no máximo duas em fases específicas para atletas experientes.
 - **Usar a VIFT para definir ritmos de estrada.** Como inclui mudanças de direção e capacidade anaeróbia, é uma referência inflacionada para corrida contínua.
-- **Saltar o aquecimento.** Esforços intensos a frio aumentam o risco de lesões musculares.
+- **Saltar o aquecimento.** As primeiras repetições saem pesadas e fora do ritmo.
 
 ## Resumo
 

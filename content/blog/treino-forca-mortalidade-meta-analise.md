@@ -60,7 +60,7 @@ Estas ideias são nossas, não do estudo:
 
 ## Em resumo
 
-Numa meta-análise de estudos de coorte, 30 a 60 minutos por semana de treino de força associaram-se a um risco 10% a 20% menor de morte por todas as causas, doença cardiovascular e cancro total, independentemente do aeróbio. Mais do que isso não mostrou benefício adicional claro. É uma associação, mas dá um argumento sólido para juntar força à tua rotina de corrida.
+Numa meta-análise de estudos de coorte, 30 a 60 minutos por semana de treino de força associaram-se a um risco 10% a 20% menor de morte por todas as causas, doença cardiovascular e cancro total, independentemente do aeróbio. Mais do que isso não mostrou benefício adicional claro. É uma associação, com certeza da evidência baixa, mas é mais uma razão para juntar força à tua rotina de corrida.
 
 ## Referências Científicas
 

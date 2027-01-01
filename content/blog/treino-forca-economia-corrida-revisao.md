@@ -70,7 +70,7 @@ Estas são orientações práticas inspiradas nos programas dos estudos:
 ## Erros comuns
 
 1. **Ficar sempre em cargas leves.** Séries longas e leves são confortáveis, mas foram as cargas elevadas e a pliometria que melhoraram a economia.
-2. **Saltar a fase de aprendizagem.** Passar diretamente para cargas máximas sem técnica aumenta o risco de lesão.
+2. **Saltar a fase de aprendizagem.** Passar diretamente para cargas máximas sem dominar a técnica não compensa: ganhas pouco e a execução piora.
 3. **Desistir ao fim de três semanas.** As adaptações levam semanas a aparecer e são maiores com programas longos.
 4. **Acrescentar força sem ajustar a semana.** As pernas pesadas no dia seguinte contam; reduz o volume de força antes de cortares corrida.
 

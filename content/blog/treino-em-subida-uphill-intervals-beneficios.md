@@ -15,13 +15,13 @@ faqs:
     a: "Uma por semana chega para a maioria dos corredores, duas em fases de construção de base para quem faz trail. Contam como treino intenso no cômputo semanal, por isso têm de caber na fatia de alta intensidade, não somar-se a ela."
 ---
 
-Os intervalos em subida dão-te intensidade cardiovascular elevada com menos impacto por passada do que a mesma intensidade em plano, e ao mesmo tempo carregam mais os extensores da anca e do joelho. É esta combinação — estímulo aeróbio alto e trabalho de força específico, no mesmo exercício — que os torna uma das sessões com melhor relação custo-benefício do treino de corrida.
+Os intervalos em subida dão-te intensidade cardiovascular elevada com menos impacto por passada do que a mesma intensidade em plano, e ao mesmo tempo carregam mais os extensores da anca e do joelho. É esta combinação — estímulo aeróbio alto e trabalho de força específico, no mesmo exercício — que os torna uma sessão tão útil no treino de corrida.
 
 ## Base Científica
 
 Uma subida obriga-te a elevar o centro de massa a cada passada, o que aumenta o trabalho mecânico por unidade de distância. O consumo de oxigénio sobe depressa para valores próximos do máximo a velocidades muito inferiores às que precisarias em plano — e é aí que está a vantagem: passas mais tempo na zona que estimula o VO2max sem correr tão depressa. Midgley e colegas, ao rever qual a intensidade ótima para melhorar o consumo máximo de oxigénio em corredores de fundo, concluíram que, nos corredores bem treinados, treinar a intensidades próximas do VO2max é provavelmente o mais eficaz — e a subida é uma forma de lá chegar a uma velocidade mais baixa.
 
-Ao mesmo tempo, a velocidade mais baixa tende a reduzir a força de impacto em cada apoio, enquanto a contração dos extensores passa a ser predominantemente concêntrica — empurras para cima, em vez de absorveres a travagem a cada aterragem. Na prática, é trabalho de intensidade com menos custo articular, o que interessa sobretudo a quem tem histórico de lesões de sobrecarga.
+Ao mesmo tempo, a velocidade mais baixa tende a reduzir a força de impacto em cada apoio, enquanto a contração dos extensores passa a ser predominantemente concêntrica — empurras para cima, em vez de absorveres a travagem a cada aterragem. Na prática, é trabalho de intensidade com menos impacto por passada. Se isso se traduz em menos lesões, os estudos ainda não o mostram.
 
 Este exercício partilha território com o treino de força, e vale a pena saber o que cada um faz. A revisão sistemática de Blagrove, Howatson e Hayes mostra que o treino de força melhora determinantes fisiológicos do rendimento em corredores de meio fundo e fundo, com a economia de corrida à cabeça. Zanini e colegas foram mais longe num ensaio controlado e aleatorizado com corredores bem treinados: o treino de força melhorou a durabilidade da economia de corrida e o desempenho em alta intensidade já em estado de fadiga. As subidas não substituem o ginásio — o estímulo de força que dão é submáximo — mas são a forma mais específica de aplicar força na própria mecânica da corrida.
 
@@ -45,7 +45,7 @@ Escolher uma inclinação demasiado acentuada para repetições longas é o erro
 
 Atacar o primeiro terço da repetição como se fosse uma prova é o segundo. A subida perdoa menos do que o plano: começas em dívida e o resto da série degrada-se.
 
-Descer depressa para "aproveitar" é o terceiro, e o mais caro. A descida rápida é trabalho excêntrico intenso, provoca dano muscular e é onde acontece a maioria das lesões. Se não estás a treinar descida de forma deliberada, desce devagar. Se a queres treinar, lê primeiro o artigo sobre [treino em descida](/blog/corrida-em-descida-downhill-training-tecnica).
+Descer depressa para "aproveitar" é o terceiro, e o mais caro. A descida rápida é trabalho excêntrico intenso, provoca dano muscular e rouba-te pernas para as repetições seguintes. Se não estás a treinar descida de forma deliberada, desce devagar. Se a queres treinar, lê primeiro o artigo sobre [treino em descida](/blog/corrida-em-descida-downhill-training-tecnica).
 
 Por fim, somar subidas a uma semana que já está cheia de intensidade. O volume em intensidade elevada é finito; o que se ganha em qualidade perde-se em recuperação.
 

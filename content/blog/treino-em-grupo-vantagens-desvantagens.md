@@ -21,7 +21,7 @@ Treinar em grupo é uma das ferramentas mais subvalorizadas da corrida amadora. 
 
 ### Adesão: o maior benefício
 
-O que mais influencia a tua evolução não é a sessão perfeita, é a consistência ao longo de meses. E aqui o grupo tem vantagem clara. Numa meta-análise sobre influência social e exercício, Carron et al. (1996) verificaram que os efeitos sociais são, em geral, pequenos a moderados, mas que a coesão de grupo em torno da tarefa estava entre as relações mais fortes com a adesão ao exercício.
+Mais do que a sessão perfeita, conta a consistência ao longo de meses. E aqui o grupo pode ajudar. Numa meta-análise sobre influência social e exercício, Carron et al. (1996) verificaram que os efeitos sociais são, em geral, pequenos a moderados, mas que a coesão de grupo em torno da tarefa estava entre as relações mais fortes com a adesão ao exercício.
 
 Os dados do parkrun, corridas semanais gratuitas de 5 km, apontam no mesmo sentido. Stevens et al. (2019) estudaram 289 participantes e verificaram que quem se identificava mais com o grupo participava mais vezes (participação medida objetivamente, e não apenas declarada), sentia mais satisfação com o exercício e mais coesão. Sentires que pertences a um grupo de corrida não é um detalhe: é um fator de adesão.
 
@@ -85,7 +85,7 @@ O grupo é um contexto, não um plano. Se tens uma prova-alvo, as tuas sessões-
 
 ## Conclusão
 
-Treinar em grupo na corrida aumenta a probabilidade de treinares com regularidade, torna as sessões mais agradáveis e pode até ajudar-te a correr melhor. O preço é o risco de correres demasiado depressa nos dias errados. Escolhe o grupo pelo ritmo fácil, leva uma métrica de intensidade tua, usa o grupo nas sessões em que ele rende mais e mantém o teu plano como referência.
+Treinar em grupo na corrida associa-se a mais regularidade e a mais satisfação, e pode até ajudar-te a correr melhor. O preço é o risco de correres demasiado depressa nos dias errados. Escolhe o grupo pelo ritmo fácil, leva uma métrica de intensidade tua, usa o grupo nas sessões em que ele rende mais e mantém o teu plano como referência.
 
 ## Referências Científicas
 

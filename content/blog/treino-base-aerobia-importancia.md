@@ -75,7 +75,7 @@ Apenas uma sessão é intensa; tudo o resto é fácil. Com 5 ou 6 treinos, podes
 
 ## Conclusão
 
-Uma boa base aeróbia constrói-se com muito volume a intensidade realmente baixa e poucas sessões intensas bem feitas. É o que fazem os melhores atletas de endurance, e os estudos de intervenção mostram que essa distribuição dá melhores resultados do que treinar quase sempre a ritmo moderado. Abranda nos dias fáceis para poderes acelerar nos dias certos. Para a parte nutricional, lê [hidratos de carbono e treino de base aeróbia](/blog/carboidratos-treino-base-aerobia).
+Uma boa base aeróbia constrói-se com muito volume a intensidade realmente baixa e poucas sessões intensas bem feitas. É o que fazem os melhores atletas de endurance, e os dois ensaios que vimos acima apontam no mesmo sentido: mais treino fácil e menos treino a ritmo moderado. Abranda nos dias fáceis para poderes acelerar nos dias certos. Para a parte nutricional, lê [hidratos de carbono e treino de base aeróbia](/blog/carboidratos-treino-base-aerobia).
 
 ## Referências Científicas
 

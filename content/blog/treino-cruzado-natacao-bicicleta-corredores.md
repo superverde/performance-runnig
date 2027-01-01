@@ -11,7 +11,7 @@ faqs:
   - q: "A bicicleta substitui a corrida?"
     a: "Não totalmente. Num estudo com homens moderadamente treinados, substituir parte da corrida por bicicleta durante 5 semanas deu melhorias semelhantes às de correr apenas. Mas a transferência é parcial e, em atletas bem treinados, a especificidade pesa mais: os treinos-chave devem continuar a ser de corrida."
   - q: "A natação ajuda a correr melhor?"
-    a: "Pouco, de forma direta. Num estudo com corredores treinados, acrescentar natação durante 8 semanas não melhorou a performance de corrida, ao contrário de acrescentar mais corrida. A natação é útil para manter alguma condição sem impacto, sobretudo durante lesões."
+    a: "Pouco, de forma direta. Num estudo com corredores treinados, acrescentar natação durante 8 semanas melhorou o tempo nos 3,2 km em cerca de 13 segundos, metade dos 26 segundos de quem acrescentou mais corrida. A natação é útil para manter alguma condição sem impacto, sobretudo durante lesões."
   - q: "Quantas sessões de treino cruzado devo fazer por semana?"
     a: "Para um corredor saudável, substituir 1 a 2 corridas fáceis por bicicleta, elíptica ou natação é uma estrutura sensata, mantendo as sessões de qualidade e o treino longo em corrida. Durante uma lesão, a quantidade depende do que o fisioterapeuta ou o médico autorizar."
 ---
@@ -32,7 +32,7 @@ Mutton et al. (1993) compararam, durante 5 semanas, homens moderadamente treinad
 
 ### Natação e corrida
 
-Foster et al. (1995) acrescentaram, durante 8 semanas, cerca de 10% de trabalho extra ao treino de corredores bem treinados: um grupo com mais corrida, outro com natação, e um grupo de controlo. Só o grupo que correu mais melhorou a velocidade de corrida a 4 mmol/L de lactato. O grupo da natação não melhorou a performance de corrida, embora tenha melhorado num teste de braços. Ou seja, a natação é útil para outras coisas, mas não para melhorar diretamente a corrida.
+Foster et al. (1995) acrescentaram, durante 8 semanas, cerca de 10% de trabalho extra ao treino de corredores bem treinados: um grupo com mais corrida, outro com natação, e um grupo de controlo. Só o grupo que correu mais melhorou a velocidade de corrida a 4 mmol/L de lactato. No contrarrelógio de 3,2 km, o grupo da natação ganhou cerca de 13 segundos e o que correu mais ganhou cerca de 26. Ou seja, a natação pode ajudar, mas menos do que a mesma dose de corrida.
 
 ### Quando vale a pena
 
@@ -67,7 +67,7 @@ Durante uma lesão, a escolha depende do que a lesão tolera. Uma fratura de str
 ## Erros comuns
 
 - **Substituir demasiada corrida na fase específica de preparação de uma prova**: a economia de corrida e a adaptação neuromuscular ao gesto dependem de correr.
-- **Esperar que a natação melhore a tua corrida**: mantém a condição geral, mas a transferência direta é mínima.
+- **Esperar que a natação melhore a tua corrida**: mantém a condição geral, mas a transferência para a corrida é pequena.
 - **Fazer todo o treino cruzado a intensidade muito baixa** quando o objetivo é manter a forma durante uma lesão.
 - **Usar as zonas de frequência cardíaca da corrida** noutras atividades sem ajuste.
 - **Regressar ao volume de corrida anterior de uma só vez** depois de um período só com treino cruzado.
