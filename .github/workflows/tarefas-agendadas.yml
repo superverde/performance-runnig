@@ -135,6 +135,7 @@ jobs:
           for n in laura lewis; do
             diff ns1.vercel-dns.com.txt $n.ns.cloudflare.com.txt && echo "✅ $n igual à Vercel (email e verificações)"
           done
+          echo "Nameservers no registo .pt:"; dig +noall +authority +answer NS performancerunning.pt @a.dns.pt
           # Os CAA não se comparam: a Cloudflare junta os das autoridades que usa.
           D=performancerunning.pt
           for h in $D www.$D; do
