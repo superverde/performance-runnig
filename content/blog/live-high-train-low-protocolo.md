@@ -42,9 +42,9 @@ Fazendo as contas com esse valor médio:
 
 ## E o rendimento?
 
-Os resultados são mais modestos do que a fama do método:
+Os resultados são menos certos do que a fama do método:
 
-- Outra meta-análise encontrou um aumento **possível de cerca de 1,4%** na potência de endurance em atletas não elite, com altitude artificial durante 8 a 18 horas por dia. Em atletas de elite, os protocolos artificiais deram resultados inconclusivos (Bonetti & Hopkins, 2009).
+- Outra meta-análise encontrou, com altitude natural, um aumento médio de cerca de **4%** na potência de endurance, provável em atletas não elite e apenas possível em atletas de elite. Com altitude artificial durante 8 a 18 horas por dia, o ganho em não elite foi só **possível e de cerca de 1,4%**, e em elite os resultados foram inconclusivos. Os próprios autores avisam que parte do efeito pode vir do placebo e do estágio em si (Bonetti & Hopkins, 2009).
 - Num ensaio duplamente cego, ciclistas treinados viveram 16 horas por dia a 3000 m simulados durante quatro semanas. Não melhoraram a massa de hemoglobina, o VO2máx nem o contrarrelógio em comparação com o placebo (Siebenmann et al., 2012).
 
 O segundo estudo é valioso porque quase nenhum estágio consegue esconder aos atletas que estão em altitude. Parte do que se ganha num estágio pode vir do descanso, do grupo e da expectativa.
