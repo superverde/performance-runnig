@@ -57,9 +57,9 @@ A corrida impõe exigências específicas de amplitude de movimento em determina
 
 **Tornozelo — dorsiflexão:** A capacidade de levar o joelho à frente sobre o pé durante o apoio é importante para a passada e para absorver o impacto, sobretudo em descidas. Uma dorsiflexão muito limitada pode obrigar a compensações no pé e no joelho. O teste do afundo à parede (*knee-to-wall*) é uma forma simples de comparar os dois lados e acompanhar a evolução.
 
-**Anca — extensão e rotação:** A mobilidade da anca em extensão determina a capacidade de usar completamente os glúteos na propulsão. Corredores com muitas horas sentados tendem a ter flexores da anca encurtados (iliopsoas, reto femoral), o que limita a extensão da anca e sobrecarrega os lombares.
+**Anca — extensão e rotação:** A mobilidade da anca em extensão determina a capacidade de usar completamente os glúteos na propulsão. Se passas muitas horas sentado e sentes a frente da anca presa, vale a pena incluir exercícios para o iliopsoas e o reto femoral.
 
-**Mobilidade torácica:** A rotação da coluna torácica é essencial para o balanço dos braços e para a estabilidade do core em corrida. Défices torácicos compensam-se frequentemente com movimento excessivo nos lombares.
+**Mobilidade torácica:** A rotação da coluna torácica acompanha o balanço dos braços em corrida. Se a sentes presa, alguns exercícios de rotação podem dar-te uma passada mais solta.
 
 **Cadeia posterior:** A corrida não exige grande amplitude dos isquiotibiais, e uma certa rigidez musculotendinosa é útil: é ela que permite armazenar e devolver energia elástica a cada passada. O objetivo é ter amplitude suficiente para correr com boa técnica, não chegar a extremos de flexibilidade. Para a anca, vê [mobilidade da anca em corredores](/blog/mobilidade-anca-corredores-limitacoes-comuns).
 
