@@ -28,7 +28,7 @@ Volume prolongado a intensidade baixa estimula adaptações mitocondriais, capil
 
 ### Resistência à fadiga (durabilidade)
 
-É aqui que a corrida contínua faz diferença. Maunder et al. (2021) chamaram «durabilidade» à capacidade de manter os teus limiares e a tua economia de corrida depois de muito tempo em esforço. Dois atletas com o mesmo VO2max e o mesmo limiar no início de um teste podem divergir muito ao fim de duas horas. A durabilidade só se treina chegando a esse estado de fadiga — e é precisamente isso que uma corrida dividida evita. Lê mais em [durabilidade e fadiga na maratona](/blog/durabilidade-resistencia-fadiga-maratona).
+É aqui que a corrida contínua faz diferença. Maunder et al. (2021) chamaram «durabilidade» à capacidade de manter os teus limiares e a tua economia de corrida depois de muito tempo em esforço. Dois atletas com o mesmo VO2max e o mesmo limiar no início de um teste podem divergir muito ao fim de duas horas. Faz sentido treiná-la chegando a esse estado de fadiga, e uma corrida dividida evita-o em boa parte. É um raciocínio de treino: falta investigação que compare as duas opções. Lê mais em [durabilidade e fadiga na maratona](/blog/durabilidade-resistencia-fadiga-maratona).
 
 ### Energia, nutrição e cabeça
 
@@ -91,7 +91,7 @@ Em preparações de ultra-trail usa-se muitas vezes o oposto do long run dividid
 
 ## Conclusão
 
-Dividir o long run é uma ferramenta útil para somar volume com menos carga por sessão, regressar de lesão ou contornar calor e falta de tempo. Mas a corrida longa contínua treina algo que nenhuma soma de sessões curtas treina: a capacidade de continuar a correr bem quando já estás cansado. Usa a versão dividida na base e em situações pontuais, e guarda os longos contínuos para a fase em que a prova está a aproximar-se.
+Dividir o long run é uma ferramenta útil para somar volume com menos carga por sessão, regressar de lesão ou contornar calor e falta de tempo. Mas a corrida longa contínua põe-te numa situação que as sessões curtas não reproduzem: continuar a correr bem quando já estás cansado. Usa a versão dividida na base e em situações pontuais, e guarda os longos contínuos para a fase em que a prova está a aproximar-se.
 
 ## Referências Científicas
 

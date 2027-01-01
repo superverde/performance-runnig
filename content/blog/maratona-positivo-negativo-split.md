@@ -34,7 +34,7 @@ Numa análise de cerca de 1,7 milhões de participações de maratonistas amador
 - quem **começou muito mais rápido** do que o seu ritmo médio terminou, em média, com piores tempos e tinha maior probabilidade de quebrar na segunda metade;
 - quem **terminou muito mais rápido** do que o seu ritmo médio também tendeu a ter tempos piores, provavelmente por ter sido demasiado cauteloso no início.
 
-Os melhores tempos surgiram em quem começou perto do seu ritmo médio.
+Nos dois casos, afastar-se muito do ritmo médio custou tempo.
 
 O *positive split* é, ainda assim, o padrão mais comum. Em 91 929 resultados de 14 maratonas norte-americanas, homens e mulheres abrandaram em média na segunda metade, e os homens abrandaram mais (Deaner et al., 2015).
 

@@ -22,15 +22,15 @@ faqs:
   </video>
 </div>
 
-A corrida longa semanal — o famoso "long run" — é o alicerce de qualquer plano de treino para fundo. É o treino que mais adaptações aeróbias provoca, que mais prepara o sistema musculoesquelético para a distância e que mais simula as exigências de uma prova.
+A corrida longa semanal — o famoso "long run" — é uma peça central da maioria dos planos de treino para fundo. Junta volume aeróbio, habitua o corpo à distância e é o treino fácil que mais se aproxima da duração de uma prova longa.
 
 É também o treino que mais corredores fazem mal.
 
 ## Porquê a Corrida Longa É o Treino Mais Importante
 
-A corrida longa é insubstituível porque provoca adaptações que nenhum outro tipo de treino consegue criar com a mesma eficiência:
+A corrida longa contribui para as adaptações do treino de resistência, que dependem do volume total e não só deste treino:
 
-**Adaptações cardiovasculares**: volume cardíaco aumentado, maior densidade de capilares musculares, melhoria da capacidade de transporte de oxigénio.
+**Adaptações cardiovasculares**: maior volume de sangue bombeado em cada batimento, maior densidade de capilares musculares, melhoria da capacidade de transporte de oxigénio.
 
 **Adaptações metabólicas**: maior densidade mitocondrial, aumento das enzimas de oxidação de gordura, melhoria da capacidade de poupar glicogénio.
 
@@ -51,7 +51,7 @@ Para a maioria dos corredores, isso é **mais devagar do que pensam ser necessá
 O objetivo do long run não é treinar velocidade — é acumular tempo de esforço aeróbio e resistência muscular. A baixa intensidade permite acumular esse volume com um custo de recuperação aceitável. Correr o long run demasiado rápido:
 
 - Aumenta o tempo de recuperação (podes não estar recuperado para o treino seguinte)
-- Aumenta o risco de lesão
+- Aumenta a fadiga e o tempo de recuperação
 - Compromete a qualidade dos treinos de intensidade dessa semana
 - Gasta mais glicogénio e torna o treino mais parecido com uma prova do que com um treino de base
 
@@ -122,7 +122,7 @@ Esta ondulação — carga, carga, carga, recuperação — é fundamental para 
 
 **Sem nutrição em corridas longas**: chegaste ao km 25+ a sentir que "bateste na parede" — pernas de chumbo, dificuldade em manter ritmo. Isso é depleção de glicogénio. Treina a nutrição.
 
-**Volume demasiado baixo comparado com o objetivo**: se estás a preparar uma maratona mas o teu long run máximo foi 18 km, chegaste ao dia de prova sub-preparado muscularmente.
+**Volume demasiado baixo comparado com o objetivo**: se estás a preparar uma maratona mas o teu long run máximo foi 18 km, vais encontrar na prova muitos quilómetros que nunca treinaste.
 
 **Sem progressão**: o mesmo long run de 16 km durante 3 meses. A adaptação requer aumento progressivo da carga.
 
