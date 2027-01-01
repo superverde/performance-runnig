@@ -46,8 +46,8 @@ Multiplica a tua taxa de suor pela duração e pela concentração de sódio e p
 Água simples, guiada pela sede, é suficiente na maioria das condições.
 
 **Para corridas de 90 min a 3 horas:**
-- Ponto de partida de 400–800 ml por hora, ajustado ao calor, ao teu tamanho e à tua taxa de suor (Sawka et al., 2007)
-- Bebida desportiva com sódio (cerca de 460–690 mg por litro, segundo o ACSM) ou água acompanhada de alimentos ou cápsulas com sódio
+- Ponto de partida de 400–800 ml por hora, o que o ACSM sugere a maratonistas, ajustado ao calor, ao teu tamanho e à tua taxa de suor (Sawka et al., 2007)
+- Bebida desportiva com sódio (cerca de 460–690 mg por litro, valores do Institute of Medicine citados pelo ACSM) ou água acompanhada de alimentos ou cápsulas com sódio
 
 **Para maratona e ultra:**
 - Inclui sódio de forma regular (bebidas, géis com eletrólitos, alimentos salgados ou cápsulas). A quantidade ideal é individual e depende das tuas perdas; testa a estratégia em treinos longos
