@@ -36,7 +36,7 @@ O PGC-1α ativa a transcrição de genes mitocondriais nas horas seguintes ao tr
 A investigação aponta para papéis complementares:
 
 - **Volume**: numa revisão de Granata e colegas (2018), o **volume de treino** surge como o fator mais associado ao aumento do **conteúdo mitocondrial**.
-- **Intensidade**: os mesmos autores, e a revisão de MacInnis e Gibala (2017), indicam que a **intensidade** parece ter um papel mais importante na melhoria da **função respiratória** mitocondrial, e que o treino intervalado consegue estímulos relevantes com menos tempo.
+- **Intensidade**: os mesmos autores indicam que a **intensidade** parece ter um papel mais importante na melhoria da **função respiratória** mitocondrial. A revisão de MacInnis e Gibala (2017) acrescenta que os sprints intervalados aumentam o conteúdo mitocondrial tanto como o treino contínuo moderado, com muito menos volume.
 
 Na prática, isto é coerente com o que fazem os corredores de fundo de sucesso: muito volume a intensidade baixa, complementado por uma fração menor de trabalho intenso. Não é preciso escolher um ou outro.
 
