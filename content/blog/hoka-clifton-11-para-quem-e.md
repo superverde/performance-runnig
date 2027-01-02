@@ -1,6 +1,6 @@
 ---
 title: "Hoka Clifton 11: Para Quem É e Para Que Treinos"
-date: 'PENDENTE'
+date: '2027-01-02'
 category: "Equipamento"
 excerpt: "A Hoka Clifton 11 tem 8 mm de drop e 42 mm de sola no calcanhar. Vê para que treinos serve, para quem não é ideal e o que dizem os estudos sobre drop."
 seoTitle: "Hoka Clifton 11: Para Quem É e Para Que Treinos"
