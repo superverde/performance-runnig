@@ -9,7 +9,12 @@ import { TAREFAS, coincide, tarefasDoMinuto } from '../agendador/horario'
 const vercel: { path: string; schedule: string }[] = JSON.parse(readFileSync('agendador/crons-da-vercel.json', 'utf8'))
 // ensure-articles tem dois crons na Vercel, um por estação; aqui é um, na hora de Lisboa.
 // O X ficou de fora: a API é paga e o Pedro decidiu não pagar (30/12/2026).
-const daVercel = vercel.filter((c) => c.path !== '/api/cron/ensure-articles' && !c.path.endsWith('platform=x'))
+// Os pins diários estão parados: a app do Pinterest só tem acesso Trial, que não pode criar pins em produção
+// (403, código 29). Com o acesso Standard: desligar o RSS no Pinterest (ver app/feed-pinterest.xml/route.ts),
+// repor pinterest-manha (0 8), pinterest-tarde (0 13) e pinterest-noite (0 18) em horario.json e tirar este filtro.
+const daVercel = vercel.filter(
+  (c) => c.path !== '/api/cron/ensure-articles' && !c.path.endsWith('platform=x') && !c.path.startsWith('/api/cron/pinterest-'),
+)
 
 const erros: string[] = []
 const artigos: Record<string, number> = {}
