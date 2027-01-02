@@ -55,7 +55,7 @@ Protocolo testado num ensaio aleatorizado (DiGiovanni et al., 2003):
 
 ### 3. Fortalecimento com carga progressiva
 
-Num ensaio clínico aleatorizado com 48 doentes, Rathleff et al. (2015) compararam alongamento isolado com alongamento mais treino de força de carga elevada. O exercício: **elevações do calcanhar unilaterais num degrau, com uma toalha enrolada debaixo dos dedos** (para tensionar a fáscia), lentas (3 segundos a subir, 2 em cima, 3 a descer), em dias alternados. A carga foi progredindo de 12 repetições máximas para 10 e 8, acrescentando peso numa mochila. Aos 3 meses, o grupo de força teve melhores resultados funcionais; a longo prazo, ambos os grupos melhoraram.
+Num ensaio clínico aleatorizado com 48 doentes, Rathleff et al. (2015) compararam o alongamento diário da fáscia com um treino de força de carga elevada, ambos com palmilhas. O exercício: **elevações do calcanhar unilaterais num degrau, com uma toalha enrolada debaixo dos dedos** (para tensionar a fáscia), lentas (3 segundos a subir, 2 em cima, 3 a descer), em dias alternados. A carga foi progredindo de 12 repetições máximas para 10 e 8, acrescentando peso numa mochila. Aos 3 meses, o grupo de força teve melhores resultados na escala de dor e função do pé; aos 6 e 12 meses já não havia diferença entre os grupos.
 
 Começa sem peso extra e só progride se a dor durante o exercício se mantiver tolerável e não aumentar no dia seguinte.
 
@@ -114,4 +114,3 @@ O tratamento da fascite plantar com mais evidência é ativo: alongamento espec�
 * Koc, T. A., Jr., Bise, C. G., Neville, C., Carreira, D., Martin, R. L., & McDonough, C. M. (2023). Heel pain – plantar fasciitis: Revision 2023. *Journal of Orthopaedic & Sports Physical Therapy*, 53(12), CPG1–CPG39. https://doi.org/10.2519/jospt.2023.0303
 * Rathleff, M. S., Mølgaard, C. M., Fredberg, U., Kaalund, S., Andersen, K. B., Jensen, T. T., Aaskov, S., & Olesen, J. L. (2015). High-load strength training improves outcome in patients with plantar fasciitis: A randomized controlled trial with 12-month follow-up. *Scandinavian Journal of Medicine & Science in Sports*, 25(3), e292–e300. https://doi.org/10.1111/sms.12313
 * DiGiovanni, B. F., et al. (2003). Tissue-specific plantar fascia-stretching exercise enhances outcomes in patients with chronic heel pain: A prospective, randomized study. *Journal of Bone and Joint Surgery (American)*, 85(7), 1270–1277. https://doi.org/10.2106/00004623-200307000-00013
-* Hamstra-Wright, K. L., Huxel Bliven, K. C., Bay, R. C., & Aydemir, B. (2021). Risk factors for plantar fasciitis in physically active individuals: A systematic review and meta-analysis. *Sports Health*, 13(3), 296–303. https://doi.org/10.1177/1941738120970976

@@ -27,7 +27,7 @@ A meta-análise mais citada sobre o tema (Wiewelhove et al., 2019) reuniu os est
 
 Um estudo controlado clássico (Pearcey et al., 2015) mostrou que 20 minutos de rolo logo após um treino exigente de agachamentos, repetidos nas 24 e 48 horas seguintes, reduziram a sensibilidade muscular e ajudaram a preservar o rendimento em sprint e salto face ao grupo controlo.
 
-Quando usado de forma regular durante semanas, o foam roller melhora a amplitude de movimento, com efeitos de pequenos a moderados (Konrad et al., 2022) — semelhantes aos dos alongamentos, mas sem a perda transitória de força que alongamentos estáticos prolongados podem causar.
+Quando usado de forma regular durante semanas, o foam roller melhora a amplitude de movimento, sobretudo ao fim de mais de 4 semanas e nos músculos da coxa; no tornozelo, a meta-análise não encontrou melhoria (Konrad et al., 2022). Não parece haver a perda transitória de força que os alongamentos estáticos prolongados podem causar.
 
 Numa meta-análise que comparou vários métodos de recuperação (Dupuy et al., 2018), a massagem foi a técnica com maior efeito na dor muscular e na perceção de fadiga. O foam roller pode ser visto como uma forma barata de «automassagem», com efeitos na mesma direção mas menores.
 

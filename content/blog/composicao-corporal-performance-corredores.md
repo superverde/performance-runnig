@@ -40,7 +40,7 @@ A composição corporal ótima é individual e depende do histórico do atleta, 
 
 ## Erros Comuns
 
-O erro mais frequente é tratar a redução de peso como uma alavanca isolada e ilimitada de melhoria de performance, ignorando o ponto de rendimentos decrescentes — e depois negativos — que a fisiologia impõe. Muitos corredores amadores adotam práticas de restrição alimentar vistas em atletas de elite sem considerar que estes operam sob supervisão médica e nutricional apertada precisamente para evitar o RED-S.
+O erro mais frequente é tratar a redução de peso como uma alavanca isolada e ilimitada de melhoria de performance, ignorando o ponto de rendimentos decrescentes — e depois negativos — que a fisiologia impõe. Muitos corredores amadores adotam práticas de restrição alimentar vistas em atletas de elite sem considerar que também os atletas de elite podem desenvolver RED-S.
 
 Outro erro comum é ignorar sinais de alarme precoce — fadiga persistente, lesões ósseas recorrentes, alterações do ciclo menstrual ou queda de performance inexplicada — atribuindo-os a "falta de força de vontade" ou a necessidade de treinar ainda mais, quando na realidade são sinais de que o corpo está em défice energético.
 

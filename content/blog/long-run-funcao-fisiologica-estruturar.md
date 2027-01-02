@@ -18,7 +18,7 @@ faqs:
 
 ## Introdução
 
-Se existisse apenas uma sessão de treino que um corredor de fundo não pudesse eliminar, seria o long run — o treino longo semanal. Esta afirmação pode parecer exagerada, mas está firmemente sustentada em décadas de investigação fisiológica. O long run provoca adaptações que nenhuma outra sessão de treino consegue replicar de forma eficiente: desde o aumento da densidade mitocondrial até à otimização da utilização de gorduras como combustível, passando pelo fortalecimento das estruturas tendinosas e pela adaptação psicológica ao esforço prolongado.
+Se existisse apenas uma sessão de treino que um corredor de fundo não pudesse eliminar, seria o long run — o treino longo semanal. É uma convicção partilhada por muitos treinadores, mais do que uma conclusão de ensaios que o tenham comparado com outras sessões. O que a investigação mostra bem são as adaptações do treino de resistência para as quais o long run contribui: mais mitocôndrias, maior uso de gordura como combustível e poupança de glicogénio. A isto junta-se a experiência de correr muito tempo seguido.
 
 O problema é que a maioria dos corredores executa o long run sem entender o que está a fazer — e por isso não tira o partido total deste estímulo. Alguns correm demasiado rápido e chegam ao fim demasiado destruídos para se recuperarem. Outros correm demasiado devagar e nunca desafiam o organismo de forma suficiente. A diferença está na compreensão da fisiologia subjacente.
 
@@ -78,7 +78,7 @@ O erro mais generalizado. Um long run executado a ritmo excessivo deixa o corred
 
 **Volume semanal excessivo concentrado no long run**
 
-Como regra prática de treino (não um limite saído de estudos), o long run não deve representar mais de cerca de 30-35% do volume semanal total. Um corredor que corre 50 km por semana e faz um long run de 25 km está a criar um desequilíbrio que aumenta o risco de lesão sem incrementar proporcionalmente as adaptações.
+Como regra prática de treino (não um limite saído de estudos), o long run não deve representar mais de cerca de 30-35% do volume semanal total. Um corredor que corre 50 km por semana e faz um long run de 25 km está a concentrar metade da carga da semana num só treino, o que pede mais dias de recuperação.
 
 **Ignorar a nutrição durante o treino**
 

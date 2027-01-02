@@ -11,7 +11,7 @@ faqs:
   - q: "Quanto tempo demora a passar do sofá aos 10km?"
     a: "Depende do ponto de partida, mas este plano usa 16 semanas com 3 treinos por semana: 8 para chegar aos 30 minutos contínuos e 8 para chegar aos 10km. Se precisares, repete semanas — não há pressa."
   - q: "É batota caminhar durante os treinos ou na prova?"
-    a: "Não. Alternar corrida e caminhada é a forma mais segura de começar e continua a ser uma estratégia válida na tua primeira prova de 10km, se precisares."
+    a: "Não. Alternar corrida e caminhada é uma forma gradual de começar e continua a ser uma estratégia válida na tua primeira prova de 10km, se precisares."
   - q: "Preciso de ir ao médico antes de começar a correr?"
     a: "Se tens doença cardíaca, metabólica ou renal conhecida, sintomas como dor no peito, falta de ar desproporcionada ou tonturas, ou se estás há muito tempo parado e tens fatores de risco, fala primeiro com o teu médico."
 ---

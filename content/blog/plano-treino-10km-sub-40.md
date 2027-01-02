@@ -48,7 +48,7 @@ Se ainda estás nos 45 minutos, começa pelo plano de [10km sub-45](/blog/10km-s
 
 ### 1. Séries ao VO₂max
 
-São repetições de 3 a 5 minutos (800 a 1200 m) a um ritmo que conseguirias manter cerca de 10–15 minutos — perto do teu ritmo de 3–5 km. O objetivo é passar tempo perto do consumo máximo de oxigénio. Billat (2001) descreve este tipo de treino intervalado aeróbio como uma forma eficaz de acumular tempo a intensidades próximas do VO₂max, mais do que seria possível num esforço contínuo. Exemplo: 5×1000 m a 3:50/km com 2:30 de recuperação a trote.
+São repetições de 3 a 5 minutos (800 a 1200 m) a um ritmo que conseguirias manter cerca de 10–15 minutos — perto do teu ritmo de 3–5 km. O objetivo é passar tempo perto do consumo máximo de oxigénio. Na revisão de Billat (2001), o treino intervalado é definido como repetições curtas a longas a uma velocidade igual ou superior à do estado estável máximo de lactato, separadas por recuperação fácil ou repouso, e é usado há décadas por corredores de meio-fundo e fundo para treinar perto do ritmo de prova. Exemplo: 5×1000 m a 3:50/km com 2:30 de recuperação a trote.
 
 ### 2. Limiar
 

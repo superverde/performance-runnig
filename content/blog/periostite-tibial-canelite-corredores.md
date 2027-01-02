@@ -65,7 +65,7 @@ Um fator de risco não é uma culpa nem um diagnóstico. E se o teu índice de m
 
 ## Como resolver
 
-Nenhum tratamento específico, das ondas de choque às palmilhas, meias de compressão ou laser, mostrou de forma clara ser superior ao repouso relativo seguido de regresso gradual à corrida (Winters et al., 2013). É por isso que o plano começa pela carga.
+Uma revisão sistemática de 11 ensaios concluiu que nenhum tratamento específico pode ser recomendado com firmeza, porque os estudos têm alto risco de viés. As ondas de choque pareceram a opção mais promissora; o laser de baixa energia, as meias de compressão e as ortóteses de perna não mostraram benefício (Winters et al., 2013). É por isso que o plano começa pela carga.
 
 ### 1. Baixa a carga
 

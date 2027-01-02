@@ -15,7 +15,7 @@ faqs:
     a: "Sim, em grande parte: depois de uma primeira exposição, o músculo adapta-se e sofre menos dano nas sessões seguintes, o chamado efeito de carga repetida. Se a dor for localizada numa articulação ou num tendão, ou persistir, consulta um fisioterapeuta."
 ---
 
-Num trail com muito desnível, quem perde mais tempo raramente é quem sobe pior — é quem chega à última descida com os quadricípites destruídos. As descidas são a parte da prova que mais dano muscular provoca, e a boa notícia é que o músculo se adapta a esse estímulo depressa, desde que o treines de forma específica e progressiva.
+Num trail com muito desnível, muita gente prepara as subidas e chega à última descida com os quadricípites destruídos. Correr a descer provoca mais dano muscular do que correr em plano, e a boa notícia é que o músculo se adapta a esse estímulo depressa, desde que o treines de forma específica e progressiva.
 
 ## Porque é que as descidas castigam tanto
 

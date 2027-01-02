@@ -48,7 +48,7 @@ Se ingeres mais hidratos do que consegues absorver, o que fica no intestino puxa
 
 ## O intestino treina-se
 
-- **Mais hidratos no dia a dia aumentam a absorção.** Em ciclistas, 28 dias de dieta e treino com muitos hidratos aumentaram a oxidação dos hidratos ingeridos durante o exercício (Cox et al., 2010).
+- **Mais hidratos no dia a dia aumentam a absorção.** Em ciclistas, 28 dias de dieta e treino com muitos hidratos aumentaram a oxidação dos hidratos ingeridos durante o exercício, embora o rendimento tenha melhorado o mesmo que no grupo com menos hidratos (Cox et al., 2010).
 - **Desafios repetidos reduzem sintomas.** Em corredores, duas semanas de ingestão repetida de hidratos durante o exercício reduziram os sintomas gastrointestinais e a má absorção (Costa et al., 2017).
 - **O estômago tolera mais volume** quando é habituado a recebê-lo durante o esforço (Jeukendrup, 2017).
 

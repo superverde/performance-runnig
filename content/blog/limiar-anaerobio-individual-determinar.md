@@ -58,7 +58,7 @@ Num teste com análise de gases, as alterações na ventilação permitem identi
 
 ### 4. Velocidade crítica (no terreno)
 
-Sem laboratório, a velocidade crítica é a opção com melhor suporte. Calcula-se a partir de duas ou três provas máximas de duração diferente (por exemplo, entre 3 e 15 minutos), feitas em dias distintos. Jamnick e colaboradores (2020) concluíram que a potência crítica e a velocidade crítica são os únicos métodos com bom suporte para separar o domínio de intensidade pesado do severo. Atenção: a velocidade crítica tende a ficar ligeiramente acima do MLSS, por isso não a trates como um ritmo para sustentar durante uma hora.
+Sem laboratório, a velocidade crítica é a opção com melhor suporte. Calcula-se a partir de duas ou três provas máximas de duração diferente (por exemplo, entre 3 e 15 minutos), feitas em dias distintos. Jamnick e colaboradores (2020) concluíram que a potência crítica e a velocidade crítica são, entre os métodos mais usados, os únicos com algum suporte para separar o domínio de intensidade pesado do severo. Atenção: a velocidade crítica tende a ficar ligeiramente acima do MLSS, por isso não a trates como um ritmo para sustentar durante uma hora.
 
 ### 5. Frequência cardíaca e esforço percebido
 

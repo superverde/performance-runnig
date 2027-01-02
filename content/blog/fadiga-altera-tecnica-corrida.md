@@ -13,7 +13,7 @@ faqs:
   - q: "Devo tentar corrigir a passada conscientemente quando estou cansado?"
     a: "Pistas simples e externas, como «corre alto» ou «braços soltos», podem ajudar durante uns minutos. Mudanças grandes e forçadas da passada a meio de uma prova raramente compensam; a técnica que resiste à fadiga constrói-se nos treinos, não no dia da prova."
   - q: "A técnica alterada pela fadiga causa lesões?"
-    a: "É uma hipótese plausível, porque a carga passa a distribuir-se de forma diferente pelas articulações, mas a evidência de causa e efeito ainda é limitada. A gestão da carga de treino continua a ser o fator mais bem estabelecido na prevenção."
+    a: "É uma hipótese plausível, porque a carga passa a distribuir-se de forma diferente pelas articulações, mas a evidência de causa e efeito ainda é limitada. Na prática, o que controlas melhor é a carga de treino."
 ---
 
 A fadiga muda a tua técnica de corrida: à medida que o cansaço se acumula, a forma como o pé contacta o solo, o ângulo do joelho e da anca, a posição do tronco e as forças de impacto alteram-se, e a passada torna-se, em regra, menos económica. Não há uma única "técnica cansada" igual para todos, mas há padrões frequentes — e a boa notícia é que a capacidade de manter a técnica no fim da prova é treinável.
@@ -61,13 +61,13 @@ O resultado é um corpo que reorganiza a passada para continuar a correr com o q
 
 ## A técnica cansada aumenta o risco de lesão?
 
-É uma pergunta legítima, porque se a passada muda, a carga muda de sítio: mais exigência no joelho num corredor, mais nos tendões noutro. Mas convém ser honesto: a ligação direta entre as alterações biomecânicas causadas pela fadiga e lesões concretas ainda não está bem demonstrada. O fator de risco mais bem estabelecido continua a ser a gestão da carga — aumentos bruscos de volume e intensidade. Trata a técnica cansada como um sinal de que a tua capacidade foi ultrapassada, não como a causa única de uma lesão.
+É uma pergunta legítima, porque se a passada muda, a carga muda de sítio: mais exigência no joelho num corredor, mais nos tendões noutro. Mas convém ser honesto: a ligação direta entre as alterações biomecânicas causadas pela fadiga e lesões concretas ainda não está bem demonstrada. Aquilo que podes controlar melhor é a carga: evita aumentos bruscos de volume e intensidade. Trata a técnica cansada como um sinal de que a tua capacidade foi ultrapassada, não como a causa única de uma lesão.
 
 ## Como treinar para manter a técnica no fim da prova
 
 ### 1. Força, a base de tudo
 
-Músculos mais fortes trabalham a uma percentagem menor da sua capacidade máxima em cada passada, por isso cansam mais tarde. Duas sessões por semana de força com foco em glúteos, quadríceps, isquiotibiais e gémeos (agachamento, peso morto romeno, afundos, elevações de calcanhar com carga, exercícios unilaterais) são o investimento com melhor retorno. Vê o artigo sobre [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
+Músculos mais fortes trabalham a uma percentagem menor da sua capacidade máxima em cada passada, por isso cansam mais tarde. Duas sessões por semana de força com foco em glúteos, quadríceps, isquiotibiais e gémeos (agachamento, peso morto romeno, afundos, elevações de calcanhar com carga, exercícios unilaterais) são um bom ponto de partida. Vê o artigo sobre [treino de força e economia de corrida](/blog/treino-forca-corredores-economia-corrida).
 
 ### 2. Durabilidade: treinar cansado de forma controlada
 

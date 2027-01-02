@@ -12,7 +12,7 @@ faqs:
   - q: "Quando faz sentido marcar uma avaliação sem ter dor?"
     a: "Se tens lesões recorrentes, se estás a começar a correr, se vais aumentar muito o volume, por exemplo para uma primeira maratona ou ultra, ou se vais regressar depois de uma paragem longa. Também é útil quando sentes um desconforto que se repete e ainda não limita o treino."
   - q: "A fisioterapia preventiva garante que não me lesiono?"
-    a: "Não. A evidência mostra que o treino de força reduz lesões no desporto em geral, mas nos corredores os resultados de programas preventivos são mais modestos e inconsistentes. A gestão da carga de treino continua a ser o fator mais importante."
+    a: "Não. A evidência mostra que o treino de força reduz lesões no desporto em geral, mas nos corredores os resultados de programas preventivos são mais modestos e inconsistentes. A gestão da carga de treino continua a ser uma parte central da prevenção."
 ---
 
 A maioria dos corredores só conhece o fisioterapeuta depois de se lesionar. Faz sentido: quando nada dói, parece que não há nada para tratar. Mas as lesões na corrida são frequentes, sobretudo em quem está a começar, e muitas resultam de um desequilíbrio entre a carga de treino e a capacidade dos tecidos que se acumula em silêncio. É aí que a fisioterapia preventiva pode ajudar — desde que tenhas expectativas realistas.
@@ -45,7 +45,7 @@ Mesmo assim, o treino de força tem outros benefícios bem documentados para cor
 
 ### Gestão da carga
 
-Os aumentos bruscos de volume ou intensidade aparecem repetidamente associados a lesões. Uma parte central do trabalho preventivo é ajudar-te a planear a progressão. Vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
+Evitar aumentos bruscos é um conselho prudente, mas a prova em corredores é limitada. O sinal mais claro vem de um estudo com 5205 corredores: uma única corrida mais de 10% acima da mais longa dos 30 dias anteriores associou-se a mais lesões por sobrecarga (Frandsen et al., 2025). Uma parte central do trabalho preventivo é ajudar-te a planear a progressão. Vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
 
 ## O que deve incluir uma avaliação preventiva
 
@@ -99,3 +99,5 @@ Bertelsen, M. L., Hulme, A., Petersen, J., Brund, J. K., Sørensen, H., Finch, C
 Lauersen, J. B., Bertelsen, D. M., & Andersen, L. B. (2014). The effectiveness of exercise interventions to prevent sports injuries: A systematic review and meta-analysis of randomised controlled trials. *British Journal of Sports Medicine*, 48(11), 871–877. https://doi.org/10.1136/bjsports-2013-092538
 
 Toresdahl, B. G., McElheny, K., Metzl, J., Ammerman, B., Chang, B., & Kinderknecht, J. (2020). A randomized study of a strength training program to prevent injuries in runners of the New York City Marathon. *Sports Health*, 12(1), 74–79. https://doi.org/10.1177/1941738119877180
+
+Frandsen, J. S. B., Hulme, A., Parner, E. T., et al. (2025). How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study. *British Journal of Sports Medicine*, 59(17), 1203–1210. https://doi.org/10.1136/bjsports-2024-109380

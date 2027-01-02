@@ -1,5 +1,5 @@
 ---
-title: "Cadência de Corrida: Aumentar 5-10% os Passos Reduz Lesões"
+title: "Cadência de Corrida: Aumentar 5-10% os Passos Reduz a Carga"
 excerpt: "Uma revisão de 2025 mostra que subir a cadência 5 a 10% reduz o impacto e a carga no joelho e na anca. Vê como aumentar a cadência sem perder eficiência."
 keyword: "cadência de corrida"
 keywords: ["aumentar a cadência", "passos por minuto", "cadência e lesões"]

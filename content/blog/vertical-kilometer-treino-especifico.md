@@ -108,5 +108,5 @@ Um vertical kilometer é uma subida longa a esforço quase de limiar, em inclina
 ## Referências Científicas
 
 1. Giovanelli, N., Ortiz, A. L. R., Henninger, K., & Kram, R. (2016). Energetics of vertical kilometer foot races; is steeper cheaper? *Journal of Applied Physiology*, 120(3), 370–375. https://doi.org/10.1152/japplphysiol.00546.2015
-2. Giovanelli, N., Sulli, M., Kram, R., & Lorenzi, S. (2019). Do poles save energy during steep uphill walking? *European Journal of Applied Physiology*, 119(7), 1557–1563. https://doi.org/10.1007/s00421-019-04145-2
+2. Giovanelli, N., Sulli, M., Kram, R., & Lazzer, S. (2019). Do poles save energy during steep uphill walking? *European Journal of Applied Physiology*, 119(7), 1557–1563. https://doi.org/10.1007/s00421-019-04145-2
 3. Vernillo, G., Giandolini, M., Edwards, W. B., Morin, J.-B., Samozino, P., et al. (2017). Biomechanics and Physiology of Uphill and Downhill Running. *Sports Medicine*, 47(4), 615–629. https://doi.org/10.1007/s40279-016-0605-y

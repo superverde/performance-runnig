@@ -43,13 +43,13 @@ Estes valores são aproximados. Se usas frequência cardíaca, vê como [calcula
 
 ## Base científica: porque é que esta estrutura funciona
 
-A observação de atletas de resistência bem-sucedidos mostra que a maior parte do treino é feita a intensidade baixa, com uma parte menor — tipicamente cerca de 20 % das sessões — a intensidade elevada (Seiler, 2010). Em estudos de intervenção, a combinação de muito volume fácil com poucas sessões intensas produziu melhorias iguais ou superiores às de programas centrados no limiar ou só em intervalos (Stöggl & Sperlich, 2014).
+A observação de atletas de resistência bem-sucedidos mostra que a maior parte do treino é feita a intensidade baixa, com uma parte menor — tipicamente cerca de 20 % das sessões — a intensidade elevada (Seiler, 2010). Num ensaio de 9 semanas com 48 atletas bem treinados, a combinação de muito volume fácil com poucas sessões intensas melhorou mais a maioria das variáveis de resistência do que programas centrados no limiar, no volume ou só em intervalos (Stöggl & Sperlich, 2014). Uma meta-análise mais recente não encontrou, contudo, um vencedor geral entre o modelo polarizado e o piramidal (muito fácil, algum limiar, pouco intenso), e os corredores recreativos poderão até ganhar mais com o segundo (Rosenblat et al., 2025).
 
 Para um corredor amador com 4 treinos por semana, isto traduz-se em **duas sessões de qualidade** (uma de intervalos, outra de limiar ou ritmo de prova) e **duas sessões fáceis**, uma delas mais longa.
 
 O treino de força é o terceiro pilar. Uma revisão sistemática concluiu que o treino de força — pesado, explosivo ou pliométrico — melhora a economia de corrida em corredores de meio-fundo e fundo, sem efeitos negativos no VO₂máx (Blagrove et al., 2018). Para um 10 km, uma economia melhor significa gastar menos energia para manter os mesmos 5:00/km.
 
-Por fim, a progressão do volume deve ser gradual. Num estudo com corredores principiantes, aumentos semanais de volume superiores a cerca de 30 % estiveram associados a mais lesões por sobrecarga, sobretudo de certos tipos (Nielsen et al., 2014). Não existe uma percentagem mágica, mas aumentos moderados e semanas de descarga reduzem o risco.
+Por fim, a progressão do volume deve ser gradual. Num estudo com 874 corredores principiantes, quem aumentou a distância semanal mais de 30 % mostrou uma tendência para mais lesões ligadas à distância do que quem aumentou menos de 10 %, mas a diferença não foi estatisticamente significativa (Nielsen et al., 2014). Não existe uma percentagem mágica: aumentos moderados e semanas de descarga são prudência de treinador, não uma garantia contra lesões.
 
 ## O plano: 10 semanas, 4 corridas e 2 sessões de força
 
@@ -87,7 +87,7 @@ Volume semanal: cerca de 35–45 km.
 
 ### Fase 3 — Afinamento e prova (semanas 9–10)
 
-Uma meta-análise sobre o afinamento (tapering) concluiu que reduzir o volume em cerca de 40–60 % durante aproximadamente duas semanas, mantendo a intensidade e a frequência dos treinos, é a estratégia mais eficaz (Bosquet et al., 2007). Para um 10 km, uma redução de 7 a 10 dias é suficiente.
+Uma meta-análise sobre o afinamento (tapering) concluiu que reduzir o volume em 41–60 % durante aproximadamente duas semanas, mantendo a intensidade e a frequência dos treinos, é a estratégia mais eficaz (Bosquet et al., 2007). Para um 10 km, é prática comum no treino encurtar essa redução para 7 a 10 dias.
 
 - **Semana 9:** 4 × 1000 m a 4:45/km; 2 × 2 km a ritmo de prova; longa de 10–12 km.
 - **Semana 10 (prova):** terça, 3 × 1000 m a ritmo de prova; quinta, 20–25 min fáceis com 4 acelerações; sábado, descanso ou 15 min muito suaves. Prova ao domingo.
@@ -133,3 +133,4 @@ O sub-50 aos 10 km constrói-se com uma estrutura simples: duas sessões de qual
 3. Blagrove, R. C., Howatson, G., & Hayes, P. R. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance: a systematic review. *Sports Medicine*, 48(5), 1117–1149. https://doi.org/10.1007/s40279-017-0835-7
 4. Nielsen, R. O., Parner, E. T., Nohr, E. A., Sørensen, H., Lind, M., & Rasmussen, S. (2014). Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. *Journal of Orthopaedic & Sports Physical Therapy*, 44(10), 739–747. https://doi.org/10.2519/jospt.2014.5164
 5. Bosquet, L., Montpetit, J., Arvisais, D., & Mujika, I. (2007). Effects of tapering on performance: a meta-analysis. *Medicine & Science in Sports & Exercise*, 39(8), 1358–1365. https://doi.org/10.1249/mss.0b013e31806010e0
+6. Rosenblat, M. A., Watt, J. A., Arnold, J. I., et al. (2025). Which training intensity distribution intervention will produce the greatest improvements in maximal oxygen uptake and time-trial performance in endurance athletes? A systematic review and network meta-analysis of individual participant data. *Sports Medicine*, 55(3), 655–673. https://doi.org/10.1007/s40279-024-02149-3

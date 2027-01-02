@@ -38,7 +38,7 @@ Comer pouco de forma crónica leva à baixa disponibilidade energética, com imp
 
 ## 2. Proteína: quantidade, qualidade e distribuição
 
-As recomendações gerais para atletas situam-se entre 1,2 e 2,0 g/kg/dia (Thomas et al., 2016). Para atletas veganos, Rogerson (2017) sugere subir para 1,7–2,0 g/kg/dia — a parte de cima do intervalo da ISSN (1,4–2,0 g/kg/dia).
+As recomendações gerais para atletas situam-se entre 1,2 e 2,0 g/kg/dia (Thomas et al., 2016). Para atletas veganos, Rogerson (2017) sugere apontar para a parte de cima do intervalo da ISSN (1,4–2,0 g/kg/dia), o que traduzimos aqui em cerca de 1,7–2,0 g/kg/dia.
 
 Porquê mais? Gorissen et al. (2018) analisaram isolados proteicos vegetais comerciais e verificaram que, em geral, têm menos aminoácidos essenciais do que as proteínas animais e, em média, menos lisina e metionina; o teor de leucina varia muito de fonte para fonte. De forma geral, os cereais são mais pobres em lisina e as leguminosas em metionina. Os autores sublinham que **combinar fontes** aproxima o perfil de aminoácidos do das proteínas animais.
 

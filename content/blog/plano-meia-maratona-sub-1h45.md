@@ -46,7 +46,7 @@ Se ainda não sabes bem o que é treinar no limiar, lê o nosso artigo sobre [li
 
 ### A distribuição da intensidade
 
-A maior parte do volume é fácil. Nos atletas de endurance bem-sucedidos, cerca de 80% das sessões são de baixa intensidade e o restante de intensidade elevada (Seiler, 2010). Num estudo de 9 semanas com atletas treinados, o modelo polarizado — muito treino fácil e uma fração pequena de treino muito intenso — produziu melhorias maiores no VO₂peak e no tempo até à exaustão do que modelos centrados no limiar, no volume ou só em alta intensidade (Stöggl & Sperlich, 2014).
+A maior parte do volume é fácil. Nos atletas de endurance bem-sucedidos, cerca de 80% das sessões são de baixa intensidade e o restante de intensidade elevada (Seiler, 2010). Num estudo de 9 semanas com atletas treinados, o modelo polarizado — muito treino fácil e uma fração pequena de treino muito intenso — produziu melhorias maiores no VO₂peak e no tempo até à exaustão do que modelos centrados no limiar, no volume ou só em alta intensidade (Stöggl & Sperlich, 2014). Uma meta-análise mais recente não encontrou, contudo, um vencedor geral entre o modelo polarizado e o piramidal (muito fácil, algum limiar, pouco intenso), e os corredores recreativos poderão até ganhar mais com o segundo (Rosenblat et al., 2025).
 
 Para um amador com 4 treinos, isto traduz-se em: **duas sessões com ritmo, duas sessões fáceis**. Nunca transformes as corridas fáceis em treinos de ritmo.
 
@@ -125,3 +125,4 @@ Progride de 14 para 20 km. Corre-a fácil: a meia maratona é uma prova aeróbia
 3. Riegel, P. S. (1981). Athletic records and human endurance. *American Scientist*, 69(3), 285–290.
 4. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
 5. Stöggl, T., & Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. *Frontiers in Physiology*, 5, 33. https://doi.org/10.3389/fphys.2014.00033
+6. Rosenblat, M. A., Watt, J. A., Arnold, J. I., et al. (2025). Which training intensity distribution intervention will produce the greatest improvements in maximal oxygen uptake and time-trial performance in endurance athletes? A systematic review and network meta-analysis of individual participant data. *Sports Medicine*, 55(3), 655–673. https://doi.org/10.1007/s40279-024-02149-3

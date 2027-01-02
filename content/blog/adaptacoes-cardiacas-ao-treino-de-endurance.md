@@ -42,7 +42,7 @@ A **bradicardia do atleta** é uma das adaptações mais visíveis. Corredores t
 
 Durante décadas, a explicação foi apenas um aumento do tónus vagal (parassimpático). Hoje sabe-se que há também alterações no próprio **nódulo sinusal**, o "pacemaker" natural do coração: em estudos com animais, o treino reduziu a expressão de canais iónicos responsáveis pelo ritmo intrínseco (D'Souza et al., 2014). A frequência baixa resulta, portanto, de uma combinação de maior volume sistólico, controlo nervoso e remodelação elétrica.
 
-Na prática, a frequência cardíaca de repouso é um bom indicador de tendência: se, de forma consistente, acordas com 5–10 batimentos acima do habitual, pode ser sinal de fadiga acumulada, doença a incubar ou falta de sono. Lê mais em [FC de repouso como indicador](/blog/fc-repouso-indicador-simples).
+Na prática, a frequência cardíaca de repouso pode servir como indicador de tendência: se acordas vários dias seguidos com valores claramente acima do teu habitual, pode ser sinal de fadiga acumulada, doença a incubar ou falta de sono. Lê mais em [FC de repouso como indicador](/blog/fc-repouso-indicador-simples).
 
 ## 4. Mais eficiência a todas as intensidades
 

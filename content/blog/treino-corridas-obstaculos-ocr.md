@@ -13,7 +13,7 @@ faqs:
   - q: "Quantas semanas preciso para preparar a primeira prova OCR?"
     a: "Para um corredor que já corre com regularidade, 8 a 10 semanas com duas sessões de força por semana chegam para uma prova curta. Se partes do zero, dá-te mais tempo e constrói primeiro o hábito de correr."
   - q: "As corridas de obstáculos têm muitas lesões?"
-    a: "Há risco de quedas, entorses, cortes e problemas com o frio e a água. Treinar a força, a técnica dos obstáculos e a corrida em terreno irregular reduz o risco, tal como respeitar a tua capacidade e não forçar um obstáculo em que não te sentes seguro."
+    a: "Há risco de quedas, entorses, cortes e problemas com o frio e a água. Treinar a força, a técnica dos obstáculos e a corrida em terreno irregular ajuda-te a chegar mais preparado. Respeita a tua capacidade e não forces um obstáculo em que não te sentes seguro."
 ---
 
 O treino OCR (obstacle course racing) junta três coisas: capacidade aeróbia para correr em terreno variado, força funcional para trepar, rastejar e transportar cargas, e uma pega resistente para os obstáculos de suspensão. Para um corredor, a estratégia mais eficaz é manter a base de corrida, acrescentar duas sessões de força bem escolhidas por semana e treinar a técnica dos obstáculos mais comuns — sem transformar a preparação numa sucessão de treinos de exaustão.
@@ -108,7 +108,7 @@ No dia da prova, aquece bem, protege as mãos e, em provas com água fria, tem r
 
 ## Conclusão
 
-Um bom treino OCR não é uma sequência de treinos brutais: é corrida consistente, força bem progredida, pega treinada com regularidade e técnica nos obstáculos. Com duas sessões de força por semana e um circuito específico, um corredor pode chegar à primeira prova de obstáculos forte, eficiente e com risco de lesão controlado.
+Um bom treino OCR não é uma sequência de treinos brutais: é corrida consistente, força bem progredida, pega treinada com regularidade e técnica nos obstáculos. Com duas sessões de força por semana e um circuito específico, um corredor pode chegar à primeira prova de obstáculos forte, eficiente e bem preparado.
 
 ## Referências Científicas
 

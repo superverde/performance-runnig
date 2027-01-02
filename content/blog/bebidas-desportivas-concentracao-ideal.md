@@ -10,7 +10,7 @@ faqs:
   - q: "Qual é a concentração de hidratos de carbono recomendada numa bebida desportiva?"
     a: "A maioria das bebidas desportivas tem entre 6 e 8 % de hidratos de carbono, ou seja, 60 a 80 g por litro. É uma concentração que permite fornecer energia e líquidos ao mesmo tempo, normalmente com boa tolerância intestinal."
   - q: "Quanto sódio deve ter uma bebida desportiva?"
-    a: "O American College of Sports Medicine indica cerca de 20–30 mmol de sódio por litro, o que corresponde a aproximadamente 460–690 mg de sódio por litro. Muitas bebidas comerciais têm menos; em provas longas e com calor, uma bebida com mais sódio pode ser útil."
+    a: "A posição do American College of Sports Medicine cita cerca de 20–30 mmol de sódio por litro, o que corresponde a aproximadamente 460–690 mg de sódio por litro. Muitas bebidas comerciais têm menos; em provas longas e com calor, uma bebida com mais sódio pode ser útil."
   - q: "Preciso de bebida desportiva num treino de uma hora?"
     a: "Normalmente não. Em treinos com menos de 60 minutos, a água chega para a maioria dos corredores. A bebida desportiva torna-se útil a partir de cerca de 60–90 minutos de esforço, ou mais cedo em condições de calor intenso."
 ---
@@ -21,11 +21,11 @@ Uma bebida desportiva faz três coisas ao mesmo tempo: repõe líquidos, fornece
 
 ### 1. Hidratos de carbono
 
-A maioria das bebidas desportivas tem **6–8 % de hidratos de carbono** (60–80 g por litro). A posição do American College of Sports Medicine sobre reposição de fluidos refere bebidas com cerca de 5–10 % de hidratos para o esforço prolongado (Sawka et al., 2007). Concentrações mais elevadas fornecem mais energia por gole, mas podem atrasar o esvaziamento gástrico e aumentar o risco de desconforto intestinal em algumas pessoas.
+A maioria das bebidas desportivas tem **6–8 % de hidratos de carbono** (60–80 g por litro). A posição do American College of Sports Medicine sobre reposição de fluidos cita a orientação do Institute of Medicine, de bebidas com cerca de 5–10 % de hidratos para o esforço prolongado, e aconselha a não passar de cerca de 8 % quando a mesma bebida tem de dar líquidos e energia (Sawka et al., 2007). Concentrações mais elevadas fornecem mais energia por gole, mas podem atrasar o esvaziamento gástrico e aumentar o risco de desconforto intestinal em algumas pessoas.
 
 ### 2. Sódio
 
-O sódio melhora o sabor, mantém o estímulo da sede e ajuda a reter os líquidos ingeridos. O ACSM indica cerca de **20–30 mmol de sódio por litro**, o que corresponde a aproximadamente **460–690 mg de sódio por litro** (Sawka et al., 2007). Muitas bebidas comerciais ficam abaixo deste intervalo. As perdas de sódio no suor variam muito de pessoa para pessoa.
+O sódio melhora o sabor, mantém o estímulo da sede e ajuda a reter os líquidos ingeridos. A mesma posição cita cerca de **20–30 mmol de sódio por litro**, o que corresponde a aproximadamente **460–690 mg de sódio por litro** (Sawka et al., 2007). Muitas bebidas comerciais ficam abaixo deste intervalo. As perdas de sódio no suor variam muito de pessoa para pessoa.
 
 ### 3. Água
 
@@ -66,7 +66,7 @@ Para obter 60 g de hidratos por hora só com uma bebida a 6 %, terias de beber *
 
 ### Líquidos por hora
 
-O ACSM recomenda que cada atleta defina um plano individual, com o objetivo de evitar perdas de peso superiores a cerca de 2 % durante o esforço sem beber mais do que perde. Na ausência de dados individuais, sugere um ponto de partida de **0,4–0,8 litros por hora**, ajustado ao calor e ao tamanho corporal (Sawka et al., 2007). Beber em excesso, sobretudo em provas longas e a ritmos lentos, é a principal causa de hiponatremia associada ao exercício — vê o artigo sobre [eletrólitos e hiponatremia](/blog/eletrolitos-e-hiponatremia-ultra-trail).
+O ACSM recomenda que cada atleta defina um plano individual, com o objetivo de evitar perdas de peso superiores a cerca de 2 % durante o esforço sem beber mais do que perde. Na ausência de dados individuais, sugere aos maratonistas um ponto de partida de **0,4–0,8 litros por hora**, com os valores mais altos para corredores mais rápidos e pesados em dias quentes (Sawka et al., 2007). Beber em excesso, sobretudo em provas longas e a ritmos lentos, é a principal causa de hiponatremia associada ao exercício — vê o artigo sobre [eletrólitos e hiponatremia](/blog/eletrolitos-e-hiponatremia-ultra-trail).
 
 Para personalizar estes valores, aprende a [calcular a tua taxa de suor](/blog/taxa-de-suor-calcular-plano-hidratacao).
 

@@ -95,7 +95,7 @@ Começa com cargas leves durante duas a três semanas. Na fase específica, pass
 
 1. **Contar só quilómetros.** Dez quilómetros com 800 m de subida não são dez quilómetros.
 2. **Treinar subidas e evitar descidas.** É preparar metade da prova.
-3. **Fazer um treino gigante.** Dois dias seguidos treinam a fadiga com menos risco.
+3. **Fazer um treino gigante.** Dois dias seguidos treinam a fadiga sem a sobrecarga de uma só sessão enorme.
 4. **Manter a força pesada até à última semana.**
 5. **Ignorar dor num tendão ou num ponto do osso.** Para e procura um médico ou fisioterapeuta.
 

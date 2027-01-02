@@ -45,7 +45,7 @@ Repara ainda no calendário: a toma começou dias antes da prova. O estudo não 
 
 Uma revisão sistemática com meta-análise comparou técnicas de recuperação nos marcadores de dano muscular, dor, fadiga e inflamação. A **massagem** foi a mais eficaz para as dores musculares tardias e para a fadiga sentida. A recuperação ativa, a compressão e a imersão em água também ajudaram na dor, e os alongamentos não (Dupuy et al., 2018). Essa análise tratou de técnicas e não de alimentos, por isso não permite uma comparação direta com o sumo.
 
-A base continua a ser outra: dormir o suficiente, comer energia e proteína que cheguem e dar tempo ao corpo, como defendem os consensos sobre sono e sobre recuperação no desporto (Walsh et al., 2021; Kellmann et al., 2018). Se dormes cinco horas, o sumo não é a tua prioridade.
+A base continua a ser outra: dormir o suficiente, comer energia e proteína que cheguem e dar tempo ao corpo. Os consensos sobre sono (Walsh et al., 2021) e sobre recuperação no desporto (Kellmann et al., 2018) pedem que isso seja ajustado a cada atleta. Se dormes cinco horas, o sumo não é a tua prioridade.
 
 Vê o que se sabe sobre as [dores musculares tardias](/blog/doms-dores-tardias-o-que-funciona).
 

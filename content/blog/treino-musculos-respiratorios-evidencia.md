@@ -95,7 +95,7 @@ O protocolo mais usado na investigação é simples:
 
 ## O que o treino respiratório não faz
 
-- **Não aumenta o VO2max** de forma relevante em pessoas saudáveis; os pulmões e o coração não mudam por treinares o diafragma.
+- **Não contes com ele para subir o VO2max.** A revisão de Fernández-Lázaro et al. (2021) descreve melhorias a partir da sexta semana, mas assenta em apenas seis artigos.
 - **Não substitui os treinos de limiar, intervalados ou longos**, que continuam a ser o que mais melhora o teu rendimento.
 - **Não simula altitude.** As máscaras "de altitude" restringem o fluxo de ar, mas não reduzem a pressão de oxigénio, por isso não provocam as adaptações da altitude.
 - **Não corrige a técnica de respiração na corrida.** Para isso, vê o artigo sobre [como respirar ao correr](/blog/como-respirar-ao-correr-tecnica).

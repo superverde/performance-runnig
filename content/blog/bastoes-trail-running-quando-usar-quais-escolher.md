@@ -21,7 +21,7 @@ Os bastões são das peças de equipamento mais discutidas no trail: há quem os
 
 O estudo mais direto é o de Giovanelli e colegas (2019): 14 corredores de montanha caminharam em passadeira em sete inclinações, de cerca de 10° a 39°, com e sem bastões.
 
-- Com bastões, o **custo energético vertical foi cerca de 2–3% menor** nas três inclinações mais íngremes (25° a 35°).
+- Com bastões, o **custo energético vertical foi cerca de 2–3% menor** em três das inclinações mais íngremes (cerca de 25° a 35°).
 - A **perceção de esforço foi substancialmente menor** (cerca de 14–19%) na maioria das inclinações.
 - A frequência de passada baixou e a passada ficou mais longa.
 - Os autores consideram a poupança energética pequena, mas sugerem que os bastões podem **adiar a fadiga** em subidas prolongadas e íngremes.

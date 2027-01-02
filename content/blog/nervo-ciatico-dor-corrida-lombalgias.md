@@ -72,7 +72,7 @@ As sugestões seguintes são aplicações práticas coerentes com estas orienta�
 2. **Reduz a carga, não a elimines por sistema.** Corridas mais curtas, mais lentas e em terreno plano são, muitas vezes, toleradas. Evita temporariamente descidas longas, séries muito rápidas e subidas íngremes se agravarem os sintomas.
 3. **Usa a resposta dos sintomas como guia.** Se a dor e, sobretudo, a irradiação para a perna aumentarem durante ou depois da corrida, ou estiverem piores no dia seguinte, recua. Se estabilizarem ou melhorarem, podes progredir com calma.
 4. **Treina força.** Exercícios para o tronco, glúteos e membros inferiores ajudam a tolerar carga. Vê [dor lombar e o papel do core](/blog/dor-lombar-corredor-papel-core) e [exercícios de core para corredores](/blog/core-corredores-exercicios-eficazes).
-5. **Revê a carga de treino.** Picos súbitos de volume ou intensidade são a causa mais comum de queixas por sobrecarga. Vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
+5. **Revê a carga de treino.** Evita picos súbitos de volume ou intensidade, um suspeito habitual nas queixas por sobrecarga. Vê [carga de treino e risco de lesão](/blog/carga-treino-risco-lesao-acwr).
 6. **Atenção ao dia a dia.** Longos períodos sentado, sono fraco e stress também influenciam a dor lombar.
 
 ## Erros comuns

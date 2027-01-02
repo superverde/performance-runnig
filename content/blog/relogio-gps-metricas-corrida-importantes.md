@@ -34,7 +34,7 @@ Um relógio GPS moderno mostra dezenas de números. A maioria é interessante, p
 
 **O que mede:** a resposta cardiovascular ao esforço — a tua carga interna. Serve para controlar a intensidade em zonas, sobretudo nos treinos fáceis, onde a maioria dos corredores corre demasiado depressa.
 
-**Fiabilidade:** num estudo independente, a banda peitoral foi o dispositivo mais preciso; a precisão dos sensores óticos de pulso variou entre marcas e piorou com mais movimento e intensidades mais altas (Gillinov et al., 2017).
+**Fiabilidade:** num estudo independente, a banda peitoral foi o dispositivo mais preciso; a precisão dos sensores óticos de pulso variou entre marcas e com o tipo de exercício (Gillinov et al., 2017).
 
 **Como usar:**
 

@@ -54,7 +54,7 @@ Assim, o défice semanal existe, mas não chegas vazio às sessões que te fazem
 
 ## Regra 4 — mantém (ou começa) o treino de força
 
-O treino de força dá ao corpo um sinal claro para manter o músculo enquanto perdes gordura. No estudo de Garthe et al. (2011), foi a combinação de perda lenta e força que permitiu ganhar massa magra. Duas sessões por semana chegam. Vê como as organizar no artigo sobre [treino de força para corredores](/blog/treino-forca-corredores-economia-corrida).
+O treino de força dá ao corpo um sinal claro para manter o músculo enquanto perdes gordura. No estudo de Garthe et al. (2011), foi a combinação de perda lenta e força que permitiu ganhar massa magra. Os atletas do estudo faziam quatro sessões de força por semana; para um corredor amador, duas são um ponto de partida realista, por opção prática e não porque o estudo as tenha testado. Vê como as organizar no artigo sobre [treino de força para corredores](/blog/treino-forca-corredores-economia-corrida).
 
 ## Regra 5 — escolhe a altura certa
 

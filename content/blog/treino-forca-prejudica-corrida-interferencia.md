@@ -83,7 +83,7 @@ Se tens lesões ou doenças cardiovasculares ou musculoesqueléticas, fala com o
 
 ## Em resumo
 
-Treino de força e corrida podem coexistir. Nos corredores, juntar força de carga elevada ou explosiva ao treino melhora a economia de corrida; a interferência, quando existe, afeta sobretudo os ganhos de força máxima dos membros inferiores em pessoas treinadas, é pequena e parece menor nas mulheres. Para quem corre, o risco real não é fazer força, é não a fazer.
+Treino de força e corrida podem coexistir. Nos corredores, juntar força de carga elevada ou explosiva ao treino melhora a economia de corrida; a interferência, quando existe, afeta sobretudo os ganhos de força máxima dos membros inferiores em pessoas treinadas, é pequena e parece menor nas mulheres. Para quem corre, os estudos dão mais razões para fazer força do que para a evitar.
 
 *Este artigo é informativo e não substitui o aconselhamento de um treinador ou profissional de saúde.*
 

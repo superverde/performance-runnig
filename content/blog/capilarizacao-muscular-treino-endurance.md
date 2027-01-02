@@ -34,7 +34,7 @@ Uma rede mais densa ajuda de três formas:
 
 Quando corres, o fluxo de sangue nos músculos ativos aumenta muito e o oxigénio dentro da fibra desce. A contração também estica e comprime os vasos. Estes estímulos, repetidos semana após semana, favorecem a formação de novos capilares, um processo chamado angiogénese.
 
-A palavra importante é *repetidos*. Um treino isolado dá um sinal. A mudança na estrutura do músculo exige semanas e meses de treino regular.
+A palavra importante é *repetidos*. Um treino isolado dá um sinal. A mudança na estrutura do músculo exige semanas de treino regular.
 
 ## Onde entra no teu rendimento
 
@@ -46,7 +46,13 @@ As duas coisas andam juntas. De pouco serve entregar mais oxigénio se a fibra n
 
 ## Volume ou intensidade?
 
-Para os capilares, não temos um estudo que permita dar-te uma receita. Para as mitocôndrias, a investigação é mais clara e serve de orientação:
+Para os capilares, a melhor síntese é a meta-regressão de Mølmen et al. (2025), com 131 estudos sobre capilarização:
+
+- O número de **capilares por fibra** aumentou de forma semelhante com treino contínuo (cerca de 15%), intervalos de alta intensidade (13%) e sprints (10%).
+- A **densidade capilar** subiu mais com treino contínuo (cerca de 13%) do que com intervalos (7%), e os sprints não a alteraram de forma significativa.
+- O maior ganho surgiu nas **primeiras quatro semanas**. Nos atletas já bem treinados, as mudanças não foram significativas.
+
+Para as mitocôndrias:
 
 - O **volume** de treino parece ser o fator que mais pesa na quantidade de mitocôndrias, e a **intensidade** parece pesar mais na forma como funcionam (Granata et al., 2018).
 - O treino intervalado é um estímulo forte e permite adaptações relevantes com menos tempo de exercício (MacInnis & Gibala, 2017).
@@ -89,4 +95,5 @@ Os capilares são a última etapa da entrega de oxigénio e respondem ao treino 
 2. Granata, C., Jamnick, N. A., & Bishop, D. J. (2018). Training-induced changes in mitochondrial content and respiratory function in human skeletal muscle. *Sports Medicine*, 48(8), 1809–1828. https://doi.org/10.1007/s40279-018-0936-y
 3. Joyner, M. J., & Coyle, E. F. (2008). Endurance exercise performance: the physiology of champions. *The Journal of Physiology*, 586(1), 35–44. https://doi.org/10.1113/jphysiol.2007.143834
 4. MacInnis, M. J., & Gibala, M. J. (2017). Physiological adaptations to interval training and the role of exercise intensity. *The Journal of Physiology*, 595(9), 2915–2930. https://doi.org/10.1113/JP273196
-5. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276
+5. Mølmen, K. S., Almquist, N. W., & Skattebo, Ø. (2025). Effects of exercise training on mitochondrial and capillary growth in human skeletal muscle: a systematic review and meta-regression. *Sports Medicine*, 55(1), 115–144. https://doi.org/10.1007/s40279-024-02120-2
+6. Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? *International Journal of Sports Physiology and Performance*, 5(3), 276–291. https://doi.org/10.1123/ijspp.5.3.276

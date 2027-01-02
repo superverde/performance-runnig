@@ -9,7 +9,7 @@ keywords: ["correr depois dos 50", "declínio com a idade", "corredores veterano
 readTime: 6
 faqs:
   - q: "A partir de que idade a performance na corrida começa a cair?"
-    a: "Nos recordes e nos atletas master bem treinados, a performance mantém-se relativamente estável até por volta dos 35 anos, desce de forma moderada e progressiva até aos 60 a 70 anos e acelera a partir daí."
+    a: "Nos recordes e nos atletas master bem treinados, a performance mantém-se relativamente estável até por volta dos 35 anos, desce de forma modesta até aos 50 a 60 anos e cada vez mais depressa a partir daí."
   - q: "O treino impede a descida do VO2máx com a idade?"
     a: "Não a impede, mas mantém o VO2máx muito acima do de pessoas sedentárias da mesma idade. O que mais acelera a perda é a redução do volume e da intensidade de treino."
   - q: "Os corredores mais velhos devem fazer treino de força?"
@@ -23,8 +23,8 @@ Envelhecer custa rendimento — isso é inevitável. Mas a velocidade a que se p
 Os melhores dados sobre o envelhecimento "puro" vêm dos atletas master e dos recordes por idade, porque mostram o que acontece quando o treino se mantém elevado. A revisão de Tanaka e Seals (2008) descreve um padrão consistente na corrida de fundo:
 
 - **até cerca dos 35 anos:** o rendimento mantém-se relativamente estável;
-- **dos 35 aos 60–70 anos:** declínio moderado e progressivo;
-- **a partir dos 70 anos:** declínio mais acentuado.
+- **dos 35 aos 50–60 anos:** declínio modesto;
+- **a partir dos 50–60 anos:** declínio cada vez mais acentuado.
 
 O mesmo padrão aparece no VO₂máx. Num estudo longitudinal com adultos saudáveis acompanhados durante vários anos, Fleg et al. (2005) mostraram que a perda de capacidade aeróbia não é constante: é relativamente pequena entre os 20 e os 40 anos e **acelera a cada década**, chegando a mais de 20 % por década a partir dos 70 anos. Ou seja, o famoso "1 % por ano" é uma média simplificada que esconde uma curva que se vai inclinar.
 
@@ -90,7 +90,7 @@ As necessidades de proteína relativas tendem a aumentar com a idade para manter
 
 ## Conclusão
 
-O rendimento na corrida desce com a idade, devagar até aos 60–70 anos e mais depressa a partir daí. Parte dessa descida é biológica — sobretudo a frequência cardíaca máxima e a massa muscular. Outra parte é treino que se perde, e essa é controlável. Mantém a intensidade, treina força, gere a recuperação e terás anos de corrida com uma capacidade muito acima da média da tua idade. Para mais detalhes práticos, lê [treino para corredores acima dos 40](/blog/master-runners-treino-acima-40).
+O rendimento na corrida desce com a idade, devagar até aos 50–60 anos e mais depressa a partir daí. Parte dessa descida é biológica — sobretudo a frequência cardíaca máxima e a massa muscular. Outra parte é treino que se perde, e essa é controlável. Mantém a intensidade, treina força, gere a recuperação e terás anos de corrida com uma capacidade muito acima da média da tua idade. Para mais detalhes práticos, lê [treino para corredores acima dos 40](/blog/master-runners-treino-acima-40).
 
 ## Referências Científicas
 

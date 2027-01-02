@@ -11,7 +11,7 @@ faqs:
   - q: "A que ritmo tenho de correr para fazer 5km sub-20?"
     a: "A 4:00/km de média, o que dá 96 segundos por cada 400 m em pista. Na prova, parte a 3:58–4:00/km e evita o primeiro quilómetro abaixo dos 3:55, que costuma custar caro no fim."
   - q: "Quantos quilómetros por semana preciso para correr 5km em menos de 20 minutos?"
-    a: "A maioria dos corredores amadores que chega a esta marca treina entre 35 e 55 km por semana, em 4 a 6 sessões. Mais importante do que o número é a regularidade e ter a maior parte desse volume a ritmo fácil."
+    a: "Não há um número saído de estudos. Como referência de treino, 35 a 55 km por semana, em 4 a 6 sessões, é um intervalo habitual para este objetivo. Mais importante do que o número é a regularidade e ter a maior parte desse volume a ritmo fácil."
   - q: "Doze semanas chegam para passar de 21 minutos para menos de 20?"
     a: "Para quem já corre 5km entre 20:30 e 21:30 e treina com regularidade, é um objetivo realista. Se estás acima dos 22 minutos, faz primeiro um bloco para os 21 e trata este plano como o passo seguinte."
 ---
@@ -122,7 +122,7 @@ Antes da prova, faz um aquecimento completo — vê o [protocolo de aquecimento 
 1. **Correr os dias fáceis demasiado rápido.** Se o fácil é feito a 4:40/km, chegas às sessões de qualidade cansado e não as cumpres. Fácil é fácil.
 2. **Fazer séries mais rápidas do que o ritmo indicado.** Mais rápido não é melhor: perdes volume útil perto do VO₂max e aumentas o risco de lesão.
 3. **Saltar a força.** É uma das poucas estratégias com evidência consistente de melhoria da economia de corrida.
-4. **Não afinar.** Treinar forte até três dias antes da prova anula semanas de trabalho.
+4. **Não afinar.** Treinar forte até três dias antes da prova faz-te chegar cansado à partida.
 5. **Objetivos irrealistas.** Passar de 23 minutos para menos de 20 em 12 semanas é improvável para a maioria. Define metas intermédias.
 6. **Ignorar sinais de alarme.** Dor que altera a passada, cansaço persistente ou queda do rendimento pedem descanso e, se não passarem, avaliação por um fisioterapeuta ou médico.
 

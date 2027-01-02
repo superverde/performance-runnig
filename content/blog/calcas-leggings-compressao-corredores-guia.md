@@ -21,7 +21,7 @@ As calças e leggings de compressão estão em todas as linhas de partida, mas a
 
 ### Durante a corrida
 
-Engel, Holmberg e Sperlich (2016) reviram os estudos sobre roupa de compressão em corredores. A conclusão geral foi que **não há melhorias consistentes no rendimento** em provas de 400 m à maratona, nem no consumo de oxigénio ou na economia de corrida. Alguns estudos mostram benefícios pequenos em marcadores como a perceção de dor muscular após o esforço, e muitos atletas relatam sentir menos vibração muscular — o que tem valor de conforto, mas não deve ser vendido como ganho de tempo.
+Engel, Holmberg e Sperlich (2016) reviram os estudos sobre roupa de compressão em corredores. A conclusão geral foi que **não há melhorias consistentes no rendimento** em provas de 400 m à maratona, nem no consumo de oxigénio. Na economia de corrida e no tempo até à exaustão, os efeitos foram pequenos. O benefício maior apareceu depois do esforço, com menos dor nas pernas, e muitos atletas relatam sentir menos vibração muscular — o que tem valor de conforto, mas não deve ser vendido como ganho de tempo.
 
 ### Na recuperação
 

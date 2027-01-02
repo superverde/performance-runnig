@@ -10,7 +10,7 @@ faqs:
   - q: "Quanto tempo deve durar uma sesta durante um ultra?"
     a: "A maioria dos corredores em ultras de montanha faz sestas curtas, com menos de 30 minutos. Estudos fora do desporto mostram que sestas de cerca de 10 a 20 minutos melhoram o estado de alerta com pouca sonolência ao acordar. Em provas muito longas podes precisar de várias sestas ou de um bloco maior; testa a tua resposta em treino."
   - q: "Vale a pena dormir mais nos dias antes de um ultra?"
-    a: "Sim. Aumentar o tempo de sono nas noites anteriores, a chamada extensão do sono, é a estratégia mais usada pelos ultramaratonistas. Num estudo laboratorial, seis noites de sono prolongado reduziram a queda de rendimento durante uma noite sem dormir."
+    a: "Sim. Aumentar o tempo de sono nas noites anteriores, a chamada extensão do sono, é a estratégia mais usada pelos ultramaratonistas. Num estudo laboratorial, seis noites de sono prolongado aumentaram em cerca de 8% o tempo até à exaustão depois de uma noite sem dormir."
   - q: "A cafeína ajuda a aguentar a noite num ultra?"
     a: "Ajuda a manter o estado de alerta, mas deve ser testada em treino. As doses com evidência situam-se em cerca de 3 a 6 mg/kg; em provas longas faz sentido guardá-la para a noite e para a parte final, em doses mais pequenas e repetidas, sabendo que pode dificultar adormecer numa sesta planeada."
 ---
@@ -26,7 +26,7 @@ A privação de sono somada a um esforço muito longo afeta sobretudo:
 - **o humor e a motivação**, com mais vontade de desistir nas horas de madrugada;
 - **a perceção**, com ilusões visuais e alucinações, relatadas com frequência nos ultras mais longos.
 
-Num inquérito a 1154 finalistas de dois ultras de montanha (165 km e 111 km), a grande maioria reportou pelo menos um sintoma ligado à privação de sono durante a prova, sendo a redução do estado de alerta e as alucinações os mais frequentes. Quem dormia mais no dia a dia antes da prova teve menos quedas atribuídas à privação de sono (Kishi et al., 2024).
+Num inquérito a 1154 finalistas de dois ultras de montanha (165 km e 111 km), a grande maioria reportou pelo menos um sintoma ligado à privação de sono durante a prova, sendo a redução do estado de alerta e as alucinações os mais frequentes. Quem aumentou o sono na semana antes da prova relatou menos quedas atribuídas à privação de sono (12,3% contra 17,3%) (Kishi et al., 2024).
 
 ## O que fazem os ultramaratonistas
 
@@ -41,7 +41,7 @@ Em ambos os estudos, mais tempo de sono em prova associou-se a tempos finais mai
 
 Aumentar o sono nos dias anteriores é a estratégia com melhor base:
 
-- Num estudo laboratorial, 12 homens dormiram durante seis noites cerca de mais uma hora por noite antes de uma noite sem dormir. Comparado com o sono habitual, esse «banco de sono» reduziu a queda de rendimento num teste muscular de resistência e reduziu a perceção de esforço (Arnal et al., 2016).
+- Num estudo laboratorial, 12 homens dormiram durante seis noites cerca de mais uma hora por noite antes de uma noite sem dormir. Comparado com o sono habitual, esse «banco de sono» aumentou em cerca de 8% o tempo até à exaustão num teste muscular feito depois da noite sem dormir e reduziu a perceção de esforço (Arnal et al., 2016).
 - O consenso de 2021 sobre sono em atletas recomenda a extensão do sono como estratégia útil antes de períodos de privação previsível (Walsh et al., 2021).
 
 Na prática, durante a semana antes da prova:
@@ -90,7 +90,7 @@ Mais detalhes em [cafeína: protocolo, dose e timing](/blog/cafeina-protocolo-is
 
 ## Segurança
 
-A privação de sono aumenta o risco de quedas, desorientação e hipotermia. Se te sentes confuso, a ver coisas que não existem de forma persistente ou incapaz de seguir as marcas, para num local seguro, dorme e avisa a organização se necessário. E **não conduzas** depois de um ultra sem teres dormido.
+Em prova, os corredores atribuem à privação de sono quedas, alucinações e perda de alerta. Se te sentes confuso, a ver coisas que não existem de forma persistente ou incapaz de seguir as marcas, para num local seguro, dorme e avisa a organização se necessário. E **não conduzas** depois de um ultra sem teres dormido.
 
 ## Erros comuns
 

@@ -46,7 +46,7 @@ Há números que circulam como se fossem da ISSN e não são:
 
 ### 1. Define a dose pelo peso
 
-Multiplica o teu peso por 3 mg. É o ponto de partida mais prudente: numa rede de meta-análises recente, a dose baixa (cerca de 3 mg/kg) em cápsula teve um efeito semelhante ao da dose moderada (4–6 mg/kg), com menos efeitos secundários (Xue et al., 2025).
+Multiplica o teu peso por 3 mg. É o ponto de partida mais prudente: numa rede de meta-análises recente, a dose baixa (cerca de 3 mg/kg) em cápsula teve um efeito semelhante ao da dose moderada (4–6 mg/kg), e os autores lembram que doses baixas se associam a menos efeitos secundários (Xue et al., 2025).
 
 | Peso | 3 mg/kg | 6 mg/kg (máximo habitual) |
 |---|---|---|

@@ -44,7 +44,7 @@ Como a resistência do ar cresce com o quadrado da velocidade, a ritmos fáceis 
 
 ## A passadeira não é só uma questão de inclinação
 
-A meta-análise de Miller et al. (2019), que reuniu 34 estudos cruzados entre passadeira e corrida no solo, concluiu que algumas variáveis diferem e outras não. Curiosamente, em esforços submáximos o consumo de oxigénio e o lactato foram, em média, mais baixos na passadeira tanto a 0 % como a 1 % — sinal de que o 1 % é uma boa aproximação, não uma equivalência perfeita para todos. Já a frequência cardíaca e o esforço percebido foram mais altos na passadeira a velocidades submáximas rápidas e mais baixos a velocidades lentas. Van Hooren et al. (2020), numa revisão sistemática sobre biomecânica, concluíram que a corrida em passadeira motorizada é, em grande parte, comparável à corrida no solo, embora com diferenças em algumas variáveis cinemáticas e cinéticas.
+A meta-análise de Miller et al. (2019), que reuniu 34 estudos cruzados entre passadeira e corrida no solo, concluiu que algumas variáveis diferem e outras não. Em esforços submáximos, o consumo de oxigénio foi semelhante na passadeira e no solo, tanto a 0 % como a 1 %, e o lactato foi mais baixo na passadeira, com uma diferença menor a 1 % — sinal de que o 1 % é uma boa aproximação, não uma equivalência perfeita para todos. Já a frequência cardíaca e o esforço percebido foram mais altos na passadeira a velocidades submáximas rápidas e mais baixos a velocidades lentas. Van Hooren et al. (2020), numa revisão sistemática sobre biomecânica, concluíram que a corrida em passadeira motorizada é, em grande parte, comparável à corrida no solo, embora com diferenças em algumas variáveis cinemáticas e cinéticas.
 
 Na prática, há mais coisas que mudam além do ar:
 

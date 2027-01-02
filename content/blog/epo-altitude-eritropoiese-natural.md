@@ -11,7 +11,7 @@ faqs:
   - q: "Onde é produzida a eritropoetina (EPO)?"
     a: "Sobretudo nos rins, em resposta a uma menor disponibilidade de oxigénio no sangue. A EPO estimula a medula óssea a produzir mais glóbulos vermelhos."
   - q: "Quanto tempo em altitude é preciso para aumentar a massa de hemoglobina?"
-    a: "Os estudos indicam ganhos de cerca de 1% por cada 100 horas passadas a uma altitude moderada, por volta dos 2000 a 2500 m. Na prática, são precisas três a quatro semanas com muitas horas diárias em altitude."
+    a: "Os estudos indicam ganhos de cerca de 1% por cada 100 horas passadas a uma altitude moderada, por volta dos 2000 a 2500 m. Segundo a mesma meta-análise, um estágio de duas semanas já deve trazer algum ganho; três a quatro semanas, com muitas horas diárias em altitude, trazem mais."
   - q: "As máscaras ou tendas de hipóxia por poucas horas por dia funcionam?"
     a: "Exposições curtas de hipóxia intermitente, de poucas horas por dia, não mostraram aumentos consistentes da massa de hemoglobina. As tendas usadas durante a noite, com muitas horas diárias, aproximam-se mais do modelo de viver em altitude."
 ---
@@ -41,7 +41,7 @@ Não há evidência de que tipos específicos de treino — mais intervalos, men
 
 ## O que a altitude faz
 
-A altitude é o estímulo natural mais potente. Com menos pressão parcial de oxigénio, a EPO sobe nas primeiras horas a dias, e a massa de hemoglobina começa a aumentar depois de algumas semanas. Uma meta-análise de Gore et al. (2013) estimou um ganho de cerca de **1 % na massa de hemoglobina por cada 100 horas** de exposição a altitude moderada, com resultados semelhantes entre o modelo "viver e treinar em altitude" e o "viver em altitude e treinar em baixo".
+A altitude é o estímulo natural mais potente. Com menos pressão parcial de oxigénio, a EPO sobe nas primeiras horas a dias, e a massa de hemoglobina aumenta ao longo das semanas seguintes. Uma meta-análise de Gore et al. (2013) estimou um ganho de cerca de **1 % na massa de hemoglobina por cada 100 horas** de exposição a altitude moderada, com resultados semelhantes entre o modelo "viver e treinar em altitude" e o "viver em altitude e treinar em baixo".
 
 ### Viver alto, treinar baixo
 
@@ -51,7 +51,7 @@ Levine e Stray-Gundersen (1997) mostraram que corredores que viveram a cerca de 
 
 - **Altitude suficiente:** cerca de 2000–2500 m para dormir; abaixo disso o estímulo é pequeno.
 - **Horas suficientes:** muitas horas por dia (as tendas de hipóxia, usadas por alguns atletas, implicam dormir nelas todas as noites).
-- **Tempo suficiente:** três a quatro semanas.
+- **Tempo suficiente:** pelo menos duas semanas, e de preferência três a quatro, porque o ganho acumula com as horas (Gore et al., 2013).
 - **Ferro adequado:** analisa a ferritina antes de um estágio; suplementa apenas com indicação médica.
 - **Resposta individual:** a resposta varia muito entre atletas.
 

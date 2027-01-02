@@ -47,7 +47,7 @@ Uma passada curta mantém o pé debaixo do corpo e dá-te mais apoios para corri
 
 ### Levanta os pés
 
-Tropeçar é uma das causas mais frequentes de queda. Em terreno com raízes e pedras, exagera um pouco a elevação do joelho e do pé — gasta um pouco mais de energia, mas evita o tropeção. Com fadiga, a tendência é arrastar os pés: é aí que tens de estar mais atento.
+Em terreno com raízes e pedras, exagera um pouco a elevação do joelho e do pé — gasta um pouco mais de energia, mas evita o tropeção. Com fadiga, a tendência é arrastar os pés: é aí que tens de estar mais atento.
 
 ### Braços abertos para o equilíbrio
 
@@ -59,7 +59,7 @@ O instinto em descidas é inclinar o tronco para trás, mas isso põe o peso nos
 
 ## A fadiga muda tudo
 
-As quedas acumulam-se no fim das provas por uma razão: o equilíbrio piora com a fadiga. Num ultra de montanha de 330 km, os investigadores mediram o controlo postural de 18 atletas antes, durante e depois da prova: a meio e no fim, precisavam de mais tempo para estabilizar o corpo, sobretudo no plano lateral, e as oscilações aumentaram após a prova (Degache et al., 2014). Os autores atribuem esta perda de equilíbrio à fadiga, agravada pelo terreno instável, pelas subidas e descidas e pela altitude. É também plausível que músculos cansados levantem menos o pé e reajam mais devagar.
+Redobra a atenção no fim das provas: o equilíbrio piora com a fadiga. Num ultra de montanha de 330 km, os investigadores mediram o controlo postural de 18 atletas antes, durante e depois da prova: a meio e no fim, precisavam de mais tempo para estabilizar o corpo, sobretudo no plano lateral, e as oscilações aumentaram após a prova (Degache et al., 2014). Os autores atribuem esta perda de equilíbrio à fadiga, agravada pelo terreno instável, pelas subidas e descidas e pela altitude. É também plausível que músculos cansados levantem menos o pé e reajam mais devagar.
 
 O que fazer:
 
@@ -107,7 +107,7 @@ Mesmo com boa técnica, vais cair um dia. Não há grande evidência científica
 
 1. **Olhar para os pés.** Ficas sempre atrasado em relação ao terreno.
 2. **Passadas longas em descida.** O pé aterra à frente do corpo e escorrega.
-3. **Manter o ritmo com fadiga.** O fim da prova é quando mais cais.
+3. **Manter o ritmo com fadiga.** O fim da prova é quando o teu equilíbrio está pior.
 4. **Comer a correr numa zona técnica.** Para, ou espera por uma zona fácil.
 5. **Só treinar em estrada.** A técnica em trilho treina-se em trilho.
 

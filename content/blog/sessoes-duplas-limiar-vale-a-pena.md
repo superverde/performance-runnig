@@ -45,7 +45,7 @@ Atletas muito bons usam o método. Isso não prova que seja o método que os faz
 ## Porque não encaixa num amador
 
 1. **Falta a base.** Com 40 km semanais, dois treinos de limiar num dia ocupariam uma fatia enorme do total.
-2. **Falta recuperação.** Entre a sessão da manhã e a da tarde, um profissional come e descansa. Tu tens reuniões. O consenso sobre recuperação no desporto trata a gestão da carga e o sono como pilares, não como extras (Kellmann et al., 2018).
+2. **Falta recuperação.** Entre a sessão da manhã e a da tarde, um profissional come e descansa. Tu tens reuniões. O consenso sobre recuperação no desporto sublinha que a recuperação tem de acompanhar a carga e ser ajustada a cada atleta (Kellmann et al., 2018).
 3. **Falta controlo.** Os métodos para estimar o limiar dão resultados diferentes entre si (Faude et al., 2009). Sem medir o lactato, é fácil correr a primeira sessão depressa demais e estragar a segunda.
 4. **Há opções mais simples por esgotar.** Mais um dia de corrida fácil ou uma sessão de limiar regular costumam ser o passo seguinte.
 

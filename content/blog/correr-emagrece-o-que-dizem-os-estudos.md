@@ -58,7 +58,7 @@ Repara nas condições: 5 sessões por semana, durante 10 meses, com o gasto de 
 Thomas e colegas (2012) analisaram 15 estudos de exercício aeróbio em adultos sedentários e compararam a perda de peso observada com a prevista pelo gasto energético do exercício prescrito.
 
 - Na maioria dos estudos, a perda de peso foi **menor do que a prevista**.
-- A principal explicação foi a **compensação alimentar**: as pessoas comeram mais. Num dos estudos analisados, 12 de 13 participantes aumentaram a ingestão de energia.
+- A principal explicação foi a **dose baixa de exercício**, agravada pela **compensação alimentar**: as pessoas comeram mais. Num dos estudos analisados, 12 de 13 participantes aumentaram a ingestão de energia.
 - Num estudo em que a alimentação foi controlada, o metabolismo de repouso ficou abaixo do esperado para o novo peso.
 - A ideia de que as pessoas se mexem menos no resto do dia teve **pouco apoio** nesta análise, embora os dados fossem limitados.
 
@@ -86,7 +86,7 @@ Nada disto é errado em si. Só tens de saber que existe, porque é a explicaç�
 
 ### 3. Junta uma restrição moderada
 
-Segundo o ACSM, atividade moderada combinada com uma restrição alimentar moderada dá melhores resultados do que cada uma isoladamente. Restrições severas não são a resposta, sobretudo se treinas com regularidade.
+Segundo o ACSM, 150 a 250 minutos por semana de atividade moderada melhoram a perda de peso quando se juntam a uma restrição alimentar moderada. Restrições severas não são a resposta, sobretudo se treinas com regularidade.
 
 ### 4. Mantém a força
 

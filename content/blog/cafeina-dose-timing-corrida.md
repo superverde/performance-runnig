@@ -20,13 +20,13 @@ A cafeína é uma das poucas substâncias com efeito ergogénico consistente no 
 
 ## O ganho real: pequeno mas consistente
 
-Antes de falar de doses, convém ter expectativas certas. Numa meta-análise de ensaios em corredores, a cafeína reduziu o tempo em contrarrelógio em cerca de 0,7 % em média, com efeitos maiores em testes de tempo até à exaustão (Wang et al., 2023). Uma rede de meta-análises em várias modalidades de resistência estimou melhorias de 1,6 a 2,2 % com cápsulas de dose baixa a moderada (Xue et al., 2025). Ou seja: vale a pena, mas não transforma a tua forma física.
+Antes de falar de doses, convém ter expectativas certas. Numa meta-análise de ensaios em corredores, a cafeína reduziu o tempo em contrarrelógio em cerca de 0,7 % em média, com efeitos maiores em testes de tempo até à exaustão (Wang et al., 2023). Uma rede de meta-análises em várias modalidades de resistência estimou melhorias de 1,8 a 2,2 % com cápsulas de dose baixa a moderada (Xue et al., 2025). Ou seja: vale a pena, mas não transforma a tua forma física.
 
 A cafeína atua sobretudo no sistema nervoso central, bloqueando os recetores de adenosina. O efeito mais relevante para o corredor é a **redução da perceção de esforço e de dor**: o mesmo ritmo parece mais fácil (Guest et al., 2021). Não "dá energia" no sentido calórico.
 
 ## Passo 1 — Calcular a dose
 
-A ISSN indica que doses de **3–6 mg por kg de peso corporal** melhoram o rendimento de forma consistente, que a dose mínima eficaz pode ser tão baixa como cerca de 2 mg/kg e que doses muito altas, como 9 mg/kg, trazem mais efeitos secundários sem benefício adicional (Guest et al., 2021). Na rede de meta-análises de Xue et al. (2025), a dose baixa (cerca de 3 mg/kg) teve um efeito semelhante ao da dose moderada, com menos efeitos indesejados.
+A ISSN indica que doses de **3–6 mg por kg de peso corporal** melhoram o rendimento de forma consistente, que a dose mínima eficaz pode ser tão baixa como cerca de 2 mg/kg e que doses muito altas, como 9 mg/kg, trazem mais efeitos secundários sem benefício adicional (Guest et al., 2021). Na rede de meta-análises de Xue et al. (2025), a dose baixa (cerca de 3 mg/kg) teve um efeito semelhante ao da dose moderada, e os autores lembram que doses baixas se associam a menos efeitos indesejados.
 
 | Peso corporal | 3 mg/kg | 4 mg/kg | 6 mg/kg |
 |---|---|---|---|

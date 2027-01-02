@@ -75,7 +75,7 @@ Para ultras e provas acima de 4–5 horas, uma estratégia híbrida é a que mai
 **Para trail e ultra:**
 - Nas primeiras 3 horas: géis ou bebidas energéticas a cada 30-45 min
 - A partir da hora 4: introduzir batata cozida com sal, banana, tâmaras, bolo de arroz
-- Aponta para 60–90 g de hidratos por hora em provas longas, consoante a tolerância; em fases muito lentas ou de enjoo, mesmo 30–60 g/h é melhor do que nada
+- A posição da ISSN para ultramaratonas sugere 30–50 g de hidratos por hora (Tiller et al., 2019); só faz sentido ir aos 60–90 g/h a ritmos mais altos e com o intestino treinado
 - Come pouco e muitas vezes: evita passar longos períodos sem ingerir hidratos
 
 **Teste de tolerância gastrointestinal:**
@@ -96,3 +96,5 @@ Jeukendrup, A. E. (2014). A step towards personalized sports nutrition: Carbohyd
 Pfeiffer, B., Stellingwerff, T., Hodgson, A. B., Randell, R., Pöttgen, K., Res, P., & Jeukendrup, A. E. (2012). Nutritional intake and gastrointestinal problems during competitive endurance events. *Medicine & Science in Sports & Exercise*, 44(2), 344–351. https://doi.org/10.1249/MSS.0b013e31822dc809
 
 Burke, L. M., Hawley, J. A., Wong, S. H. S., & Jeukendrup, A. E. (2011). Carbohydrates for training and competition. *Journal of Sports Sciences*, 29(Suppl 1), S17–S27. https://doi.org/10.1080/02640414.2011.585473
+
+Tiller, N. B., Roberts, J. D., Beasley, L., et al. (2019). International Society of Sports Nutrition Position Stand: nutritional considerations for single-stage ultra-marathon training and racing. *Journal of the International Society of Sports Nutrition*, 16(1), 50. https://doi.org/10.1186/s12970-019-0312-9

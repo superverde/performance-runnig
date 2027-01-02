@@ -16,7 +16,7 @@ faqs:
     a: "O peixe gordo é a primeira escolha, porque traz também proteína, vitamina D e iodo. As cápsulas fazem sentido se comes pouco peixe ou se queres chegar às doses usadas nos estudos; escolhe um produto com análise de lotes para reduzir o risco de contaminação."
 ---
 
-O ómega-3 de cadeia longa (EPA e DHA) não te vai tornar mais rápido de um mês para o outro, mas tem um papel real na recuperação: as revisões disponíveis indicam que, tomado em doses de cerca de 1 a 3 g por dia durante várias semanas, pode reduzir as dores musculares e alguns marcadores de dano muscular depois de esforços exigentes. Os efeitos diretos no VO2max e no tempo de prova são, até agora, inconsistentes. Para a maioria dos corredores, a prioridade é comer peixe gordo com regularidade; o suplemento é um complemento opcional, não uma peça obrigatória.
+O ómega-3 de cadeia longa (EPA e DHA) não te vai tornar mais rápido de um mês para o outro, mas pode ajudar um pouco na recuperação: as revisões disponíveis indicam que, tomado em doses de cerca de 1 a 3 g por dia durante várias semanas, pode reduzir as dores musculares e alguns marcadores de dano muscular depois de esforços exigentes. Os efeitos diretos no VO2max e no tempo de prova são, até agora, inconsistentes. Para a maioria dos corredores, a prioridade é comer peixe gordo com regularidade; o suplemento é um complemento opcional, não uma peça obrigatória.
 
 ## O que são o EPA e o DHA
 
@@ -106,7 +106,7 @@ O que conta não é a quantidade de "óleo de peixe" por cápsula, mas a quantid
 
 ## Conclusão
 
-O ómega-3 é um dos poucos suplementos com uma base biológica sólida para a recuperação, mas o efeito é modesto e lento. Garante primeiro peixe gordo na tua alimentação. Se treinas muito, fazes muitas descidas ou comes pouco peixe, uma dose de 1 a 2 g de EPA + DHA por dia durante algumas semanas é uma experiência razoável e segura — desde que avalies o resultado e não esperes que substitua o treino bem planeado e o descanso.
+O ómega-3 tem uma base biológica plausível para a recuperação, mas o efeito é modesto e lento, e o Comité Olímpico Internacional considera limitado o suporte científico. Garante primeiro peixe gordo na tua alimentação. Se treinas muito, fazes muitas descidas ou comes pouco peixe, uma dose de 1 a 2 g de EPA + DHA por dia durante algumas semanas é uma experiência razoável e segura — desde que avalies o resultado e não esperes que substitua o treino bem planeado e o descanso.
 
 ## Referências Científicas
 

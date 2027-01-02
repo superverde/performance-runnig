@@ -62,7 +62,7 @@ O teor de proteína varia com o alimento, a marca e a confeção. Se queres faze
 
 ### Se és vegetariano ou vegano
 
-É perfeitamente possível cobrir as necessidades com plantas, com mais planeamento. Gorissen et al. (2018) analisaram isolados proteicos vegetais e verificaram que, em geral, têm menos aminoácidos essenciais do que as proteínas animais. Combinar fontes, como cereais com leguminosas, aproxima os perfis. Para atletas veganos, Rogerson (2017) sugere apontar para a parte de cima do intervalo, 1,7 a 2,0 g por kg por dia. Vê o [guia para corredores vegetarianos](/blog/corredores-vegetarianos-guia).
+É perfeitamente possível cobrir as necessidades com plantas, com mais planeamento. Gorissen et al. (2018) analisaram isolados proteicos vegetais e verificaram que, em geral, têm menos aminoácidos essenciais do que as proteínas animais. Combinar fontes, como cereais com leguminosas, aproxima os perfis. Para atletas veganos, Rogerson (2017) sugere apontar para a parte de cima do intervalo de 1,4 a 2,0 g por kg por dia, o que na prática dá cerca de 1,7 a 2,0 g. Vê o [guia para corredores vegetarianos](/blog/corredores-vegetarianos-guia).
 
 ## Depois dos 40 ou 50 anos
 

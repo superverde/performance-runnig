@@ -31,7 +31,7 @@ Ferber, Davis e Williams (2003) analisaram 20 corredoras e 20 corredores recreat
 
 ### O conforto é o melhor filtro
 
-Nigg e colegas (2015) concluíram que nem as forças de impacto nem a pronação provaram ser bons preditores de lesão, e propuseram o conforto como filtro para escolher calçado. É o critério mais apoiado pela evidência, para corredoras e corredores.
+Nigg e colegas (2015) concluíram que nem as forças de impacto nem a pronação provaram ser bons preditores de lesão, e propuseram o conforto como filtro para escolher calçado. É uma proposta baseada numa revisão, não um resultado de ensaios, e serve tanto para corredoras como para corredores.
 
 ### Amortecimento e massa corporal
 

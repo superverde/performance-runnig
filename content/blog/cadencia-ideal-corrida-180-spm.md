@@ -57,7 +57,7 @@ O protocolo mais prudente é o aumento gradual:
 
 A regra dos 180 SPM não é um mito completo, mas também não é uma lei: é uma observação feita em atletas de elite, em 1984, a ritmo de competição. Usa a tua cadência habitual como ponto de partida, ajusta apenas se houver sinais de passada demasiado longa ou queixas de sobrecarga no joelho, e faz qualquer alteração de forma gradual ao longo de semanas.
 
-Lê também [Cadência de corrida: aumentar 5-10% os passos reduz lesões](/blog/cadencia-corrida-biomecanica-prevencao-lesoes) e [Overstriding: o que é e como corrigir](/blog/passada-corrida-overstriding-lesao).
+Lê também [Cadência de corrida: aumentar 5-10% os passos reduz a carga](/blog/cadencia-corrida-biomecanica-prevencao-lesoes) e [Overstriding: o que é e como corrigir](/blog/passada-corrida-overstriding-lesao).
 
 ## Referências Científicas
 

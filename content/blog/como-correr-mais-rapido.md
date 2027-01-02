@@ -54,7 +54,7 @@ Exemplos práticos:
 
 ## 2. Treina o limiar com regularidade
 
-O treino ao limiar é um dos investimentos com melhor retorno para corredores de fundo, e é frequentemente esquecido.
+O treino ao limiar é uma peça habitual do treino de fundo, e muitos amadores esquecem-no.
 
 O ritmo de limiar é "confortavelmente duro": consegues dizer palavras soltas, mas não frases. Para muitos corredores treinados, anda perto do ritmo que conseguem sustentar durante cerca de uma hora.
 

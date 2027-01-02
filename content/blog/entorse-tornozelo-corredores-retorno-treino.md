@@ -74,9 +74,9 @@ Nas entorses ligeiras este regresso pode acontecer em dias a poucas semanas; nas
 
 ## Fase 4 — evitar a próxima entorse
 
-Um dos principais fatores de risco para uma entorse é já ter tido uma. E uma parte importante de quem sofre a primeira entorse desenvolve instabilidade crónica do tornozelo, com sensação de «tornozelo a falhar» e entorses repetidas (Doherty et al., 2016). Por isso a reabilitação não acaba quando a dor desaparece.
+Um dos principais fatores de risco para uma entorse é já ter tido uma. E, no ano seguinte à primeira entorse, pode instalar-se uma instabilidade crónica do tornozelo, com sensação de «tornozelo a falhar» e entorses repetidas. Num estudo que seguiu 82 pessoas após a primeira entorse, não conseguir fazer um salto vertical e uma receção numa perna duas semanas depois ajudou a prever essa instabilidade aos 12 meses (Doherty et al., 2016). Por isso a reabilitação não acaba quando a dor desaparece.
 
-- **Treino propriocetivo em casa:** num ensaio aleatorizado, um programa de 8 semanas de exercícios de equilíbrio feitos em casa, sem supervisão, reduziu o risco de nova entorse em pessoas que tinham sofrido uma entorse recente (Hupperets et al., 2009).
+- **Treino propriocetivo em casa:** num ensaio aleatorizado, um programa de 8 semanas de exercícios de equilíbrio feitos em casa, sem supervisão, reduziu as recidivas ao longo de um ano: 22% contra 33% em quem só teve os cuidados habituais. Participaram 522 atletas com uma entorse nos dois meses anteriores (Hupperets et al., 2009).
 - **Suporte no regresso ao desporto:** a diretriz recomenda o uso de ortótese ou ligadura para prevenir recidivas, sobretudo nos primeiros meses (Vuurberg et al., 2018).
 - **Força continuada:** mantém os exercícios de gémeos e de eversão no teu treino de força.
 - **Atenção no trail:** fadiga e descidas técnicas aumentam o risco. Trabalha a técnica — vê [descidas em trail](/blog/descidas-em-trail-tecnica-medo-e-prevencao-de-lesoes) — e não hesites em abrandar quando estás cansado.

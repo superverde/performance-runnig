@@ -84,7 +84,7 @@ As regras da ISF não impõem uma lista fixa para todas as provas: o diretor de 
 ## Erros comuns
 
 1. **Tratar uma prova de skyrunning como um trail qualquer.** Os troços acima de 30% de inclinação exigem marcha eficiente e força, não apenas resistência aeróbia.
-2. **Treinar só subidas.** As descidas técnicas são onde se perde mais tempo e onde a fadiga muscular se acumula.
+2. **Treinar só subidas.** As descidas técnicas também custam tempo e são as que mais dano muscular provocam.
 3. **Ignorar a meteorologia de montanha.** O frio, o vento e as mudanças rápidas de tempo são riscos reais; o equipamento obrigatório existe por isso.
 4. **Subestimar a altitude.** Com a menor disponibilidade de oxigénio em altitude, o ritmo sustentável desce, e quem não está aclimatado sente-o mais.
 

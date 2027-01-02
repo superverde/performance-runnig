@@ -18,7 +18,7 @@ faqs:
 
 ## Introdução
 
-O treino intervalado de alta intensidade — mais conhecido pela sigla inglesa HIIT (*High-Intensity Interval Training*) — é frequentemente mencionado como o método mais eficaz para melhorar a performance em corredores. A afirmação tem mérito científico real, mas a aplicação prática está cheia de equívocos. Muitos corredores confundem intensidade com velocidade máxima, usam o HIIT em excesso ou aplicam-no sem qualquer estrutura de periodização. O resultado é cansaço crónico, estagnação e lesão.
+O treino intervalado de alta intensidade — mais conhecido pela sigla inglesa HIIT (*High-Intensity Interval Training*) — é frequentemente mencionado como o método mais eficaz para melhorar a performance em corredores. A afirmação tem mérito científico real, mas a aplicação prática está cheia de equívocos. Muitos corredores confundem intensidade com velocidade máxima, usam o HIIT em excesso ou aplicam-no sem qualquer estrutura de periodização. O resultado pode ser cansaço acumulado e estagnação.
 
 Este artigo explica o que é o HIIT do ponto de vista fisiológico, porque é eficaz quando bem aplicado, e como o podes integrar de forma inteligente no teu plano de treino.
 
@@ -28,7 +28,7 @@ Este artigo explica o que é o HIIT do ponto de vista fisiológico, porque é ef
 
 Para compreender porque o HIIT funciona, é necessário entender o que ocorre a nível fisiológico durante os esforços de alta intensidade. Quando a intensidade ultrapassa o segundo limiar (o chamado limiar anaeróbio, que em corredores treinados se situa muitas vezes entre cerca de 75 e 90% do VO2max, com grande variação individual), o organismo recruta uma proporção crescente de fibras musculares de contração rápida, o lactato acumula-se e o sistema cardiovascular é forçado a trabalhar próximo do seu limite.
 
-Este stress fisiológico elevado desencadeia adaptações que os treinos de intensidade moderada simplesmente não conseguem provocar com a mesma eficiência. Num estudo clássico, Helgerud et al. (2007) mostraram que oito semanas de intervalos a 90–95% da frequência cardíaca máxima (FCmax), três vezes por semana, produziram melhorias no VO2max superiores às obtidas com treino contínuo de intensidade moderada ou ao limiar com o mesmo trabalho total.
+Este stress fisiológico elevado é um estímulo forte para o VO2max. Num estudo clássico, Helgerud et al. (2007) mostraram que oito semanas de intervalos a 90–95% da frequência cardíaca máxima (FCmax), três vezes por semana, produziram melhorias no VO2max superiores às obtidas com treino contínuo de intensidade moderada ou ao limiar com o mesmo trabalho total.
 
 As principais adaptações do HIIT incluem:
 

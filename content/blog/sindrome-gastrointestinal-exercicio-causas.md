@@ -38,7 +38,7 @@ As três somam-se. O mesmo gel que te cai bem num treino fresco pode ser demais 
 
 ## O dilema do ultra
 
-Sem comer, ficas sem energia. A comer muito, arriscas-te a enjoar. Num estudo com atletas em provas de endurance, uma maior ingestão de hidratos associou-se a melhor desempenho, mas também a mais sintomas em quem já tinha tendência para eles (Pfeiffer et al., 2012).
+Sem comer, ficas sem energia. A comer muito, arriscas-te a enjoar. Num estudo com 221 atletas em provas de endurance, quem comeu mais hidratos no Ironman acabou mais depressa, mas também teve mais náuseas e gases. Os problemas graves foram mais comuns em quem já tinha historial deles (Pfeiffer et al., 2012).
 
 Não existe, por isso, uma dose boa para todos. Existe a dose que **tu** treinaste. Jeukendrup (2017) reviu os dados sobre a adaptação do intestino e sugere que é possível melhorar a tolerância ao volume e a absorção de hidratos, embora parte da evidência venha de animais. O método está em [gut training para corrida longa](/blog/gut-training-estomago-corrida-longa).
 

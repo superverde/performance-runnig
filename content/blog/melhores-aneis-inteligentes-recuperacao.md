@@ -84,4 +84,4 @@ Seja qual for o anel, usa-o para ver **tendências** de sono, frequência cardí
 
 ---
 
-Para saber mais sobre força reativa e pliometria na corrida, consulta o nosso artigo sobre [Força reativa, pliometria e corrida](/blog/forca-reativa-plyometria-corrida) e sobre a diferença entre massagem e libertação miofascial em [Massagem vs Libertação Miofascial](/blog/massagem-vs-libertacao-miofascial).
+Para comparares um anel com um relógio, lê [anéis inteligentes ou relógios GPS](/blog/aneis-inteligentes-vs-relogios-gps-recuperacao).

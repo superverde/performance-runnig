@@ -37,7 +37,7 @@ Anéis inteligentes e relógios GPS medem coisas parecidas, mas foram feitos par
 ## O que diz a evidência sobre precisão
 
 - **Sono:** de Zambotti e colegas (2019) compararam o anel Oura com polissonografia em adolescentes e jovens adultos. O anel identificou bem o sono vs. vigília, mas foi menos preciso a distinguir as fases do sono. Esta limitação aplica-se a praticamente todos os wearables de consumo: o tempo total de sono é razoável, as fases são estimativas.
-- **Frequência cardíaca durante o exercício:** os sensores óticos de pulso são razoáveis em ritmo constante, mas perdem precisão com intensidade alta e mudanças rápidas (Gillinov et al., 2017). Se treinas por zonas em séries curtas, uma banda peitoral continua a ser a referência — vê [bandas peitorais de frequência cardíaca](/blog/melhores-bandas-peitorais-frequencia-cardiaca).
+- **Frequência cardíaca durante o exercício:** a precisão dos sensores óticos varia com o aparelho e com o tipo de exercício. Num estudo com 50 adultos, foi melhor na passadeira, e a banda com elétrodos foi a que mais se aproximou do eletrocardiograma (Gillinov et al., 2017). Se treinas por zonas em séries curtas, uma banda peitoral continua a ser a referência — vê [bandas peitorais de frequência cardíaca](/blog/melhores-bandas-peitorais-frequencia-cardiaca).
 - **HRV:** é útil sobretudo como **tendência** individual, comparada com a tua própria linha de base, e não como valor isolado (Plews et al., 2013). Mede sempre nas mesmas condições — de noite, com o mesmo aparelho. Mais em [HRV e recuperação em atletas de endurance](/blog/hrv-recuperacao-atletas-endurance).
 
 ## Como escolher: critérios que importam

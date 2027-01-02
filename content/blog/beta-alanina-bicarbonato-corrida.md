@@ -16,7 +16,7 @@ faqs:
     a: "A posição da ISSN aponta 0,2 g/kg como dose mínima eficaz e 0,3 g/kg como dose ótima, entre 60 e 180 minutos antes do esforço. Testa sempre em treino, porque os efeitos gastrointestinais são frequentes, e fala com o médico se tens hipertensão."
 ---
 
-A beta-alanina e o bicarbonato de sódio estão entre os poucos suplementos com evidência sólida de benefício no desempenho. O consenso do Comité Olímpico Internacional sobre suplementos inclui-os no pequeno grupo com boa evidência, ao lado da cafeína, da creatina e dos nitratos (Maughan et al., 2018). Mas há uma condição: só fazem diferença num tipo de esforço muito específico — curto, muito intenso e limitado pela acumulação de iões de hidrogénio (acidose) no músculo.
+A beta-alanina e o bicarbonato de sódio estão entre os poucos suplementos com evidência sólida de benefício no desempenho. O consenso do Comité Olímpico Internacional sobre suplementos inclui-os no pequeno grupo com boa evidência, ao lado da cafeína, da creatina e dos nitratos, embora com mais reservas no caso da beta-alanina (Maughan et al., 2018). Mas há uma condição: só fazem diferença num tipo de esforço muito específico — curto, muito intenso e limitado pela acumulação de iões de hidrogénio (acidose) no músculo.
 
 Para um corredor, isto significa provas e treinos entre cerca de 30 segundos e 10 minutos: 400 m, 800 m, 1500 m, a milha, séries curtas de pista ou o sprint final de uma prova. Numa maratona ou num ultra, o contributo é pequeno ou inexistente.
 

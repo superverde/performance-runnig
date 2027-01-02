@@ -49,7 +49,7 @@ Os dados sobre fatores de risco vêm sobretudo de estudos observacionais e de re
 
 ## Em resumo
 
-Uma lesão óssea de stress resulta, tipicamente, de carga a mais, recuperação a menos e energia insuficiente. Ao progredir com calma, ao alimentar-te adequadamente e ao valorizar uma dor óssea localizada, reduzes muito a probabilidade de uma paragem longa. E, se a dor for localizada e persistente, a avaliação médica não deve esperar.
+Uma lesão óssea de stress resulta, tipicamente, de carga a mais, recuperação a menos e energia insuficiente. Ao progredir com calma, ao alimentar-te adequadamente e ao valorizar uma dor óssea localizada, ajudas a reduzir o risco de uma paragem longa. E, se a dor for localizada e persistente, a avaliação médica não deve esperar.
 
 Este artigo tem fins informativos e não substitui a avaliação de um médico ou fisioterapeuta.
 

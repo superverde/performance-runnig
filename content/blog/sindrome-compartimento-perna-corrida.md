@@ -76,7 +76,7 @@ Uma radiografia ou uma ressonância em repouso normais **não excluem** o proble
 
 A decisão é sempre do médico que te acompanha, e depende dos sintomas, do compartimento afetado e dos teus objetivos.
 
-- **Sem cirurgia:** parar as atividades que provocam a dor, trabalho com fisioterapeuta e, em alguns casos, alterar a técnica de corrida. Os especialistas do consenso Delphi consideraram estas duas componentes valiosas, mas a evidência sobre a reeducação da corrida assenta sobretudo em relatos de casos, como o de Allison et al. (2023), o que é evidência fraca.
+- **Sem cirurgia:** parar as atividades que provocam a dor e reeducar a técnica de corrida foram as medidas que os especialistas do consenso Delphi consideraram valiosas. O acompanhamento por fisioterapeuta pode juntar-se conforme o caso. Ainda assim, a evidência sobre a reeducação da corrida assenta sobretudo em relatos de casos, como o de Allison et al. (2023), o que é evidência fraca.
 - **Com cirurgia:** a fasciotomia, em que se abre a fáscia para reduzir a pressão. Na revisão de Dean et al. (2024) foi o tratamento mais estudado, com taxas de satisfação entre 42 % e 94 % e de regresso ao desporto entre 26 % e 100 %, conforme o estudo. Como qualquer cirurgia, tem riscos e não resulta em toda a gente. Pergunta ao cirurgião que resultados espera no teu caso.
 
 Gelo, massagem e meias de compressão não resolvem a causa. Não compres soluções antes de teres um diagnóstico.

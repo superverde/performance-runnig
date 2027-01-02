@@ -9,7 +9,7 @@ keywords: ["sprints em subida", "sprints de 10 segundos", "treino de subida curt
 readTime: 6
 faqs:
   - q: "Quantos hill sprints devo fazer?"
-    a: "Começa com 4 a 6 sprints de 8 a 10 segundos e acrescenta 1 ou 2 por semana até 8 a 10. Mais do que isso raramente acrescenta benefício."
+    a: "Começa com 4 a 6 sprints de 8 a 10 segundos e acrescenta 1 ou 2 por semana até 8 a 10. É uma referência de treino, não um limite saído de estudos."
   - q: "Quanto tempo devo recuperar entre hill sprints?"
     a: "A recuperação deve ser completa: desce a andar e espera até te sentires pronto para repetir com a mesma qualidade, normalmente 1,5 a 3 minutos."
   - q: "Os hill sprints cansam muito?"

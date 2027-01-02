@@ -23,7 +23,7 @@ Não existe um número certo para toda a gente: quantos km por semana deves corr
 O volume semanal é uma ferramenta, não um objetivo em si. Correr 60 km por semana não faz sentido se o teu objetivo é saúde, e 15 km por semana dificilmente te preparam bem para uma maratona. Antes de olhares para o número, responde a três perguntas:
 
 1. **Qual é o objetivo?** Saúde, 5km, 10km, meia maratona, maratona, trail.
-2. **Há quanto tempo corres de forma regular?** Os principiantes adaptam-se mais lentamente — o coração e os pulmões evoluem depressa, mas tendões, ossos e articulações precisam de mais tempo.
+2. **Há quanto tempo corres de forma regular?** Os principiantes precisam de mais paciência — o coração e os pulmões evoluem depressa, mas tendões, ossos e articulações precisam de mais tempo.
 3. **Quantos dias e quanto tempo tens por semana?** Um plano que não cabe na tua vida não é um bom plano.
 
 ## Correr para a saúde: menos do que pensas
@@ -71,7 +71,7 @@ Isso não quer dizer que possas aumentar à vontade. Num estudo de coorte com 87
 - **Aumenta em degraus, não em rampa contínua:** sobe o volume durante 2–3 semanas e faz uma semana mais leve (cerca de 20–30 % menos). Vê como programar em [semanas de deload](/blog/deload-semana-recuperacao-programar).
 - **Aumenta primeiro a frequência, depois a duração:** passar de 3 para 4 corridas curtas é mais fácil de tolerar do que alongar muito uma única sessão.
 - **Não aumentes volume e intensidade ao mesmo tempo.** Se estás a introduzir séries, mantém os quilómetros.
-- **Olha para a carga recente vs. habitual:** a relação entre o que fizeste na última semana e nas últimas 4 é útil para evitar picos — explicamos o conceito em [carga aguda e crónica](/blog/carga-treino-aguda-cronica-racio).
+- **Vigia a corrida mais longa:** evita que uma só sessão passe muito além da mais longa do último mês — explicamos porquê em [a regra dos 10%](/blog/progressao-volume-regra-10-porcento).
 
 ## Mais quilómetros, mas a que ritmo?
 

@@ -38,7 +38,7 @@ Também não há vantagem clara de um padrão sobre outro em termos de consumo d
 
 ## O que realmente importa: onde o pé aterra
 
-Mais relevante do que a parte do pé que toca primeiro é a distância a que o pé aterra à frente do corpo. Aterrar com a perna esticada e o pé muito adiantado (overstriding) aumenta a força de travagem a cada passo. Lieberman et al. (2015) mostraram que aumentar a frequência de passos e aterrar com o pé mais perto do centro de massa reduz a força de travagem, independentemente do tipo de apoio.
+Mais relevante do que a parte do pé que toca primeiro é a distância a que o pé aterra à frente do corpo. Aterrar com a perna esticada e o pé muito adiantado (overstriding) aumenta a força de travagem a cada passo. Lieberman et al. (2015) mostraram que aumentar a frequência de passos e aterrar com o pé mais perto do centro de massa reduz a força de travagem.
 
 ## Aplicação prática
 

@@ -13,12 +13,12 @@ faqs:
   - q: "Como sei quanto líquido perdi num treino?"
     a: "Pesa-te sem roupa antes e depois, soma o que bebeste e desconta a urina. Cada quilo perdido corresponde a cerca de um litro de suor."
   - q: "O leite é bom para recuperar depois de correr?"
-    a: "Sim. Bebidas com eletrólitos, proteína e hidratos, como o leite, ficam retidas no corpo durante mais tempo do que a água simples, o que ajuda a reidratação."
+    a: "Sim. Num estudo com 72 homens, o leite, gordo ou magro, ficou retido no corpo durante mais tempo do que a água simples. Traz ainda proteína e hidratos, úteis depois do treino."
 ---
 
 ## Introdução
 
-A hidratação é provavelmente o fator nutricional mais subestimado no treino de corrida. Não porque os corredores não bebam — bebem. O problema é que a maioria bebe sem critério, sem estratégia e, frequentemente, errado. Bebem demasiado antes da prova, demasiado pouco durante o esforço prolongado, ou ignoram completamente a reidratação pós-treino. O resultado é sempre o mesmo: performance abaixo do potencial, recuperação mais lenta e, nos casos mais graves, consequências clínicas sérias.
+Beber parece a parte mais simples da corrida, mas há dois erros opostos a evitar: perder demasiado líquido num esforço longo e quente, o que pode prejudicar o rendimento, e beber mais do que se perde, o que nos casos mais graves tem consequências clínicas sérias.
 
 A ciência da hidratação no desporto avançou consideravelmente nas últimas décadas. Sabemos hoje que as recomendações de «beber 8 copos por dia» são demasiado simplistas para atletas. Sabemos que a sede é um bom guia na maioria das situações, mas que em esforços longos e quentes, com perdas de suor elevadas, um plano individual é mais seguro. E sabemos que tanto a desidratação como a hiperidratação têm consequências fisiológicas reais e mensuráveis. Este artigo organiza esse conhecimento em protocolos práticos para antes, durante e após a corrida.
 
@@ -51,9 +51,9 @@ A resposta mais equilibrada, suportada pelas evidências atuais, é contextual:
 
 **Treinos curtos (<60 minutos):** beber pela sensação de sede é geralmente suficiente. Não é necessário hidratar durante esforços de menos de uma hora em condições normais de temperatura.
 
-**Treinos de 60–90 minutos:** em tempo fresco, a sede continua a ser um bom guia. Em calor ou se suas muito, bebe pequenos goles regulares; um ponto de partida comum é 400–800 ml/hora, ajustado à taxa de sudação individual (Sawka et al., 2007).
+**Treinos de 60–90 minutos:** em tempo fresco, a sede continua a ser um bom guia. Em calor ou se suas muito, bebe pequenos goles regulares; o ponto de partida que o ACSM sugere a maratonistas é 400–800 ml/hora, ajustado à taxa de sudação individual (Sawka et al., 2007).
 
-**Treinos e provas >90 minutos:** um plano estruturado faz sentido. O objetivo não é repor tudo o que perdes, mas evitar perder mais de cerca de 2% do peso — e nunca ganhar peso. Bebidas com sódio (cerca de 460–690 mg por litro, segundo o ACSM) ajudam a repor parte do que sai no suor e tornam a bebida mais apetecível (Sawka et al., 2007).
+**Treinos e provas >90 minutos:** um plano estruturado faz sentido. O objetivo não é repor tudo o que perdes, mas evitar perder mais de cerca de 2% do peso — e nunca ganhar peso. Bebidas com sódio (cerca de 460–690 mg por litro, valores do Institute of Medicine citados pelo ACSM) ajudam a repor parte do que sai no suor e tornam a bebida mais apetecível (Sawka et al., 2007).
 
 **Condições de calor extremo:** aumentar o volume de fluidos e a frequência de ingestão, prestando atenção aos sinais de alarme (tontura, náusea, confusão).
 
@@ -64,7 +64,7 @@ A reidratação pós-treino é cronicamente negligenciada. Os corredores chegam 
 Para uma reidratação eficaz após treinos longos ou intensos:
 - Se perdeste muito peso e precisas de recuperar depressa, o objetivo é beber cerca de 150% do fluido perdido, de forma gradual nas horas seguintes, porque parte do que bebes é eliminado na urina (Shirreffs & Sawka, 2011). A pesagem antes e após o treino é o método mais simples: 1 kg perdido ≈ 1 litro de défice.
 - A reidratação deve incluir sódio, que ajuda a reter o líquido e a manter a sede. Uma opção prática é comer uma refeição com algum sal acompanhada de líquidos.
-- Bebidas com eletrólitos, proteína ou hidratos, como o leite, ficam retidas no corpo durante mais tempo do que a água simples, segundo o índice de hidratação de bebidas (Maughan et al., 2016).
+- O leite, gordo ou magro, e as soluções de reidratação oral ficam retidos no corpo durante mais tempo do que a água simples. No mesmo estudo, com 72 homens bem hidratados, a bebida desportiva testada não se distinguiu da água (Maughan et al., 2016).
 - Se tens 24 horas ou mais até ao próximo treino, as refeições e bebidas normais costumam ser suficientes.
 
 ## Erros Comuns na Hidratação de Corredores
@@ -73,7 +73,7 @@ Para uma reidratação eficaz após treinos longos ou intensos:
 
 **Erro 2: Hiperidratação pré-prova.** Beber quantidades excessivas antes de uma maratona não armazena líquido extra útil — a maior parte é eliminada na urina, e em excesso pode contribuir para diluir o sódio no sangue.
 
-**Erro 3: Ignorar a cor da urina.** É o indicador mais simples e mais ignorado. Urina escura antes de um treino longo é um sinal claro de partir em défice.
+**Erro 3: Ignorar a cor da urina.** É um indicador simples, embora imperfeito. Urina escura antes de um treino longo sugere que partes em défice.
 
 **Erro 4: Não adaptar ao calor.** A taxa de sudação num dia quente pode ser muito superior à de um dia fresco. Usar os mesmos volumes de fluido independentemente da temperatura é um erro; mede a tua [taxa de suor](/blog/taxa-de-suor-calcular-plano-hidratacao) em condições diferentes.
 

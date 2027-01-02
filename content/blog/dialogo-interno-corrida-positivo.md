@@ -31,7 +31,7 @@ E há o diálogo espontâneo — muitas vezes negativo — que surge quando o es
 
 ### Um efeito real e consistente
 
-Uma meta-análise de 32 estudos encontrou um **efeito positivo moderado** do *self-talk* no rendimento desportivo. O efeito foi maior em tarefas de precisão do que em tarefas motoras globais (onde o instrucional superou o motivacional), maior em tarefas novas e, sobretudo, maior quando os participantes **treinaram** previamente o *self-talk* (Hatzigeorgiadis et al., 2011). Para a corrida — uma tarefa global e bem aprendida — o efeito esperado é mais modesto, mas os estudos específicos de resistência abaixo mostram que existe.
+Uma meta-análise de 32 estudos encontrou um **efeito positivo moderado** do *self-talk* no rendimento desportivo. O efeito foi maior em tarefas de precisão, onde o instrucional superou o motivacional, do que em tarefas motoras globais, maior em tarefas novas e, sobretudo, maior quando os participantes **treinaram** previamente o *self-talk* (Hatzigeorgiadis et al., 2011). Para a corrida — uma tarefa global e bem aprendida — o efeito esperado é mais modesto, mas os estudos específicos de resistência abaixo mostram que existe.
 
 ### Mais tempo até à exaustão, menos esforço percebido
 

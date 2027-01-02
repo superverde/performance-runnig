@@ -78,7 +78,7 @@ Para ver como a força se encaixa com o resto do plano, lê o nosso artigo sobre
 ## Erros comuns
 
 1. **Fazer só séries longas e leves** – é o estímulo que a corrida já dá.
-2. **Saltar a fase de aprendizagem** – carga elevada com má técnica é a principal fonte de problemas.
+2. **Saltar a fase de aprendizagem** – aprende primeiro o movimento com carga moderada.
 3. **Treinar força até à exaustão** – compromete os treinos de corrida seguintes.
 4. **Parar a força durante a época de provas** – uma sessão semanal chega para manter os ganhos.
 5. **Esperar resultados em duas semanas** – os estudos usam programas de vários meses.

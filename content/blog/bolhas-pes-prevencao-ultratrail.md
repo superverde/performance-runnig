@@ -10,7 +10,7 @@ faqs:
   - q: "Devo rebentar uma bolha no pé?"
     a: "Se for pequena e não doer, deixa-a intacta e protege-a. Se for grande, tensa e dolorosa, podes drená-la com uma agulha esterilizada junto à margem, mantendo a pele por cima como proteção, e cobri-la com um penso limpo. Nunca arranques a pele da bolha."
   - q: "Qual é a forma mais eficaz de prevenir bolhas numa prova longa?"
-    a: "Calçado com o tamanho certo e já testado, meias técnicas sem algodão, pés o mais secos possível e proteção das zonas onde costumas ter bolhas. Num ensaio em ultramaratona, fita de papel aplicada nessas zonas reduziu claramente o número de bolhas."
+    a: "Calçado com o tamanho certo e já testado, meias técnicas sem algodão, pés o mais secos possível e proteção das zonas onde costumas ter bolhas. Num ensaio em ultramaratonas por etapas, a fita de papel aplicada nessas zonas reduziu as bolhas em 40 %."
   - q: "Quando é que uma bolha precisa de ser vista por um médico?"
     a: "Quando há sinais de infeção — vermelhidão que se espalha, calor, pus, dor crescente ou febre — ou se tens diabetes, problemas de circulação ou perda de sensibilidade nos pés. Nesses casos, qualquer bolha deve ser avaliada por um profissional de saúde."
 ---
@@ -24,14 +24,14 @@ Uma bolha de fricção forma-se quando forças repetidas de atrito e de deslizam
 Os principais fatores que aumentam o risco são:
 
 - **Fricção elevada e repetida** — quanto maior a força de atrito, menos ciclos são necessários para formar uma bolha.
-- **Humidade** — a pele moderadamente húmida tem mais atrito do que a pele seca; pés suados ou molhados por chuva e passagens de água são um fator clássico.
+- **Humidade** — a pele húmida tem mais atrito do que a pele muito seca ou muito molhada (Knapik et al., 1995); pés suados ou molhados por chuva e passagens de água são um fator clássico.
 - **Calor** — aumenta o suor e o inchaço dos pés.
 - **Calçado mal ajustado** — demasiado apertado, demasiado largo ou com costuras em zonas sensíveis.
 - **Duração e terreno** — provas longas, descidas prolongadas e terreno irregular multiplicam os pontos de atrito.
 
 ## Quão frequentes são
 
-As lesões de pele são das queixas mais frequentes em maratonistas, e as bolhas estão entre as mais comuns (Mailler & Adams, 2004). Em provas de vários dias, o problema é ainda mais marcado: num ensaio realizado numa ultramaratona por etapas de cerca de 250 km em deserto, 63 % dos corredores desenvolveram bolhas nas zonas não protegidas dos pés (Lipman et al., 2016).
+As lesões de pele são das queixas mais frequentes em maratonistas, e as bolhas estão entre as mais comuns (Mailler & Adams, 2004). Em provas de vários dias, o problema é ainda mais marcado: num ensaio com 128 corredores em ultramaratonas de 250 km por etapas, em quatro desertos, 83 % tiveram bolhas no pé estudado (Lipman et al., 2016).
 
 ## Prevenção
 
@@ -50,11 +50,11 @@ As lesões de pele são das queixas mais frequentes em maratonistas, e as bolhas
 
 ### 3. Fita nas zonas de risco
 
-Num ensaio aleatorizado com 128 corredores de ultramaratona por etapas, a aplicação de fita de papel (do tipo usado em farmácia) nas zonas habituais de bolhas reduziu claramente a sua ocorrência: 77 % dos corredores não tiveram bolhas nas zonas com fita, contra 63 % que desenvolveram bolhas nas zonas sem fita (Lipman et al., 2016). É barato, simples e fácil de testar em treino.
+Nesse mesmo ensaio aleatorizado, a fita de papel (do tipo usado em farmácia) foi aplicada nas zonas habituais de bolhas de um dos pés e comparada com as zonas sem fita do mesmo pé. Reduziu as bolhas em 40 % e resultou em 77 % dos corredores (Lipman et al., 2016). É barato, simples e fácil de testar em treino.
 
 ### 4. Lubrificantes, pós e antitranspirantes
 
-A evidência sobre lubrificantes, pós secantes e antitranspirantes é inconsistente (Knapik et al., 1995). Muitos corredores beneficiam de lubrificante nas zonas de atrito; outros preferem manter os pés secos com pó. Testa nos treinos e escolhe o que funciona contigo. Vê os [produtos anti-fricção](/blog/anti-friccao-vaselina-produtos-prevenir-bolhas-assaduras).
+Na revisão de Knapik e colegas (1995), os pós secantes e os antitranspirantes com emolientes não pareceram ajudar. Muitos corredores usam lubrificante nas zonas de atrito; é prática comum, não uma medida comprovada pelos estudos que citamos. Se quiseres usar, testa primeiro nos treinos. Vê os [produtos anti-fricção](/blog/anti-friccao-vaselina-produtos-prevenir-bolhas-assaduras).
 
 ### 5. Pés secos e limpos durante a prova
 
@@ -83,7 +83,7 @@ Deixa-a intacta. A pele por cima é a melhor proteção contra infeções. Cobre
 1. Lava as mãos e limpa a zona.
 2. Usa uma agulha esterilizada para fazer um pequeno orifício junto à margem da bolha.
 3. Pressiona suavemente para sair o líquido.
-4. **Mantém a pele por cima** — não a recortes.
+4. **Mantém a pele por cima** — não a recortes. Drenar mantendo o «teto» da bolha parece ser a opção com menos desconforto e pode reduzir o risco de infeção (Knapik et al., 1995).
 5. Cobre com um penso limpo ou hidrocoloide.
 
 ### Bolha rebentada com pele solta
@@ -102,7 +102,7 @@ Limpa com água e sabão ou soro, aplica um penso limpo (hidrocoloide se possív
 - Pensos hidrocoloides de vários tamanhos
 - Toalhetes ou soro para limpar
 - Agulha esterilizada e compressas
-- Lubrificante ou pó, conforme o que testaste
+- Lubrificante, se já o testaste nos treinos
 - Meias de reserva
 
 Confirma também o [material obrigatório do ultra trail](/blog/equipamento-obrigatorio-ultra-trail-checklist).
@@ -111,7 +111,7 @@ Confirma também o [material obrigatório do ultra trail](/blog/equipamento-obri
 
 1. **Estrear sapatilhas ou meias na prova.**
 2. **Ignorar o «hot spot»** à espera que passe.
-3. **Recortar a pele da bolha**, o que aumenta a dor e o risco de infeção.
+3. **Recortar a pele da bolha**, que protege a zona e pode reduzir o risco de infeção.
 4. **Correr com meias molhadas durante horas** quando há possibilidade de trocar.
 5. **Usar calçado demasiado justo** em provas longas e com calor.
 

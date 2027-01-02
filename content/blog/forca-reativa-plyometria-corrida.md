@@ -9,7 +9,7 @@ keywords: ["exercícios pliométricos", "força reativa", "saltos para corredore
 readTime: 6
 faqs:
   - q: "Quais são os principais benefícios da pliometria para corredores?"
-    a: "Vários estudos mostram melhorias na economia de corrida e no rendimento em provas de 3 a 5 km, associadas a maior rigidez musculotendinosa e melhor aproveitamento da energia elástica. Os efeitos são moderados e somam-se ao treino de corrida, não o substituem."
+    a: "Vários estudos mostram melhorias na economia de corrida e no rendimento em provas de 3 a 5 km, associadas a maior rigidez musculotendinosa e melhor aproveitamento da energia elástica. O tamanho do efeito varia de estudo para estudo, e a pliometria soma-se ao treino de corrida, não o substitui."
   - q: "Com que frequência devo fazer pliometria?"
     a: "Para a maioria dos corredores, 1 a 2 sessões curtas por semana chegam, com pelo menos 48 horas entre elas. Começa com volumes baixos e aumenta de forma gradual ao longo de várias semanas."
   - q: "Posso combinar pliometria com treinos de velocidade?"
@@ -29,7 +29,7 @@ A **economia de corrida** — o custo de oxigénio (ou de energia) para correr a
 - **Paavolainen et al. (1999)**: em corredores de corta-mato bem treinados, substituir parte do volume de corrida por 9 semanas de treino explosivo (sprints e saltos) melhorou a economia de corrida e o tempo aos 5 km, sem alterar o VO2max.
 - **Spurrs et al. (2003)**: 6 semanas de pliometria melhoraram a economia de corrida e o tempo aos 3 km em corredores moderadamente treinados, com aumento da rigidez musculotendinosa da perna.
 - **Saunders et al. (2006)**: em corredores altamente treinados, 9 semanas de pliometria melhoraram a economia de corrida à velocidade mais alta testada, mas não às velocidades mais lentas.
-- **Revisões e meta-análises** (Balsalobre-Fernández et al., 2016; Blagrove et al., 2018) concluem que o treino de força — incluindo pliometria e força máxima — melhora a economia de corrida em corredores de fundo, com efeitos moderados e sem prejudicar o VO2max.
+- **Revisões e meta-análises** (Balsalobre-Fernández et al., 2016; Blagrove et al., 2018) concluem que o treino de força — incluindo pliometria e força máxima — melhora a economia de corrida em corredores de fundo, sem prejudicar o VO2max. O tamanho do efeito varia de estudo para estudo.
 
 Dois pontos de prudência: os estudos são pequenos e de curta duração, e o ganho varia muito entre pessoas. A pliometria é um complemento valioso, não um atalho.
 
@@ -92,7 +92,7 @@ Juntar a pliometria a um dia já exigente permite manter os dias fáceis realmen
 2. **Volume de ginásio**: muitas séries até à fadiga transformam pliometria em treino de resistência e aumentam o risco de sobrecarga no tendão de Aquiles e nas canelas.
 3. **Aterragens ruidosas e joelho a fugir para dentro**: indicam falta de controlo; recua na progressão.
 4. **Saltar sem aquecimento**: faz sempre 10 minutos de corrida leve e mobilidade dinâmica antes.
-5. **Ignorar o treino de força máxima**: a combinação de força pesada e pliometria parece ser mais eficaz do que qualquer uma isolada (ver [treino de força para corredores](/blog/treino-forca-corredores-economia-corrida)).
+5. **Ignorar o treino de força máxima**: as revisões apoiam tanto as cargas pesadas como a pliometria, e as duas podem conviver no mesmo plano (ver [treino de força para corredores](/blog/treino-forca-corredores-economia-corrida)).
 
 ## Conclusão
 

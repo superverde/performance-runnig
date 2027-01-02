@@ -94,11 +94,11 @@ Um ou dois fins de semana em serra, nas últimas 6–8 semanas, valem ouro: test
 
 ## Erros comuns
 
-1. **Treinar só as subidas.** As descidas são o que mais vezes estraga a prova.
+1. **Treinar só as subidas.** São as descidas que mais dano muscular provocam.
 2. **Fazer todas as subidas a correr.** Na prova vais andar em muitas; treina essa marcha.
 3. **Somar desnível sem cortar volume.** Dez subidas no meio de uma semana de 60 km planos é uma carga nova.
 4. **Começar com uma grande descida.** O dano muscular da primeira vez é o maior; começa pequeno.
-5. **Esquecer a força.** É a forma mais eficiente de preparar as pernas quando há pouco terreno.
+5. **Esquecer a força.** Quando há pouco terreno, é a melhor ajuda que tens para preparar as pernas.
 
 ## Referências Científicas
 

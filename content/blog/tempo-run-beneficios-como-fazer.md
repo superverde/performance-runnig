@@ -15,7 +15,7 @@ faqs:
     a: "Para a maioria dos corredores amadores, um por semana chega, integrado num plano em que a maior parte do volume é feito a intensidade baixa. Em fases específicas para meia maratona ou maratona pode haver um segundo treino de limiar, se a recuperação o permitir."
 ---
 
-O tempo run é um dos treinos mais eficazes para quem quer manter ritmos mais rápidos durante mais tempo. A ideia é simples: correr de forma contínua, durante 20 a 30 minutos, a um esforço perto do teu limiar. É duro, mas controlado. Não é um treino de velocidade nem uma corrida fácil: fica no meio, e é precisamente aí que está o seu valor.
+O tempo run é um dos treinos mais usados por quem quer manter ritmos mais rápidos durante mais tempo. A ideia é simples: correr de forma contínua, durante 20 a 30 minutos, a um esforço perto do teu limiar. É duro, mas controlado. Não é um treino de velocidade nem uma corrida fácil: fica no meio, e é precisamente aí que está o seu valor.
 
 ## O que é o limiar
 

@@ -16,7 +16,7 @@ faqs:
     a: "Em parte. Treino de força com ênfase excêntrica (agachamentos com descida lenta, step-downs) ajuda, mas o estímulo mais eficaz é mesmo correr a descer. Rampas, escadas e uma passadeira com inclinação negativa, se tiveres acesso, são alternativas."
 ---
 
-A subir, o trail testa o coração e os pulmões. A descer, testa as pernas, a técnica e a cabeça. É nas **descidas em trail** que se perdem mais minutos por falta de confiança, que as coxas «rebentam» a meio de uma prova longa e que acontecem muitas quedas e entorses. A boa notícia: é também a componente que mais melhora com treino específico.
+A subir, o trail testa o coração e os pulmões. A descer, testa as pernas, a técnica e a cabeça. É nas **descidas em trail** que muita gente perde minutos por falta de confiança, que as coxas «rebentam» a meio de uma prova longa e que acontecem muitas quedas e entorses. A boa notícia: descer também se treina, e o corpo adapta-se depressa.
 
 ## Porque é que as descidas são tão duras
 

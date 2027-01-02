@@ -16,7 +16,7 @@ faqs:
     a: "Não há evidência sólida disso. Os benefícios estão demonstrados sobretudo em esforços muito intensos de cerca de 30 segundos a 12 minutos. Em provas longas, a acidose não é o principal fator de fadiga e o risco intestinal não compensa."
 ---
 
-O bicarbonato de sódio é um dos poucos suplementos com evidência forte de efeito no rendimento — mas só num tipo específico de esforço. A posição da International Society of Sports Nutrition (ISSN) conclui que melhora o desempenho em exercício de alta intensidade com duração aproximada de **30 segundos a 12 minutos**, com doses de **0,2 a 0,5 g/kg** (0,3 g/kg é a mais estudada) tomadas **60 a 180 minutos antes**. Para um corredor, isto aponta para o meio-fundo em pista, finais de prova com sprints repetidos e sessões intervaladas muito intensas. Numa meia maratona ou numa maratona, não há razão para o usar.
+O bicarbonato de sódio é um dos poucos suplementos com boa evidência de efeito no rendimento — mas só num tipo específico de esforço. A posição da International Society of Sports Nutrition (ISSN) conclui que melhora o desempenho em exercício de alta intensidade com duração aproximada de **30 segundos a 12 minutos**, com doses de **0,2 a 0,5 g/kg** (0,3 g/kg é a mais estudada) tomadas **60 a 180 minutos antes**. Para um corredor, isto aponta para o meio-fundo em pista, finais de prova com sprints repetidos e sessões intervaladas muito intensas. Numa meia maratona ou numa maratona, não há razão para o usar.
 
 ## Como funciona: tampão extracelular
 
@@ -71,7 +71,7 @@ Usa uma balança de cozinha de precisão: uma colher de chá não é uma medida 
 
 ### 2. Escolhe o momento
 
-Toma a dose **entre 60 e 180 minutos antes** do aquecimento da prova. A resposta é individual: há quem tenha o pico de bicarbonato no sangue mais cedo e quem o tenha mais tarde. É por isso que o teste em treino é obrigatório.
+Toma a dose **entre 60 e 180 minutos antes** do esforço. A resposta é individual: há quem tenha o pico de bicarbonato no sangue mais cedo e quem o tenha mais tarde. É por isso que o teste em treino é obrigatório.
 
 ### 3. Protege o estômago
 

@@ -59,7 +59,7 @@ Ou seja, o efeito existe, mas é pequeno e nem sempre se traduz num tempo final 
 
 Muitos dos estudos positivos foram feitos com os atletas em jejum ou longe da última refeição. No estudo de Chambers, por exemplo, os testes começavam após uma noite de jejum ou 6 horas sem comer. Isto importa, porque o efeito pode depender do teu estado alimentar.
 
-Fares e Kayser (2011) testaram 13 homens não treinados num esforço até à exaustão a 60% da potência máxima, com bochechos de maltodextrina a 6,4% a cada 5 minutos, em jejum e depois de um pequeno-almoço rico em hidratos. O bochecho melhorou o tempo até à exaustão nos dois estados, com um efeito aparentemente maior em jejum.
+Fares e Kayser (2011) testaram 13 homens não treinados num esforço até à exaustão a 60% da potência máxima, com bochechos de maltodextrina a 6,4% a cada 5 minutos, em jejum e depois de um pequeno-almoço rico em hidratos. O bochecho melhorou o tempo até à exaustão nos dois estados, com uma tendência para um efeito maior em jejum que não chegou a ser estatisticamente significativa.
 
 Nem todos os estudos são positivos. Ali e colegas (2016) não encontraram efeito de um bochecho de hidratos a 15% na potência em ciclistas com as reservas de glicogénio reduzidas, enquanto ingerir hidratos aumentou a potência média. Quando o depósito está mesmo baixo, o sinal na boca parece não chegar.
 
