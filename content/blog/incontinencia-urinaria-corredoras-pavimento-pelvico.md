@@ -1,6 +1,6 @@
 ---
 title: "Perdas de Urina ao Correr: O Que Dizem os Estudos Sobre Atletas"
-date: 'PENDENTE'
+date: '2027-01-02'
 category: "Lesões"
 excerpt: "Perder urina ao correr é comum em mulheres atletas, sobretudo em desportos de impacto. Vê o que dizem as revisões e quando procurar ajuda especializada."
 seoTitle: "Perdas de Urina ao Correr: O Que Dizem os Estudos"
